@@ -1,8 +1,8 @@
 {
   "api": "https://open.er-api.com/v6/latest/KRW",
   "apiNote": "open.er-api.com(ExchangeRate-API 무료 공개 엔드포인트) → 실패 시 cdn.jsdelivr.net/@fawazahmed0/currency-api — 하루 1회 갱신",
-  "fallbackUpdatedKst": "2026-11-28 09:02",
-  "fallbackSource": "2026-11-28 00:02 UTC(한국 09:02) open.er-api.com 고시값(1 KRW 기준 역산, time_last_update_utc=Sat, 28 Nov 2026 00:02:31 +0000). 주 API가 2026-11-23 이후 하루 1회 정상 갱신 중이라 jsDelivr 백업 없이 주 API 값을 씁니다. 전일(2026-11-27) 대비 변동은 모두 1% 미만(엔 -0.80%·동 -0.66%·바트 -0.35%·대만달러 -0.73%·페소 -0.65%·달러 -0.67%·유로 -0.88%·싱가포르달러 -0.62%·홍콩달러 -0.55%·위안 +0.04%·호주달러 -0.36%·파운드 -0.53%)으로, 고정 환산 기준(staticBasis)·planner.json fx는 그대로 유지했습니다.",
+  "fallbackUpdatedKst": "2026-11-29 09:02",
+  "fallbackSource": "2026-11-29 00:02 UTC(한국 09:02) open.er-api.com 고시값(1 KRW 기준 역산, time_last_update_utc=Sun, 29 Nov 2026 00:02:31 +0000). 주 API가 2026-11-23 이후 하루 1회 정상 갱신 중이라 jsDelivr 백업 없이 주 API 값을 씁니다. 전일(2026-11-28) 대비 변동은 모두 1% 미만(엔 +0.05%·동 0.00%·바트 +0.02%·대만달러 +0.02%·페소 +0.02%·달러 0.00%·유로 +0.15%·싱가포르달러 0.00%·홍콩달러 +0.02%·위안 0.00%·호주달러 +0.09%·파운드 0.00%)으로, 고정 환산 기준(staticBasis)·planner.json fx는 그대로 유지했습니다.",
   "currencies": [
     {
       "code": "JPY",
@@ -11,7 +11,7 @@
       "symbol": "¥",
       "unit": 100,
       "decimals": 0,
-      "krw": 8.3748,
+      "krw": 8.3788,
       "presets": [
         1000,
         5000,
@@ -41,7 +41,7 @@
       "symbol": "฿",
       "unit": 1,
       "decimals": 0,
-      "krw": 39.3391,
+      "krw": 39.3468,
       "presets": [
         500,
         1000,
@@ -56,7 +56,7 @@
       "symbol": "NT$",
       "unit": 1,
       "decimals": 0,
-      "krw": 40.4793,
+      "krw": 40.4858,
       "presets": [
         500,
         1000,
@@ -71,7 +71,7 @@
       "symbol": "₱",
       "unit": 1,
       "decimals": 1,
-      "krw": 20.9214,
+      "krw": 20.9249,
       "presets": [
         1000,
         5000,
@@ -101,7 +101,7 @@
       "symbol": "€",
       "unit": 1,
       "decimals": 2,
-      "krw": 1461.9883,
+      "krw": 1464.1288,
       "presets": [
         50,
         100,
@@ -131,7 +131,7 @@
       "symbol": "HK$",
       "unit": 1,
       "decimals": 1,
-      "krw": 170.5902,
+      "krw": 170.6193,
       "presets": [
         500,
         1000,
@@ -161,7 +161,7 @@
       "symbol": "A$",
       "unit": 1,
       "decimals": 2,
-      "krw": 888.0995,
+      "krw": 888.8889,
       "presets": [
         100,
         200,
