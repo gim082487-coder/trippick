@@ -302,6 +302,30 @@
     if (WL.modal && !WL.modal.hidden) renderWish();
   }
 
+  /* v75: 홈 상품 카드는 data-wish-item JSON 을 싣지 않고(HTML 70KB 절약) 화면의 값을 그대로 읽는다.
+     숙소 카드(/stays)는 예전처럼 data-wish-item 을 쓴다. */
+  function domWish(btn) {
+    var card = btn.closest ? btn.closest('.pcard') : null;
+    if (!card) return null;
+    var h3 = card.querySelector('h3');
+    var book = card.querySelector('a.book');
+    var img = card.querySelector('.thumb img');
+    var unitEl = card.querySelector('.priceline .unit');
+    var loc = card.querySelector('.loc span');
+    var price = Number(card.getAttribute('data-price')) || 0;
+    var unit = unitEl && unitEl.textContent.indexOf('팀') >= 0 ? '1팀' : '1인';
+    var city = loc ? String(loc.textContent).split('·')[0].trim() : '';
+    var sec = card.closest ? card.closest('.city') : null;
+    return {
+      n: h3 ? h3.textContent.trim() : '',
+      u: book ? book.getAttribute('href') : '',
+      i: img ? img.getAttribute('src') : '',
+      p: unit + ' ' + (price ? price.toLocaleString('ko-KR') : '0') + '원~',
+      t: '투어', pr: price, un: unit, ct: city,
+      tu: sec && sec.getAttribute('data-tu') ? sec.getAttribute('data-tu') : ''
+    };
+  }
+
   function toggleWish(btn) {
     var key = btn.getAttribute('data-wish');
     if (!key) return;
@@ -311,7 +335,8 @@
       toast('찜에서 뺐어요');
     } else {
       var d = {};
-      try { d = JSON.parse(btn.getAttribute('data-wish-item') || '{}'); } catch (e) {}
+      try { d = JSON.parse(btn.getAttribute('data-wish-item') || '{}') || {}; } catch (e) { d = {}; }
+      if (!d.n) d = domWish(btn) || d;
       wish.push({
         k: key, n: d.n || '', u: d.u || '', i: d.i || '', p: d.p || '',
         pr: d.pr || 0, un: d.un || '', ct: d.ct || '', tu: d.tu || '',

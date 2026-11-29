@@ -177,7 +177,7 @@
   "aff": 7,
   "per": 589,
   "h2": 7,
-  "indeg": 18
+  "indeg": 19
  },
  {
   "file": "boracay-3n4d-course-budget.html",
@@ -237,7 +237,7 @@
   "aff": 7,
   "per": 674,
   "h2": 8,
-  "indeg": 23
+  "indeg": 24
  },
  {
   "file": "cebu-bohol-ferry-transfer-guide.html",
@@ -249,7 +249,19 @@
   "aff": 7,
   "per": 544,
   "h2": 6,
-  "indeg": 12
+  "indeg": 14
+ },
+ {
+  "file": "cebu-bohol-island-hopping-3n4d-budget.html",
+  "slug": "cebu-bohol-island-hopping-3n4d-budget",
+  "title": "세부·보홀 2인 총액 | 오슬롭 새벽 출발·페리 터미널피 | 트립픽",
+  "h1": "세부·보홀 3박4일, 배 시간표 가 일정을 정합니다",
+  "desc": "세부·보홀 3박4일 2인 총액. 오션젯 960페소(2시간·터미널피 25페소), 오슬롭 고래상어 1,000페소, 호핑 보트 2,000~2,500페소, 숙소 3박 요금.",
+  "chars": 4169,
+  "aff": 7,
+  "per": 596,
+  "h2": 6,
+  "indeg": 2
  },
  {
   "file": "chiang-mai-3n4d-course.html",
@@ -300,6 +312,18 @@
   "indeg": 4
  },
  {
+  "file": "danang-december-january-weather-guide.html",
+  "slug": "danang-december-january-weather-guide",
+  "title": "다낭 12월·1월 날씨 | 강수일 21일·기온·바나힐 안개·옷차림 | 트립픽",
+  "h1": "다낭 12월은 비 온 날 21일 , 1월은 14일입니다",
+  "desc": "다낭 12월·1월 평년 날씨(최고 25.3/25.2℃, 강수 272/83mm, 비 온 날 21/14일). 바나힐 1,487m 안개·기온, 옷차림, 실내 코스, 3박4일 경비.",
+  "chars": 4071,
+  "aff": 7,
+  "per": 582,
+  "h2": 7,
+  "indeg": 1
+ },
+ {
   "file": "danang-food-route.html",
   "slug": "danang-food-route",
   "title": "다낭 맛집 5선 한시장·미케비치·호이안 (2026 가격·영업시간·동선) | 트립픽",
@@ -309,7 +333,7 @@
   "aff": 7,
   "per": 493,
   "h2": 6,
-  "indeg": 18
+  "indeg": 20
  },
  {
   "file": "danang-hoian-3n5d.html",
@@ -321,7 +345,7 @@
   "aff": 12,
   "per": 558,
   "h2": 9,
-  "indeg": 15
+  "indeg": 16
  },
  {
   "file": "danang-hoian-rainy.html",
@@ -329,11 +353,11 @@
   "title": "다낭·호이안 11월 우기 여행 팁 (바나힐 3일권·침수 대비) | 트립픽",
   "h1": "다낭 11월은 한 달에 21일 비가 옵니다. 바나힐 표가 3일짜리인 이유",
   "desc": "다낭·호이안 11월 우기 여행 가이드. 월 강수량 486mm·비 오는 날 21일 기준 일정 짜기, 바나힐 케이블카 3일 유효 표(성인 1,000,000동) 활용법, 호이안 침수 대비, 다낭 공항 픽업 14,600원과 그랩 비교를 정리했습니다.",
-  "chars": 2957,
+  "chars": 2963,
   "aff": 7,
-  "per": 422,
+  "per": 423,
   "h2": 6,
-  "indeg": 42
+  "indeg": 44
  },
  {
   "file": "danang-vs-nhatrang-comparison.html",
@@ -345,7 +369,7 @@
   "aff": 19,
   "per": 295,
   "h2": 9,
-  "indeg": 12
+  "indeg": 13
  },
  {
   "file": "dubai-stopover-3n4d-guide.html",
@@ -696,6 +720,18 @@
   "indeg": 12
  },
  {
+  "file": "hongkong-christmas-newyear-fireworks-guide.html",
+  "slug": "hongkong-christmas-newyear-fireworks-guide",
+  "title": "홍콩 크리스마스·연말 불꽃놀이 2026-27 | 윈터페스트·야경·페리 | 트립픽",
+  "h1": "홍콩 크리스마스, 세 곳의 마을 과 12월 31일 불꽃",
+  "desc": "홍콩 윈터페스트 2026-27 일정(센트럴·침사추이·코즈웨이베이)과 12월 31일 빅토리아 하버 카운트다운. 스타페리 HK$5.0, 피크트램 왕복 HK$116, 공항철도 2인 그룹 HK$170.",
+  "chars": 4895,
+  "aff": 7,
+  "per": 699,
+  "h2": 7,
+  "indeg": 3
+ },
+ {
   "file": "hongkong-macau-3n4d-course.html",
   "slug": "hongkong-macau-3n4d-course",
   "title": "홍콩·마카오 3박4일 코스 — 교통·숙소·2인 경비 (2026) | 트립픽",
@@ -705,7 +741,7 @@
   "aff": 11,
   "per": 527,
   "h2": 10,
-  "indeg": 22
+  "indeg": 23
  },
  {
   "file": "hongkong-octopus-ael-guide.html",
@@ -717,7 +753,7 @@
   "aff": 7,
   "per": 551,
   "h2": 6,
-  "indeg": 5
+  "indeg": 7
  },
  {
   "file": "hotel-booking-timing-refund-tips.html",
@@ -837,7 +873,7 @@
   "aff": 7,
   "per": 359,
   "h2": 6,
-  "indeg": 47
+  "indeg": 48
  },
  {
   "file": "japan-ic-card.html",
@@ -969,7 +1005,7 @@
   "aff": 7,
   "per": 538,
   "h2": 5,
-  "indeg": 36
+  "indeg": 26
  },
  {
   "file": "japan-winter-clothing.html",
@@ -981,7 +1017,7 @@
   "aff": 11,
   "per": 394,
   "h2": 8,
-  "indeg": 12
+  "indeg": 13
  },
  {
   "file": "jeju-3n4d-course-budget.html",
@@ -1053,7 +1089,7 @@
   "aff": 7,
   "per": 620,
   "h2": 7,
-  "indeg": 11
+  "indeg": 12
  },
  {
   "file": "kaohsiung-tainan-3n4d-course.html",
@@ -1197,7 +1233,7 @@
   "aff": 7,
   "per": 592,
   "h2": 6,
-  "indeg": 7
+  "indeg": 8
  },
  {
   "file": "malaysia-kuala-lumpur-2n3d-guide.html",
@@ -1389,7 +1425,7 @@
   "aff": 7,
   "per": 389,
   "h2": 7,
-  "indeg": 7
+  "indeg": 9
  },
  {
   "file": "osaka-amazing-pass.html",
@@ -1437,7 +1473,7 @@
   "aff": 7,
   "per": 696,
   "h2": 8,
-  "indeg": 49
+  "indeg": 50
  },
  {
   "file": "osaka-usj-transfer.html",
@@ -1449,7 +1485,19 @@
   "aff": 7,
   "per": 429,
   "h2": 7,
-  "indeg": 16
+  "indeg": 18
+ },
+ {
+  "file": "osaka-usj-winter-super-nintendo-guide.html",
+  "slug": "osaka-usj-winter-super-nintendo-guide",
+  "title": "USJ 12월 겨울 성수기 | 1일권 가격·슈퍼 닌텐도 월드·오전 동선 | 트립픽",
+  "h1": "USJ 12월, 같은 표가 9,400엔에서 11,900엔까지",
+  "desc": "USJ 12월 1일권 9,400~11,900엔 날짜별 정리. 슈퍼 닌텐도 월드 정리권·추첨권·익스프레스 확약, 12월 개장 8:00·8:30·9:00, 오전 동선과 2인 예산.",
+  "chars": 4075,
+  "aff": 7,
+  "per": 582,
+  "h2": 7,
+  "indeg": 2
  },
  {
   "file": "osaka-vs-fukuoka-comparison.html",
@@ -1497,7 +1545,7 @@
   "aff": 7,
   "per": 481,
   "h2": 5,
-  "indeg": 59
+  "indeg": 58
  },
  {
   "file": "palawan-el-nido-coron-course.html",
@@ -1713,7 +1761,7 @@
   "aff": 11,
   "per": 500,
   "h2": 8,
-  "indeg": 45
+  "indeg": 46
  },
  {
   "file": "seoul-seongsu-bukchon-1d.html",
@@ -1797,7 +1845,7 @@
   "aff": 7,
   "per": 665,
   "h2": 6,
-  "indeg": 16
+  "indeg": 17
  },
  {
   "file": "southeast-asia-rental-car-license-guide.html",
@@ -1953,7 +2001,7 @@
   "aff": 7,
   "per": 665,
   "h2": 7,
-  "indeg": 16
+  "indeg": 17
  },
  {
   "file": "taiwan-souvenir-list.html",
@@ -1965,7 +2013,7 @@
   "aff": 7,
   "per": 396,
   "h2": 5,
-  "indeg": 21
+  "indeg": 15
  },
  {
   "file": "taiwan-transport-thsr-guide.html",
@@ -2001,7 +2049,7 @@
   "aff": 7,
   "per": 374,
   "h2": 5,
-  "indeg": 21
+  "indeg": 15
  },
  {
   "file": "tokyo-3n4d-course-budget.html",
@@ -2009,11 +2057,11 @@
   "title": "도쿄 3박4일 코스·경비 — 지하철 72시간 1,500엔·전망대 비교 | 트립픽",
   "h1": "도쿄 3박4일, 전망대 하나 와 동네 두 곳 만 정하면 됩니다",
   "desc": "도쿄 3박4일 코스·경비. 지하철 72시간권 1,500엔, 게이세이 본선 1,060엔(82분), 하네다 게이큐 330엔, 스카이트리 1,800엔~·시부야 스카이 2,700엔~·도청 무료, 디즈니 8,900엔~, 2인 교통·입장료 7만 3,619원. 2026-11 확인.",
-  "chars": 4476,
+  "chars": 4532,
   "aff": 7,
-  "per": 639,
+  "per": 647,
   "h2": 8,
-  "indeg": 17
+  "indeg": 19
  },
  {
   "file": "tokyo-disney-parks.html",
@@ -2025,7 +2073,7 @@
   "aff": 11,
   "per": 472,
   "h2": 9,
-  "indeg": 11
+  "indeg": 13
  },
  {
   "file": "tokyo-food-route.html",
@@ -2061,7 +2109,7 @@
   "aff": 7,
   "per": 583,
   "h2": 9,
-  "indeg": 4
+  "indeg": 5
  },
  {
   "file": "tokyo-package-4d-vs-3d.html",
@@ -2081,11 +2129,23 @@
   "title": "도쿄 지하철 패스 24·48·72시간 손익분기와 JR 함정 (2026) | 트립픽",
   "h1": "도쿄 지하철 패스, 하루 3번 타면 72시간권이 이깁니다",
   "desc": "도쿄 지하철 패스(Tokyo Subway Ticket) 24·48·72시간 손익분기 계산. 1회 170~320엔 기준 몇 번 타면 본전인지, JR·버스가 제외되는 함정, 나리타 스카이라이너·게이세이와 조합하는 법을 정리했습니다.",
-  "chars": 2818,
+  "chars": 2920,
   "aff": 7,
-  "per": 403,
+  "per": 417,
   "h2": 6,
-  "indeg": 37
+  "indeg": 38
+ },
+ {
+  "file": "tokyo-winter-illumination-yearend-guide.html",
+  "slug": "tokyo-winter-illumination-yearend-guide",
+  "title": "도쿄 겨울 일루미네이션 2026-2027 | 6곳 기간·점등·연말 휴무 | 트립픽",
+  "h1": "도쿄 겨울 조명, 무료 6곳 과 연말연시 시간표",
+  "desc": "도쿄 겨울 일루미네이션 6곳의 2026-2027 기간·점등 시간·무료 여부. 마루노우치 11.12~2.14, 롯폰기 11.5~12.25, 메이지신궁 하쓰모데 시간표, 도쿄타워 1,500엔, 지하철 24/48/72시간권 1,000·1,500·2,000엔.",
+  "chars": 5474,
+  "aff": 7,
+  "per": 782,
+  "h2": 7,
+  "indeg": 1
  },
  {
   "file": "tongyeong-geoje-2d.html",
@@ -2265,7 +2325,7 @@
   "aff": 11,
   "per": 447,
   "h2": 9,
-  "indeg": 4
+  "indeg": 7
  },
  {
   "file": "vietnam-4cities-comparison-guide.html",
@@ -2313,7 +2373,7 @@
   "aff": 7,
   "per": 415,
   "h2": 5,
-  "indeg": 25
+  "indeg": 21
  },
  {
   "file": "visa-free-stay-duration-guide.html",
@@ -2397,6 +2457,6 @@
   "aff": 7,
   "per": 358,
   "h2": 5,
-  "indeg": 8
+  "indeg": 7
  }
 ]

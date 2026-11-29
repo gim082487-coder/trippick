@@ -319,7 +319,7 @@
    "desc": "도쿄 지하철 패스(Tokyo Subway Ticket) 24·48·72시간 손익분기 계산. 1회 170~320엔 기준 몇 번 타면 본전인지, JR·버스가 제외되는 함정, 나리타 스카이라이너·게이세이와 조합하는 법을 정리했습니다.",
    "keywords": "도쿄 지하철 패스, 도쿄 메트로 패스, Tokyo Subway Ticket, 도쿄 교통패스 손익분기, 스카이라이너",
    "published": "2026-11-09",
-   "updated": "2026-11-20",
+   "updated": "2026-11-30",
    "read": 8,
    "image": "images/courses/tokyo.jpg",
    "imageAlt": "후지산과 충레이탑이 보이는 전망",
@@ -344,7 +344,8 @@
     "tokyo-disney-parks",
     "japan-shinkansen-jr-pass-guide",
     "tokyo-3n4d-course-budget",
-    "tokyo-kamakura-enoshima-daytrip"
+    "tokyo-kamakura-enoshima-daytrip",
+    "tokyo-winter-illumination-yearend-guide"
    ],
    "ctaTitle": "도쿄 일정에 패스 값 넣어보기",
    "ctaText": "숙소 위치와 인원을 넣으면 교통패스·공항철도까지 총액에 포함해 계산합니다.",
@@ -587,7 +588,7 @@
    "desc": "다낭·호이안 11월 우기 여행 가이드. 월 강수량 486mm·비 오는 날 21일 기준 일정 짜기, 바나힐 케이블카 3일 유효 표(성인 1,000,000동) 활용법, 호이안 침수 대비, 다낭 공항 픽업 14,600원과 그랩 비교를 정리했습니다.",
    "keywords": "다낭 우기, 다낭 11월 날씨, 호이안 침수, 바나힐 입장권 가격, 다낭 공항 픽업, 다낭 여행 준비물",
    "published": "2026-11-11",
-   "updated": "2026-11-20",
+   "updated": "2026-11-30",
    "read": 10,
    "image": "images/card_danang_hoian.jpg",
    "ogImage": "images/og/danang-og.jpg",
@@ -609,7 +610,8 @@
     "nhatrang-dalat-tour-vs-free",
     "vietnam-esim",
     "bangkok-airport",
-    "vietnam-souvenir-list"
+    "vietnam-souvenir-list",
+    "danang-december-january-weather-guide"
    ],
    "ctaTitle": "다낭 3박5일, 우기 대안 일정 포함 계산",
    "ctaText": "패키지와 자유여행 총액을 나란히 놓고, 예비일을 넣은 일정으로 계산합니다.",
@@ -800,7 +802,7 @@
    "desc": "간사이공항에서 유니버설 스튜디오 재팬 가는 세 가지 방법 비교. JR 1,210엔·리무진 1,800엔(왕복 3,300엔)·단독차량 86,900원의 2인·4인 총액, 막차 17:10, USJ 입장권 8,400엔~ 수요 연동제를 정리했습니다.",
    "keywords": "간사이공항 USJ 가는법, 유니버설 스튜디오 재팬 교통, 공항 리무진버스 USJ, USJ 입장권 가격, USJ 단독차량",
    "published": "2026-11-18",
-   "updated": "2026-11-20",
+   "updated": "2026-11-30",
    "read": 10,
    "image": "images/courses/osaka_d2.jpg",
    "imageAlt": "오사카 베이 지역과 유니버설 스튜디오 주변 풍경",
@@ -821,7 +823,8 @@
     "osaka-3d-package",
     "tokyo-package-4d-vs-3d",
     "usj-express-pass",
-    "kansai-airport-osaka-kyoto-transfer"
+    "kansai-airport-osaka-kyoto-transfer",
+    "osaka-usj-winter-super-nintendo-guide"
    ],
    "ctaTitle": "USJ 하루까지 총액으로",
    "ctaText": "인원과 기간을 넣으면 항공·숙소·입장권·이동을 같은 기준으로 계산합니다.",
@@ -3848,7 +3851,7 @@
    "desc": "다낭·호이안 3박5일 2인 경비는 절약형 112만·표준형 136만·여유형 160만 원. 바나힐 100만동(51,900원), 호이안 입장권 12만동, 미케비치 숙소 76,453원부터. 2026-11-21 조회.",
    "keywords": "다낭 3박5일, 다낭 호이안 코스, 다낭 여행 경비, 바나힐 입장권 가격, 바나힐 3일권, 호이안 입장권 12만동, 호이안 야경, 미케비치 숙소, 다낭 공항 픽업, 다낭 우기 여행, 다낭 3박5일 자유여행, 다낭 패키지 비교",
    "published": "2026-11-23",
-   "updated": "2026-11-23",
+   "updated": "2026-11-30",
    "read": 11,
    "image": "images/v45/danang-hoian-3n5d.jpg",
    "imageAlt": "오행산 정상에서 본 다낭 시내와 석회암 봉우리, 해 질 무렵",
@@ -3870,7 +3873,8 @@
     "vietnam-souvenir-list",
     "airport-arrival-city-transfer-guide",
     "phu-quoc-3n4d-4n5d-course",
-    "hanoi-halong-3n4d-course"
+    "hanoi-halong-3n4d-course",
+    "danang-december-january-weather-guide"
    ],
    "ctaTitle": "내 날짜로 다낭 3박5일 다시 계산하면?",
    "ctaText": "출발일과 인원을 넣으면 항공·숙소·투어·eSIM을 같은 기준으로 계산해 3안으로 보여줍니다. 11월과 1월은 같은 상품도 값이 다릅니다.",
@@ -4155,7 +4159,7 @@
    "desc": "다낭 vs 나트랑. 3박5일 2인 총액은 다낭 1,121,719~1,604,100원, 나트랑 1,375,460~1,464,700원. 숙소 1박은 나트랑 파나마 55,113원부터, 12월 강수 다낭 272mm·나트랑 276mm.",
    "keywords": "다낭 나트랑 비교, 다낭 vs 나트랑, 다낭 3박5일 경비, 나트랑 3박5일 경비, 다낭 12월 날씨, 나트랑 12월 날씨, 바나힐 입장권, 나트랑 호핑투어, 나트랑 달랏 투어, 다낭 호텔, 나트랑 호텔",
    "published": "2026-11-23",
-   "updated": "2026-11-23",
+   "updated": "2026-11-30",
    "read": 9,
    "image": "images/v46/danang-vs-nhatrang.jpg",
    "imageAlt": "다낭 바나힐 골든브리지와 손 모양 전망대를 위에서 본 풍경",
@@ -4177,7 +4181,8 @@
     "nhatrang-dalat-tour-vs-free",
     "vietnam-golf-54-vs-36",
     "currency-payment-fees",
-    "bali-ubud-seminyak-3n4d-course"
+    "bali-ubud-seminyak-3n4d-course",
+    "danang-december-january-weather-guide"
    ],
    "ctaTitle": "내 날짜로 다낭·나트랑 3박5일 다시 계산하면?",
    "ctaText": "출발일과 인원을 넣으면 항공·숙소·투어·eSIM을 같은 기준으로 계산합니다. 11월과 1월은 같은 상품도 값이 크게 다릅니다.",
@@ -4530,7 +4535,7 @@
    "desc": "겨울 일본 옷차림을 도쿄·오사카·삿포로 평년값으로 정리했습니다. 1월 평균 -3.2도와 5.4도 차이, 삿포로 강설 137cm·최심적설 76cm, 기온별 겹 수와 방수 부츠·핫팩 등 준비물 체크리스트까지 2026년 11월 기준.",
    "keywords": "겨울 일본 옷차림, 삿포로 겨울 옷, 도쿄 12월 옷차림, 오사카 겨울 옷, 일본 겨울 준비물, 삿포로 방한 부츠, 일본 1월 날씨, 삿포로 눈, 겨울 일본 여행 짐, 히트텍 겹쳐입기",
    "published": "2026-11-25",
-   "updated": "2026-11-25",
+   "updated": "2026-11-30",
    "image": "images/v51/japan-winter-clothing.jpg",
    "imageAlt": "눈 내리는 삿포로 거리에서 겨울 옷을 입고 걷는 사람들",
    "ogImage": "images/og/v51-japan-winter-clothing-og.jpg",
@@ -4553,7 +4558,8 @@
     "packing-powerbank-liquid",
     "winter-travel-destinations",
     "tokyo-disney-parks",
-    "japan-rental-car-etc-guide"
+    "japan-rental-car-etc-guide",
+    "tokyo-winter-illumination-yearend-guide"
    ],
    "ctaTitle": "내 출발일 날씨로 옷 겹 수 확인",
    "ctaText": "출발일과 도시를 넣으면 그 날 예보와 겨울 옷차림 기준을 함께 보여줍니다. 삿포로와 도쿄를 같이 도는 일정이라면 도시별로 따로 확인하세요.",
@@ -4709,7 +4715,7 @@
    "desc": "USJ 익스프레스 패스 4와 7을 2026년 12월 가격으로 비교했습니다. 4는 9,800~26,800엔·7은 21,800~31,800엔, 닌텐도 월드 확약 포함 기준, 122·132cm 키 제한, 2일권이 1일+익스프레스보다 12,400엔 싼 계산까지.",
    "keywords": "USJ 익스프레스 패스, 유니버설 스튜디오 재팬 익스프레스 4 7, 닌텐도 월드 입장 확약, USJ 티켓 가격, 익스프레스 패스 가격, USJ 신장 제한, 유니버설 2일권, USJ 예약, 해리포터 포비든 저니, 오사카 유니버설",
    "published": "2026-11-25",
-   "updated": "2026-11-25",
+   "updated": "2026-11-30",
    "toolHub": "osaka",
    "image": "images/v51/usj-express-pass.jpg",
    "imageAlt": "유니버설 스튜디오 재팬 입구 게이트와 마리오 장식",
@@ -4730,7 +4736,8 @@
     "osaka-usj-transfer",
     "osaka-kyoto-3n4d",
     "osaka-amazing-pass",
-    "tokyo-disney-parks"
+    "tokyo-disney-parks",
+    "osaka-usj-winter-super-nintendo-guide"
    ],
    "ctaTitle": "오사카 3일 경비에 USJ 넣어 계산",
    "ctaText": "출발일과 인원을 넣으면 항공·숙소·입장권·익스프레스를 같은 기준으로 계산합니다. 익스프레스를 넣을지, 2일권으로 바꿀지 비교해 보세요.",
@@ -4875,7 +4882,7 @@
    "desc": "홍콩·마카오 3박4일 코스를 에어포트익스프레스 73~120홍콩달러, 대교 셔틀 65·페리 194홍콩달러, 옥토퍼스 200, 피크트램 116, 디즈니 669~939홍콩달러로 계산했습니다. 숙소 실제 가격과 2인 현지 경비까지 2026년 11월 기준.",
    "keywords": "홍콩 마카오 3박4일, 홍콩 여행 경비, 마카오 당일치기, 홍콩 에어포트익스프레스, 홍콩 마카오 페리, 대교 셔틀, 옥토퍼스 카드, 피크트램 요금, 홍콩 디즈니랜드 티켓, 마카오 호텔",
    "published": "2026-11-25",
-   "updated": "2026-11-25",
+   "updated": "2026-11-30",
    "image": "images/v52/hongkong-macau-3n4d-course.jpg",
    "imageAlt": "해질 무렵 빅토리아 하버와 홍콩 섬의 마천루 야경",
    "ogImage": "images/og/v52-hongkong-macau-3n4d-course-og.jpg",
@@ -4895,7 +4902,8 @@
     "overseas-roaming-esim-install-troubleshooting",
     "shanghai-2n3d-3n4d-course",
     "kaohsiung-tainan-3n4d-course",
-    "macau-1n2d-ferry-bus-guide"
+    "macau-1n2d-ferry-bus-guide",
+    "hongkong-christmas-newyear-fireworks-guide"
    ],
    "ctaTitle": "내 날짜로 홍콩·마카오 숙소 비교",
    "ctaText": "출발일과 인원을 넣으면 홍콩·마카오 호텔을 같은 기준으로 보여줍니다. 주말과 연말은 같은 방도 값이 두 배 가까이 뜁니다.",
@@ -5478,7 +5486,7 @@
    "desc": "세부 3박4일 코스. 오슬롭 고래상어 1,000페소(6~10시), 공항 MyBus 50페소, 숙소 1박 3만 6,684~32만 3,657원, 무비자 30일·eTravel, 2인 23만~109만 원(항공 제외). 2026-11 확인.",
    "keywords": "세부 3박4일, 세부 여행 경비, 오슬롭 고래상어 요금, 세부 막탄 숙소, 세부시티 호텔, 막탄공항 MyBus, 필리핀 무비자 30일, eTravel, 세부 모알보알",
    "published": "2026-11-26",
-   "updated": "2026-11-26",
+   "updated": "2026-11-30",
    "image": "images/v59/cebu-3n4d-course.jpg",
    "ogImage": "images/og/v59-cebu-og.jpg",
    "imageAlt": "세부 모알보알 바다를 헤엄치는 다이버",
@@ -5502,7 +5510,8 @@
     "currency-payment-fees",
     "bohol-3n4d-course",
     "kota-kinabalu-3n4d-course",
-    "palawan-el-nido-coron-course"
+    "palawan-el-nido-coron-course",
+    "cebu-bohol-island-hopping-3n4d-budget"
    ],
    "ctaTitle": "세부 3박4일, 숙소·항공 한 번에",
    "ctaText": "출발일과 인원을 넣으면 막탄·시티 호텔과 항공을 같은 기준으로 비교합니다.",
@@ -5775,7 +5784,7 @@
    "desc": "보홀 3박4일. 오션젯 세부→타그빌라란 960페소(비즈니스 1,440)·약 2시간, 알로나 30~40분, 버진 아일랜드 재개장·정원 250명, 무비자 30일·eTravel, 2인 약 19만~28만 원. 2026-11 확인.",
    "keywords": "보홀 3박4일, 세부 보홀 배, 오션젯 960페소, 타그빌라란 알로나, 발리카삭 호핑, 버진 아일랜드 재개장, 팡라오 직항, 보홀 육상관광, 필리핀 무비자 30일",
    "published": "2026-11-26",
-   "updated": "2026-11-26",
+   "updated": "2026-11-30",
    "image": "images/v60/bohol-3n4d-course.jpg",
    "ogImage": "images/og/v60-bohol-og.jpg",
    "imageAlt": "보홀 초콜릿 힐스의 언덕들",
@@ -5796,7 +5805,8 @@
     "entry-immigration-guide",
     "travel-insurance-guide",
     "currency-payment-fees",
-    "palawan-el-nido-coron-course"
+    "palawan-el-nido-coron-course",
+    "cebu-bohol-island-hopping-3n4d-budget"
    ],
    "ctaTitle": "보홀 3박4일 계산",
    "ctaText": "날짜와 인원을 넣으면 알로나 숙소와 팡라오·세부 항공을 함께 비교합니다.",
@@ -6168,14 +6178,14 @@
   {
    "slug": "tokyo-3n4d-course-budget",
    "category": "일본",
-   "navTitle": "도쿄 3박4일 — 지하철 72시간 1,500엔·전망대 4곳",
+   "navTitle": "도쿄 3박4일 — 지하철 72시간 2,000엔·전망대 4곳",
    "h1": "도쿄 3박4일, <em>전망대 하나</em>와 <em>동네 두 곳</em>만 정하면 됩니다",
    "seoTitle": "도쿄 3박4일 코스·경비 — 지하철 72시간 1,500엔·전망대 비교 | 트립픽",
    "dek": "나리타 게이세이 본선 1,060엔·82분, 지하철 72시간권 1,500엔(하루 2.7회면 본전), 스카이트리 1,800엔~·시부야 스카이 2,700엔~. 3박4일 동선과 2인 경비 7만 3,619원을 계산했습니다.",
    "desc": "도쿄 3박4일 코스·경비. 지하철 72시간권 1,500엔, 게이세이 본선 1,060엔(82분), 하네다 게이큐 330엔, 스카이트리 1,800엔~·시부야 스카이 2,700엔~·도청 무료, 디즈니 8,900엔~, 2인 교통·입장료 7만 3,619원. 2026-11 확인.",
    "keywords": "도쿄 3박4일, 도쿄 3박4일 경비, 도쿄 지하철 72시간권, 도쿄메트로 패스 1500엔, 나리타 게이세이 1060엔, 하네다 게이큐 330엔, 스카이트리 입장료, 시부야 스카이 2700엔, 도쿄 전망대 비교, 도쿄 디즈니 1일권, 아사쿠사 숙소, 도쿄 여행 코스",
    "published": "2026-11-27",
-   "updated": "2026-11-27",
+   "updated": "2026-11-30",
    "image": "images/v63/tokyo-3n4d-course-budget.jpg",
    "ogImage": "images/og/v63-tokyo-og.jpg",
    "imageAlt": "도쿄 지하철 개찰구에서 IC카드로 통과하는 사람들",
@@ -6198,7 +6208,8 @@
     "tokyo-fuji-tour",
     "nagoya-3n4d-course-budget",
     "japan-restaurant-reservation-guide",
-    "tokyo-kamakura-enoshima-daytrip"
+    "tokyo-kamakura-enoshima-daytrip",
+    "tokyo-winter-illumination-yearend-guide"
    ],
    "ctaTitle": "도쿄 3박4일 계산",
    "ctaText": "날짜와 인원을 넣으면 도쿄 숙소와 항공을 같은 기준으로 비교합니다.",
@@ -6977,7 +6988,7 @@
    "desc": "세부·보홀 이동(2026-11). 오션젯 960/1,450페소·2시간·07:00~17:40, 터미널료 25, 수하물 10/20kg·초과 10~25페소/kg, 알로나 30~40분, 오슬롭 1,000페소, 2인 19만~28만 원.",
    "keywords": "세부 보홀 페리, 오션젯 요금, 세부 보홀 배편, 막탄공항 시내, 보홀 알로나 이동, 오슬롭 고래상어, 세부 모알보알, 오션젯 수하물, 보홀 3박4일, 세부 3박4일",
    "published": "2026-11-27",
-   "updated": "2026-11-27",
+   "updated": "2026-11-30",
    "image": "images/v65/cebu-bohol-ferry-transfer-guide.jpg",
    "ogImage": "images/og/v65-cebu-og.jpg",
    "imageAlt": "세부 막탄 해변과 리조트",
@@ -6997,7 +7008,8 @@
     "visa-free-stay-duration-guide",
     "sea-grab-taxi-scam-guide",
     "phu-quoc-3n4d-4n5d-course",
-    "airport-arrival-city-transfer-guide"
+    "airport-arrival-city-transfer-guide",
+    "cebu-bohol-island-hopping-3n4d-budget"
    ],
    "ctaTitle": "세부·보홀 숙소·투어 비교",
    "ctaText": "도착 시간과 숙소를 넣으면 공항 픽업과 페리 전후 이동을 같은 기준으로 비교합니다.",
@@ -7095,7 +7107,7 @@
    "desc": "홍콩 교통(2026-11). AEL 홍콩역 120·가우룽 105·칭이 73, 그룹 2/3/4인 170/230/280, 옥토퍼스 150, A21 34.6·N21 23.8, 3박4일 2인 12만~18만 원.",
    "keywords": "홍콩 공항철도, AEL 요금, 홍콩 옥토퍼스 카드, 홍콩 교통, A21 버스 요금, 홍콩공항 시내, 공항철도 그룹티켓, 홍콩 3박4일 교통비, 홍콩 애플페이, 홍콩 eSIM",
    "published": "2026-11-27",
-   "updated": "2026-11-27",
+   "updated": "2026-11-30",
    "image": "images/v65/hongkong-octopus-ael-guide.jpg",
    "ogImage": "images/og/v65-hongkong-og.jpg",
    "imageAlt": "홍콩 빅토리아 하버 야경",
@@ -7115,7 +7127,8 @@
     "taiwan-hongkong-gift-list",
     "currency-payment-fees",
     "travel-card-fees-comparison",
-    "airport-arrival-city-transfer-guide"
+    "airport-arrival-city-transfer-guide",
+    "hongkong-christmas-newyear-fireworks-guide"
    ],
    "ctaTitle": "홍콩 항공·숙소 비교",
    "ctaText": "숙소가 나산로드인지 센트럴인지에 따라 공항 이동과 숙소를 함께 비교합니다.",
@@ -9880,6 +9893,295 @@
    "published": "2026-11-29",
    "updated": "2026-11-29",
    "read": 12
+  },
+  {
+   "slug": "tokyo-winter-illumination-yearend-guide",
+   "category": "겨울·시즌",
+   "navTitle": "도쿄 겨울 일루미네이션·연말연시 — 6곳 무료, 2월 14일까지",
+   "h1": "도쿄 겨울 조명, <em>무료 6곳</em>과 연말연시 시간표",
+   "seoTitle": "도쿄 겨울 일루미네이션 2026-2027 | 6곳 기간·점등·연말 휴무 | 트립픽",
+   "dek": "11월 5일 롯폰기부터 2월 14일 마루노우치까지. 2026-2027 도쿄 조명 6곳의 기간·점등 시간·요금과 메이지신궁 하쓰모데, 도쿄타워 요금, 지하철 패스 손익, 2인 경비를 정리했습니다.",
+   "desc": "도쿄 겨울 일루미네이션 6곳의 2026-2027 기간·점등 시간·무료 여부. 마루노우치 11.12~2.14, 롯폰기 11.5~12.25, 메이지신궁 하쓰모데 시간표, 도쿄타워 1,500엔, 지하철 24/48/72시간권 1,000·1,500·2,000엔.",
+   "keywords": "도쿄 일루미네이션 2026, 마루노우치 일루미네이션 기간, 롯폰기 케야키자카, 도쿄 크리스마스 조명, 메이지신궁 하쓰모데 시간, 도쿄 연말 휴무, 도쿄 지하철 패스",
+   "image": "images/v75/tokyo-winter-illumination-yearend-guide.jpg",
+   "ogImage": "images/og/v75-tokyo-illum-og.jpg",
+   "imageAlt": "도쿄 마루노우치 나카도리 겨울 일루미네이션과 회전목마",
+   "imageCredit": "사진: Wikimedia Commons / Dick Thomas Johnson (CC BY 2.0)",
+   "tours": [
+    "tk_g",
+    "tokyo_kamakura_enoshima",
+    "v73_kamakura_enoden"
+   ],
+   "essentials": [
+    "tokyo-metro-pass",
+    "cp-adapter-nemotab"
+   ],
+   "related": [
+    "tokyo-3n4d-course-budget",
+    "tokyo-subway-ticket",
+    "japan-winter-clothing",
+    "tokyo-kamakura-enoshima-daytrip",
+    "tokyo-disney-parks"
+   ],
+   "ctaTitle": "도쿄 3박4일 경비를 미리 계산하면?",
+   "ctaText": "출발일과 인원을 넣으면 항공·숙소·투어·eSIM을 같은 기준으로 3안으로 보여줍니다.",
+   "fxNote": "2026-11-30 기준 · 100엔 = 837.88원",
+   "faq": [
+    [
+     "도쿄 일루미네이션은 언제까지 하나요?",
+     "마루노우치는 2026년 11월 12일부터 2027년 2월 14일까지, 롯폰기 게야키자카는 11월 5일부터 12월 25일까지입니다. 히비야와 도쿄돔시티는 2월 28일까지 이어지고, 에비스 가든 플레이스는 2027년 1월 11일까지입니다."
+    ],
+    [
+     "일루미네이션 입장료가 있나요?",
+     "거리형 조명은 전부 무료입니다. 돈이 드는 곳은 전망대와 유원지뿐이고, 도쿄타워 메인데크가 성인 1,500엔(9:00~23:00, 최종 22:30), 톱데크가 웹 3,300엔·창구 3,500엔입니다."
+    ],
+    [
+     "연말연시에 문 닫는 곳이 많나요?",
+     "신사와 전망대는 정상 운영합니다. 메이지신궁은 12월 31일 밤에 닫지 않고 1월 1일 0시부터 18시 30분까지 이어서 열며, 1월 2~3일은 6:40~18:00입니다. 다만 백화점·전문점은 1월 1일 휴무가 많습니다."
+    ],
+    [
+     "1월에 가면 조명을 못 보나요?",
+     "절반은 볼 수 있습니다. 롯폰기 게야키자카와 도쿄 미드타운 메인 조명은 12월 25일에 끝나지만, 마루노우치(2월 14일까지)·히비야·도쿄돔시티(2월 28일까지)는 1월에도 켜집니다."
+    ],
+    [
+     "지하철 패스는 어떤 걸 사야 하나요?",
+     "24시간 1,000엔, 48시간 1,500엔, 72시간 2,000엔입니다(2026년 3월 14일 인상). 하루 5~6회 이상 지하철을 타면 본전이고, 3박4일이면 48시간권 1,500엔에 첫날·마지막 날 IC카드를 섞는 조합이 계산하기 쉽습니다."
+    ]
+   ],
+   "published": "2026-11-30",
+   "updated": "2026-11-30",
+   "read": 12
+  },
+  {
+   "slug": "hongkong-christmas-newyear-fireworks-guide",
+   "category": "겨울·시즌",
+   "navTitle": "홍콩 크리스마스·연말 불꽃 — 윈터페스트 3곳과 12/31",
+   "h1": "홍콩 크리스마스, <em>세 곳의 마을</em>과 12월 31일 불꽃",
+   "seoTitle": "홍콩 크리스마스·연말 불꽃놀이 2026-27 | 윈터페스트·야경·페리 | 트립픽",
+   "dek": "11월 18일부터 1월 5일까지 홍콩 윈터페스트. 센트럴 22m 트리, 침사추이 오로라 조명, 코즈웨이베이 엘프 마을과 12월 31일 빅토리아 하버 카운트다운. 스타페리·피크트램·공항철도 요금과 2인 경비.",
+   "desc": "홍콩 윈터페스트 2026-27 일정(센트럴·침사추이·코즈웨이베이)과 12월 31일 빅토리아 하버 카운트다운. 스타페리 HK$5.0, 피크트램 왕복 HK$116, 공항철도 2인 그룹 HK$170.",
+   "keywords": "홍콩 크리스마스 2026, 홍콩 윈터페스트 일정, 홍콩 연말 불꽃놀이, 빅토리아 하버 카운트다운, 스타페리 요금, 피크트램 가격, 홍콩 12월 날씨",
+   "image": "images/v75/hongkong-christmas-newyear-fireworks-guide.jpg",
+   "ogImage": "images/og/v75-hk-nye-og.jpg",
+   "imageAlt": "빅토리아 하버와 홍콩섬 야경",
+   "imageCredit": "사진: Wikimedia Commons / Benh LIEU SONG (CC BY-SA 4.0)",
+   "tours": [
+    "hongkong_peak_night",
+    "v74_hongkong_peak428",
+    "v74_hongkong_airport_express"
+   ],
+   "essentials": [
+    "hk-esim-trip-93409303",
+    "cp-adapter-nemotab"
+   ],
+   "related": [
+    "hongkong-macau-3n4d-course",
+    "hongkong-octopus-ael-guide",
+    "taiwan-hongkong-gift-list",
+    "macau-1n2d-ferry-bus-guide"
+   ],
+   "ctaTitle": "홍콩 3박4일 경비를 미리 계산하면?",
+   "ctaText": "출발일과 인원을 넣으면 항공·숙소·투어·eSIM을 같은 기준으로 3안으로 보여줍니다.",
+   "fxNote": "2026-11-30 기준 · 1홍콩달러 = 170.62원",
+   "faq": [
+    [
+     "홍콩 윈터페스트는 언제까지인가요?",
+     "2026년 11월 18일부터 2027년 1월 5일까지입니다. 센트럴 황후상광장과 침사추이 하버프런트가 1월 5일까지, 코즈웨이베이 리가든스가 1월 3일까지 운영됩니다."
+    ],
+    [
+     "12월 31일 불꽃은 몇 시인가요?",
+     "자정에 빅토리아 하버 상공에서 열립니다. 2027년은 홍콩특별행정구 출범 30주년을 테마로 역대 최대 규모로 준비 중이고, 세부 프로그램과 발사 시간은 아직 공개되지 않았습니다."
+    ],
+    [
+     "야경을 무료로 보려면 어디가 좋나요?",
+     "침사추이 하버프런트(스타의 거리)와 센트럴 7~10号码頭가 무료입니다. 스타페리를 타면 성인 상층 HK$5.0(평일)·HK$6.5(주말)로 배 위에서 양쪽 야경을 볼 수 있습니다."
+    ],
+    [
+     "피크트램과 스카이테라스 428은 얼마인가요?",
+     "트램은 편도 HK$82·왕복 HK$116이고, 428 입장만 따로 사면 HK$80입니다. 둘을 함께 쓰는 조합권이 왕복 HK$182로, 따로 사는 HK$196보다 HK$14 쌉니다."
+    ],
+    [
+     "공항에서 시내까지 얼마인가요?",
+     "공항철도는 옥토퍼스 HK$120이고, 2인이 함께 사는 그룹권이 홍콩역 기준 HK$170입니다. 버스 A21은 1인 HK$34.6이지만 연말에는 45~90분 걸립니다."
+    ]
+   ],
+   "published": "2026-11-30",
+   "updated": "2026-11-30",
+   "read": 11
+  },
+  {
+   "slug": "osaka-usj-winter-super-nintendo-guide",
+   "category": "일본",
+   "navTitle": "USJ 겨울 성수기 — 12월 1일권 9,400~11,900엔과 닌텐도 월드",
+   "h1": "USJ 12월, <em>같은 표가</em> 9,400엔에서 11,900엔까지",
+   "seoTitle": "USJ 12월 겨울 성수기 | 1일권 가격·슈퍼 닌텐도 월드·오전 동선 | 트립픽",
+   "dek": "12월 1일권은 날짜에 따라 9,400~11,900엔. 슈퍼 닌텐도 월드는 앱 정리권·추첨권·익스프레스 확약 세 가지로만 들어갑니다. 개장 시간과 오전 동선, 2인 예산을 정리했습니다.",
+   "desc": "USJ 12월 1일권 9,400~11,900엔 날짜별 정리. 슈퍼 닌텐도 월드 정리권·추첨권·익스프레스 확약, 12월 개장 8:00·8:30·9:00, 오전 동선과 2인 예산.",
+   "keywords": "USJ 12월 가격, 유니버설 스튜디오 재팬 1일권, 슈퍼 닌텐도 월드 정리권, USJ 익스프레스 패스, USJ 개장 시간, 오사카 겨울",
+   "image": "images/v75/osaka-usj-winter-super-nintendo-guide.jpg",
+   "ogImage": "images/og/v75-usj-og.jpg",
+   "imageAlt": "유니버설 스튜디오 재팬 입구",
+   "imageCredit": "사진: Wikimedia Commons / Tokumeigakarinoaoshima (CC0)",
+   "tours": [
+    "os_g",
+    "osaka_kyoto_nara_small",
+    "os_p2"
+   ],
+   "essentials": [
+    "osaka-usj-pickup",
+    "cp-adapter-nemotab"
+   ],
+   "related": [
+    "usj-express-pass",
+    "osaka-usj-transfer",
+    "osaka-3d-package",
+    "osaka-kyoto-3n4d",
+    "kansai-airport-osaka-kyoto-transfer"
+   ],
+   "ctaTitle": "오사카 2박3일 경비를 미리 계산하면?",
+   "ctaText": "출발일과 인원을 넣으면 항공·숙소·투어·eSIM을 같은 기준으로 3안으로 보여줍니다.",
+   "fxNote": "2026-11-30 기준 · 100엔 = 837.88원",
+   "faq": [
+    [
+     "12월 USJ 입장권은 얼마인가요?",
+     "성인 1일권이 9,400엔(12월 1~3·7~10·14~17일)부터 11,900엔(12월 25~30일)까지입니다. 12월 24일은 9,900엔으로 최고가가 아니고, 12월 4일은 금요일인데 11,900엔입니다."
+    ],
+    [
+     "슈퍼 닌텐도 월드는 예약해야 하나요?",
+     "혼잡일에는 무료 정리권이 필요합니다. 입장 후 공식 앱에 티켓을 등록해 정리권을 받고, 소진되면 추첨권으로 바뀝니다. 익스프레스 패스에 입장 확약이 붙은 상품은 지정 시간에 들어갑니다."
+    ],
+    [
+     "몇 시에 도착해야 하나요?",
+     "12월 개장 예정은 9:00이 기본이고 12월 12·23·24·27·29·30일은 8:00입니다. USJ는 예정보다 15~30분 먼저 여는 일이 잦아, 예정 개장 60분 전 도착을 기준으로 잡으세요."
+    ],
+    [
+     "익스프레스 패스를 꼭 사야 하나요?",
+     "12월 25~30일처럼 붐비는 날 하루만 간다면 익스프레스 4가 시간을 아낍니다. 12월 초·중순 평일이라면 1일권만 사고 개장 직후 입장해 정리권을 받는 편이 총액이 낮습니다."
+    ],
+    [
+     "12월 31일은 어떻게 운영하나요?",
+     "9:00~17:00으로 일찍 닫고, 입장권은 10,900엔입니다. 밤의 카운트다운 행사는 별도 티켓(파티 패스)이 필요합니다."
+    ]
+   ],
+   "published": "2026-11-30",
+   "updated": "2026-11-30",
+   "read": 10
+  },
+  {
+   "slug": "cebu-bohol-island-hopping-3n4d-budget",
+   "category": "일정·경비",
+   "navTitle": "세부·보홀 3박4일 — 오션젯 960페소·오슬롭·호핑 2인 총액",
+   "h1": "세부·보홀 3박4일, <em>배 시간표</em>가 일정을 정합니다",
+   "seoTitle": "세부·보홀 2인 총액 | 오슬롭 새벽 출발·페리 터미널피 | 트립픽",
+   "dek": "오션젯 세부–보홀 960페소, 오슬롭 고래상어 1,000페소, 호핑 보트 2,500페소. 3박4일 두 가지 배치와 2인 총액(숙소·교통·투어·식비)을 확인값으로 계산했습니다.",
+   "desc": "세부·보홀 3박4일 2인 총액. 오션젯 960페소(2시간·터미널피 25페소), 오슬롭 고래상어 1,000페소, 호핑 보트 2,000~2,500페소, 숙소 3박 요금.",
+   "keywords": "세부 보홀 3박4일, 오션젯 페리 요금, 오슬롭 고래상어 가격, 보홀 호핑 비용, 세부 숙소 가격, 세부 2인 경비",
+   "image": "images/v75/cebu-bohol-island-hopping-3n4d-budget.jpg",
+   "ogImage": "images/og/v75-cebu-og.jpg",
+   "imageAlt": "보홀 초콜릿힐",
+   "imageCredit": "사진: Wikimedia Commons / Lady01v (CC BY-SA 4.0)",
+   "tours": [
+    "v74_cebu_oslob_whale",
+    "v74_cebu_bohol_ferry",
+    "v74_cebu_bohol_day"
+   ],
+   "essentials": [
+    "cp-waterproof-sinji",
+    "cp-adapter-nemotab"
+   ],
+   "related": [
+    "cebu-3n4d-course",
+    "bohol-3n4d-course",
+    "cebu-bohol-ferry-transfer-guide",
+    "southeast-asia-injection-guide",
+    "sea-grab-taxi-scam-guide"
+   ],
+   "ctaTitle": "세부 3박4일 경비를 미리 계산하면?",
+   "ctaText": "출발일과 인원을 넣으면 항공·숙소·투어·eSIM을 같은 기준으로 3안으로 보여줍니다.",
+   "fxNote": "2026-11-30 기준 · 1페소 = 20.92원",
+   "faq": [
+    [
+     "세부에서 보홀까지 배는 얼마인가요?",
+     "오션젯 투어리스트·오픈에어가 편도 960페소(약 20,088원), 비즈니스가 1,450페소입니다. 2026년 9월 21일부터 적용된 10% 유류할증료 포함 값이고, 터미널피 약 25페소는 탑승 직전 현금으로 따로 냅니다."
+    ],
+    [
+     "오슬롭 고래상어는 얼마인가요?",
+     "외국인 입장료가 1,000페소이고, 운영은 오전 6~10시입니다. 세부 막탄에서 차로 3시간이라 04:00~04:30에 출발해야 첫 배를 탑니다."
+    ],
+    [
+     "보홀 호핑은 얼마인가요?",
+     "보트 대절이 하루 2,000~2,500페소이고, 발리카삭 환경이용료 100페소가 1인당 붙습니다. 2인이면 보트·입장·점심까지 3,500페소(약 73,237원) 안팎입니다."
+    ],
+    [
+     "3박4일에 세부와 보홀을 다 넣을 수 있나요?",
+     "가능하지만 이동이 세 번 생깁니다. 첫날·둘째 날은 세부, 셋째 날 보홀 당일, 넷째 날 공항이 가장 덜 흔들립니다. 오슬롭까지 넣으면 둘째 날이 새벽 일정이 되니 같은 날에 몰지 마세요."
+    ],
+    [
+     "2인 총액은 얼마인가요?",
+     "숙소 3박과 교통·투어·식비를 더하면 약 51만 원(도요코 인·오슬롭 제외)에서 95만 원(블루워터·오슬롭 포함)까지입니다. 항공권은 출발지·시기에 따라 달라 제외했습니다."
+    ]
+   ],
+   "published": "2026-11-30",
+   "updated": "2026-11-30",
+   "read": 11
+  },
+  {
+   "slug": "danang-december-january-weather-guide",
+   "category": "동남아",
+   "navTitle": "다낭 12월·1월 날씨 — 12월 비 온 날 21일, 1월 14일",
+   "h1": "다낭 12월은 <em>비 온 날 21일</em>, 1월은 14일입니다",
+   "seoTitle": "다낭 12월·1월 날씨 | 강수일 21일·기온·바나힐 안개·옷차림 | 트립픽",
+   "dek": "다낭 12월 평년값은 최고 25.3℃·강수 272mm·비 온 날 21일, 1월은 83mm·14일. 바나힐 1,487m의 안개와 기온, 옷차림, 비 와도 좋은 실내 코스, 3박4일 경비.",
+   "desc": "다낭 12월·1월 평년 날씨(최고 25.3/25.2℃, 강수 272/83mm, 비 온 날 21/14일). 바나힐 1,487m 안개·기온, 옷차림, 실내 코스, 3박4일 경비.",
+   "keywords": "다낭 12월 날씨, 다낭 1월 날씨, 다낭 우기 끝, 바나힐 안개, 다낭 옷차림, 다낭 3박4일",
+   "image": "images/v75/danang-december-january-weather-guide.jpg",
+   "ogImage": "images/og/v75-danang-og.jpg",
+   "imageAlt": "다낭 용다리 야경",
+   "imageCredit": "사진: Wikimedia Commons / Kuro (CC BY-SA 4.0)",
+   "tours": [
+    "danang_marble_hoian",
+    "dn_p2",
+    "dn_p1"
+   ],
+   "essentials": [
+    "danang-bana-hills",
+    "cp-waterproof-sinji"
+   ],
+   "related": [
+    "danang-hoian-rainy",
+    "danang-hoian-3n5d",
+    "danang-vs-nhatrang-comparison",
+    "danang-food-route",
+    "vietnam-souvenir-list"
+   ],
+   "ctaTitle": "다낭 3박5일 경비를 미리 계산하면?",
+   "ctaText": "출발일과 인원을 넣으면 항공·숙소·투어·eSIM을 같은 기준으로 3안으로 보여줍니다.",
+   "fxNote": "2026-11-30 기준 · 100동 = 5.19원",
+   "faq": [
+    [
+     "다낭 12월에 비가 많이 오나요?",
+     "평년 강수량이 272mm이고 비 온 날은 21일입니다. 10월(658mm)보다 양은 줄지만 자주 오고, 하루 종일이 아니라 1~3시간 스콜이 대부분입니다. 1월은 83mm·14일로 줄어듭니다."
+    ],
+    [
+     "12월과 1월 중 언제가 좋나요?",
+     "비를 피하는 게 목적이면 1월 10일 이후가 낫습니다. 12월은 연말 성수기로 숙소가 비싸고 비 온 날이 21일, 1월은 14일이며 1월 중순 이후 요금이 안정됩니다."
+    ],
+    [
+     "바나힐은 12월에 가도 되나요?",
+     "가능하지만 정상은 시내보다 7~8℃ 낮고 1월에는 8~14℃까지 내려갑니다. 안개가 잦아 골든브리지 사진은 오전 10~11시 이후에 가능하고, 첫 케이블카(08:00)가 대기가 가장 짧습니다."
+    ],
+    [
+     "옷은 무엇을 챙기나요?",
+     "시내는 반팔·반바지에 얇은 가디건, 바나힐은 얇은 패딩과 운동화, 비를 대비해 접이식 우산·우비·방수팩을 챙기세요. 낮 25℃·밤 20℃라 한국 9월과 비슷합니다."
+    ],
+    [
+     "비가 오면 일정이 어떻게 되나요?",
+     "실내 코스(한시장·쇼핑몰·바나힐 프렌치빌리지)로 오후를 바꾸면 됩니다. 호이안 구시가지 입장권은 120,000동으로 3일 유효해, 비 오는 날 들어갔다가 다음 날 다시 들어가도 됩니다."
+    ]
+   ],
+   "published": "2026-11-30",
+   "updated": "2026-11-30",
+   "read": 11
   }
  ],
  "pages": [
@@ -9931,5 +10233,6 @@
    "effective": "2026-11-17",
    "updated": "2026-11-17"
   }
- ]
+ ],
+ "updated": "2026-11-30"
 }

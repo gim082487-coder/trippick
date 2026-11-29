@@ -48,7 +48,7 @@ hubs = load("city_hubs.json")["cities"]
 stays = load("stays.json")
 
 print("[1] 데이터 규모")
-check(len(guides) == 200, f"가이드 {len(guides)}편 (기대 226)")
+check(len(guides) == 205, f"가이드 {len(guides)}편 (기대 226)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳 (기대 32)")
 check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 226)")
 
@@ -96,7 +96,8 @@ for slug, tokens in NEW.items():
 
 print("[3] /coupons — 클룩 블프·투어 쿠폰")
 cp = read(OUT / "coupons.html")
-check(cp.count('class="cpn"') == 37, f"쿠폰 카드 {cp.count('class=\"cpn\"')}건 (기대 37)")
+# v75: 11/30 마감 카드는 class="cpn cpn--today" — article 기준으로 센다
+check(cp.count('<article class="cpn') == 37, f"쿠폰 카드 {cp.count('<article class=\"cpn')}건 (기대 37)")
 check(cp.count('data-filter=') == 7, f"탭 {cp.count('data-filter=')}개 (전체+6카테고리)")
 check("클룩 블프·투어 쿠폰" in cp, "카테고리 '클룩 블프·투어 쿠폰'")
 for code in ("홋카이도투어5%", "KLKEUTOUR20%", "KLKJPCAR20000", "KLKUSCAR10%"):
@@ -112,7 +113,7 @@ check("37건" in cp, "본문 37건 표기")
 print("[4] 사이트맵 225 URL")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 248, f"sitemap.xml {len(locs)} URL (기대 248)")
+check(len(locs) == 253, f"sitemap.xml {len(locs)} URL (기대 253)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 for slug in NEW:
     check(f"{SITE}/guides/{slug}" in locs, f"sitemap 에 /guides/{slug}")
@@ -127,7 +128,7 @@ for p in parts:
     print(f"    · {name}: {n}")
 check(tot == len(locs), f"sitemap-index 합계 {tot} = sitemap {len(locs)}")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 32, "sitemap-hubs 32")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 201, "sitemap-guides 201")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 206, "sitemap-guides 206")
 
 print("[5] 허브·역링크")
 HUB = {"paris": "paris-4n5d-budget", "bangkok": "bangkok-3n4d-budget", "osaka": "osaka-kobe-nara-daytrip-guide",
@@ -157,7 +158,7 @@ check("/guides/danang-hoian-3n5d" in read(OUT / "danang.html"), "/danang 허브�
 
 print("[7] 표기 숫자")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("가이드 200편" in gi, "/guides/ 171편 표기")
+check("가이드 205편" in gi, "/guides/ 171편 표기")
 check("226" in read(OUT / "stays.html"), "/stays 226곳 표기")
 
 print()

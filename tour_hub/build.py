@@ -65,6 +65,11 @@ STAYS_COUNT = 0      # data/stays.json 로드 시 채운다(main).
 GUIDES_COUNT = 0     # data/guides.json 로드 시 채운다(main).
 HOME_JS = ""         # v73: 홈 인라인 스크립트 → assets/tp-home.js 로 분리(main).
 HOME_JS2 = ""        # v73: 홈 검색 드롭다운 스크립트 → assets/tp-home-search.js
+# v75: 홈에서 처음에는 보이지 않는 패널(탭 뒤·접힌 비교표)의 본문을 data/frags/*.json 로 뺀다.
+#      FRAGS[파일명][조각 id] = 본문 HTML. 자리에는 <div class="lz" data-frag=...> 만 남는다.
+FRAGS: dict[str, dict[str, str]] = {}
+FRAG_DIR = "data/frags"
+FRAG_V = "75"         # assets/tp-frag.js 캐시 버전
 FOOD_COUNT = 0       # data/restaurants.json 로드 시 채운다(main).
 FOOD_CITY = 0
 HUB_LIST = []        # data/city_hubs.json 의 도시 페이지 7곳(main).
@@ -442,7 +447,7 @@ def card_html(t: dict, order: int, extra_cls: str = "") -> str:
           <div class="card-actions">
             <a class="book" href="{esc(t['url'])}" target="_blank" rel="noopener sponsored">{book_cta(t)} <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             <button class="cmp-btn" type="button" data-cmp-add="tour:{t['id']}" aria-pressed="false" title="이 상품을 비교 바구니에 담기">비교</button>
-            <button class="wish-btn" type="button" data-wish="tour:{t['id']}" data-wish-item="{esc(wish_item(t))}" aria-pressed="false" aria-label="찜하기" title="찜하기">
+            <button class="wish-btn" type="button" data-wish="tour:{t['id']}" aria-pressed="false" aria-label="찜하기" title="찜하기">
               <svg aria-hidden="true"><use href="#i-heart"/></svg><span class="wish-t">찜</span>
             </button>
           </div>
@@ -546,6 +551,27 @@ def city_section(city: dict, items: list, tours: list) -> str:
     elif len(items) % 3 == 2:
         cards += "\n        " + promo_tile(city, len(items))
     rows = "\n            ".join(table_row(t) for t in items)
+    # v75: 접힌 비교표 본문은 조각으로 뺀다(처음 화면에서 display:none 인 영역)
+    table_html = f"""<div class="table-wrap">
+          <table class="compare">
+            <caption class="sr-only">{esc(city['title'])} 네이버 여행 상품 {len(items)}개 비교표</caption>
+            <thead>
+              <tr>
+                <th scope="col">상품</th>
+                <th scope="col">가격(1인)</th>
+                <th scope="col">소요·가이드</th>
+                <th scope="col">미팅·시각</th>
+                <th scope="col">포함 사항</th>
+                <th scope="col">현장 추가금</th>
+                <th scope="col">최소/최대 인원</th>
+                <th scope="col">취소 규정</th>
+              </tr>
+            </thead>
+            <tbody>
+            {rows}
+            </tbody>
+          </table>
+        </div>"""
 
     if korean_n == len(items):
         guide_stat = "전 상품 한국어 가이드"
@@ -557,6 +583,9 @@ def city_section(city: dict, items: list, tours: list) -> str:
         guide_stat = "가이드 언어 확인"
 
     hub_slug = HUB_OF_CITY.get(city["id"])
+    # v75: 찜 버튼의 트립닷컴 보조 링크(tu)를 카드마다 반복하지 않고 도시 섹션에 한 번만 둔다
+    _tu = tour_ticket_url(city["id"])
+    tu_attr = f' data-tu="{esc(_tu)}"' if _tu else ""
     hub_link = (
         f'<a class="city-hub" href="{hub_slug}">도시 페이지 <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>'
         if hub_slug else ""
@@ -574,7 +603,7 @@ def city_section(city: dict, items: list, tours: list) -> str:
             f'🏨 {esc(tc_city[1])} 숙소·항공 <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>'
         )
 
-    return f"""<section class="city" id="{city['id']}" data-country="{city['country']}">
+    return f"""<section class="city" id="{city['id']}" data-country="{city['country']}"{tu_attr}>
       <div class="city-head">
         <div class="city-title">
           <span class="flag" aria-hidden="true">{flag_svg(city['country'], 25, 17.5)}</span>
@@ -597,26 +626,7 @@ def city_section(city: dict, items: list, tours: list) -> str:
           <span class="lhs"><svg class="ic" aria-hidden="true"><use href="#i-ticket"/></svg><span>{esc(city['title'])} {len(items)}개 상품, 가격·조건 한눈에 비교표</span></span>
           <span class="hint">표 펼치기</span>
         </summary>
-        <div class="table-wrap">
-          <table class="compare">
-            <caption class="sr-only">{esc(city['title'])} 네이버 여행 상품 {len(items)}개 비교표</caption>
-            <thead>
-              <tr>
-                <th scope="col">상품</th>
-                <th scope="col">가격(1인)</th>
-                <th scope="col">소요·가이드</th>
-                <th scope="col">미팅·시각</th>
-                <th scope="col">포함 사항</th>
-                <th scope="col">현장 추가금</th>
-                <th scope="col">최소/최대 인원</th>
-                <th scope="col">취소 규정</th>
-              </tr>
-            </thead>
-            <tbody>
-            {rows}
-            </tbody>
-          </table>
-        </div>
+        {frag(f"cmp-{city['id']}", "tables.json", table_html, "near")}
         <p class="scroll-hint">표는 좌우로 넘겨서 볼 수 있습니다. 취소선은 할인 전 판매가이고, ‘상세페이지 확인 필요’는 판매 페이지에 값이 표기되지 않은 항목입니다.</p>
       </details>
     </section>"""
@@ -898,7 +908,19 @@ def course_panel(course: dict, idx: int, tours_by_id: dict, ess_by_id: dict,
                     f'<span class="side-k"><svg aria-hidden="true"><use href="#i-compass"/></svg>이 코스 자세히 보기</span>'
                     f'<div class="cguide-list">{cguides}</div></div>') if cguides else ""
 
-    return f"""<div class="panel{active}" id="course-{course['id']}" role="tabpanel" aria-labelledby="cpick-{course['id']}"{hidden}>
+    # v75: 일차별 타임라인(패널 본문에서 가장 무거운 부분)은 조각으로 빼고,
+    #       히어로·사이드의 코스 가이드 링크는 HTML 에 남긴다(내부 링크 유지)
+    p_main = f"""<div class="p-main">
+          <p class="p-lead">{esc(course['lead'])}</p>
+          <ol class="timeline">
+            {''.join(days)}
+          </ol>
+          {days_more}
+        </div>"""
+    if idx:
+        p_main = frag(f"course-{course['id']}", "courses.json", p_main, "idle")
+
+    inner = f"""
       <div class="panel-hero">
         <picture>{pic_sources(course['img'], "", "(max-width:620px) 92vw, 800px")}
         <img src="{esc(course['img'])}" alt="{esc(course['title'])} 분위기 사진" width="1600" height="1000" loading="lazy" decoding="async" /></picture>
@@ -917,13 +939,7 @@ def course_panel(course: dict, idx: int, tours_by_id: dict, ess_by_id: dict,
       </div>
 
       <div class="panel-body">
-        <div class="p-main">
-          <p class="p-lead">{esc(course['lead'])}</p>
-          <ol class="timeline">
-            {''.join(days)}
-          </ol>
-          {days_more}
-        </div>
+        {p_main}
 
         <aside class="side">
           <div class="side-card why-card">
@@ -939,8 +955,9 @@ def course_panel(course: dict, idx: int, tours_by_id: dict, ess_by_id: dict,
           {cguides_html}
           {pkg_html}
         </aside>
-      </div>
-    </div>"""
+      </div>"""
+    return (f'<div class="panel{active}" id="course-{course["id"]}" role="tabpanel" '
+            f'aria-labelledby="cpick-{course["id"]}"{hidden}>{inner}</div>')
 
 
 def render_course_picker(courses: dict, tours_by_id: dict, ess_by_id: dict) -> str:
@@ -1100,7 +1117,7 @@ def render_gifts(data: dict, gifts: dict, essentials: dict, tripcom: dict, guide
                 f'<a class="gift-link" href="{esc(url)}"{ext}><i>{kind}</i><b>{esc(title)}</b><span>{esc(meta)}{" · 제휴" if ext else ""}</span></a>'
             )
 
-        panels.append(f"""<div class="gift-panel" id="gpanel-{cid}" role="tabpanel" aria-labelledby="gtab-{cid}"{' hidden' if not on else ''}>
+        body = f"""
           <div class="gift-intro">
             <p>{c['intro']}</p>
             <div class="gift-duty"><b>{esc(c['name'])} 반입·면세 한 줄</b><span>{esc(c['duty'])}</span></div>
@@ -1110,8 +1127,14 @@ def render_gifts(data: dict, gifts: dict, essentials: dict, tripcom: dict, guide
           </div>
           <div class="gift-links">
           {''.join(link_rows)}
-          </div>
-        </div>""")
+          </div>"""
+        # v75: 첫 나라 외의 탭패널 본문은 조각으로 뺀다
+        if not on:
+            body = frag(f"gift-{cid}", "gifts.json", body, "idle")
+        panels.append(
+            f'<div class="gift-panel" id="gpanel-{cid}" role="tabpanel" aria-labelledby="gtab-{cid}"'
+            f'{" hidden" if not on else ""}>{body}</div>'
+        )
 
     return (
         '<div class="gift-card">\n'
@@ -1233,13 +1256,19 @@ def render_restaurants(data: dict, rest: dict, guides: dict, tripcom: dict) -> s
             <div class="food-foot">{''.join(links)}<span class="food-rate">구글 {esc(it['rating'])} · {esc(it['reviews'])}</span></div>
           </article>""")
 
-        panels.append(f"""<div class="food-panel" id="fpanel-{cid}" role="tabpanel" aria-labelledby="ftab-{cid}"{' hidden' if not on else ''}>
+        body = f"""
           <div class="food-intro"><p>{c['intro']}</p></div>
           <ol class="food-route" aria-label="{esc(c['name'])} 하루 동선">{''.join(steps)}</ol>
           <div class="food-grid" data-mf="3" data-mf-label="맛집 카드 더 보기">
           {''.join(cards)}
-          </div>
-        </div>""")
+          </div>"""
+        # v75: 첫 도시 외의 탭패널 본문은 조각으로 뺀다
+        if not on:
+            body = frag(f"food-{cid}", "foods.json", body, "idle")
+        panels.append(
+            f'<div class="food-panel" id="fpanel-{cid}" role="tabpanel" aria-labelledby="ftab-{cid}"'
+            f'{" hidden" if not on else ""}>{body}</div>'
+        )
 
     total = sum(len(c["items"]) for c in rest["cities"])
     return (
@@ -1565,7 +1594,7 @@ def render_checklist(check: dict, ess_by_id: dict, tripcom: dict) -> str:
             )
 
         notes = "".join(f"<li>{esc(n)}</li>" for n in c.get("notes", []))
-        panels.append(f"""<div class="cl-panel" id="clpanel-{c['id']}" role="tabpanel" aria-labelledby="cltab-{c['id']}" data-cl-panel="{c['id']}"{' hidden' if not on else ''}>
+        body = f"""
       <div class="cl-grid">
         <div class="cl-col">
           <div class="cl-block">
@@ -1598,8 +1627,14 @@ def render_checklist(check: dict, ess_by_id: dict, tripcom: dict) -> str:
           <div class="cl-h"><h3>이 나라 준비물 바로 사기</h3><span class="cl-tag">제휴</span></div>
           <div class="cl-links">{''.join(links)}</div>
         </div>
-      </div>
-    </div>""")
+      </div>"""
+        # v75: 첫 나라 외의 탭패널 본문은 조각으로 뺀다(체크 입력은 tp-frag 가 채운 뒤 다시 동기화)
+        if not on:
+            body = frag(f"cl-{c['id']}", "checklist.json", body, "idle")
+        panels.append(
+            f'<div class="cl-panel" id="clpanel-{c["id"]}" role="tabpanel" aria-labelledby="cltab-{c["id"]}"'
+            f' data-cl-panel="{c["id"]}"{" hidden" if not on else ""}>{body}</div>'
+        )
 
     examples = "".join(
         f'<tr><td>{ex["mah"]:,}mAh</td><td class="num">{ex["wh"]}</td><td>{"기내 2개까지" if ex["mah"] <= 27000 else "항공사 승인"}</td></tr>'
@@ -2200,6 +2235,18 @@ def tp_data_payload(data: dict, essentials: dict, courses: dict) -> dict:
 
 def plans_payload(plans: dict, notes: dict) -> dict:
     return {"plans": plans, "notes": notes}
+
+
+def frag(pid: str, file: str, inner: str, when: str = "idle") -> str:
+    """v75: 초기 비노출 패널 본문을 정적 JSON 조각으로 빼고 자리만 남긴다.
+
+    자리(div.lz)는 assets/tp-frag.js 가 받아서 outerHTML 로 갈아 끼운다. 갈아 끼운 요소는
+    원래 클래스·id·hidden 속성을 그대로 가지므로 탭 스크립트(template.html)의 캐시된
+    패널 목록도 그대로 맞는다. when: idle(로드 뒤 유휴 시간) · near(접힌 표: 펼치거나 가까워질 때)
+    """
+    FRAGS.setdefault(file, {})[pid] = inner
+    return (f'<div class="lz" data-frag="{pid}" data-frag-file="{file}" '
+            f'data-frag-when="{when}"></div>')
 
 
 def lazy_json_script(eid: str, src: str, extra: str = "") -> str:
@@ -2961,6 +3008,7 @@ def extern_home_css(html: str) -> str:
 
 def main() -> int:
     global GIFT_COUNTRIES, GUIDES_COUNT, STAYS_COUNT
+    FRAGS.clear()
     check = "--check" in sys.argv
     data = json.loads((DATA / "tours.json").read_text(encoding="utf-8"))
     courses = json.loads((DATA / "courses.json").read_text(encoding="utf-8"))
@@ -3063,7 +3111,8 @@ def main() -> int:
     html = replace_block(html, "<!-- @PLAN_BODY -->", render_planner_default(plans, tours_by_id, ess_by_id, courses_by_city))
     html = replace_block(html, "<!-- @FAQ -->", render_faq(FAQ["items"], faq_tokens(data, courses, essentials)))
     html = replace_block(html, "<!-- @TP_DATA -->",
-                         lazy_json_script("tpData", "data/tp-data.json") + "\n"
+                         f'<script src="assets/tp-frag.js?v={FRAG_V}" defer></script>\n'
+                         + lazy_json_script("tpData", "data/tp-data.json") + "\n"
                          + lazy_json_script("plansData", "data/tp-plans.json"))
     # v34: 도시별 「한 번에 예약·준비 묶음」 링크 표(data/bundles.json)를 홈에 심는다
     html = replace_block(html, "<!-- @TP_BUNDLES -->", render_bundles_json())
@@ -3113,12 +3162,25 @@ def main() -> int:
         for d in {(ROOT / "data"), (out_path.parent / "data")}:
             d.mkdir(parents=True, exist_ok=True)
             (d / fname).write_text(raw, encoding="utf-8")
+    # v75: 처음에 보이지 않는 패널·접힌 표 본문을 data/frags/*.json 으로 내보낸다
+    for fname, payload in FRAGS.items():
+        raw = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
+        for d in {(ROOT / "data" / "frags"), (out_path.parent / "data" / "frags")}:
+            d.mkdir(parents=True, exist_ok=True)
+            (d / fname).write_text(raw, encoding="utf-8")
+    if FRAGS:
+        print(f"  · 지연 조각 {sum(len(v) for v in FRAGS.values())}개 "
+              f"({', '.join(f'{k} {len(v)}' for k, v in FRAGS.items())})")
     (ROOT / "sitemap.xml").write_text(clean_site_urls(render_sitemap(data, courses)), encoding="utf-8")
     (ROOT / "assets").mkdir(parents=True, exist_ok=True)
     if HOME_JS:
         (ROOT / "assets" / "tp-home.js").write_text(HOME_JS + "\n", encoding="utf-8")
     if HOME_JS2:
         (ROOT / "assets" / "tp-home-search.js").write_text(HOME_JS2 + "\n", encoding="utf-8")
+    # v75: 지연 조각 로더(원본은 content/frag.js)를 assets 로 내보낸다
+    frag_src = ROOT / "content" / "frag.js"
+    if frag_src.exists():
+        (ROOT / "assets" / "tp-frag.js").write_text(frag_src.read_text(encoding="utf-8"), encoding="utf-8")
     print(f"index.html 생성 완료 — 상품 {len(data['tours'])}개, 도시 {len(data['cities'])}곳, "
           f"코스 {len(courses['courses'])}개, 필수품 {len(essentials['products'])}개, {len(html) // 1024}KB")
     return 0

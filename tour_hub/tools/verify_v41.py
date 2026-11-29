@@ -54,6 +54,11 @@ for k, n in expect.items():
 
 home = read(OUT / "index.html")
 stays = read(OUT / "stays.html")
+frags_all = ""
+_frag_dir = OUT / "data" / "frags"
+if _frag_dir.is_dir():
+    for _p in sorted(_frag_dir.glob("*.json")):
+        frags_all += "".join(json.loads(_p.read_text(encoding="utf-8")).values())
 stays_regions = set(re.findall(r'class="gf-chip[^"]*" type="button" data-region="([^"]+)"', stays))
 hub_slugs = {r["id"] for r in load("stays.json")["regions"]}
 bad_urls = []
@@ -67,7 +72,8 @@ for it in items:
         if rid not in stays_regions:
             bad_urls.append(u)
     elif u.startswith("/#"):
-        if f'id="{u[2:]}"' not in home:
+        # v75: 맛집 카드 id 는 지연 조각(data/frags/*.json)에 있다 — 합쳐서 확인한다
+        if f'id="{u[2:]}"' not in home and f'id="{u[2:]}"' not in frags_all:
             bad_urls.append(u)
     elif u.startswith("/"):
         slug = u.strip("/")
@@ -106,14 +112,19 @@ check(kind == "tour", f"홈 tpCompare kind={kind}")
 check(len(cmp_map) == 138, f"홈 비교 데이터 {len(cmp_map)}건 (기대 138)")
 adds = set(re.findall(r'data-cmp-add="(tour:[^"]+)"', home))
 check(adds == set(cmp_map), f"홈 비교 버튼 {len(adds)}개 ↔ 데이터 {len(cmp_map)}개 불일치")
-wishes = re.findall(r'data-wish="(tour:[^"]+)" data-wish-item="([^"]*)"', home)
+wishes = re.findall(r'<button class="wish-btn" type="button" data-wish="(tour:[^"]+)"', home)
 check(len(wishes) == 138, f"홈 찜 버튼 {len(wishes)}개 (기대 138)")
-for key, raw in wishes:
-    try:
-        d = json.loads(raw.replace("&quot;", '"').replace("&amp;", "&"))
-        check(bool(d.get("n")) and d.get("u", "").startswith("https://"), f"홈 찜 데이터 이상 {key}")
-    except Exception as e:
-        fails.append(f"홈 찜 데이터 JSON 오류 {key}: {e}")
+# v75: 찜 데이터(data-wish-item)는 카드 DOM 에서 만든다 — 카드마다 URL·가격이 실제로 있는지만 본다
+wish_src = (OUT / "assets" / "tp-v43.js").read_text(encoding="utf-8")
+check("function domWish(" in wish_src and "closest('.pcard')" in wish_src,
+      "찜 데이터를 카드 DOM 에서 만드는 domWish() 확인")
+cards = re.findall(r'<article class="pcard.*?</article>', home, re.S)
+bad_card = 0
+for c in cards:
+    if not re.search(r'class="book" href="https://', c) or 'data-price="' not in c:
+        bad_card += 1
+check(len(cards) == 138 and bad_card == 0, f"찜을 만들 수 있는 카드 {len(cards)}장 (URL·가격 없는 카드 {bad_card})")
+check(home.count('data-tu="') >= 20, f"도시 섹션 트립닷컴 보조 링크 data-tu {home.count('data-tu=')}곳 (기대 20+) ")
 
 kind2, cmp2 = compare_payload(stays)
 check(kind2 == "stay", f"/stays tpCompare kind={kind2}")

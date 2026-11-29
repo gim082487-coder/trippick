@@ -125,7 +125,12 @@ def main() -> None:
     check(html.count('class="panel"') + html.count('class="panel active"') == 21, "홈 코스 패널 21개 아님")
     check(html.count('class="pick" role="tab" data-course="') == 21, "코스 카드(data-course) 21개 아님")
     check(html.count('class="cguide"') == 42, f"가이드 링크 {html.count('class=\"cguide\"')}개 (기대 42)")
-    check(html.count(">요금 보기<") >= 25, "트립닷컴 카드 '요금 보기' 25건 미만")
+    # v75: 코스 일차 카드(트립닷컴 '요금 보기')는 지연 조각(data/frags/courses.json)으로 빠졌다
+    frag = ""
+    for fp in sorted((OUT / "data" / "frags").glob("*.json")):
+        frag += "".join(json.loads(fp.read_text(encoding="utf-8")).values())
+    n_pay = html.count(">요금 보기<") + frag.count(">요금 보기<")
+    check(n_pay >= 25, f"트립닷컴 카드 '요금 보기' {n_pay}건 (기대 25+)")
     for cid in NEW:
         check(f'id="course-{cid}"' in html, f"홈에 {cid} 패널 없음")
         check(f'id="cpick-{cid}"' in html, f"홈에 {cid} 카드 없음")
@@ -135,7 +140,7 @@ def main() -> None:
     # sitemap 은 이번에 URL 을 늘리지 않는다
     sm = (OUT / "sitemap.xml").read_text(encoding="utf-8")
     locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-    check(len(locs) == 248, f"sitemap {len(locs)} URL (기대 248)")
+    check(len(locs) == 253, f"sitemap {len(locs)} URL (기대 253)")
     check(sorted(re.findall(r"<loc>([^<]+)</loc>", (ROOT / "sitemap.xml").read_text(encoding="utf-8"))) == sorted(locs), "build.py·build_pages sitemap 불일치")
 
     # notes.md

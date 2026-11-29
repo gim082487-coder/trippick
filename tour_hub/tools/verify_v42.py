@@ -192,25 +192,23 @@ for chip in ('data-fd-season="spring"', '"summer"', '"autumn"', '"winter"', 'dat
 
 # ---------------------------------------------------------------- 5. 찜 견적서
 stay_html = read(OUT / "stays.html")
-wish_tour = re.findall(r'data-wish="tour:[^"]+" data-wish-item="([^"]*)"', home)
+# v75: 홈은 data-wish-item 대신 카드 DOM 에서 찜 데이터를 만든다(domWish). /stays 는 종전 그대로.
+wish_tour = re.findall(r'data-wish="tour:[^"]+"', home)
 wish_stay = re.findall(r'data-wish="stay:[^"]+" data-wish-item="([^"]*)"', stay_html)
 check(len(wish_tour) == 138 and len(wish_stay) == 226, f"찜 버튼 홈 {len(wish_tour)} · /stays {len(wish_stay)}")
 badw = 0
-for raw in wish_tour + wish_stay:
+for raw in wish_stay:
     d = json.loads(raw.replace("&quot;", '"').replace("&amp;", "&"))
     if not isinstance(d.get("pr"), int) or d.get("pr") <= 0 or d.get("un") not in ("1인", "1박", "1팀"):
         badw += 1
-check(badw == 0, f"찜 데이터에 1박·1인 단가(pr·un) 없는 카드 {badw}개")
-tu_bad = 0
-tu_n = 0
-for raw in wish_tour:
-    d = json.loads(raw.replace("&quot;", '"').replace("&amp;", "&"))
-    if "tu" in d:
-        tu_n += 1
-        if not str(d["tu"]).startswith("https://") or "trip_sub3=" not in str(d["tu"]):
-            tu_bad += 1
-check(tu_bad == 0, f"찜 투어의 트립닷컴 보조 CTA 결함 {tu_bad}건")
-check(tu_n >= 20, f"트립닷컴 투어 보조 CTA 를 가진 찜 카드 {tu_n}개 (기대 20개 이상)")
+check(badw == 0, f"/stays 찜 데이터에 1박·1인 단가(pr·un) 없는 카드 {badw}개")
+# 홈 카드는 data-price(단가)와 .priceline .unit(1인/1팀)을 들고 있어야 domWish 가 같은 값을 만든다.
+home_cards = re.findall(r'<article class="pcard.*?</article>', home, re.S)
+unit_bad = [c for c in home_cards
+            if 'data-price="' not in c or 'class="unit"' not in c]
+check(len(home_cards) == 138 and not unit_bad, f"찜 단가를 만들 홈 카드 {len(home_cards)}장 (단가·단위 없는 카드 {len(unit_bad)})")
+tu_n = len(re.findall(r'data-tu="https://[^"]*trip_sub3=', home))
+check(tu_n >= 20, f"트립닷컴 투어 보조 CTA(data-tu)를 가진 도시 섹션 {tu_n}곳 (기대 20개 이상)")
 check('data-wl-open' in home, "홈 헤더에 찜 버튼(data-wl-open) 없음")
 js = OUT / "assets" / "tp-v43.js"
 check(js.exists(), "assets/tp-v43.js 없음")

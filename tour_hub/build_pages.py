@@ -5652,7 +5652,8 @@ def coupons_page(out_root: Path, base: str) -> Path:
             "code": "",
             "cond": ["스카이라이너·코타이 워터젯 페리 1+1", "선착순 3만 원 할인쿠폰", "할인은 결제 선착순 예산 마감 시 종료"],
             "when": "예약 결제 화면",
-            "expiry": "2026.11.26 ~ 11.30",
+            "expiry": "2026.11.26 ~ 11.30 · 오늘(11/30) 마감",
+            "today": True,
             "src": "클룩 제휴 뉴스레터 2026-11-27",
             "links": [("블프 특가 모음 열기", "https://www.klook.com/ko/tetris/promo/dealhighlights/?aid=144067")],
         },
@@ -5675,7 +5676,8 @@ def coupons_page(out_root: Path, base: str) -> Path:
             "code": "홋카이도투어5%",
             "cond": ["10만 원 이상 구매", "최대 1만 원 할인", "일부 상품 제외", "11월 말 종료 예정"],
             "when": "클룩 결제 화면 쿠폰 입력",
-            "expiry": "~2026.11.30",
+            "expiry": "~2026.11.30 · 오늘(11/30) 마감",
+            "today": True,
             "src": "클룩 제휴 뉴스레터 2026-11-27",
             "links": [("홋카이도 투어 보기", "https://www.klook.com/ko/search/result/?query=%ED%99%8B%EC%B9%B4%EC%9D%B4%EB%8F%84%20%ED%88%AC%EC%96%B4&aid=144067")],
         },
@@ -5760,8 +5762,9 @@ def coupons_page(out_root: Path, base: str) -> Path:
             rel = "noopener sponsored" if sponsored else "noopener"
             attrs = f' target="_blank" rel="{rel}"' if external else ""
             links.append(f'<a class="cpn-go" href="{esc(url)}"{attrs}>{esc(label)} →</a>')
-        return f"""<article class="cpn" id="cpn-{c['id']}" data-cat="{cat_id}">
-  <div class="cpn-top"><span class="cpn-p">{esc(c['brand'])}</span><span class="cpn-b">{esc(c['kind'])}</span></div>
+        today = c.get("today")
+        return f"""<article class="cpn{' cpn--today' if today else ''}" id="cpn-{c['id']}" data-cat="{cat_id}">
+  <div class="cpn-top"><span class="cpn-p">{esc(c['brand'])}</span><span class="cpn-b">{esc(c['kind'])}</span>{'<span class="cpn-soon">오늘 11/30 마감</span>' if today else ''}</div>
   <b class="cpn-t">{esc(c['title'])}</b>
   <p class="cpn-d">{esc(c['body'])}</p>
   {code_html}
@@ -5848,6 +5851,8 @@ def coupons_page(out_root: Path, base: str) -> Path:
       <article class="doc">
         <div class="cpn-note">쿠폰 조건·유효기간은 판매처가 바꿀 수 있습니다. 결제 화면에 표시된 최종 금액이 기준이고, 이 페이지는 <b>{CHK} 확인값</b>만 싣습니다. 일본 면세는 2026-11-01부터 리펀드(출국 후 환급) 방식입니다.</div>
 
+        <p class="cpn-today-note"><b>오늘(11/30) 마감</b> — 11월 한정 쿠폰은 오늘까지입니다. 클룩 <b>블랙 프라이데이 특가</b>(11.26~11.30, 스카이라이너·코타이 페리 1+1, 선착순 3만 원)와 <b>홋카이도 투어 5%</b>(홋카이도투어5%, 10만 원 이상·최대 1만 원)가 오늘 끝나고, 12월 1일부터는 쓸 수 없습니다. 12월 31일까지인 유럽 투어 20%·일본/미국 렌터카 코드는 그대로 남습니다.</p>
+
         <div class="cpn-tabs" aria-label="쿠폰 카테고리">{''.join(tabs)}</div>
 
         {''.join(sections)}
@@ -5891,6 +5896,10 @@ def coupons_page(out_root: Path, base: str) -> Path:
 </div>
 <style>
 .cpn-note{{border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:10px;background:#fff;padding:11px 13px;font-size:12.6px;color:var(--ink-2);line-height:1.6}}
+.cpn--today{{border-color:#E8B04B;box-shadow:0 0 0 1px #F6E2BC inset}}
+.cpn-soon{{margin-left:auto;font-size:10.5px;font-weight:900;color:#8A4B00;background:#FFF2D8;border:1px solid #F3CD8A;border-radius:999px;padding:2px 8px;white-space:nowrap}}
+.cpn-today-note{{margin:14px 0 0;border:1px solid #F3CD8A;background:#FFF9EE;border-radius:12px;padding:11px 13px;font-size:12.8px;color:#7A4300;line-height:1.6}}
+.cpn-today-note b{{color:#8A4B00}}
 .cpn-tabs{{display:flex;gap:6px;overflow-x:auto;margin:16px 0 6px;padding-bottom:4px;-webkit-overflow-scrolling:touch;scrollbar-width:none}}
 .cpn-tabs::-webkit-scrollbar{{display:none}}
 .cpn-tab{{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:12.6px;font-weight:800;border-radius:999px;padding:8px 13px;cursor:pointer;white-space:nowrap}}
@@ -6155,7 +6164,7 @@ def write_assets(style: str, out_root: Path):
     if js44.exists():
         shutil.copy2(js44, out_root / "assets" / "tp-v44.js")
     # v73: 홈 인라인 스크립트를 분리한 assets/tp-home.js (build.py 가 생성) 도 함께 배포
-    for _n in ("tp-home.js", "tp-home-search.js"):
+    for _n in ("tp-home.js", "tp-home-search.js", "tp-frag.js"):
         js73 = ROOT / "assets" / _n
         if js73.exists():
             shutil.copy2(js73, out_root / "assets" / _n)
@@ -6306,6 +6315,12 @@ def main():
         if _src.exists() and _src.resolve() != _dst.resolve():
             _dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(_src, _dst)
+    # v75: 홈 지연 조각(data/frags/*.json — build.py 가 생성)
+    _frag_root = ROOT / "data" / "frags"
+    if _frag_root.is_dir():
+        (out_root / "data" / "frags").mkdir(parents=True, exist_ok=True)
+        for _f in _frag_root.glob("*.json"):
+            shutil.copy2(_f, out_root / "data" / "frags" / _f.name)
 
     made = []
     if args.only in ("", "pages"):

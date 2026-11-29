@@ -3728,13 +3728,16 @@ function applyFilters() {
 
   document.querySelectorAll('section.city').forEach((section) => {
     const grid = section.querySelector('.pgrid');
-    const body = section.querySelector('table.compare tbody');
+    if (!grid) return;
+    const body = section.querySelector('table.compare tbody');   /* v75: 비교표는 지연 조각 — 아직 없을 수 있다 */
     const cards = [...grid.children].sort(cmp);
     cards.forEach((c) => grid.appendChild(c));
 
-    const rowMap = {};
-    [...body.children].forEach((tr) => { rowMap[tr.dataset.id] = tr; });
-    cards.forEach((c) => { const tr = rowMap[c.dataset.id]; if (tr) body.appendChild(tr); });
+    if (body) {
+      const rowMap = {};
+      [...body.children].forEach((tr) => { rowMap[tr.dataset.id] = tr; });
+      cards.forEach((c) => { const tr = rowMap[c.dataset.id]; if (tr) body.appendChild(tr); });
+    }
 
     const shown = cards.filter((c) => c.classList.contains('pcard') && !c.hidden).length;
     section.hidden = shown === 0;
@@ -4471,6 +4474,17 @@ if (searchForm) {
     var el = id ? document.getElementById(id) : null;
     if (el && cityOf(el)) setCity(cityOf(el));
   });
+
+  /* v75: 검색 색인의 /#tk-… 같은 카드 링크는 지연 조각이 도착한 뒤에 열 수 있다 */
+  document.addEventListener('trippick:frag', function () {
+    var h = (location.hash || '').replace('#', '');
+    if (!h) return;
+    var el = document.getElementById(h);
+    if (el && cityOf(el)) {
+      setCity(cityOf(el));
+      if (el.scrollIntoView) el.scrollIntoView({ block: 'center' });
+    }
+  });
 })();
 
 /* ============================== 출국 준비 체크리스트 ============================== */
@@ -4518,25 +4532,32 @@ if (searchForm) {
     t.addEventListener('click', function () { setCountry(t.dataset.clTab); });
   });
 
-  Array.prototype.forEach.call(document.querySelectorAll('input[data-cl-id]'), function (b) {
-    b.addEventListener('change', function () {
-      if (b.checked) store[b.dataset.clId] = 1;
-      else delete store[b.dataset.clId];
-      save();
-      refresh(String(b.dataset.clId).split(':')[0]);
-    });
+  /* v75: 탭패널 본문은 지연 조각(tp-frag.js)이 나중에 채우므로 입력·버튼은 위임으로 받는다 */
+  document.addEventListener('change', function (e) {
+    var b = e.target;
+    if (!b || !b.matches || !b.matches('input[data-cl-id]')) return;
+    if (b.checked) store[b.dataset.clId] = 1;
+    else delete store[b.dataset.clId];
+    save();
+    refresh(String(b.dataset.clId).split(':')[0]);
   });
 
-  Array.prototype.forEach.call(document.querySelectorAll('[data-cl-reset]'), function (btn) {
-    btn.addEventListener('click', function () {
-      var cid = btn.dataset.clReset;
-      Object.keys(store).forEach(function (k) {
-        if (k.indexOf(cid + ':') === 0) delete store[k];
-      });
-      save();
-      refresh(cid);
-      toast('이 나라 체크를 초기화했어요');
+  document.addEventListener('click', function (e) {
+    var btn = e.target && e.target.closest ? e.target.closest('[data-cl-reset]') : null;
+    if (!btn) return;
+    var cid = btn.dataset.clReset;
+    Object.keys(store).forEach(function (k) {
+      if (k.indexOf(cid + ':') === 0) delete store[k];
     });
+    save();
+    refresh(cid);
+    toast('이 나라 체크를 초기화했어요');
+  });
+
+  /* 조각이 도착하면 지금 선택된 나라의 체크 수를 다시 맞춘다 */
+  document.addEventListener('trippick:frag', function () {
+    var on = document.querySelector('.cl-tab.on');
+    if (on) refresh(on.dataset.clTab);
   });
 
   var last = 'jp';
@@ -4632,6 +4653,10 @@ if (searchForm) {
 })();
 
 applyFilters();
+/* v75: 접힌 비교표·탭패널 조각이 도착하면 필터·정렬 상태를 그 위에 다시 적용한다 */
+document.addEventListener('trippick:frag', function () {
+  try { applyFilters(); } catch (e) {}
+});
 </script>
 <script>
 /* ================= v10: 모바일 접기·더보기 ================= */
