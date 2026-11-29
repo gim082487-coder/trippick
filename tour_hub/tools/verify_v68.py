@@ -48,10 +48,10 @@ hubs = load("city_hubs.json")["cities"]
 stays = load("stays.json")
 
 print("[1] 데이터 규모")
-check(len(guides) == 179, f"가이드 {len(guides)}편 (기대 179)")
+check(len(guides) == 182, f"가이드 {len(guides)}편 (기대 186)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳 (기대 32)")
-check(len(stays["hotels"]) == 182, f"찐숙소 {len(stays['hotels'])}곳 (기대 182)")
-check(len(stays["regions"]) == 42, f"숙소 지역 {len(stays['regions'])}곳 (기대 42)")
+check(len(stays["hotels"]) == 186, f"찐숙소 {len(stays['hotels'])}곳 (기대 186)")
+check(len(stays["regions"]) == 43, f"숙소 지역 {len(stays['regions'])}곳 (기대 43)")
 
 print("[2] 신규 3편")
 NEW = {
@@ -109,13 +109,13 @@ for rid, want in (("phuket", 6), ("kobe", 5)):
     check(all("trip.com/hotels/list" in reg[rid]["listUrl"] for _ in [0]), f"{rid}: 목록 URL")
 st = read(OUT / "stays.html")
 check("푸껫" in st and "고베" in st, "/stays 에 푸껫·고베 표기")
-check("182" in st, "/stays 182곳 표기")
+check("186" in st, "/stays 182곳 표기")
 check(st.count('id="phuket"') >= 1 and st.count('id="kobe"') >= 1, "/stays 앵커 phuket·kobe")
 
 print("[4] 사이트맵 225 URL")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 227, f"sitemap.xml {len(locs)} URL (기대 227)")
+check(len(locs) == 230, f"sitemap.xml {len(locs)} URL (기대 230)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 for slug in NEW:
     check(f"{SITE}/guides{''}/{slug}" in locs, f"sitemap 에 /guides/{slug}")
@@ -130,7 +130,7 @@ for p in parts:
     print(f"    · {name}: {n}")
 check(tot == len(locs), f"sitemap-index 합계 {tot} = sitemap {len(locs)}")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 32, "sitemap-hubs 32")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 180, "sitemap-guides 178")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 183, "sitemap-guides 178")
 
 print("[5] 역링크·표기")
 BACK = {
@@ -148,7 +148,7 @@ check("stays#phuket" in ph, "푸껫 가이드 → /stays#phuket 숙소 박스")
 kb = read(OUT / "guides" / "osaka-kobe-nara-daytrip-guide.html")
 check("stays#kobe" in kb, "고베 가이드 → /stays#kobe 숙소 박스")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("가이드 179편" in gi, "/guides/ 177편 표기")
+check("가이드 182편" in gi, "/guides/ 177편 표기")
 for slug in NEW:
     check(f'href="{slug}"' in gi, f"/guides/ 목록에 {slug}")
 

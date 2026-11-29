@@ -9,7 +9,7 @@
   "aff": 2,
   "per": 3322,
   "h2": 11,
-  "indeg": 50
+  "indeg": 53
  },
  {
   "file": "airport-checkin-customs-guide.html",
@@ -21,7 +21,7 @@
   "aff": 0,
   "per": 4248,
   "h2": 8,
-  "indeg": 30
+  "indeg": 35
  },
  {
   "file": "airport-lounge-card-guide.html",
@@ -281,11 +281,11 @@
   "title": "대부도 당일치기·1박2일 코스 — 물때·해솔길·탄도항 노을 | 트립픽",
   "h1": "대부도, 물때 가 일정표입니다",
   "desc": "대부도 당일·1박2일(2026-11). 달전망대 무료 10:00~20:00, 누에섬 09:00~17:00 월 휴관, 바닷길 1.2km, 간조 12/26 12:14, 해솔길 1코스 11.5km, 버스 1,650원, 2인 10,600원.",
-  "chars": 5190,
+  "chars": 5187,
   "aff": 7,
   "per": 741,
   "h2": 8,
-  "indeg": 3
+  "indeg": 4
  },
  {
   "file": "danang-food-route.html",
@@ -333,7 +333,7 @@
   "aff": 12,
   "per": 448,
   "h2": 9,
-  "indeg": 9
+  "indeg": 12
  },
  {
   "file": "dubai-stopover-3n4d-guide.html",
@@ -369,7 +369,7 @@
   "aff": 0,
   "per": 6187,
   "h2": 11,
-  "indeg": 84
+  "indeg": 87
  },
  {
   "file": "esim-roaming-insurance-guide.html",
@@ -789,7 +789,19 @@
   "aff": 4,
   "per": 1130,
   "h2": 9,
-  "indeg": 27
+  "indeg": 31
+ },
+ {
+  "file": "japan-mobile-suica-pasmo-icoca-guide.html",
+  "slug": "japan-mobile-suica-pasmo-icoca-guide",
+  "title": "일본 모바일 스이카·파스모·이코카 발급·충전·환불 | 트립픽",
+  "h1": "스이카·파스모·이코카, 폰으로 발급하고 충전하는 법",
+  "desc": "일본 교통카드 2026-11. Apple Pay 스이카, Welcome Suica 28일·현금 충전, Welcome Suica Mobile 180일, TOURIST PASMO 28일, 보증금 500엔·환불 220엔, 해외 카드 원칙 불가와 현금 충전 대안.",
+  "chars": 5288,
+  "aff": 8,
+  "per": 661,
+  "h2": 9,
+  "indeg": 1
  },
  {
   "file": "japan-mounjaro-injection-guide.html",
@@ -861,7 +873,7 @@
   "aff": 5,
   "per": 793,
   "h2": 7,
-  "indeg": 8
+  "indeg": 10
  },
  {
   "file": "japan-shopping-gift-list.html",
@@ -885,7 +897,7 @@
   "aff": 8,
   "per": 467,
   "h2": 8,
-  "indeg": 3
+  "indeg": 4
  },
  {
   "file": "japan-souvenir-list.html",
@@ -969,7 +981,7 @@
   "aff": 6,
   "per": 699,
   "h2": 7,
-  "indeg": 9
+  "indeg": 11
  },
  {
   "file": "kaohsiung-tainan-3n4d-course.html",
@@ -982,6 +994,18 @@
   "per": 768,
   "h2": 7,
   "indeg": 3
+ },
+ {
+  "file": "korea-customs-duty-free-limit-guide.html",
+  "slug": "korea-customs-duty-free-limit-guide",
+  "title": "입국 면세한도 800달러 — 술 2L·담배 200개비·자진신고 | 트립픽",
+  "h1": "입국 세관, 800달러 넘으면 얼마를 내나",
+  "desc": "입국 면세한도 800달러(2026-11). 술 2L·$400, 담배 200개비, 향수 100ml, 초과분 간이세율 15·18%, 자진신고 30% 감면 20만원 한도, 미신고 40% 가산세.",
+  "chars": 3883,
+  "aff": 8,
+  "per": 485,
+  "h2": 9,
+  "indeg": 1
  },
  {
   "file": "kota-kinabalu-3n4d-course.html",
@@ -1140,6 +1164,18 @@
   "indeg": 7
  },
  {
+  "file": "nha-trang-dalat-3n4d-course.html",
+  "slug": "nha-trang-dalat-3n4d-course",
+  "title": "나트랑·달랏 3박4일 코스 — 빈원더스·머드온천·예산 | 트립픽",
+  "h1": "나트랑 3일, 달랏 하루 — 이동부터 예산까지",
+  "desc": "나트랑·달랏 3박4일·4박5일(2026-11). 공항버스 50,000동, 나트랑–달랏 175,000동, 빈원더스 1,050,000동, 머드온천 400,000동, 코스터 250,000동, 2인 확정 406,727원.",
+  "chars": 6276,
+  "aff": 8,
+  "per": 784,
+  "h2": 11,
+  "indeg": 1
+ },
+ {
   "file": "nhatrang-3n4d-food-resort.html",
   "slug": "nhatrang-3n4d-food-resort",
   "title": "나트랑 3박4일 총정리 — 반미·분까 가격과 리조트 3곳, 1인 86만원 계산 (2026) | 트립픽",
@@ -1149,7 +1185,7 @@
   "aff": 0,
   "per": 3995,
   "h2": 8,
-  "indeg": 16
+  "indeg": 20
  },
  {
   "file": "nhatrang-dalat-tour-vs-free.html",
@@ -1161,7 +1197,7 @@
   "aff": 0,
   "per": 3268,
   "h2": 7,
-  "indeg": 17
+  "indeg": 20
  },
  {
   "file": "oceania-eta-nzeta.html",
@@ -1377,7 +1413,7 @@
   "aff": 0,
   "per": 6257,
   "h2": 7,
-  "indeg": 11
+  "indeg": 12
  },
  {
   "file": "phu-quoc-3n4d-4n5d-course.html",
@@ -1671,11 +1707,11 @@
   "file": "taipei-3n4d-course-budget.html",
   "slug": "taipei-3n4d-course-budget",
   "title": "타이베이 3박4일 코스·경비 — 공항 MRT 160대만달러·예스진지 | 트립픽",
-  "h1": "타이베이 3박4일, 2인 141만~193만 원 코스와 예산",
-  "desc": "타이베이 3박4일 2인 경비는 절약형 141만·표준형 156만·여유형 193만 원. 공항 MRT 160대만달러, 101 전망대 온라인 19,900원, 예스진지 35,000원, 2026-11-21 조회.",
-  "chars": 5737,
+  "h1": "타이베이 3박4일, 2인 175만~261만 원 코스와 예산",
+  "desc": "타이베이 3박4일 2인 경비는 절약형 175만·표준형 204만·여유형 261만 원. 공항 MRT 160대만달러, 101 전망대 온라인 19,900원, 예스진지 35,000원, 2026-11-29 갱신.",
+  "chars": 5920,
   "aff": 5,
-  "per": 1147,
+  "per": 1184,
   "h2": 8,
   "indeg": 11
  },
@@ -1833,7 +1869,7 @@
   "aff": 0,
   "per": 2497,
   "h2": 6,
-  "indeg": 30
+  "indeg": 33
  },
  {
   "file": "tongyeong-geoje-2d.html",
@@ -1881,7 +1917,7 @@
   "aff": 0,
   "per": 4450,
   "h2": 8,
-  "indeg": 26
+  "indeg": 27
  },
  {
   "file": "travel-hacks-hotel-flight-restaurant.html",
@@ -1905,7 +1941,7 @@
   "aff": 0,
   "per": 4290,
   "h2": 8,
-  "indeg": 38
+  "indeg": 41
  },
  {
   "file": "travel-medication-rules-guide.html",
@@ -2025,7 +2061,7 @@
   "aff": 6,
   "per": 631,
   "h2": 8,
-  "indeg": 8
+  "indeg": 10
  },
  {
   "file": "vietnam-esim.html",
@@ -2037,7 +2073,7 @@
   "aff": 0,
   "per": 2369,
   "h2": 7,
-  "indeg": 38
+  "indeg": 39
  },
  {
   "file": "vietnam-golf-54-vs-36.html",

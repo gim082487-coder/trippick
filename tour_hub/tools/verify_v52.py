@@ -93,7 +93,7 @@ def main():
     gspec = load("guides.json")
     guides = gspec["guides"]
     by = {g["slug"]: g for g in guides}
-    check(len(guides) == 179, f"가이드 {len(guides)}편 (기대 179)")
+    check(len(guides) == 182, f"가이드 {len(guides)}편 (기대 186)")
 
     # 1·2 신규 4편
     for slug in NEW:
@@ -155,7 +155,7 @@ def main():
     sm_out = read(OUT / "sitemap.xml")
     locs = re.findall(r"<loc>([^<]+)</loc>", sm_out)
     lastmods = set(re.findall(r"<lastmod>([^<]+)</lastmod>", sm_out))
-    check(len(locs) == 227, f"sitemap {len(locs)} URL (기대 227)")
+    check(len(locs) == 230, f"sitemap {len(locs)} URL (기대 230)")
     check(locs and lastmods == {LASTMOD}, f"lastmod {sorted(lastmods)} (기대 {LASTMOD})")
     for slug in NEW:
         check(f"{SITE}/guides/{slug}" in locs, f"sitemap 에 /guides/{slug} 없음")
