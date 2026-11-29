@@ -103,7 +103,9 @@
    "image": "images/courses/osaka_d3.jpg",
    "imageAlt": "오사카 성 천수각과 가을 나무 풍경",
    "tours": [
-    "os_g"
+    "osaka_kyoto_nara_small",
+    "os_g",
+    "os_p2"
    ],
    "essentials": [
     "osaka-nankai-rapit"
@@ -136,6 +138,8 @@
    "image": "images/courses/tokyo.jpg",
    "imageAlt": "후지산과 충레이탑이 보이는 전망",
    "tours": [
+    "tokyo_kamakura_enoshima",
+    "v73_kamakura_enoden",
     "tk_g"
    ],
    "essentials": [
@@ -171,7 +175,9 @@
    "ogImage": "images/og/danang-og.jpg",
    "imageAlt": "호이안 강변의 등불과 우산 쓴 여행자들",
    "tours": [
-    "dn_p2"
+    "danang_marble_hoian",
+    "dn_p2",
+    "dn_p1"
    ],
    "essentials": [
     "danang-airport-pickup"
@@ -203,7 +209,9 @@
    "image": "images/n_tw_g.jpg",
    "imageAlt": "지우펀 골목에 걸린 홍등",
    "tours": [
-    "tw_g"
+    "tw_g",
+    "tw_p2",
+    "tw_p1"
    ],
    "essentials": [
     "jp-esim-usimsa-3d"
@@ -236,9 +244,10 @@
    "image": "images/courses/osaka.jpg",
    "imageAlt": "후시미이나리 신사의 도리이 터널",
    "tours": [
+    "osaka_kyoto_nara_small",
     "os_g",
-    "os_p1",
-    "os_p2"
+    "os_p2",
+    "os_p1"
    ],
    "essentials": [
     "osaka-amazing-pass",
@@ -277,7 +286,9 @@
    "image": "images/courses/osaka_d1.jpg",
    "imageAlt": "오사카 시내 전철과 거리 풍경",
    "tours": [
-    "os_g"
+    "osaka_kyoto_nara_small",
+    "os_g",
+    "os_p2"
    ],
    "essentials": [
     "osaka-amazing-pass",
@@ -313,6 +324,8 @@
    "image": "images/courses/tokyo.jpg",
    "imageAlt": "후지산과 충레이탑이 보이는 전망",
    "tours": [
+    "tokyo_kamakura_enoshima",
+    "v73_kamakura_enoden",
     "tk_g",
     "tk_p1"
    ],
@@ -353,6 +366,8 @@
    "ogImage": "images/og/tokyo-fuji-og.jpg",
    "imageAlt": "후지산과 도쿄 근교 풍경",
    "tours": [
+    "tokyo_kamakura_enoshima",
+    "v73_kamakura_enoden",
     "tk_g",
     "tk_p1",
     "tk_p2"
@@ -388,7 +403,9 @@
    "image": "images/n_fk_g.jpg",
    "imageAlt": "후쿠오카·규슈 여행 상품 이미지",
    "tours": [
+    "v73_fuk_airport_bus",
     "fk_g",
+    "v73_karato_mojiko",
     "fk_p1",
     "fk_p2"
    ],
@@ -428,6 +445,9 @@
    "image": "images/courses/sapporo.jpg",
    "imageAlt": "삿포로 겨울 풍경",
    "tours": [
+    "sp_biei_trip",
+    "sp_jozankei_trip",
+    "sp_otaru_trip",
     "sp_g",
     "sp_p1",
     "sp_p2"
@@ -462,6 +482,8 @@
    "image": "images/courses/jeju.jpg",
    "imageAlt": "제주 바다와 오름 풍경",
    "tours": [
+    "jeju_tourpass",
+    "jeju_east_unesco",
     "jeju_p3",
     "jeju_air"
    ],
@@ -493,10 +515,10 @@
    "image": "images/n_busan_lanayacht.jpg",
    "imageAlt": "광안리 요트투어 상품 이미지",
    "tours": [
+    "busan_withyacht",
     "busan_lanayacht",
-    "busan_lana_private",
     "busan_rivercruise",
-    "busan_withyacht"
+    "busan_lana_private"
    ],
    "essentials": [],
    "related": [
@@ -571,8 +593,9 @@
    "ogImage": "images/og/danang-og.jpg",
    "imageAlt": "다낭·호이안 여행 상품 이미지",
    "tours": [
-    "dn_p1",
+    "danang_marble_hoian",
     "dn_p2",
+    "dn_p1",
     "dn_p3"
    ],
    "essentials": [
@@ -607,8 +630,9 @@
    "image": "images/n_bk_p1.jpg",
    "imageAlt": "방콕 여행 상품 이미지",
    "tours": [
-    "bk_p1",
+    "bangkok_floating_market",
     "bk_p2",
+    "bk_p1",
     "bk_p3"
    ],
    "essentials": [],
@@ -676,6 +700,9 @@
    "image": "images/courses/tokyo_d1.jpg",
    "imageAlt": "도쿄 시내 사찰과 거리 풍경",
    "tours": [
+    "tokyo_kamakura_enoshima",
+    "v73_kamakura_enoden",
+    "tk_g",
     "tk_p1"
    ],
    "essentials": [
@@ -710,7 +737,9 @@
    "image": "images/courses/hero_kyoto_street.jpg",
    "imageAlt": "교토 거리와 전통 가옥 풍경",
    "tours": [
-    "os_g"
+    "osaka_kyoto_nara_small",
+    "os_g",
+    "os_p2"
    ],
    "essentials": [
     "osaka-amazing-pass"
@@ -740,6 +769,9 @@
    "image": "images/courses/sapporo_d1.jpg",
    "imageAlt": "눈 덮인 삿포로 겨울 풍경",
    "tours": [
+    "sp_biei_trip",
+    "sp_jozankei_trip",
+    "sp_otaru_trip",
     "sp_g",
     "sp_p3"
    ],
@@ -773,6 +805,8 @@
    "image": "images/courses/osaka_d2.jpg",
    "imageAlt": "오사카 베이 지역과 유니버설 스튜디오 주변 풍경",
    "tours": [
+    "osaka_kyoto_nara_small",
+    "os_g",
     "os_p2"
    ],
    "essentials": [
@@ -808,8 +842,10 @@
    "image": "images/n_os_p1.jpg",
    "imageAlt": "오사카 여행 상품 이미지",
    "tours": [
-    "os_p1",
-    "os_p2"
+    "osaka_kyoto_nara_small",
+    "os_g",
+    "os_p2",
+    "os_p1"
    ],
    "essentials": [
     "osaka-amazing-pass"
@@ -875,6 +911,8 @@
    "image": "images/n_gw_gangwon_bustour.jpg",
    "imageAlt": "강릉·속초 버스투어 상품 이미지",
    "tours": [
+    "gangwon_vivaldi_lift",
+    "gangwon_james_shuttle",
     "gangwon_bustour",
     "gangwon_gariwangsan"
    ],
@@ -905,8 +943,9 @@
    "image": "images/n_bk_p2.jpg",
    "imageAlt": "방콕·파타야 여행 상품 이미지",
    "tours": [
-    "bk_p1",
+    "bangkok_floating_market",
     "bk_p2",
+    "bk_p1",
     "bk_p3"
    ],
    "essentials": [],
@@ -975,6 +1014,7 @@
    "imageAlt": "타이베이 예스진지 버스투어 상품 이미지",
    "tours": [
     "tw_g",
+    "tw_p2",
     "tw_p1"
    ],
    "essentials": [],
@@ -1008,9 +1048,9 @@
    "image": "images/n_gu_p1.jpg",
    "imageAlt": "괌 두짓타니 리조트 상품 이미지",
    "tours": [
-    "gu_p1",
     "gu_p2",
-    "gu_p3"
+    "gu_p3",
+    "gu_p1"
    ],
    "essentials": [],
    "related": [
@@ -1042,9 +1082,10 @@
    "image": "images/n_it_p2.jpg",
    "imageAlt": "이탈리아·스위스 여행 상품 이미지",
    "tours": [
+    "it9_classic",
     "it_p1",
-    "it_p2",
-    "it_p3"
+    "it_p3",
+    "it_p2"
    ],
    "essentials": [],
    "related": [
@@ -1215,6 +1256,8 @@
    "image": "images/n_au_nz10.jpg",
    "imageAlt": "호주·뉴질랜드 남북섬 8박 10일 여행 상품 이미지",
    "tours": [
+    "v74_sydney_skypoint",
+    "v74_sydney_bluemountain",
     "au_nz10"
    ],
    "essentials": [
@@ -1300,8 +1343,8 @@
    "imageAlt": "나트랑 달랏 1일 투어 여행 상품 이미지",
    "tours": [
     "nt_g",
-    "na_p2",
-    "na_p1"
+    "na_p1",
+    "na_p2"
    ],
    "essentials": [
     "vn-esim-usimsa-3d",
@@ -1383,9 +1426,11 @@
    "image": "images/n_tk_p1.jpg",
    "imageAlt": "인천 출발 도쿄 3박 4일 여행 상품 이미지",
    "tours": [
+    "tokyo_kamakura_enoshima",
+    "v73_kamakura_enoden",
+    "tk_g",
     "tk_p1",
-    "tk_p2",
-    "tk_g"
+    "tk_p2"
    ],
    "essentials": [
     "tokyo-metro-pass",
@@ -1437,9 +1482,11 @@
    "image": "images/n_jeju_air.jpg",
    "imageAlt": "제주 에어카텔 그랜드하얏트 2박 여행 상품 이미지",
    "tours": [
+    "jeju_tourpass",
+    "jeju_east_unesco",
+    "jeju_p3",
     "jeju_air",
-    "jeju_p4",
-    "jeju_p3"
+    "jeju_p4"
    ],
    "essentials": [
     "cp-compress-urbantrip",
@@ -1489,8 +1536,8 @@
    "image": "images/n_hi_hyatt8.jpg",
    "imageAlt": "하와이 하얏트 리젠시 와이키키 6박 8일 여행 상품 이미지",
    "tours": [
-    "hi_hyatt8",
-    "hi_sheraton7"
+    "hi_sheraton7",
+    "hi_hyatt8"
    ],
    "essentials": [
     "cp-adapter-nemotab",
@@ -1709,7 +1756,10 @@
    "image": "images/v24/seoul-seongsu-bukchon.jpg",
    "imageAlt": "북촌한옥마을 골목과 기와지붕, 뒤로 도시 빌딩",
    "imageCredit": "사진: Pexels (거열 박)",
-   "tours": [],
+   "tours": [
+    "seoul_nami_garden",
+    "seoul_night_citybus"
+   ],
    "essentials": [],
    "related": [
     "gyeongju-hwangridangil-2d",
@@ -1769,6 +1819,8 @@
    "imageAlt": "강릉 해변의 소나무 숲과 겨울 바다",
    "imageCredit": "사진: Pexels (정규송 Nui MALAMA)",
    "tours": [
+    "gangwon_vivaldi_lift",
+    "gangwon_james_shuttle",
     "gangwon_bustour"
    ],
    "essentials": [],
@@ -1824,7 +1876,9 @@
    "image": "images/v24/gyeongju-hwangridangil.jpg",
    "imageAlt": "경주 전통 누각과 노을",
    "imageCredit": "사진: Pexels (WON JONG LEE)",
-   "tours": [],
+   "tours": [
+    "gyeongju_day_busan"
+   ],
    "essentials": [],
    "related": [
     "busan-haeundae-gwangalli-2d",
@@ -1963,9 +2017,9 @@
    "imageAlt": "나트랑 바이짜이섬 스노클링과 열대어",
    "imageCredit": "사진: Pexels",
    "tours": [
-    "na_p2",
     "nt_g",
-    "na_p1"
+    "na_p1",
+    "na_p2"
    ],
    "essentials": [
     "vn-esim-usimsa-3d"
@@ -2065,6 +2119,9 @@
    "image": "images/v29/taiwan-hongkong-gift-list.jpg",
    "imageAlt": "홍콩 골목의 전통 상점과 간판이 늘어선 거리",
    "tours": [
+    "v74_hongkong_airport_express",
+    "v74_hongkong_peak428",
+    "hongkong_peak_night",
     "tw_g"
    ],
    "essentials": [
@@ -2441,8 +2498,10 @@
    "image": "images/v31/paris-london-5n7d.jpg",
    "imageAlt": "템스강 건너로 보이는 빅벤과 웨스트민스터 궁전",
    "tours": [
-    "uk_cotswolds",
-    "fr_louvre"
+    "fr_seine_cruise",
+    "fr_louvre",
+    "v73_msm_daytour",
+    "uk_cotswolds"
    ],
    "essentials": [
     "cp-adapter-nemotab",
@@ -2482,8 +2541,8 @@
    "imageAlt": "로마 콜로네이드와 고대 건축 사이로 보이는 콜로세움 전경",
    "tours": [
     "it_vat_small",
-    "it_vat_guided",
-    "it_colosseum"
+    "it_colosseum",
+    "it_vat_guided"
    ],
    "essentials": [
     "cp-adapter-nemotab",
@@ -2515,6 +2574,8 @@
    "image": "images/v31/spain-barcelona-madrid.jpg",
    "imageAlt": "푸른 하늘 아래 솟아오른 사그라다 파밀리아 성당",
    "tours": [
+    "v74_barcelona_montserrat",
+    "v74_barcelona_sagrada",
     "es_sagrada"
    ],
    "essentials": [
@@ -2652,6 +2713,7 @@
    "imageAlt": "프랑스 들판을 달리는 SNCF TGV 듀플렉스 고속열차",
    "imageCredit": "사진: eldelinux / Wikimedia Commons (CC BY 2.0)",
    "tours": [
+    "eu4_10",
     "fr_louvre",
     "it_colosseum"
    ],
@@ -2989,6 +3051,9 @@
    "imageAlt": "해질녘 마리나베이 수변을 걷는 여행자와 스카이라인, 물에 비친 도시 불빛",
    "imageCredit": "이미지: 트립픽 제작(2026)",
    "tours": [
+    "sg_uss",
+    "sg_lion_city",
+    "sg_gardens",
     "singapore_halfday"
    ],
    "essentials": [
@@ -3045,6 +3110,9 @@
    "imageAlt": "눈 내리는 삿포로 거리, 눈을 맞으며 걷는 여행자와 따뜻한 불빛의 상점",
    "imageCredit": "이미지: 트립픽 제작(2026)",
    "tours": [
+    "sp_biei_trip",
+    "sp_jozankei_trip",
+    "sp_otaru_trip",
     "sp_g",
     "sp_p3"
    ],
@@ -3277,8 +3345,9 @@
    "imageAlt": "제주 해안도로와 검은 현무암, 멀리 성산일출봉, 해안을 달리는 흰 렌터카",
    "imageCredit": "이미지: 트립픽 제작(2026)",
    "tours": [
-    "jeju_east_unesco",
     "jeju_tourpass",
+    "jeju_east_unesco",
+    "jeju_p3",
     "jeju_p4"
    ],
    "essentials": [],
@@ -3335,6 +3404,7 @@
    "tours": [
     "bangkok_floating_market",
     "bk_p2",
+    "bk_p1",
     "bk_p3"
    ],
    "essentials": [
@@ -3785,7 +3855,8 @@
    "imageCredit": "사진: 트립픽 보유 이미지(2026)",
    "tours": [
     "danang_marble_hoian",
-    "dn_p2"
+    "dn_p2",
+    "dn_p1"
    ],
    "essentials": [
     "vn-esim-usimsa-3d"
@@ -3844,6 +3915,7 @@
    "imageCredit": "사진: 트립픽 보유 이미지(2026)",
    "tours": [
     "tw_g",
+    "tw_p2",
     "tw_p1"
    ],
    "essentials": [
@@ -3971,9 +4043,9 @@
    "imageAlt": "괌 투몬 베이 오션뷰 발코니에서 본 산호초 바다와 해변",
    "imageCredit": "사진: 트립픽 보유 이미지(2026)",
    "tours": [
-    "gu_p1",
     "gu_p2",
-    "gu_p3"
+    "gu_p3",
+    "gu_p1"
    ],
    "essentials": [
     "gu-esim-trip-101949204"
@@ -4029,9 +4101,10 @@
    "imageAlt": "후쿠오카 유후인 거리에서 본 유후다케 산과 여름 거리 풍경",
    "imageCredit": "사진: 트립픽 보유 이미지(2026)",
    "tours": [
+    "osaka_kyoto_nara_small",
+    "os_g",
     "os_p2",
-    "fk_p1",
-    "os_g"
+    "fk_p1"
    ],
    "essentials": [
     "jp-esim-usimsa-3d"
@@ -4089,6 +4162,8 @@
    "imageCredit": "사진: 트립픽 보유 이미지(2026)",
    "tours": [
     "danang_marble_hoian",
+    "dn_p2",
+    "dn_p1",
     "nt_g",
     "na_p2"
    ],
@@ -4520,9 +4595,11 @@
    "ogImage": "images/og/v51-tokyo-disney-parks-og.jpg",
    "imageCredit": "사진: Pexels (Edgar Mirambel)",
    "tours": [
+    "tokyo_kamakura_enoshima",
+    "v73_kamakura_enoden",
+    "tk_g",
     "tk_p2",
-    "tk_p1",
-    "tk_g"
+    "tk_p1"
    ],
    "essentials": [
     "jp-esim-usimsa-1d",
@@ -4639,9 +4716,10 @@
    "ogImage": "images/og/v51-usj-express-pass-og.jpg",
    "imageCredit": "사진: Wikimedia Commons (CC BY-SA 4.0)",
    "tours": [
+    "osaka_kyoto_nara_small",
+    "os_g",
     "os_p2",
-    "os_p1",
-    "os_g"
+    "os_p1"
    ],
    "essentials": [
     "osaka-usj-shuttle-existing",
@@ -4693,7 +4771,9 @@
    "ogImage": "images/og/v52-fukuoka-yufuin-3n4d-course-og.jpg",
    "imageCredit": "사진: Pexels (arnaud audoin)",
    "tours": [
+    "v73_fuk_airport_bus",
     "fk_g",
+    "v73_karato_mojiko",
     "fk_p1"
    ],
    "essentials": [
@@ -4800,7 +4880,11 @@
    "imageAlt": "해질 무렵 빅토리아 하버와 홍콩 섬의 마천루 야경",
    "ogImage": "images/og/v52-hongkong-macau-3n4d-course-og.jpg",
    "imageCredit": "사진: Pexels (Jatinder Singh Kang)",
-   "tours": [],
+   "tours": [
+    "v74_hongkong_airport_express",
+    "v74_hongkong_peak428",
+    "hongkong_peak_night"
+   ],
    "essentials": [],
    "related": [
     "entry-immigration-guide",
@@ -4850,7 +4934,11 @@
    "imageAlt": "치앙마이 도이수텝 사원의 금탑과 등불",
    "ogImage": "images/og/v53-chiang-mai-3n4d-course-og.jpg",
    "imageCredit": "사진: Pexels (Vishal Chokkala)",
-   "tours": [],
+   "tours": [
+    "v74_chiangmai_chiangrai",
+    "v74_chiangmai_elephant",
+    "v74_chiangmai_intanon"
+   ],
    "essentials": [],
    "related": [
     "bangkok-3-packages",
@@ -4899,7 +4987,11 @@
    "imageAlt": "발리 우붓 논과 전통 가옥의 초록 풍경",
    "ogImage": "images/og/v53-bali-ubud-seminyak-3n4d-course-og.jpg",
    "imageCredit": "사진: Pexels (Evelin Magnus)",
-   "tours": [],
+   "tours": [
+    "v74_bali_ubud_allin",
+    "v74_bali_private_car",
+    "v74_bali_batur_sunrise"
+   ],
    "essentials": [],
    "related": [
     "entry-immigration-guide",
@@ -5052,8 +5144,8 @@
    "imageCredit": "사진: Pexels (Ran Hua)",
    "tours": [
     "gu_p2",
-    "gu_p1",
-    "gu_p3"
+    "gu_p3",
+    "gu_p1"
    ],
    "essentials": [
     "gu-esim-trip-101949204"
@@ -5165,7 +5257,11 @@
    "ogImage": "images/og/v56-okinawa-og.jpg",
    "imageAlt": "오키나와 나하 해변의 파도와 산호초",
    "imageCredit": "사진: Pexels",
-   "tours": [],
+   "tours": [
+    "v74_okinawa_north_bus",
+    "v74_okinawa_north_group",
+    "v74_okinawa_monorail"
+   ],
    "essentials": [
     "jp-esim-trip-37658069"
    ],
@@ -5270,7 +5366,11 @@
    "ogImage": "images/og/v56-bangkok-og.jpg",
    "imageAlt": "방콕 왓아룬 사원과 짜오프라야강",
    "imageCredit": "사진: Pexels (Meaw Zara)",
-   "tours": [],
+   "tours": [
+    "bangkok_floating_market",
+    "bk_p2",
+    "bk_p1"
+   ],
    "essentials": [
     "th-esim-trip-46275998"
    ],
@@ -5323,7 +5423,11 @@
    "ogImage": "images/og/v59-phu-quoc-og.jpg",
    "imageAlt": "푸꾸옥 롱비치의 야자수와 백사장",
    "imageCredit": "사진: Pexels (Quang Nguyen Vinh)",
-   "tours": [],
+   "tours": [
+    "danang_marble_hoian",
+    "dn_p2",
+    "dn_p1"
+   ],
    "essentials": [
     "vn-esim-usimsa-3d-phuquoc",
     "cp-waterproof-sinji",
@@ -5379,7 +5483,11 @@
    "ogImage": "images/og/v59-cebu-og.jpg",
    "imageAlt": "세부 모알보알 바다를 헤엄치는 다이버",
    "imageCredit": "사진: Pexels (Elaine Bernadine Castro)",
-   "tours": [],
+   "tours": [
+    "v74_cebu_oslob_whale",
+    "v74_cebu_bohol_ferry",
+    "v74_cebu_bohol_day"
+   ],
    "essentials": [
     "cp-waterproof-sinji",
     "cp-powerbank-spidy",
@@ -5438,7 +5546,11 @@
    "ogImage": "images/og/v59-hanoi-og.jpg",
    "imageAlt": "하노이 호안끼엠 호수와 응옥썬 사당",
    "imageCredit": "사진: Pexels (Valeria Drozdova)",
-   "tours": [],
+   "tours": [
+    "danang_marble_hoian",
+    "dn_p2",
+    "dn_p1"
+   ],
    "essentials": [
     "vn-esim-lingsim-1d",
     "cp-neckpillow-rango",
@@ -5494,7 +5606,11 @@
    "ogImage": "images/og/v60-beppu-og.jpg",
    "imageAlt": "벳푸 온천가와 벳푸 타워가 보이는 시가지",
    "imageCredit": "사진: 663highland / Wikimedia Commons, CC BY 2.5",
-   "tours": [],
+   "tours": [
+    "v73_fuk_airport_bus",
+    "fk_g",
+    "v73_karato_mojiko"
+   ],
    "essentials": [
     "jp-esim-usimsa-3d",
     "cp-washbag-bromi"
@@ -5605,7 +5721,11 @@
    "ogImage": "images/og/v60-kota-kinabalu-og.jpg",
    "imageAlt": "코타키나발루 시내와 앞바다 전경",
    "imageCredit": "사진: FILMR Production / Wikimedia Commons, CC BY 3.0",
-   "tours": [],
+   "tours": [
+    "bangkok_floating_market",
+    "bk_p2",
+    "bk_p1"
+   ],
    "essentials": [
     "cp-waterproof-sinji",
     "cp-powerbank-spidy"
@@ -5660,7 +5780,11 @@
    "ogImage": "images/og/v60-bohol-og.jpg",
    "imageAlt": "보홀 초콜릿 힐스의 언덕들",
    "imageCredit": "사진: P199 / Wikimedia Commons, CC BY-SA 3.0",
-   "tours": [],
+   "tours": [
+    "v74_cebu_oslob_whale",
+    "v74_cebu_bohol_ferry",
+    "v74_cebu_bohol_day"
+   ],
    "essentials": [
     "cp-waterproof-sinji",
     "cp-powerbank-spidy"
@@ -5826,7 +5950,10 @@
    "ogImage": "images/og/v60-sydney-og.jpg",
    "imageAlt": "시드니 오페라하우스와 서큘러키 항만",
    "imageCredit": "사진: BAVhah / Wikimedia Commons, CC BY-SA 4.0",
-   "tours": [],
+   "tours": [
+    "v74_sydney_skypoint",
+    "v74_sydney_bluemountain"
+   ],
    "essentials": [
     "cp-neckpillow-rango",
     "cp-adapter-nemotab"
@@ -5938,7 +6065,10 @@
    "ogImage": "images/og/v60-eastern-europe-og.jpg",
    "imageAlt": "카를교와 블타바강 건너로 보이는 프라하 성",
    "imageCredit": "사진: Moyan Brenn / Wikimedia Commons, CC BY 2.0",
-   "tours": [],
+   "tours": [
+    "v74_prague_walk",
+    "v74_prague_cesky"
+   ],
    "essentials": [
     "cp-carrier-natgeo-28",
     "cp-adapter-philips-70w"
@@ -6050,7 +6180,11 @@
    "ogImage": "images/og/v63-tokyo-og.jpg",
    "imageAlt": "도쿄 지하철 개찰구에서 IC카드로 통과하는 사람들",
    "imageCredit": "사진: Pexels (Imani Williams)",
-   "tours": [],
+   "tours": [
+    "tokyo_kamakura_enoshima",
+    "v73_kamakura_enoden",
+    "tk_g"
+   ],
    "essentials": [
     "jp-esim-lingsim-1d",
     "cp-powerbank-spidy"
@@ -6329,7 +6463,11 @@
    "ogImage": "images/og/v64-kix-og.jpg",
    "imageAlt": "간사이국제공항 철도역 승강장",
    "imageCredit": "사진: Wikimedia Commons (CC0)",
-   "tours": [],
+   "tours": [
+    "osaka_kyoto_nara_small",
+    "os_g",
+    "os_p2"
+   ],
    "essentials": [
     "osaka-nankai-rapit",
     "jp-esim-lingsim-1d"
@@ -6384,7 +6522,10 @@
    "ogImage": "images/og/v64-nyc-og.jpg",
    "imageAlt": "맨해튼 스카이라인과 엠파이어스테이트빌딩",
    "imageCredit": "사진: Craig Adderley / Pexels",
-   "tours": [],
+   "tours": [
+    "v74_newyork_liberty",
+    "v74_newyork_gocity"
+   ],
    "essentials": [
     "cp-passport-reindeer",
     "cp-powerbank-spidy"
@@ -6439,7 +6580,10 @@
    "ogImage": "images/og/v64-nagoya-og.jpg",
    "imageAlt": "푸른 하늘 아래 나고야성",
    "imageCredit": "사진: Alen Joe Chacko / Pexels",
-   "tours": [],
+   "tours": [
+    "v74_nagoya_takayama",
+    "v74_nagoya_airport"
+   ],
    "essentials": [
     "jp-esim-usimsa-1d",
     "cp-adapter-nemotab"
@@ -6604,7 +6748,11 @@
    "ogImage": "images/og/v64-paris-og.jpg",
    "imageAlt": "에펠탑과 파리 시내가 보이는 드론 항공샷",
    "imageCredit": "사진: Mo Eid / Pexels",
-   "tours": [],
+   "tours": [
+    "fr_seine_cruise",
+    "fr_louvre",
+    "v73_msm_daytour"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-passport-reindeer"
@@ -6660,7 +6808,11 @@
    "ogImage": "images/og/v65-london-og.jpg",
    "imageAlt": "템스강 위 런던 타워 브리지",
    "imageCredit": "사진: Pexels",
-   "tours": [],
+   "tours": [
+    "uk_cotswolds",
+    "v74_london_windsor",
+    "v74_london_pass"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-passport-reindeer"
@@ -6715,7 +6867,11 @@
    "ogImage": "images/og/v65-rome-og.jpg",
    "imageAlt": "로마 콜로세움과 포로 로마노",
    "imageCredit": "사진: Pexels",
-   "tours": [],
+   "tours": [
+    "it_vat_small",
+    "it_colosseum",
+    "it_vat_guided"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-passport-reindeer"
@@ -6826,7 +6982,11 @@
    "ogImage": "images/og/v65-cebu-og.jpg",
    "imageAlt": "세부 막탄 해변과 리조트",
    "imageCredit": "사진: Pexels (Elaine Bernadine Castro)",
-   "tours": [],
+   "tours": [
+    "v74_cebu_oslob_whale",
+    "v74_cebu_bohol_ferry",
+    "v74_cebu_bohol_day"
+   ],
    "essentials": [
     "cp-passport-reindeer",
     "cp-powerbank-spidy"
@@ -6881,7 +7041,11 @@
    "ogImage": "images/og/v65-kyoto-og.jpg",
    "imageAlt": "교토 기온의 전통 거리",
    "imageCredit": "사진: 트립픽 보유 이미지(2026)",
-   "tours": [],
+   "tours": [
+    "osaka_kyoto_nara_small",
+    "os_g",
+    "os_p2"
+   ],
    "essentials": [
     "osaka-nankai-rapit",
     "jp-esim-lingsim-1d"
@@ -6936,7 +7100,11 @@
    "ogImage": "images/og/v65-hongkong-og.jpg",
    "imageAlt": "홍콩 빅토리아 하버 야경",
    "imageCredit": "사진: Pexels",
-   "tours": [],
+   "tours": [
+    "v74_hongkong_airport_express",
+    "v74_hongkong_peak428",
+    "hongkong_peak_night"
+   ],
    "essentials": [
     "hk-esim-trip-93409303",
     "cp-adapter-nemotab"
@@ -7156,7 +7324,11 @@
    "ogImage": "images/og/v66-london5-og.jpg",
    "imageAlt": "템스강과 런던 시내 전경",
    "imageCredit": "사진: Pexels",
-   "tours": [],
+   "tours": [
+    "uk_cotswolds",
+    "v74_london_windsor",
+    "v74_london_pass"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-passport-reindeer"
@@ -7211,7 +7383,10 @@
    "ogImage": "images/og/v66-dubai-og.jpg",
    "imageAlt": "두바이 스카이라인과 부르즈 할리파",
    "imageCredit": "사진: Pexels",
-   "tours": [],
+   "tours": [
+    "v74_dubai_desert_safari",
+    "v74_dubai_marina_yacht"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-passport-reindeer"
@@ -7378,7 +7553,11 @@
    "ogImage": "images/og/v66-okinawacar-og.jpg",
    "imageAlt": "오키나와 해안 도로와 바다",
    "imageCredit": "사진: Pexels",
-   "tours": [],
+   "tours": [
+    "v74_okinawa_north_bus",
+    "v74_okinawa_north_group",
+    "v74_okinawa_monorail"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "jp-esim-usimsa-3d"
@@ -7544,7 +7723,11 @@
    "ogImage": "images/og/v66-balicar-og.jpg",
    "imageAlt": "발리 해안 도로와 사원",
    "imageCredit": "사진: Pexels",
-   "tours": [],
+   "tours": [
+    "v74_bali_ubud_allin",
+    "v74_bali_private_car",
+    "v74_bali_batur_sunrise"
+   ],
    "essentials": [
     "id-esim-trip-46278708",
     "cp-adapter-nemotab"
@@ -7599,7 +7782,11 @@
    "ogImage": "images/og/v66-fukuokashop-og.jpg",
    "imageAlt": "후쿠오카 하카타역과 시내",
    "imageCredit": "사진: Pexels",
-   "tours": [],
+   "tours": [
+    "v73_fuk_airport_bus",
+    "fk_g",
+    "v73_karato_mojiko"
+   ],
    "essentials": [
     "jp-esim-usimsa-3d",
     "cp-adapter-nemotab"
@@ -7654,7 +7841,11 @@
    "ogImage": "images/og/v66-kl-og.jpg",
    "imageAlt": "쿠알라룸푸르 페트로나스 트윈타워",
    "imageCredit": "사진: Pexels",
-   "tours": [],
+   "tours": [
+    "bangkok_floating_market",
+    "bk_p2",
+    "bk_p1"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-passport-reindeer"
@@ -7764,7 +7955,11 @@
    "ogImage": "images/og/v67-paris5-og.jpg",
    "imageAlt": "에펠탑과 파리 시내 전경",
    "imageCredit": "사진: Pexels",
-   "tours": [],
+   "tours": [
+    "fr_seine_cruise",
+    "fr_louvre",
+    "v73_msm_daytour"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-passport-reindeer"
@@ -7819,7 +8014,11 @@
    "ogImage": "images/og/v67-bangkok4-og.jpg",
    "imageAlt": "노을 진 방콕 왕궁과 사원 지붕",
    "imageCredit": "이미지: 판매처",
-   "tours": [],
+   "tours": [
+    "bangkok_floating_market",
+    "bk_p2",
+    "bk_p1"
+   ],
    "essentials": [
     "th-esim-trip-46275998",
     "cp-adapter-nemotab"
@@ -7927,7 +8126,11 @@
    "ogImage": "images/og/v67-southitaly-og.jpg",
    "imageAlt": "포지타노의 형형색색 건물과 아말피 해안",
    "imageCredit": "사진: Pexels",
-   "tours": [],
+   "tours": [
+    "it_vat_small",
+    "it_colosseum",
+    "it_vat_guided"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-passport-reindeer"
@@ -7981,7 +8184,11 @@
    "ogImage": "images/og/v67-kobenara-og.jpg",
    "imageAlt": "고베 항구와 포트타워",
    "imageCredit": "사진: Pexels",
-   "tours": [],
+   "tours": [
+    "osaka_kyoto_nara_small",
+    "os_g",
+    "os_p2"
+   ],
    "essentials": [
     "jp-esim-trip-37658069",
     "cp-adapter-nemotab"
@@ -8091,7 +8298,11 @@
    "ogImage": "images/og/v68-boracay-og.jpg",
    "imageAlt": "보라카이 화이트 비치의 백사장과 청록색 바다",
    "imageCredit": "사진: Pexels (Jeffrey Ligan)",
-   "tours": [],
+   "tours": [
+    "v74_cebu_oslob_whale",
+    "v74_cebu_bohol_ferry",
+    "v74_cebu_bohol_day"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-waterproof-sinji"
@@ -8259,7 +8470,11 @@
    "ogImage": "images/og/v69-barcelona-og.jpg",
    "imageAlt": "사그라다 파밀리아 성당의 첨탑과 파사드",
    "imageCredit": "사진: Pexels (Regan Dsouza)",
-   "tours": [],
+   "tours": [
+    "v74_barcelona_montserrat",
+    "v74_barcelona_sagrada",
+    "es_sagrada"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-passport-reindeer"
@@ -8314,7 +8529,10 @@
    "ogImage": "images/og/v69-turkey-og.jpg",
    "imageAlt": "카파도키아 일출과 열기구",
    "imageCredit": "사진: Pexels (Yasin Onuş)",
-   "tours": [],
+   "tours": [
+    "v74_istanbul_bosphorus",
+    "v74_istanbul_princes"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-powerbank-spidy"

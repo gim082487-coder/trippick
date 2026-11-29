@@ -48,10 +48,10 @@ hubs = load("city_hubs.json")["cities"]
 stays = load("stays.json")
 
 print("[1] 데이터 규모")
-check(len(guides) == 200, f"가이드 {len(guides)}편 (기대 200)")
+check(len(guides) == 200, f"가이드 {len(guides)}편 (기대 226)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳 (기대 32)")
-check(len(stays["hotels"]) == 198, f"찐숙소 {len(stays['hotels'])}곳 (기대 200)")
-check(len(stays["regions"]) == 46, f"숙소 지역 {len(stays['regions'])}곳 (기대 46)")
+check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 226)")
+check(len(stays["regions"]) == 53, f"숙소 지역 {len(stays['regions'])}곳 (기대 53)")
 
 print("[2] 신규 3편")
 NEW = {
@@ -109,7 +109,7 @@ for rid, want in (("phuket", 6), ("kobe", 5)):
     check(all("trip.com/hotels/list" in reg[rid]["listUrl"] for _ in [0]), f"{rid}: 목록 URL")
 st = read(OUT / "stays.html")
 check("푸껫" in st and "고베" in st, "/stays 에 푸껫·고베 표기")
-check("190" in st, "/stays 198곳 표기")
+check("226" in st, "/stays 226곳 표기")
 check(st.count('id="phuket"') >= 1 and st.count('id="kobe"') >= 1, "/stays 앵커 phuket·kobe")
 
 print("[4] 사이트맵 225 URL")

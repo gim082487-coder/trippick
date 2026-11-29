@@ -47,8 +47,8 @@ items = idx.get("items") or []
 counts = {}
 for it in items:
     counts[it["k"]] = counts.get(it["k"], 0) + 1
-expect = {"city": 36, "guide": len(json.loads((DATA / "guides.json").read_text(encoding="utf-8"))["guides"]),
-          "stay": 198, "tour": 106, "food": 75}
+expect = {"city": 47, "guide": len(json.loads((DATA / "guides.json").read_text(encoding="utf-8"))["guides"]),
+          "stay": 226, "tour": 138, "food": 75}
 for k, n in expect.items():
     check(counts.get(k) == n, f"search_index.json {k} {counts.get(k)}건 (기대 {n})")
 
@@ -103,11 +103,11 @@ def compare_payload(html):
 
 kind, cmp_map = compare_payload(home)
 check(kind == "tour", f"홈 tpCompare kind={kind}")
-check(len(cmp_map) == 106, f"홈 비교 데이터 {len(cmp_map)}건 (기대 106)")
+check(len(cmp_map) == 138, f"홈 비교 데이터 {len(cmp_map)}건 (기대 138)")
 adds = set(re.findall(r'data-cmp-add="(tour:[^"]+)"', home))
 check(adds == set(cmp_map), f"홈 비교 버튼 {len(adds)}개 ↔ 데이터 {len(cmp_map)}개 불일치")
 wishes = re.findall(r'data-wish="(tour:[^"]+)" data-wish-item="([^"]*)"', home)
-check(len(wishes) == 106, f"홈 찜 버튼 {len(wishes)}개 (기대 106)")
+check(len(wishes) == 138, f"홈 찜 버튼 {len(wishes)}개 (기대 138)")
 for key, raw in wishes:
     try:
         d = json.loads(raw.replace("&quot;", '"').replace("&amp;", "&"))
@@ -117,7 +117,7 @@ for key, raw in wishes:
 
 kind2, cmp2 = compare_payload(stays)
 check(kind2 == "stay", f"/stays tpCompare kind={kind2}")
-check(len(cmp2) == 198, f"/stays 비교 데이터 {len(cmp2)}건 (기대 198)")
+check(len(cmp2) == 226, f"/stays 비교 데이터 {len(cmp2)}건 (기대 226)")
 adds2 = set(re.findall(r'data-cmp-add="(stay:[^"]+)"', stays))
 check(adds2 == set(cmp2), f"/stays 비교 버튼 {len(adds2)}개 ↔ 데이터 {len(cmp2)}개 불일치")
 for key, h in cmp2.items():

@@ -3877,6 +3877,11 @@ STAYS_GUIDE_REGION = [
     ("sapporo", "sapporo"), ("singapore", "singapore"), ("okinawa", "okinawa"),
     ("jeju", "jeju"), ("busan", "busan"), ("gangwon", "gangneung"), ("ulleung", "gangneung"),
     ("seoul", "seoul"), ("yeosu", "yeosu"), ("gyeongju", "gyeongju"),
+    # v74: 하와이·리스본·뮌헨·프라하·이스탄불·골드코스트·베이징
+    ("hawaii", "hawaii"), ("oahu", "hawaii"), ("honolulu", "hawaii"),
+    ("lisbon", "lisbon"), ("porto", "lisbon"), ("munich", "munich"),
+    ("prague", "prague"), ("istanbul", "istanbul"), ("turkey", "istanbul"),
+    ("goldcoast", "goldcoast"), ("brisbane", "goldcoast"), ("beijing", "beijing"),
 ]
 STAYS_GUIDE_THEME = {"winter": "onsen", "esim": "station", "packing": "value", "powerbank": "value",
                      "hanoi": "value", "cebu": "ocean", "phu-quoc": "ocean"}

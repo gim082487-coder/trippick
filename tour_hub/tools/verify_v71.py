@@ -51,8 +51,8 @@ stays = load("stays.json")
 print("[1] 데이터 규모")
 check(len(guides) == 200, f"가이드 {len(guides)}편 (기대 182)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳 (기대 32)")
-check(len(stays["hotels"]) == 198, f"찐숙소 {len(stays['hotels'])}곳 (기대 200)")
-check(len(stays["regions"]) == 46, f"숙소 지역 {len(stays['regions'])}곳 (기대 46)")
+check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 226)")
+check(len(stays["regions"]) == 53, f"숙소 지역 {len(stays['regions'])}곳 (기대 53)")
 ansan = next((r for r in stays["regions"] if r["id"] == "ansan"), None)
 check(ansan is not None, "안산·대부도 지역 항목")
 if ansan:
@@ -164,7 +164,7 @@ for h in hotels:
 ex = load("guide_extra.json")["guides"]["daebudo-daytrip-1n2d-course"]
 check("ansan" in (ex.get("stayRegions") or []), "대부도 가이드 stayRegions 에 ansan")
 st = read(OUT / "stays.html")
-check("대부도호텔마리나" in st and "190" in st, "/stays 에 대부도 숙소·186곳 표기")
+check("대부도호텔마리나" in st and "226" in st, "/stays 에 대부도 숙소·186곳 표기")
 
 print("[6] 서치콘솔")
 act = read(Path("/workspace/scheduled-actions/🔍-구글-서치콘솔-색인-요청-재시도/action.md"))

@@ -1008,6 +1008,144 @@
      "label": "두바이 3박4일"
     }
    ]
+  },
+  {
+   "id": "hawaii",
+   "name": "호놀룰루·하와이",
+   "country": "미국",
+   "note": "와이키키 해변 1열(리조트피 포함)과 알라모아나·다운타운(쇼핑·이동 편의)으로 갈립니다. 같은 4성이라도 바다 전망 여부로 1박 값이 두 배 이상 벌어집니다.",
+   "count": 4,
+   "top": "할레쿨라니",
+   "cityId": "757",
+   "scope": "intl",
+   "hub": null,
+   "listUrl": "https://kr.trip.com/hotels/list?city=757&display=%ED%98%B8%EB%86%80%EB%A3%B0%EB%A3%A8&optionId=757&optionType=City&optionName=%ED%98%B8%EB%86%80%EB%A3%B0%EB%A3%A8&Allianceid=11407530&SID=336341874&trip_sub1=hotel_hawaii&trip_sub3=D21372570",
+   "guides": [
+    {
+     "slug": "hawaii-oahu-5n7d-course",
+     "label": "하와이 오아후 5박7일"
+    },
+    {
+     "slug": "hawaii-hyatt-vs-sheraton",
+     "label": "하얏트 vs 쉐라톤"
+    },
+    {
+     "slug": "hawaii-island-hopping-guide",
+     "label": "하와이 섬 이동"
+    }
+   ]
+  },
+  {
+   "id": "lisbon",
+   "name": "리스본",
+   "country": "포르투갈",
+   "note": "바이샤·시아두(도보 관광), 알파마(야경·파두), 아헤이루(가성비)로 나뉩니다. 관광지가 언덕에 흩어져 있어 지하철역 도보권이 이동 시간을 줄입니다.",
+   "count": 4,
+   "top": "마이 스토리 호텔 테호",
+   "cityId": "1231",
+   "scope": "intl",
+   "hub": null,
+   "listUrl": "https://kr.trip.com/hotels/list?city=1231&display=%EB%A6%AC%EC%8A%A4%EB%B3%B8&optionId=1231&optionType=City&optionName=%EB%A6%AC%EC%8A%A4%EB%B3%B8&Allianceid=11407530&SID=336341874&trip_sub1=hotel_lisbon&trip_sub3=D21372570",
+   "guides": [
+    {
+     "slug": "lisbon-porto-4n5d-course",
+     "label": "리스본·포르투 4박5일"
+    },
+    {
+     "slug": "spain-portugal-9-vs-11",
+     "label": "스페인·포르투갈 9일 vs 11일"
+    }
+   ]
+  },
+  {
+   "id": "munich",
+   "name": "뮌헨",
+   "country": "독일",
+   "note": "중앙역·카를스플라츠(역세권), 알트슈타트(마리엔광장 도보), 테레지엔비제(옥토버페스트장)로 갈립니다. 퓌센·잘츠부르크 당일치기는 중앙역 출발이라 역 앞이 편합니다.",
+   "count": 4,
+   "top": "코쿤 뮌헨 테레지엔비제",
+   "cityId": "363",
+   "scope": "intl",
+   "hub": null,
+   "listUrl": "https://kr.trip.com/hotels/list?city=363&display=%EB%AE%8C%ED%97%A8&optionId=363&optionType=City&optionName=%EB%AE%8C%ED%97%A8&Allianceid=11407530&SID=336341874&trip_sub1=hotel_munich&trip_sub3=D21372570",
+   "guides": [
+    {
+     "slug": "munich-neuschwanstein-salzburg-course",
+     "label": "뮌헨·노이슈반슈타인·잘츠부르크"
+    }
+   ]
+  },
+  {
+   "id": "prague",
+   "name": "프라하",
+   "country": "체코",
+   "note": "구시가·바츨라프 광장(도보 관광), 말라스트라나(프라하 성 아래), 홀레쇼비체(가성비·전시장)로 나뉩니다. 카를교는 아침 일찍 나가는 쪽이 한산합니다.",
+   "count": 4,
+   "top": "더 훌리우스 프라하",
+   "cityId": "1288",
+   "scope": "intl",
+   "hub": null,
+   "listUrl": "https://kr.trip.com/hotels/list?city=1288&display=%ED%94%84%EB%9D%BC%ED%95%98&optionId=1288&optionType=City&optionName=%ED%94%84%EB%9D%BC%ED%95%98&Allianceid=11407530&SID=336341874&trip_sub1=hotel_prague&trip_sub3=D21372570",
+   "guides": [
+    {
+     "slug": "eastern-europe-prague-vienna-budapest",
+     "label": "동유럽 3도시 6박7일"
+    }
+   ]
+  },
+  {
+   "id": "istanbul",
+   "name": "이스탄불",
+   "country": "튀르키예",
+   "note": "술탄아흐메트(아야소피아·그랜드바자르 도보), 시르케지(기차역·페리), 탁심(밤 문화)으로 갈립니다. 관광지는 유럽 쪽에 몰려 있어 신시가지 숙소는 트램 이동이 전제입니다.",
+   "count": 4,
+   "top": "에르보이 호텔",
+   "cityId": "532",
+   "scope": "intl",
+   "hub": null,
+   "listUrl": "https://kr.trip.com/hotels/list?city=532&display=%EC%9D%B4%EC%8A%A4%ED%83%84%EB%B6%88&optionId=532&optionType=City&optionName=%EC%9D%B4%EC%8A%A4%ED%83%84%EB%B6%88&Allianceid=11407530&SID=336341874&trip_sub1=hotel_istanbul&trip_sub3=D21372570",
+   "guides": [
+    {
+     "slug": "turkey-istanbul-cappadocia-guide",
+     "label": "튀르키예 이스탄불·카파도키아"
+    }
+   ]
+  },
+  {
+   "id": "goldcoast",
+   "name": "골드코스트",
+   "country": "호주",
+   "note": "서퍼스 파라다이스(해변·테마파크 버스), 브로드비치(카지노·레스토랑), 쿨랑가타(공항 가까운 조용한 해변)로 나뉩니다. 렌터카 없이 지내려면 트램 노선 안쪽이 낫습니다.",
+   "count": 4,
+   "top": "메리톤 스위트 브로드비치",
+   "cityId": "1210",
+   "scope": "intl",
+   "hub": null,
+   "listUrl": "https://kr.trip.com/hotels/list?city=1210&display=%EA%B3%A8%EB%93%9C%20%EC%BD%94%EC%8A%A4%ED%8A%B8&optionId=1210&optionType=City&optionName=%EA%B3%A8%EB%93%9C%20%EC%BD%94%EC%8A%A4%ED%8A%B8&Allianceid=11407530&SID=336341874&trip_sub1=hotel_goldcoast&trip_sub3=D21372570",
+   "guides": [
+    {
+     "slug": "goldcoast-brisbane-4n5d-course",
+     "label": "골드코스트·브리즈번 4박5일"
+    }
+   ]
+  },
+  {
+   "id": "beijing",
+   "name": "베이징",
+   "country": "중국",
+   "note": "둥청·왕푸징(자금성·톈안먼 도보), 차오양·싼리툰(비즈니스·야시장), 공항 주변(환승)으로 갈립니다. 자금성 예약 시간에 맞춰 아침 동선이 정해집니다.",
+   "count": 4,
+   "top": "보야지 인터내셔널 호텔",
+   "cityId": "1",
+   "scope": "intl",
+   "hub": null,
+   "listUrl": "https://kr.trip.com/hotels/list?city=1&display=%EB%B2%A0%EC%9D%B4%EC%A7%95&optionId=1&optionType=City&optionName=%EB%B2%A0%EC%9D%B4%EC%A7%95&Allianceid=11407530&SID=336341874&trip_sub1=hotel_beijing&trip_sub3=D21372570",
+   "guides": [
+    {
+     "slug": "beijing-3n4d-course",
+     "label": "베이징 3박4일"
+    }
+   ]
   }
  ],
  "hotels": [
@@ -7046,8 +7184,667 @@
     "전용 해변",
     "JBR 도보"
    ]
+  },
+  {
+   "region": "hawaii",
+   "id": "729855",
+   "name": "프린스 와이키키",
+   "en": "Prince Waikiki",
+   "star": 4,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.2,
+   "reviews": 298,
+   "sub": {},
+   "zone": "알라모아나·와이키키 서단",
+   "access": "100 Holomoana St, 96815 호놀룰루, 하와이, 미국",
+   "reason": "리뷰 298개·9.2점. 1박 709,102원으로 4곳 중 가장 낮은 가격대입니다.",
+   "price": 709102,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/hawaii-729855.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=757&hotelId=729855&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_hawaii_729855&trip_sub3=D21372570",
+   "themes": [
+    "ocean",
+    "station"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "hawaii",
+   "id": "1504760",
+   "name": "쉐라톤 와이키키 비치 리조트",
+   "en": "Sheraton Waikiki Beach Resort",
+   "star": 5,
+   "type": "hotel",
+   "typeLabel": "리조트",
+   "score": 8.9,
+   "reviews": 391,
+   "sub": {},
+   "zone": "와이키키 비치 앞",
+   "access": "2255 Kalākaua Ave, 96815 호놀룰루, 하와이, 미국",
+   "reason": "리뷰 391개·8.9점. 1박 1,214,916원으로 4곳 중 중간 가격대입니다.",
+   "price": 1214916,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/hawaii-1504760.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=757&hotelId=1504760&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_hawaii_1504760&trip_sub3=D21372570",
+   "themes": [
+    "ocean",
+    "pool"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "hawaii",
+   "id": "1460899",
+   "name": "하얏트 리젠시 와이키키 비치 리조트",
+   "en": "Hyatt Regency Waikiki Beach Resort and Spa",
+   "star": 4,
+   "type": "hotel",
+   "typeLabel": "리조트",
+   "score": 8.8,
+   "reviews": 420,
+   "sub": {},
+   "zone": "와이키키 비치 앞",
+   "access": "2424 Kalākaua Ave, 96815 호놀룰루, 하와이, 미국",
+   "reason": "리뷰 420개·8.8점. 1박 818,966원으로 4곳 중 중간 가격대입니다.",
+   "price": 818966,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/hawaii-1460899.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=757&hotelId=1460899&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_hawaii_1460899&trip_sub3=D21372570",
+   "themes": [
+    "ocean",
+    "pool"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "hawaii",
+   "id": "1565894",
+   "name": "할레쿨라니",
+   "en": "Halekulani",
+   "star": 5,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.4,
+   "reviews": 64,
+   "sub": {},
+   "zone": "와이키키 비치 앞",
+   "access": "2199 Kalia Road, 96815 호놀룰루, 하와이, 미국",
+   "reason": "리뷰 64개·9.4점(이 지역 4곳 중 평점 최고). 1박 2,144,547원으로 4곳 중 가장 높은 가격대입니다.",
+   "price": 2144547,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/hawaii-1565894.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=757&hotelId=1565894&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_hawaii_1565894&trip_sub3=D21372570",
+   "themes": [
+    "ocean",
+    "pool"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "lisbon",
+   "id": "2150176",
+   "name": "마이 스토리 호텔 테호",
+   "en": "My Story Hotel Tejo",
+   "star": 3,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.4,
+   "reviews": 224,
+   "sub": {},
+   "zone": "아헤이루·마르티님 모니즈",
+   "access": "R. Condes de Monsanto 2, Santa Maria Maior, 1100-159 리스본, 리스보아 현, 포르투갈",
+   "reason": "리뷰 224개·9.4점(이 지역 4곳 중 평점 최고). 1박 265,638원으로 4곳 중 가장 높은 가격대입니다.",
+   "price": 265638,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/lisbon-2150176.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=1231&hotelId=2150176&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_lisbon_2150176&trip_sub3=D21372570",
+   "themes": [
+    "station",
+    "value"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "lisbon",
+   "id": "2144967",
+   "name": "짜르 리스본 호텔",
+   "en": "Czar Lisbon Hotel",
+   "star": 4,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 8.7,
+   "reviews": 218,
+   "sub": {},
+   "zone": "아헤이루",
+   "access": "Av. Alm. Reis 103, Arroios, 1000091 리스본, 리스보아 현, 포르투갈",
+   "reason": "리뷰 218개·8.7점. 1박 211,909원으로 4곳 중 중간 가격대입니다.",
+   "price": 211909,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/lisbon-2144967.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=1231&hotelId=2144967&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_lisbon_2144967&trip_sub3=D21372570",
+   "themes": [
+    "station",
+    "value"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "lisbon",
+   "id": "2560309",
+   "name": "디어 리스본 - 차밍 하우스",
+   "en": "Dear Lisbon  Charming House",
+   "star": 4,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.1,
+   "reviews": 95,
+   "sub": {},
+   "zone": "바이샤·미제리코르디아",
+   "access": "R. de Marcos Marreiros 13, Misericordia, 1200-254 리스본, 리스보아 현, 포르투갈",
+   "reason": "리뷰 95개·9.1점. 1박 198,075원으로 4곳 중 가장 낮은 가격대입니다.",
+   "price": 198075,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/lisbon-2560309.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=1231&hotelId=2560309&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_lisbon_2560309&trip_sub3=D21372570",
+   "themes": [
+    "station"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "lisbon",
+   "id": "2564068",
+   "name": "포르투갈 부티크 호텔",
+   "en": "Portugal Boutique Hotel",
+   "star": 4,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.0,
+   "reviews": 55,
+   "sub": {},
+   "zone": "바이샤",
+   "access": "R. João das Regras 4, Santa Maria Maior, 1100-294 리스본, 리스보아 현, 포르투갈",
+   "reason": "리뷰 55개·9.0점. 1박 256,215원으로 4곳 중 중간 가격대입니다.",
+   "price": 256215,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/lisbon-2564068.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=1231&hotelId=2564068&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_lisbon_2564068&trip_sub3=D21372570",
+   "themes": [
+    "station"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "munich",
+   "id": "2543784",
+   "name": "유로페이셔 호프",
+   "en": "Europaischer Hof",
+   "star": 3,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.0,
+   "reviews": 101,
+   "sub": {},
+   "zone": "중앙역·바이어른슈트라세",
+   "access": "Bayerstraße 31, 80335 뮌헨, 독일",
+   "reason": "리뷰 101개·9.0점. 1박 228,949원으로 4곳 중 가장 낮은 가격대입니다.",
+   "price": 228949,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/munich-2543784.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=363&hotelId=2543784&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_munich_2543784&trip_sub3=D21372570",
+   "themes": [
+    "station"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "munich",
+   "id": "2115418",
+   "name": "Holiday Inn Munich City Centre",
+   "en": "Holiday Inn Munich City Centre",
+   "star": 4,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 8.9,
+   "reviews": 400,
+   "sub": {},
+   "zone": "아우에르뮐·로젠하임플라츠",
+   "access": "Hochstr. 3, 81669 뮌헨, 독일",
+   "reason": "리뷰 400개·8.9점. 1박 315,357원으로 4곳 중 중간 가격대입니다.",
+   "price": 315357,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/munich-2115418.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=363&hotelId=2115418&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_munich_2115418&trip_sub3=D21372570",
+   "themes": [
+    "station",
+    "pool"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "munich",
+   "id": "123335471",
+   "name": "코쿤 뮌헨 테레지엔비제",
+   "en": "Cocoon Theresienwiese",
+   "star": 4,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.1,
+   "reviews": 117,
+   "sub": {},
+   "zone": "테레지엔비제",
+   "access": "Theresienhöhe 40, 80339 뮌헨, 독일",
+   "reason": "리뷰 117개·9.1점(이 지역 4곳 중 평점 최고). 1박 258,621원으로 4곳 중 중간 가격대입니다.",
+   "price": 258621,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/munich-123335471.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=363&hotelId=123335471&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_munich_123335471&trip_sub3=D21372570",
+   "themes": [
+    "station",
+    "pool"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "munich",
+   "id": "2157535",
+   "name": "부티크 호텔 게르마니아",
+   "en": "Boutique Hotel Germania",
+   "star": 4,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.0,
+   "reviews": 68,
+   "sub": {},
+   "zone": "중앙역·슈반탈러슈트라세",
+   "access": "Schwanthalerstraße 28, 80336 뮌헨, 독일",
+   "reason": "리뷰 68개·9.0점. 1박 469,326원으로 4곳 중 가장 높은 가격대입니다.",
+   "price": 469326,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/munich-2157535.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=363&hotelId=2157535&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_munich_2157535&trip_sub3=D21372570",
+   "themes": [
+    "station"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "prague",
+   "id": "748860",
+   "name": "호텔 킹스 코트",
+   "en": "Hotel Kings Court",
+   "star": 5,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.5,
+   "reviews": 66,
+   "sub": {},
+   "zone": "구시가·프라하 1",
+   "access": "U Obecního domu 660/3, Staré Město, 프라하 1, 110 00 프라하, 체코",
+   "reason": "리뷰 66개·9.5점(이 지역 4곳 중 평점 최고). 1박 681,034원으로 4곳 중 가장 높은 가격대입니다.",
+   "price": 681034,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/prague-748860.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=1288&hotelId=748860&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_prague_748860&trip_sub3=D21372570",
+   "themes": [
+    "station"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "prague",
+   "id": "2546889",
+   "name": "유니타스 호텔",
+   "en": "Unitas Hotel",
+   "star": 4,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.3,
+   "reviews": 126,
+   "sub": {},
+   "zone": "구시가·바르톨로몌이스카",
+   "access": "9, Bartolomějská 308, Staré Město, 프라하 1, 110 00 프라하, 체코",
+   "reason": "리뷰 126개·9.3점. 1박 324,779원으로 4곳 중 중간 가격대입니다.",
+   "price": 324779,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/prague-2546889.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=1288&hotelId=2546889&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_prague_2546889&trip_sub3=D21372570",
+   "themes": [
+    "station"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "prague",
+   "id": "78349630",
+   "name": "더 훌리우스 프라하",
+   "en": "The Julius Prague",
+   "star": 5,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.5,
+   "reviews": 314,
+   "sub": {},
+   "zone": "노베메스토·세노바주네 광장",
+   "access": "Senovážné nám. 3, 프라하 1, 110 00 프라하, 체코",
+   "reason": "리뷰 314개·9.5점(이 지역 4곳 중 평점 최고). 1박 547,314원으로 4곳 중 중간 가격대입니다.",
+   "price": 547314,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/prague-78349630.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=1288&hotelId=78349630&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_prague_78349630&trip_sub3=D21372570",
+   "themes": [
+    "station"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "prague",
+   "id": "2195751",
+   "name": "Mama Shelter Prague",
+   "en": "Mama Shelter Prague",
+   "star": 4,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.0,
+   "reviews": 163,
+   "sub": {},
+   "zone": "홀레쇼비체",
+   "access": "Veletržní 1502/20, 170 00 Praha 7-Holešovice, 프라하 7, 17000 프라하, 체코",
+   "reason": "리뷰 163개·9.0점. 1박 276,263원으로 4곳 중 가장 낮은 가격대입니다.",
+   "price": 276263,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/prague-2195751.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=1288&hotelId=2195751&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_prague_2195751&trip_sub3=D21372570",
+   "themes": [
+    "value"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "istanbul",
+   "id": "2509594",
+   "name": "에르보이 호텔",
+   "en": "Erboy Hotel",
+   "star": 4,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.4,
+   "reviews": 124,
+   "sub": {},
+   "zone": "시르케지·호자파샤",
+   "access": "Hoca Paşa, Ebussuud Cd. No: 18, 파티흐, 34112 이스탄불, 튀르키예",
+   "reason": "리뷰 124개·9.4점(이 지역 4곳 중 평점 최고). 1박 242,382원으로 4곳 중 중간 가격대입니다.",
+   "price": 242382,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/istanbul-2509594.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=532&hotelId=2509594&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_istanbul_2509594&trip_sub3=D21372570",
+   "themes": [
+    "station"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "istanbul",
+   "id": "81422548",
+   "name": "햄프턴 바이 힐튼 이스탄불 올드 시티",
+   "en": "Hampton by Hilton Istanbul Old City",
+   "star": 4,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.1,
+   "reviews": 469,
+   "sub": {},
+   "zone": "파티흐·올드시티",
+   "access": "Sorguccu Str. No 1, 파티흐, 34096 이스탄불, 튀르키예",
+   "reason": "리뷰 469개·9.1점. 1박 157,378원으로 4곳 중 중간 가격대입니다.",
+   "price": 157378,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/istanbul-81422548.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=532&hotelId=81422548&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_istanbul_81422548&trip_sub3=D21372570",
+   "themes": [
+    "station",
+    "value"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "istanbul",
+   "id": "744251",
+   "name": "더블트리 바이 힐튼 이스탄불 - 시르케지",
+   "en": "DoubleTree by Hilton Istanbul  Sirkeci",
+   "star": 4,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 8.9,
+   "reviews": 159,
+   "sub": {},
+   "zone": "시르케지",
+   "access": "Nobethane Cad. Darussade Sk. No.5, 파티흐, 34110 이스탄불, 튀르키예",
+   "reason": "리뷰 159개·8.9점. 1박 315,156원으로 4곳 중 가장 높은 가격대입니다.",
+   "price": 315156,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/istanbul-744251.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=532&hotelId=744251&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_istanbul_744251&trip_sub3=D21372570",
+   "themes": [
+    "station"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "istanbul",
+   "id": "3929075",
+   "name": "민트 레지던스 타크심",
+   "en": "Mint Residence Taksim",
+   "star": 3,
+   "type": "hotel",
+   "typeLabel": "레지던스",
+   "score": 9.0,
+   "reviews": 194,
+   "sub": {},
+   "zone": "탁심·베이올루",
+   "access": "Şehit Muhtar, Nane Sk. No: 14 D: 14, Beyoglu, 34437 이스탄불, 튀르키예",
+   "reason": "리뷰 194개·9.0점. 1박 75,581원으로 4곳 중 가장 낮은 가격대입니다.",
+   "price": 75581,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/istanbul-3929075.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=532&hotelId=3929075&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_istanbul_3929075&trip_sub3=D21372570",
+   "themes": [
+    "station",
+    "value"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "goldcoast",
+   "id": "737803",
+   "name": "메리톤 스위트 브로드비치",
+   "en": "Meriton Suites Broadbeach",
+   "star": 5,
+   "type": "hotel",
+   "typeLabel": "리조트",
+   "score": 9.4,
+   "reviews": 205,
+   "sub": {},
+   "zone": "브로드비치",
+   "access": "2669 Gold Coast Hwy, 4218 Broadbeach, 퀸즐랜드, 호주",
+   "reason": "리뷰 205개·9.4점(이 지역 4곳 중 평점 최고). 1박 367,682원으로 4곳 중 가장 낮은 가격대입니다.",
+   "price": 367682,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/goldcoast-737803.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=1210&hotelId=737803&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_goldcoast_737803&trip_sub3=D21372570",
+   "themes": [
+    "ocean",
+    "pool"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "goldcoast",
+   "id": "72683167",
+   "name": "메리톤 스위트 서퍼스 파라다이스",
+   "en": "Meriton Suites Surfers Paradise",
+   "star": 5,
+   "type": "hotel",
+   "typeLabel": "리조트",
+   "score": 8.7,
+   "reviews": 594,
+   "sub": {},
+   "zone": "서퍼스 파라다이스",
+   "access": "86 Esplanade, 4217 서퍼스 파라다이스, 퀸즐랜드, 호주",
+   "reason": "리뷰 594개·8.7점. 1박 873,496원으로 4곳 중 중간 가격대입니다.",
+   "price": 873496,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/goldcoast-72683167.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=1210&hotelId=72683167&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_goldcoast_72683167&trip_sub3=D21372570",
+   "themes": [
+    "ocean",
+    "pool"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "goldcoast",
+   "id": "92037588",
+   "name": "The Langham, Gold Coast and Jewel Residences",
+   "en": "The Langham, Gold Coast and Jewel Residences",
+   "star": 5,
+   "type": "hotel",
+   "typeLabel": "리조트",
+   "score": 9.3,
+   "reviews": 418,
+   "sub": {},
+   "zone": "서퍼스 파라다이스",
+   "access": "38 Old Burleigh Rd, 4217 서퍼스 파라다이스, 퀸즐랜드, 호주",
+   "reason": "리뷰 418개·9.3점. 1박 1,060,946원으로 4곳 중 가장 높은 가격대입니다.",
+   "price": 1060946,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/goldcoast-92037588.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=1210&hotelId=92037588&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_goldcoast_92037588&trip_sub3=D21372570",
+   "themes": [
+    "ocean",
+    "pool"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "goldcoast",
+   "id": "82209022",
+   "name": "도세트 골드 코스트",
+   "en": "Dorsett Gold Coast",
+   "star": 4,
+   "type": "hotel",
+   "typeLabel": "리조트",
+   "score": 9.0,
+   "reviews": 781,
+   "sub": {},
+   "zone": "브로드비치",
+   "access": "5 The Darling Ave, 4218 Broadbeach, 퀸즐랜드, 호주",
+   "reason": "리뷰 781개·9.0점. 1박 404,170원으로 4곳 중 중간 가격대입니다.",
+   "price": 404170,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/goldcoast-82209022.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=1210&hotelId=82209022&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_goldcoast_82209022&trip_sub3=D21372570",
+   "themes": [
+    "ocean",
+    "pool"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "beijing",
+   "id": "80920781",
+   "name": "보야지 인터내셔널 호텔",
+   "en": "VOYAGE INTERNATIONAL HOTEL Capital Airport New National Exhibition Store",
+   "star": 4,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.8,
+   "reviews": 26267,
+   "sub": {},
+   "zone": "톈주·공항 방면",
+   "access": "No. 1, Fuqian 2nd Street, Tianzhu Area, 순이구, 베이징, 중국",
+   "reason": "리뷰 26,267개·9.8점(이 지역 4곳 중 평점 최고). 1박 172,614원으로 4곳 중 중간 가격대입니다.",
+   "price": 172614,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/beijing-80920781.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=1&hotelId=80920781&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_beijing_80920781&trip_sub3=D21372570",
+   "themes": [
+    "value"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "beijing",
+   "id": "8986081",
+   "name": "이팅전셰 호텔 베이징 톈안먼 스퀘어",
+   "en": "THE YARD HOTEL BEIJING Tian anmen Square",
+   "star": 3,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.4,
+   "reviews": 7971,
+   "sub": {},
+   "zone": "둥청·톈안먼",
+   "access": "No. 26, Buxiangzi Hutong, 둥청구, 베이징, 중국",
+   "reason": "리뷰 7,971개·9.4점. 1박 142,542원으로 4곳 중 가장 낮은 가격대입니다.",
+   "price": 142542,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/beijing-8986081.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=1&hotelId=8986081&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_beijing_8986081&trip_sub3=D21372570",
+   "themes": [
+    "station"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "beijing",
+   "id": "127375463",
+   "name": "노아 호텔 베이징 롱푸-더 포비든 시티",
+   "en": "NOA HOTEL BEIJING LONGFUThe Forbidden City",
+   "star": 4,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.5,
+   "reviews": 1650,
+   "sub": {},
+   "zone": "둥청·롱푸사",
+   "access": "Building 24, No. 38, Qianliang Hutong, 둥청구, 베이징, 중국",
+   "reason": "리뷰 1,650개·9.5점. 1박 278,468원으로 4곳 중 가장 높은 가격대입니다.",
+   "price": 278468,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/beijing-127375463.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=1&hotelId=127375463&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_beijing_127375463&trip_sub3=D21372570",
+   "themes": [
+    "station"
+   ],
+   "pointTags": []
+  },
+  {
+   "region": "beijing",
+   "id": "443694",
+   "name": "썬월드 호텔 왕푸징",
+   "en": "Sunworld Beijing Wangfujing Hotel The Forbidden City",
+   "star": 4,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.2,
+   "reviews": 3604,
+   "sub": {},
+   "zone": "둥청·왕푸징",
+   "access": "No. 88 Dengshikou Street, 둥청구, 100006 베이징, 중국",
+   "reason": "리뷰 3,604개·9.2점. 1박 167,001원으로 4곳 중 중간 가격대입니다.",
+   "price": 167001,
+   "priceBasis": "트립닷컴 2026-12-10~11 · 2인 · 세금·봉사료 포함 여부는 결제 화면에서 확인",
+   "img": "images/stays/beijing-443694.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=1&hotelId=443694&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_beijing_443694&trip_sub3=D21372570",
+   "themes": [
+    "station"
+   ],
+   "pointTags": []
   }
  ],
  "v72": "2026-11-29: 베트남 달랏 지역(4곳)을 새로 넣었습니다. 트립닷컴 숙소 목록을 2026-12-10~11 · 성인 2명 · KRW · 세금&서비스비용 포함 조건으로 조회해 1박 최저가·평점·리뷰 수를 그대로 옮겼고, 각 호텔 상세 페이지(HTTP 200)에서 한국어명·주소를 확인했습니다. 시내 3곳(야시장·호수 도보권)과 언덕 리조트 1곳으로 나눴습니다.",
- "v73": "2026-11-29: 교토·두바이 지역(각 4곳)을 새로 넣었습니다. 트립닷컴 상세 페이지(HTTP 200)에서 한국어명·주소·평점·리뷰 수·1박 최저가를 확인했고, 요금 기준은 평균 최저가라 결제 화면에서 다시 확인해야 합니다."
+ "v73": "2026-11-29: 교토·두바이 지역(각 4곳)을 새로 넣었습니다. 트립닷컴 상세 페이지(HTTP 200)에서 한국어명·주소·평점·리뷰 수·1박 최저가를 확인했고, 요금 기준은 평균 최저가라 결제 화면에서 다시 확인해야 합니다.",
+ "v74": "2026-11-29: 하와이(호놀룰루)·리스본·뮌헨·프라하·이스탄불·골드코스트·베이징 7개 지역 28곳을 새로 넣었습니다. 트립닷컴 상세 페이지(HTTP 200)에서 한국어명·주소·평점·리뷰 수·1박 최저가를 확인했고, 요금 기준은 2026-12-10~11 · 2인 조회값이라 결제 화면에서 다시 확인해야 합니다."
 }

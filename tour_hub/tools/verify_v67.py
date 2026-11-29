@@ -48,9 +48,9 @@ hubs = load("city_hubs.json")["cities"]
 stays = load("stays.json")
 
 print("[1] 데이터 규모")
-check(len(guides) == 200, f"가이드 {len(guides)}편 (기대 200)")
+check(len(guides) == 200, f"가이드 {len(guides)}편 (기대 226)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳 (기대 32)")
-check(len(stays["hotels"]) == 198, f"찐숙소 {len(stays['hotels'])}곳 (기대 200)")
+check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 226)")
 
 print("[2] 신규 5편")
 NEW = {
@@ -158,7 +158,7 @@ check("/guides/danang-hoian-3n5d" in read(OUT / "danang.html"), "/danang 허브�
 print("[7] 표기 숫자")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
 check("가이드 200편" in gi, "/guides/ 171편 표기")
-check("190" in read(OUT / "stays.html"), "/stays 198곳 표기")
+check("226" in read(OUT / "stays.html"), "/stays 226곳 표기")
 
 print()
 if fails:

@@ -47,7 +47,8 @@ FLAG_SYMBOL = {c: f for c, _, f in COUNTRIES}
 # v32: 유럽 4개국을 국가별 깃발로 표시(홈 국가 탭 목록에는 넣지 않는다)
 FLAG_SYMBOL.update({"fr": "f-fr", "gb": "f-gb", "it": "f-it", "es": "f-es"})
 # v61: 신규 코스 국가 — 홈 국가 탭에는 넣지 않고 이름만 붙인다(깃발 심볼 없음)
-COUNTRY_NAME.update({"ph": "필리핀", "my": "말레이시아", "au": "호주"})
+COUNTRY_NAME.update({"ph": "필리핀", "my": "말레이시아", "au": "호주",
+                     "id": "인도네시아", "ae": "아랍에미리트", "tr": "튀르키예"})
 TYPE_ORDER = ["가이드투어", "데이투어", "야경투어", "패스", "풀패키지", "세미패키지", "에어텔", "골프패키지", "국내패키지", "레저·액티비티"]
 PREMIUM_FLOOR = 3_000_000
 
@@ -724,6 +725,12 @@ def render_city_select(data: dict) -> str:
         for c in data["cities"]:
             if c["country"] == code and per_city.get(c["id"]):
                 out.append(f'<option value="{c["id"]}">{esc(name)} · {esc(c["name"])}</option>')
+    # 국가 탭에 없는 나라(발리·두바이·튀르키예 등)도 목록에서 고를 수 있게 뒤에 붙인다
+    known = {code for code, _n, _s in COUNTRIES}
+    for c in data["cities"]:
+        if c["country"] in known or not per_city.get(c["id"]):
+            continue
+        out.append(f'<option value="{c["id"]}">{esc(COUNTRY_NAME.get(c["country"], c["name"]))} · {esc(c["name"])}</option>')
     return ("\n            ").join(out)
 
 

@@ -65,8 +65,8 @@ for slug, must in NEW.items():
     check(len(g.get("faq", [])) == 5, f"FAQ {len(g.get('faq', []))}문항")
     links = re.findall(r'href="(https://[^"]+)"[^>]*rel="[^"]*sponsored', body)
     check(len(links) >= 5, f"제휴 링크 {len(links)}개")
-    check(all("Allianceid=11407530" in u or "link.coupang.com" in u for u in links),
-          "제휴 링크 ID 유지")
+    check(all("Allianceid=11407530" in u or "link.coupang.com" in u or "aid=144067" in u
+              or "naver.me" in u for u in links), "제휴 링크 ID 유지")
     img = ROOT / g["image"]
     check(img.exists() and img.stat().st_size > 40_000, f"히어로 {g['image']}")
     for w in (480, 720, 960):

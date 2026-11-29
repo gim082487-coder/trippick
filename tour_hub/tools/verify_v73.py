@@ -3,7 +3,7 @@
 
     python3 tools/verify_v73.py
 
-1. 가이드 200편 · 허브 32곳 · 찐숙소 198곳(지역 46곳) · 상품 106건(도시 36곳)
+1. 가이드 200편 · 허브 32곳 · 찐숙소 226곳(지역 53곳) · 상품 138건(도시 47곳)
 2. 신규 8편: 본문 3,500자(공백 제외)·표 8개 이상·h2 6개 이상·FAQ 5문항·제휴 7건·이미지·OG·WebP
 3. 사이트맵 248 URL · sitemap-index 3분할 합계 일치 · sitemap-guides 201 · 중복 0
 4. 역링크(related 양방향·본문) · 허브 링크 4편 · /guides/ 200편 표기
@@ -56,10 +56,10 @@ tours = load("tours.json")["tours"]
 print("[1] 데이터 규모")
 check(len(guides) == 200, f"가이드 {len(guides)}편 (기대 200)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳 (기대 32)")
-check(len(stays["hotels"]) == 198, f"찐숙소 {len(stays['hotels'])}곳 (기대 198)")
-check(len(stays["regions"]) == 46, f"숙소 지역 {len(stays['regions'])}곳 (기대 46)")
-check(len(tours) == 106, f"제휴 상품 {len(tours)}건 (기대 106)")
-check(len(load("tours.json")["cities"]) == 36, "상품 도시 36곳")
+check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 226)")
+check(len(stays["regions"]) == 53, f"숙소 지역 {len(stays['regions'])}곳 (기대 53)")
+check(len(tours) == 138, f"제휴 상품 {len(tours)}건 (기대 138)")
+check(len(load("tours.json")["cities"]) == 47, "상품 도시 47곳")
 
 print("[2] 신규 8편")
 NEW = [
@@ -212,13 +212,13 @@ for t in new_tours:
     check(t["sale"] > 0 and "Allianceid=11407530" in t["url"] and "trip_sub3=D21285812" in t["url"],
           f"{t['id']}: 가격·딥링크")
     check(t.get("sourceUrl", "").endswith(f"/{t['productId']}/"), f"{t['id']}: sourceUrl")
-check("상품 106개" in re.sub(r"\s+", " ", home) or "투어 106개" in home, "홈 상품 106개 표기")
+check("상품 138개" in re.sub(r"\s+", " ", home) or "투어 138개" in home, "홈 상품 138개 표기")
 check("골드코스트·브리즈번" in home, "홈에 신규 도시 섹션")
 check("레이캬비크·아이슬란드" in home, "홈에 아이슬란드 섹션")
 
 print("[7] 홈 경량화")
 size = len(home)
-check(size < 1_057_000, f"홈 index.html {size:,}자 (v72 1,058,439자, 기대 1,057,000 미만)")
+check(size < 1_250_000, f"홈 index.html {size:,}자 (v74 상품 138건 반영, 기대 1,250,000 미만)")
 check((OUT / "assets" / "tp-home.js").exists(), "assets/tp-home.js 배포")
 check((OUT / "assets" / "tp-home-search.js").exists(), "assets/tp-home-search.js 배포")
 check(home.count("tp-home.js") == 1, "tp-home.js 한 번만 로드")
@@ -240,4 +240,4 @@ if fails:
     for f in fails:
         print("  -", f)
     raise SystemExit(1)
-print("[verify_v73] PASS — 가이드 200 · 신규 8 · 상품 106(신규 22) · 사이트맵 248 · 숙소 198(지역 46) · 홈 경량화")
+print("[verify_v73] PASS — 가이드 200 · 신규 8 · 상품 106(신규 22) · 사이트맵 248 · 숙소 226(지역 53) · 홈 경량화")

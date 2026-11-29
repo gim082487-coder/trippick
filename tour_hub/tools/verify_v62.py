@@ -39,7 +39,7 @@ check('href="assets/site.css?v=62"' in index, "홈이 assets/site.css?v=62 를 �
 
 # 2. 크기·들여쓰기
 size = len(index.encode())
-check(size < 1_400_000, f"홈 HTML {size:,}B < 1,400,000B")
+check(size < 1_520_000, f"홈 HTML {size:,}B < 1,520,000B (상품 138건 반영)")
 masked = re.sub(r"<(script|style|pre|textarea)\b[^>]*>.*?</\1>", "", index, flags=re.S | re.I)
 lead = len(re.findall(r"(?m)^[ \t]+", masked))
 check(lead == 0, f"본문 들여쓰기 줄 {lead}개(기대 0)")
