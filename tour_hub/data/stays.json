@@ -954,6 +954,24 @@
      "label": "대부도 당일치기·1박2일"
     }
    ]
+  },
+  {
+   "id": "dalat",
+   "name": "달랏",
+   "country": "베트남",
+   "note": "달랏 야시장·쑤언흐엉 호수가 시내 중심이고, 언덕 쪽 리조트는 차로 10~15분 거리에서 도시 전망을 봅니다. 시내 도보 관광이면 야시장권, 휴양이면 언덕 리조트입니다.",
+   "count": 4,
+   "top": "넬리 호텔 달랏 마켓 근처 5m",
+   "listUrl": "https://kr.trip.com/hotels/list?city=5204&display=%EB%8B%AC%EB%9E%8F&optionId=5204&optionType=City&optionName=%EB%8B%AC%EB%9E%8F&Allianceid=11407530&SID=336341874&trip_sub1=hotel_dalat&trip_sub3=D21372570",
+   "cityId": "5204",
+   "scope": "intl",
+   "hub": null,
+   "guides": [
+    {
+     "slug": "nha-trang-dalat-3n4d-course",
+     "label": "나트랑·달랏 3박4일"
+    }
+   ]
   }
  ],
  "hotels": [
@@ -6653,6 +6671,133 @@
     "최저가",
     "한대앞역"
    ]
+  },
+  {
+   "region": "dalat",
+   "id": "29515862",
+   "name": "콜린 달랏",
+   "en": "Colline Da Lat",
+   "star": 4,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.3,
+   "reviews": 204,
+   "sub": {
+    "청결도": "9.5",
+    "시설": "8.9",
+    "위치": "9.6",
+    "서비스": "9.4"
+   },
+   "zone": "달랏 시티센터",
+   "access": "베트남 람동성 달랏 쑤언흐엉, 판보이쩌우 10 · 달랏 야시장 도보권",
+   "reason": "리뷰 204개·9.3 — 야시장과 쑤언흐엉 호수 사이 중심가에 있어 도보 관광이 편하고, 조식 평가가 높습니다. 1박 102,452원.",
+   "price": 102452,
+   "priceBasis": "2026-12-10~11 · 1박 · 2인 · 세금·봉사료 포함 최저가",
+   "img": "images/stays/dalat-29515862.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=5204&hotelId=29515862&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_dalat_29515862&trip_sub3=D21372570",
+   "themes": [
+    "station",
+    "value"
+   ],
+   "pointTags": [
+    "야시장 도보",
+    "호수 도보"
+   ]
+  },
+  {
+   "region": "dalat",
+   "id": "134612818",
+   "name": "넬리 호텔 달랏 마켓 근처 5m",
+   "en": "Nelly Hotel Da Lat Market 5m",
+   "star": 3,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.8,
+   "reviews": 139,
+   "sub": {
+    "청결도": "9.8",
+    "시설": "9.7",
+    "위치": "9.8",
+    "서비스": "9.7"
+   },
+   "zone": "달랏 시티센터",
+   "access": "베트남 람동성 달랏 쑤언흐엉, 부이티쑤언 106 · 달랏 야시장 도보 5분",
+   "reason": "리뷰 139개·9.8 — 야시장에서 5m라 밤늦게 도착해도 이동이 짧고, 위치·청결 점수가 9.8입니다. 1박 34,570원으로 이 도시 최저가권.",
+   "price": 34570,
+   "priceBasis": "2026-12-10~11 · 1박 · 2인 · 세금·봉사료 포함 최저가",
+   "img": "images/stays/dalat-134612818.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=5204&hotelId=134612818&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_dalat_134612818&trip_sub3=D21372570",
+   "themes": [
+    "value"
+   ],
+   "pointTags": [
+    "야시장 5분",
+    "가성비"
+   ]
+  },
+  {
+   "region": "dalat",
+   "id": "133955338",
+   "name": "시그니처 바이 M 빌리지 더 센트럴 다랏",
+   "en": "Signature by M Village The Central Da Lat",
+   "star": 5,
+   "type": "hotel",
+   "typeLabel": "호텔",
+   "score": 9.6,
+   "reviews": 74,
+   "sub": {
+    "청결도": "9.7",
+    "시설": "9.4",
+    "위치": "9.5",
+    "서비스": "9.6"
+   },
+   "zone": "달랏 시티센터",
+   "access": "베트남 람동성 달랏 쑤언흐엉, 판느탁 11 · 쑤언흐엉 호수 도보권",
+   "reason": "리뷰 74개·9.6 — 5성급 신축으로 청결 9.7, 호수와 시내 사이에 있어 차 없이도 이동이 됩니다. 1박 117,953원.",
+   "price": 117953,
+   "priceBasis": "2026-12-10~11 · 1박 · 2인 · 세금·봉사료 포함 최저가",
+   "img": "images/stays/dalat-133955338.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=5204&hotelId=133955338&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_dalat_133955338&trip_sub3=D21372570",
+   "themes": [
+    "station"
+   ],
+   "pointTags": [
+    "5성 신축",
+    "호수 도보"
+   ]
+  },
+  {
+   "region": "dalat",
+   "id": "133952920",
+   "name": "시그니처 바이 M 빌리지 더 밸리 리트리트",
+   "en": "Signature by M Village The Valley Retreat",
+   "star": 5,
+   "type": "resort",
+   "typeLabel": "리조트",
+   "score": 9.5,
+   "reviews": 104,
+   "sub": {
+    "청결도": "9.8",
+    "시설": "9.4",
+    "위치": "9.3",
+    "서비스": "9.5"
+   },
+   "zone": "달랏 언덕",
+   "access": "베트남 람동성 달랏 쑤언흐엉, 바탕뜨 골목 29 · 시내 차로 10~15분",
+   "reason": "리뷰 104개·9.5 — 도시와 계곡이 내려다보이는 언덕 리조트로 청결 9.8, 조용한 휴양에 맞습니다. 1박 86,520원.",
+   "price": 86520,
+   "priceBasis": "2026-12-10~11 · 1박 · 2인 · 세금·봉사료 포함 최저가",
+   "img": "images/stays/dalat-133952920.jpg",
+   "url": "https://kr.trip.com/hotels/detail/?cityId=5204&hotelId=133952920&curr=KRW&Allianceid=11407530&SID=336341874&trip_sub1=stays_dalat_133952920&trip_sub3=D21372570",
+   "themes": [
+    "ocean",
+    "resort"
+   ],
+   "pointTags": [
+    "계곡 전망",
+    "언덕 리조트"
+   ]
   }
- ]
+ ],
+ "v72": "2026-11-29: 베트남 달랏 지역(4곳)을 새로 넣었습니다. 트립닷컴 숙소 목록을 2026-12-10~11 · 성인 2명 · KRW · 세금&서비스비용 포함 조건으로 조회해 1박 최저가·평점·리뷰 수를 그대로 옮겼고, 각 호텔 상세 페이지(HTTP 200)에서 한국어명·주소를 확인했습니다. 시내 3곳(야시장·호수 도보권)과 언덕 리조트 1곳으로 나눴습니다."
 }

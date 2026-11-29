@@ -48,10 +48,10 @@ hubs = load("city_hubs.json")["cities"]
 stays = load("stays.json")
 
 print("[1] 데이터 규모")
-check(len(guides) == 182, f"가이드 {len(guides)}편 (기대 186)")
+check(len(guides) == 192, f"가이드 {len(guides)}편 (기대 192)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳 (기대 32)")
-check(len(stays["hotels"]) == 186, f"찐숙소 {len(stays['hotels'])}곳 (기대 186)")
-check(len(stays["regions"]) == 43, f"숙소 지역 {len(stays['regions'])}곳 (기대 43)")
+check(len(stays["hotels"]) == 190, f"찐숙소 {len(stays['hotels'])}곳 (기대 192)")
+check(len(stays["regions"]) == 44, f"숙소 지역 {len(stays['regions'])}곳 (기대 44)")
 
 print("[2] 신규 2편")
 NEW = {
@@ -96,7 +96,7 @@ for slug, tokens in NEW.items():
 print("[3] 사이트맵 227 URL")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 230, f"sitemap.xml {len(locs)} URL (기대 230)")
+check(len(locs) == 240, f"sitemap.xml {len(locs)} URL (기대 240)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 for slug in NEW:
     check(f"{SITE}/guides/{slug}" in locs, f"sitemap 에 /guides/{slug}")
@@ -111,7 +111,7 @@ for p in parts:
     print(f"    · {name}: {n}")
 check(tot == len(locs), f"sitemap-index 합계 {tot} = sitemap {len(locs)}")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 32, "sitemap-hubs 32")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 183, "sitemap-guides 180")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 193, "sitemap-guides 180")
 
 print("[4] 역링크·표기")
 BACK = {
@@ -125,15 +125,15 @@ BACK = {
 for src, dst in BACK.items():
     check(f"{dst}.html" in read(G / f"{src}.html"), f"역링크 {src} → {dst}")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("가이드 182편" in gi, "/guides/ 179편 표기")
+check("가이드 192편" in gi, "/guides/ 179편 표기")
 for slug in NEW:
     check(f'href="{slug}"' in gi, f"/guides/ 목록에 {slug}")
 home = read(OUT / "index.html")
-check("가이드 182" in home or "182편" in home, "홈 가이드 수 표기")
+check("가이드 192" in home or "192편" in home, "홈 가이드 수 표기")
 
 print("[5] 서치콘솔")
 act = read(Path("/workspace/scheduled-actions/🔍-구글-서치콘솔-색인-요청-재시도/action.md"))
-check("230개" in act, "서치콘솔 action.md 230개 반영")
+check("240개" in act, "서치콘솔 action.md 230개 반영")
 for slug in NEW:
     check(slug in act, f"서치콘솔 action.md {slug} 반영")
 
