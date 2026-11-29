@@ -127,7 +127,9 @@ CUR_OF_COUNTRY = {"jp": "JPY", "vn": "VND", "th": "THB", "tw": "TWD",
 SOS_OF_COUNTRY = {"jp": "JP", "vn": "VN", "th": "TH", "tw": "TW", "kr": "KR",
                  "sg": "SG", "fr": "FR", "it": "IT", "es": "ES", "gb": "GB"}
 CUR_UNIT = {"JPY": (100, "엔"), "VND": (100, "동"), "THB": (1, "밧"), "TWD": (1, "대만달러"),
-            "USD": (1, "달러"), "EUR": (1, "유로"), "GBP": (1, "파운드")}
+            "USD": (1, "달러"), "EUR": (1, "유로"), "GBP": (1, "파운드"),
+            "HKD": (1, "홍콩달러"), "SGD": (1, "싱가포르달러"), "CNY": (1, "위안"),
+            "AUD": (1, "호주달러"), "PHP": (1, "페소")}
 _FX_PER_UNIT: dict = {}
 
 
@@ -138,6 +140,12 @@ def fx_basis(code: str) -> str:
         _FX_PER_UNIT = load_json("fx.json")["staticBasis"]["perUnit"]
     raw = str(_FX_PER_UNIT.get(code) or "")
     if not raw:
+        # v75: staticBasis.perUnit 에 없는 통화(홍콩달러·싱가포르달러·위안·호주달러·페소)는
+        #      fx.json currencies 의 최신 krw 값으로 같은 표기를 만든다.
+        for c in load_json("fx.json")["currencies"]:
+            if c.get("code") == code and c.get("krw"):
+                unit, name = CUR_UNIT.get(code, (1, code))
+                return f"{unit}{name} = {round(c['krw'] * unit):,}원"
         return ""
     try:
         val = float(raw.split()[0])
