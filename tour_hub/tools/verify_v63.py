@@ -3,7 +3,7 @@
 
     python3 tools/verify_v63.py
 
-1. 가이드 138편 · 신규 3편(도쿄 3박4일·무비자 체류기간·동남아 렌터카) 메타·본문·이미지
+1. 가이드 200편 · 신규 3편(도쿄 3박4일·무비자 체류기간·동남아 렌터카) 메타·본문·이미지
 2. sitemap.xml 180 URL 그대로 + /sitemap-index.xml 3분할(core·hubs·guides) 합 180 · 중복 0
 3. robots.txt 두 줄(Sitemap + Sitemap index) · 레거시 tour_hub/exchange.html 제거
 4. 제휴 링크 파라미터(Allianceid=11407530·SID=336341874·rel=sponsored) 유지
@@ -35,8 +35,8 @@ def check(ok: bool, msg: str):
 guides = json.loads((DATA / "guides.json").read_text(encoding="utf-8"))["guides"]
 by_slug = {g["slug"]: g for g in guides}
 
-print("[1] 가이드 179편")
-check(len(guides) == 192, f"가이드 {len(guides)}편 (기대 192)")
+print("[1] 가이드 200편")
+check(len(guides) == 200, f"가이드 {len(guides)}편 (기대 200)")
 
 NEW = {
     "tokyo-3n4d-course-budget": ["1,060엔", "1,500엔", "1,800엔", "2,700엔", "72시간"],
@@ -89,7 +89,7 @@ for slug in NEW:
 print("[3] 사이트맵")
 sm = ET.parse(OUT / "sitemap.xml").getroot()
 locs = [e.text for e in sm.findall("sm:url/sm:loc", NS)]
-check(len(locs) == 240, f"sitemap.xml {len(locs)} URL (기대 240)")
+check(len(locs) == 248, f"sitemap.xml {len(locs)} URL (기대 248)")
 check(len(set(locs)) == len(locs), "sitemap.xml 중복 0")
 for slug in NEW:
     check(f"https://trippick.pages.dev/guides/{slug}" in locs, f"sitemap 포함 {slug}")
@@ -120,7 +120,7 @@ print("[4] 레거시 정리·색인")
 check(not (ROOT / "exchange.html").exists(), "레거시 tour_hub/exchange.html 제거")
 check((ROOT / "content" / "pages" / "exchange.html").exists(), "정본 content/pages/exchange.html 유지")
 gi = (OUT / "guides" / "index.html").read_text(encoding="utf-8")
-check("192편" in gi, "/guides/ 182편 표기")
+check("200편" in gi, "/guides/ 200편 표기")
 tokyo = (OUT / "tokyo.html").read_text(encoding="utf-8")
 check("tokyo-3n4d-course-budget" in tokyo, "/tokyo 허브에 신규 가이드 연결")
 check((OUT / "exchange.html").exists(), "/exchange 빌드 정상")

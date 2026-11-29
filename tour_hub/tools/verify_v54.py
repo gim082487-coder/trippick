@@ -3,7 +3,7 @@
 
     python3 tools/verify_v54.py
 
-1. 가이드 119편 · sitemap 147 URL · lastmod 2026-11-25(KST)
+1. 가이드 200편 · sitemap 147 URL · lastmod 2026-11-25(KST)
 2. 신규 3편 — 본문 2,200자 이상, Article·BreadcrumbList·FAQPage·Organization,
    히어로 1200×800·OG 1200×630·WebP 480/720/960, FAQ 4문항 이상, 도구 바, 제휴 카드 3개, 표 5개 이상
 3. 신규 ↔ 기존 양방향 related, guide_extra(지역·요약·확인값), photo_credits, seoTitle 60자 이하
@@ -100,7 +100,7 @@ def main():
     gspec = load("guides.json")
     guides = gspec["guides"]
     by = {g["slug"]: g for g in guides}
-    check(len(guides) == 192, f"가이드 {len(guides)}편 (기대 192)")
+    check(len(guides) == 200, f"가이드 {len(guides)}편 (기대 200)")
 
     extra = load("guide_extra.json")
     ex = extra["guides"]
@@ -209,7 +209,7 @@ def main():
     sm_out = read(OUT / "sitemap.xml")
     locs = re.findall(r"<loc>([^<]+)</loc>", sm_out)
     lastmods = set(re.findall(r"<lastmod>([^<]+)</lastmod>", sm_out))
-    check(len(locs) == 240, f"sitemap {len(locs)} URL (기대 240)")
+    check(len(locs) == 248, f"sitemap {len(locs)} URL (기대 248)")
     check(locs and lastmods == {LASTMOD}, f"lastmod {sorted(lastmods)} (기대 {LASTMOD})")
     for slug in NEW:
         check(f"{SITE}/guides/{slug}" in locs, f"sitemap 에 /guides/{slug} 없음")

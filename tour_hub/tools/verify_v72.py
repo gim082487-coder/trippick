@@ -3,12 +3,12 @@
 
     python3 tools/verify_v72.py
 
-1. 가이드 192편 · 허브 32곳 · 찐숙소 190곳(지역 44곳, 달랏 4곳)
+1. 가이드 200편 · 허브 32곳 · 찐숙소 198곳(지역 46곳, 달랏 4곳)
 2. 신규 10편: 본문 3,500자(공백 제외)·표 7개 이상·h2 6개 이상·FAQ 5문항·제휴 7건·이미지·OG·WebP
-3. 사이트맵 240 URL · sitemap-index 3분할 합계 일치 · sitemap-guides 193 · 중복 0
+3. 사이트맵 248 URL · sitemap-index 3분할 합계 일치 · sitemap-guides 201 · 중복 0
 4. 역링크 25쌍 · 허브 링크 4편 · /guides/ 192편 표기
 5. 달랏 숙소 4곳(세금 포함 요금·이미지·딥링크·주소) · 나트랑·달랏 가이드 연결
-6. 서치콘솔 action.md 240개 · 신규 10편 반영
+6. 서치콘솔 action.md 248개 · 신규 10편 반영
 """
 from __future__ import annotations
 
@@ -51,10 +51,10 @@ hubs = load("city_hubs.json")["cities"]
 stays = load("stays.json")
 
 print("[1] 데이터 규모")
-check(len(guides) == 192, f"가이드 {len(guides)}편 (기대 192)")
+check(len(guides) == 200, f"가이드 {len(guides)}편 (기대 200)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳 (기대 32)")
-check(len(stays["hotels"]) == 190, f"찐숙소 {len(stays['hotels'])}곳 (기대 190)")
-check(len(stays["regions"]) == 44, f"숙소 지역 {len(stays['regions'])}곳 (기대 44)")
+check(len(stays["hotels"]) == 198, f"찐숙소 {len(stays['hotels'])}곳 (기대 198)")
+check(len(stays["regions"]) == 46, f"숙소 지역 {len(stays['regions'])}곳 (기대 46)")
 dalat = next((r for r in stays["regions"] if r["id"] == "dalat"), None)
 check(dalat is not None, "달랏 지역 항목")
 if dalat:
@@ -121,10 +121,10 @@ for slug in NEW:
         check(any(x in page for x in ("../exchange", "../passes", "../checklist", "../sos")),
               f"{slug}: 도구 링크")
 
-print("[3] 사이트맵 240 URL")
+print("[3] 사이트맵 248 URL")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 240, f"sitemap.xml {len(locs)} URL (기대 240)")
+check(len(locs) == 248, f"sitemap.xml {len(locs)} URL (기대 248)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 for slug in NEW:
     check(f"{SITE}/guides/{slug}" in locs, f"sitemap 에 /guides/{slug}")
@@ -140,7 +140,7 @@ for p in parts:
 check(tot == len(locs), f"sitemap-index 합계 {tot} = sitemap {len(locs)}")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-core.xml"))) == 15, "sitemap-core 15")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 32, "sitemap-hubs 32")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 193, "sitemap-guides 193")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 201, "sitemap-guides 201")
 
 print("[4] 역링크·허브 링크·표기")
 BACK = {
@@ -179,11 +179,11 @@ check("../taipei.html" in read(G / "taipei-jiufen-shifen-pingxi-guide.html"), "�
 check("../okinawa.html" in read(G / "okinawa-churaumi-northern-course.html"), "허브 링크 → /okinawa")
 check("../jeju.html" in read(G / "jeju-east-west-rental-car-course.html"), "허브 링크 → /jeju")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("가이드 192편" in gi, "/guides/ 192편 표기")
+check("가이드 200편" in gi, "/guides/ 192편 표기")
 for slug in NEW:
     check(f'href="{slug}"' in gi, f"/guides/ 목록에 {slug}")
 home = read(OUT / "index.html")
-check("가이드 192" in home or "192편" in home, "홈 가이드 수 표기")
+check("가이드 200" in home or "200편" in home, "홈 가이드 수 표기")
 
 print("[5] 달랏 숙소 4곳")
 hotels = [h for h in stays["hotels"] if h.get("region") == "dalat"]
@@ -200,11 +200,11 @@ ex = load("guide_extra.json")["guides"]["nha-trang-dalat-3n4d-course"]
 check("dalat" in (ex.get("stayRegions") or []), "나트랑·달랏 가이드 stayRegions 에 dalat")
 check("../stays.html" in read(G / "nha-trang-dalat-3n4d-course.html"), "나트랑·달랏 가이드 → /stays 링크")
 st = read(OUT / "stays.html")
-check("넬리 호텔 달랏 마켓 근처 5m" in st and "190" in st, "/stays 에 달랏 숙소·190곳 표기")
+check("넬리 호텔 달랏 마켓 근처 5m" in st and "190" in st, "/stays 에 달랏 숙소·198곳 표기")
 
 print("[6] 서치콘솔")
 act = read(Path("/workspace/scheduled-actions/🔍-구글-서치콘솔-색인-요청-재시도/action.md"))
-check("240개" in act, "서치콘솔 action.md 240개 반영")
+check("248개" in act, "서치콘솔 action.md 248개 반영")
 for slug in NEW:
     check(slug in act, f"서치콘솔 action.md {slug} 반영")
 

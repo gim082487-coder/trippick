@@ -3,7 +3,7 @@
 
     python3 tools/verify_v59.py
 
-1. 가이드 125편 · 허브 32곳 · 찐숙소 182곳(지역 35) · sitemap 167 URL · lastmod 2026-11-26
+1. 가이드 200편 · 허브 32곳 · 찐숙소 182곳(지역 35) · sitemap 167 URL · lastmod 2026-11-26
 2. 신규 3편 — 본문 3,000자 이상, 표 5개 이상, FAQ 5문항·FAQPage, 제휴 3건 이상,
    히어로 1200×800·OG 1200×630·WebP 480/720/960, guide_extra·photo_credits
 3. 신규 허브 3곳 — 페이지 존재, 숙소 카드 5장, 팁 4개, 가이드 링크, 1600×1000·OG 1200×630
@@ -71,14 +71,14 @@ def main() -> None:
     gspec = load("guides.json")
     guides = gspec["guides"]
     by = {g["slug"]: g for g in guides}
-    check(len(guides) == 192, f"가이드 {len(guides)}편 (기대 192)")
+    check(len(guides) == 200, f"가이드 {len(guides)}편 (기대 200)")
 
     hubs = {c["slug"]: c for c in load("city_hubs.json")["cities"]}
     check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳 (기대 32)")
 
     stays = load("stays.json")
-    check(len(stays["hotels"]) == 190, f"찐숙소 {len(stays['hotels'])}곳 (기대 192)")
-    check(len(stays["regions"]) == 44, f"숙소 지역 {len(stays['regions'])}곳 (기대 44)")
+    check(len(stays["hotels"]) == 198, f"찐숙소 {len(stays['hotels'])}곳 (기대 200)")
+    check(len(stays["regions"]) == 46, f"숙소 지역 {len(stays['regions'])}곳 (기대 46)")
 
     extra = load("guide_extra.json")["guides"]
     credits = load("photo_credits.json")["photos"]
@@ -197,7 +197,7 @@ def main() -> None:
     sm = read(OUT / "sitemap.xml")
     locs = re.findall(r"<loc>([^<]+)</loc>", sm)
     lastmods = set(re.findall(r"<lastmod>([^<]+)</lastmod>", sm))
-    check(len(locs) == 240, f"sitemap {len(locs)} URL (기대 240)")
+    check(len(locs) == 248, f"sitemap {len(locs)} URL (기대 248)")
     check(lastmods == {LASTMOD}, f"lastmod {sorted(lastmods)}")
     for slug in NEW:
         check(f"{SITE}/guides/{slug}" in locs, f"sitemap 에 /guides/{slug} 없음")
@@ -208,7 +208,7 @@ def main() -> None:
     # 5. action.md
     if ACTION.exists():
         act = read(ACTION)
-        check("240개" in act, "action.md 사이트맵 수(230개) 미갱신")
+        check("248개" in act, "action.md 사이트맵 수(230개) 미갱신")
         for slug in NEW:
             check(slug in act, f"action.md 에 v59 신규 URL({slug}) 없음")
         for slug in HUBS:

@@ -3,7 +3,7 @@
 
     python3 tools/verify_v64.py
 
-1. 가이드 177편 · 신규 8편(미국 ESTA·영국 ETA·간사이공항·뉴욕 4박5일·나고야 3박4일·
+1. 가이드 200편 · 신규 8편(미국 ESTA·영국 ETA·간사이공항·뉴욕 4박5일·나고야 3박4일·
    일본 식당 예약·마카오 1박2일·파리 교통권) 메타·본문·이미지
 2. 본문 3,000자 이상 · 표 5개 이상 · h2 6개 이상 · FAQ 5문항 · 제휴 링크 5건 이상
 3. sitemap.xml 225 URL + /sitemap-index.xml 3분할 합계 일치 · 중복 0
@@ -36,8 +36,8 @@ def check(ok: bool, msg: str):
 guides = json.loads((DATA / "guides.json").read_text(encoding="utf-8"))["guides"]
 by_slug = {g["slug"]: g for g in guides}
 
-print("[1] 가이드 179편")
-check(len(guides) == 192, f"가이드 {len(guides)}편 (기대 192)")
+print("[1] 가이드 200편")
+check(len(guides) == 200, f"가이드 {len(guides)}편 (기대 200)")
 
 NEW = {
     "us-esta-application-guide": ["$40.62", "2년", "90일", "72시간", "10.62"],
@@ -92,7 +92,7 @@ for slug in NEW:
 print("[3] 사이트맵")
 sm = ET.parse(OUT / "sitemap.xml").getroot()
 locs = [e.text for e in sm.findall("sm:url/sm:loc", NS)]
-check(len(locs) == 240, f"sitemap.xml {len(locs)} URL (기대 240)")
+check(len(locs) == 248, f"sitemap.xml {len(locs)} URL (기대 248)")
 check(len(set(locs)) == len(locs), "sitemap.xml 중복 0")
 for slug in NEW:
     check(f"https://trippick.pages.dev/guides/{slug}" in locs, f"sitemap 포함 {slug}")
@@ -121,7 +121,7 @@ check("Sitemap: https://trippick.pages.dev/sitemap-index.xml" in robots, "robots
 
 print("[4] 허브·기존 가이드 연결")
 gi = (OUT / "guides" / "index.html").read_text(encoding="utf-8")
-check("192편" in gi, "/guides/ 182편 표기")
+check("200편" in gi, "/guides/ 200편 표기")
 for hub, slug in (("macau", "macau-1n2d-ferry-bus-guide"),
                   ("paris", "paris-metro-navigo-guide"),
                   ("osaka", "kansai-airport-osaka-kyoto-transfer")):

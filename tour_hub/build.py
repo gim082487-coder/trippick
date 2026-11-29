@@ -62,6 +62,8 @@ DEPART_LINKS = {
 GIFT_COUNTRIES = 0   # data/gifts.json 로드 시 채운다(main).
 STAYS_COUNT = 0      # data/stays.json 로드 시 채운다(main).
 GUIDES_COUNT = 0     # data/guides.json 로드 시 채운다(main).
+HOME_JS = ""         # v73: 홈 인라인 스크립트 → assets/tp-home.js 로 분리(main).
+HOME_JS2 = ""        # v73: 홈 검색 드롭다운 스크립트 → assets/tp-home-search.js
 FOOD_COUNT = 0       # data/restaurants.json 로드 시 채운다(main).
 FOOD_CITY = 0
 HUB_LIST = []        # data/city_hubs.json 의 도시 페이지 7곳(main).
@@ -461,16 +463,18 @@ def table_row(t: dict) -> str:
     pct = pct_off(t)
     price_cell = (f'<span class="was">{won(t["price"])}원</span>{won(t["sale"])}원 <em>{pct}% 할인가</em>'
                   if pct else f'{won(t["sale"])}원 <em>정가 판매</em>')
-    return f"""<tr data-id="{t['id']}">
-              <td class="pname"><a href="{esc(t['url'])}" target="_blank" rel="noopener sponsored">{esc(t['title'])}</a><span>{esc(t['seller'])} · {esc(t['type'])}</span></td>
-              <td class="price">{price_cell}</td>
-              <td class="cell">{esc(t['duration'])}<br /><span class="na">{esc(t['guide'])}</span></td>
-              <td class="cell">{esc(t['meeting'])}<br /><span class="na">{esc(t['meetingTime'])}</span></td>
-              <td class="cell">{esc(t['includes'])}</td>
-              <td class="cell">{extra}</td>
-              <td class="cell">{minpax}</td>
-              <td class="cell">{esc(t['cancel'])}</td>
-            </tr>"""
+    # v73: 표의 미팅·포함·취소 칸은 카드에 같은 내용이 이미 있어 짧은 표기(meetShort·ticket·cancelShort)로 줄인다
+    meet_s = t.get("meetShort") or t["meeting"]
+    incl_s = t.get("ticket") or t["includes"]
+    cancel_s = t.get("cancelShort") or t["cancel"]
+    return (f'<tr data-id="{t["id"]}"><td class="pname">'
+            f'<a href="{esc(t["url"])}" target="_blank" rel="noopener sponsored">{esc(t["title"])}</a>'
+            f'<span>{esc(t["seller"])} · {esc(t["type"])}</span></td>'
+            f'<td class="price">{price_cell}</td>'
+            f'<td class="cell">{esc(t["duration"])}<br /><span class="na">{esc(t["guide"])}</span></td>'
+            f'<td class="cell">{esc(meet_s)}<br /><span class="na">{esc(t["meetingTime"])}</span></td>'
+            f'<td class="cell">{esc(incl_s)}</td><td class="cell">{extra}</td>'
+            f'<td class="cell">{minpax}</td><td class="cell">{esc(cancel_s)}</td></tr>')
 
 
 def promo_tile(city: dict, count: int, wide: bool = False) -> str:
@@ -2204,7 +2208,8 @@ def render_bundles_json() -> str:
     path = DATA / "bundles.json"
     if not path.exists():
         return ""
-    raw = path.read_text(encoding="utf-8").replace("</", "<\\/")
+    raw = json.dumps(json.loads(path.read_text(encoding="utf-8")),
+                     ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     return f'<script type="application/json" id="tpBundles">{raw}</script>'
 
 
@@ -2470,7 +2475,7 @@ def render_jsonld(data: dict, courses: dict, essentials: dict) -> str:
         item = {
             "@type": "TouristTrip",
             "name": t["title"],
-            "description": f'{t["theme"]} · {t["type"]} · {t["duration"]} · {t["includes"]}',
+            "description": f'{t["theme"]} · {t["type"]} · {t["duration"]}',
             "image": abs_url(t["imgLg"]),
             "url": t["url"],
             "touristType": t["type"],
@@ -2534,14 +2539,8 @@ def render_jsonld(data: dict, courses: dict, essentials: dict) -> str:
                     for it in FAQ["items"]
                 ],
             },
-            {
-                "@type": "ItemList",
-                "@id": SITE + "/#tours",
-                "name": "지역별 가이드투어·패키지",
-                "description": f"{len(tours)}개 여행 상품 — 지역·가격·취소 규정 비교",
-                "numberOfItems": len(tour_items),
-                "itemListElement": tour_items,
-            },
+            # v73: 106개 상품 ItemList(약 38KB)는 홈 카드·비교표와 같은 내용을 그대로 반복해 뺐다.
+            # TouristTrip 은 구글 리치 결과 대상이 아니고, 코스 ItemList·FAQPage·Organization 은 유지한다.
         ],
     }
     payload = json.dumps(graph, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
@@ -2919,6 +2918,26 @@ def _compact_text(s: str) -> str:
     return s
 
 
+def extern_home_js(html: str) -> str:
+    """v73: 홈 인라인 스크립트(상품 목록 필터·정렬, 약 40KB)를 assets/tp-home.js 로 분리한다.
+
+    위치·실행 순서를 그대로 두기 위해 defer 를 쓰지 않고 같은 자리에서 불러온다
+    (앞의 tpBundles JSON 을 읽는 코드라 순서가 바뀌면 안 된다)."""
+    global HOME_JS
+    m = re.search(r"<script>\n(const state = \{ scope: 'all'.*?)</script>", html, re.S)
+    if not m:
+        return html
+    global HOME_JS2
+    HOME_JS = m.group(1)
+    html = html[:m.start()] + '<script src="assets/tp-home.js?v=73"></script>' + html[m.end():]
+    # 실시간 검색 드롭다운 스크립트(약 4KB)는 별도 파일로 분리한다(같은 파일을 두 번 부르면 const 중복 선언)
+    m2 = re.search(r"<script>\n(/\* =+ 홈 실시간 검색 드롭다운.*?)</script>", html, re.S)
+    if m2:
+        HOME_JS2 = m2.group(1)
+        html = html[:m2.start()] + '<script src="assets/tp-home-search.js?v=73"></script>' + html[m2.end():]
+    return html
+
+
 def extern_home_css(html: str) -> str:
     """v62: 홈에 인라인돼 있던 CSS(약 200KB)를 사이트 공통 assets/site.css 로 옮긴다.
 
@@ -3057,6 +3076,7 @@ def main() -> int:
     html = clean_site_urls(html)
     # v62: 홈 인라인 CSS(약 200KB) → assets/site.css, 태그 사이 들여쓰기 제거(약 110KB)
     html = extern_home_css(html)
+    html = extern_home_js(html)
     html = compact_html(html)
 
     out_path = INDEX
@@ -3087,6 +3107,11 @@ def main() -> int:
             d.mkdir(parents=True, exist_ok=True)
             (d / fname).write_text(raw, encoding="utf-8")
     (ROOT / "sitemap.xml").write_text(clean_site_urls(render_sitemap(data, courses)), encoding="utf-8")
+    (ROOT / "assets").mkdir(parents=True, exist_ok=True)
+    if HOME_JS:
+        (ROOT / "assets" / "tp-home.js").write_text(HOME_JS + "\n", encoding="utf-8")
+    if HOME_JS2:
+        (ROOT / "assets" / "tp-home-search.js").write_text(HOME_JS2 + "\n", encoding="utf-8")
     print(f"index.html 생성 완료 — 상품 {len(data['tours'])}개, 도시 {len(data['cities'])}곳, "
           f"코스 {len(courses['courses'])}개, 필수품 {len(essentials['products'])}개, {len(html) // 1024}KB")
     return 0

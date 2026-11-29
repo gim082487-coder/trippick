@@ -6149,6 +6149,11 @@ def write_assets(style: str, out_root: Path):
     js44 = CONTENT / "v44.js"
     if js44.exists():
         shutil.copy2(js44, out_root / "assets" / "tp-v44.js")
+    # v73: 홈 인라인 스크립트를 분리한 assets/tp-home.js (build.py 가 생성) 도 함께 배포
+    for _n in ("tp-home.js", "tp-home-search.js"):
+        js73 = ROOT / "assets" / _n
+        if js73.exists():
+            shutil.copy2(js73, out_root / "assets" / _n)
     # v22: Cloudflare Pages 캐시 헤더(_headers)도 배포 폴더로 복사
     hdr = ROOT / "_headers"
     if hdr.exists() and hdr.resolve() != (out_root / "_headers").resolve():

@@ -5,7 +5,7 @@
 뒤에 실행한다.
 
 검사 항목
- 1. 가이드 100편 · v45 신규 3편(다낭 3박5일·타이베이 3박4일·환전 수수료) 본문/이미지/FAQ
+ 1. 가이드 200편 · v45 신규 3편(다낭 3박5일·타이베이 3박4일·환전 수수료) 본문/이미지/FAQ
  2. 신규 가이드 og:image 가 1200×630 이고 100KB 이상인지
  3. 도시 허브 13곳의 도구 4개 — 환율(?cur=)·패스(?city=)·SOS(?country=) 프리셋이 국가에 맞는지
  4. 가이드 상단 도구 바(.gtools) — 100편 전부에 있고, 도시가 특정되는 글은 그 도시 통화·국가로 연결되는지
@@ -47,7 +47,7 @@ def check(ok, msg):
 def main():
     guides = load("guides.json")["guides"]
     by_slug = {g["slug"]: g for g in guides}
-    check(len(guides) == 192, f"가이드 {len(guides)}편 (기대 192)")
+    check(len(guides) == 200, f"가이드 {len(guides)}편 (기대 200)")
 
     # 1·2·7 신규 가이드
     for slug in NEW:

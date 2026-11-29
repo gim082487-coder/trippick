@@ -3,7 +3,7 @@
 
     python3 tools/verify_v52.py
 
-1. 가이드 113편 · sitemap 141 URL · 모든 lastmod 2026-11-25(KST)
+1. 가이드 200편 · sitemap 141 URL · 모든 lastmod 2026-11-25(KST)
 2. v52 신규 3편 — 본문 2,200자 이상, Article·BreadcrumbList·FAQPage·Organization,
    히어로 1200×800·OG 1200×630·WebP 변형(picture), FAQ 4문항, 도구 바, 제휴 카드
 3. 신규 가이드 ↔ 기존 가이드 양방향 related, 후쿠오카 허브 guides·metaDesc 반영
@@ -93,7 +93,7 @@ def main():
     gspec = load("guides.json")
     guides = gspec["guides"]
     by = {g["slug"]: g for g in guides}
-    check(len(guides) == 192, f"가이드 {len(guides)}편 (기대 192)")
+    check(len(guides) == 200, f"가이드 {len(guides)}편 (기대 200)")
 
     # 1·2 신규 4편
     for slug in NEW:
@@ -155,7 +155,7 @@ def main():
     sm_out = read(OUT / "sitemap.xml")
     locs = re.findall(r"<loc>([^<]+)</loc>", sm_out)
     lastmods = set(re.findall(r"<lastmod>([^<]+)</lastmod>", sm_out))
-    check(len(locs) == 240, f"sitemap {len(locs)} URL (기대 240)")
+    check(len(locs) == 248, f"sitemap {len(locs)} URL (기대 248)")
     check(locs and lastmods == {LASTMOD}, f"lastmod {sorted(lastmods)} (기대 {LASTMOD})")
     for slug in NEW:
         check(f"{SITE}/guides/{slug}" in locs, f"sitemap 에 /guides/{slug} 없음")

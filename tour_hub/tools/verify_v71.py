@@ -3,9 +3,9 @@
 
     python3 tools/verify_v71.py
 
-1. 가이드 182편 · 허브 32곳 · 찐숙소 186곳(지역 43곳, 안산·대부도 4곳)
+1. 가이드 200편 · 허브 32곳 · 찐숙소 186곳(지역 43곳, 안산·대부도 4곳)
 2. 신규 3편: 본문 3,000자(공백 제외)·표 5개 이상·h2 6개 이상·FAQ 5문항·제휴 6건·이미지·OG·확인값
-3. 사이트맵 230 URL · sitemap-index 3분할 합계 일치 · sitemap-guides 183 · 중복 0
+3. 사이트맵 230 URL · sitemap-index 3분할 합계 일치 · sitemap-guides 201 · 중복 0
 4. 역링크 9편 · 허브 링크 2편 · /guides/ 182편 표기
 5. 안산·대부도 숙소 4곳(세금 포함 요금·이미지·딥링크) · 대부도 가이드 연결
 6. 서치콘솔 action.md 230개 · 신규 3편 반영
@@ -49,10 +49,10 @@ hubs = load("city_hubs.json")["cities"]
 stays = load("stays.json")
 
 print("[1] 데이터 규모")
-check(len(guides) == 192, f"가이드 {len(guides)}편 (기대 182)")
+check(len(guides) == 200, f"가이드 {len(guides)}편 (기대 182)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳 (기대 32)")
-check(len(stays["hotels"]) == 190, f"찐숙소 {len(stays['hotels'])}곳 (기대 192)")
-check(len(stays["regions"]) == 44, f"숙소 지역 {len(stays['regions'])}곳 (기대 44)")
+check(len(stays["hotels"]) == 198, f"찐숙소 {len(stays['hotels'])}곳 (기대 200)")
+check(len(stays["regions"]) == 46, f"숙소 지역 {len(stays['regions'])}곳 (기대 46)")
 ansan = next((r for r in stays["regions"] if r["id"] == "ansan"), None)
 check(ansan is not None, "안산·대부도 지역 항목")
 if ansan:
@@ -110,7 +110,7 @@ for slug, tokens in TOKENS.items():
 print("[3] 사이트맵 230 URL")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 240, f"sitemap.xml {len(locs)} URL (기대 240)")
+check(len(locs) == 248, f"sitemap.xml {len(locs)} URL (기대 248)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 for slug in NEW:
     check(f"{SITE}/guides/{slug}" in locs, f"sitemap 에 /guides/{slug}")
@@ -125,7 +125,7 @@ for p in parts:
     print(f"    · {name}: {n}")
 check(tot == len(locs), f"sitemap-index 합계 {tot} = sitemap {len(locs)}")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 32, "sitemap-hubs 32")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 193, "sitemap-guides 183")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 201, "sitemap-guides 201")
 
 print("[4] 역링크·허브 링크·표기")
 BACK = {
@@ -145,11 +145,11 @@ check('../nhatrang.html' in read(G / "nha-trang-dalat-3n4d-course.html"), "허�
 jp = read(G / "japan-mobile-suica-pasmo-icoca-guide.html")
 check('../tokyo.html' in jp and '../osaka.html' in jp, "허브 링크 → /tokyo · /osaka")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("가이드 192편" in gi, "/guides/ 182편 표기")
+check("가이드 200편" in gi, "/guides/ 182편 표기")
 for slug in NEW:
     check(f'href="{slug}"' in gi, f"/guides/ 목록에 {slug}")
 home = read(OUT / "index.html")
-check("가이드 192" in home or "192편" in home, "홈 가이드 수 표기")
+check("가이드 200" in home or "200편" in home, "홈 가이드 수 표기")
 
 print("[5] 안산·대부도 숙소")
 hotels = [h for h in stays["hotels"] if h.get("region") == "ansan"]
@@ -168,7 +168,7 @@ check("대부도호텔마리나" in st and "190" in st, "/stays 에 대부도 �
 
 print("[6] 서치콘솔")
 act = read(Path("/workspace/scheduled-actions/🔍-구글-서치콘솔-색인-요청-재시도/action.md"))
-check("240개" in act, "서치콘솔 action.md 230개 반영")
+check("248개" in act, "서치콘솔 action.md 230개 반영")
 for slug in NEW:
     check(slug in act, f"서치콘솔 action.md {slug} 반영")
 
