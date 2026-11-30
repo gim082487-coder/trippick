@@ -81,7 +81,7 @@
   "aff": 7,
   "per": 423,
   "h2": 7,
-  "indeg": 27
+  "indeg": 26
  },
  {
   "file": "bangkok-3n4d-budget.html",
@@ -93,7 +93,7 @@
   "aff": 7,
   "per": 571,
   "h2": 9,
-  "indeg": 8
+  "indeg": 10
  },
  {
   "file": "bangkok-3n4d-course.html",
@@ -105,7 +105,7 @@
   "aff": 7,
   "per": 568,
   "h2": 5,
-  "indeg": 23
+  "indeg": 26
  },
  {
   "file": "bangkok-airport.html",
@@ -117,7 +117,19 @@
   "aff": 7,
   "per": 390,
   "h2": 6,
-  "indeg": 26
+  "indeg": 28
+ },
+ {
+  "file": "bangkok-ayutthaya-floating-market-guide.html",
+  "slug": "bangkok-ayutthaya-floating-market-guide",
+  "title": "방콕 아유타야·담넌싸두억·매끌렁 | 입장 80바트·기차 44바트 | 트립픽",
+  "h1": "아유타야는 기차 44바트 , 수상시장은 투어 가 쌉니다",
+  "desc": "방콕 근교. 아유타야 사원 80바트·통합권 300바트, 기차 44바트(쾌속 135), 매끌렁 기차 시각 8번, 담넌싸두억 미니밴 80~100바트·배 300~500바트, 투어 28,043원 비교.",
+  "chars": 4783,
+  "aff": 11,
+  "per": 435,
+  "h2": 8,
+  "indeg": 3
  },
  {
   "file": "bangkok-pattaya-3n5d-course-budget.html",
@@ -129,7 +141,7 @@
   "aff": 13,
   "per": 498,
   "h2": 10,
-  "indeg": 19
+  "indeg": 20
  },
  {
   "file": "barcelona-gaudi-montserrat-3n4d-guide.html",
@@ -165,7 +177,7 @@
   "aff": 7,
   "per": 659,
   "h2": 7,
-  "indeg": 10
+  "indeg": 13
  },
  {
   "file": "bohol-3n4d-course.html",
@@ -225,7 +237,7 @@
   "aff": 8,
   "per": 521,
   "h2": 10,
-  "indeg": 4
+  "indeg": 5
  },
  {
   "file": "cebu-3n4d-course.html",
@@ -273,7 +285,19 @@
   "aff": 10,
   "per": 545,
   "h2": 9,
-  "indeg": 12
+  "indeg": 13
+ },
+ {
+  "file": "chiangmai-chiangrai-white-temple-tour.html",
+  "slug": "chiangmai-chiangrai-white-temple-tour",
+  "title": "치앙마이·치앙라이 사원 투어 | 백색사원 200바트 | 트립픽",
+  "h1": "백색사원은 200바트 , 하루에 세 곳은 차로 3시간 입니다",
+  "desc": "치앙라이 3대 사원 입장료(백색 200·청색 무료·블랙 80바트), 그린버스 3시간 20분, 도이인타논 300바트·쌍탑 100바트, 윤리적 코끼리 투어 가격과 3박4일 일정.",
+  "chars": 4805,
+  "aff": 11,
+  "per": 437,
+  "h2": 9,
+  "indeg": 1
  },
  {
   "file": "china-visa-free-alipay-wechat-pay-guide.html",
@@ -453,7 +477,7 @@
   "aff": 7,
   "per": 526,
   "h2": 8,
-  "indeg": 48
+  "indeg": 51
  },
  {
   "file": "europe-night-train-ryanair-guide.html",
@@ -477,7 +501,7 @@
   "aff": 11,
   "per": 503,
   "h2": 8,
-  "indeg": 33
+  "indeg": 36
  },
  {
   "file": "europe-shopping-tax-refund.html",
@@ -489,7 +513,7 @@
   "aff": 7,
   "per": 503,
   "h2": 6,
-  "indeg": 23
+  "indeg": 24
  },
  {
   "file": "europe-train-eurail-vs-point.html",
@@ -501,7 +525,7 @@
   "aff": 11,
   "per": 435,
   "h2": 7,
-  "indeg": 42
+  "indeg": 45
  },
  {
   "file": "flight-cheap-booking-baggage.html",
@@ -561,7 +585,7 @@
   "aff": 11,
   "per": 507,
   "h2": 9,
-  "indeg": 22
+  "indeg": 24
  },
  {
   "file": "fukuoka-yufuin.html",
@@ -670,6 +694,18 @@
   "per": 545,
   "h2": 7,
   "indeg": 19
+ },
+ {
+  "file": "hakone-kawaguchiko-fuji-onsen-course.html",
+  "slug": "hakone-kawaguchiko-fuji-onsen-course",
+  "title": "하코네 프리패스 vs 가와구치코 | 7,100엔·1박2일 | 트립픽",
+  "h1": "하코네는 한 바퀴 , 가와구치코는 한 장 입니다",
+  "desc": "하코네 프리패스 7,100엔 본전 계산과 로망스카 1,200엔, 가와구치코 고속버스 2,200엔·파노라마 로프웨이 1,200엔, 5합목 3,400엔, 겨울 로프웨이 운휴 일정.",
+  "chars": 6159,
+  "aff": 10,
+  "per": 616,
+  "h2": 11,
+  "indeg": 1
  },
  {
   "file": "hanoi-halong-3n4d-course.html",
@@ -813,7 +849,7 @@
   "aff": 8,
   "per": 509,
   "h2": 10,
-  "indeg": 4
+  "indeg": 6
  },
  {
   "file": "italy-9d-packages.html",
@@ -837,7 +873,7 @@
   "aff": 10,
   "per": 370,
   "h2": 6,
-  "indeg": 14
+  "indeg": 18
  },
  {
   "file": "japan-convenience-store-must-buy.html",
@@ -885,7 +921,7 @@
   "aff": 11,
   "per": 438,
   "h2": 9,
-  "indeg": 33
+  "indeg": 36
  },
  {
   "file": "japan-mobile-suica-pasmo-icoca-guide.html",
@@ -957,7 +993,7 @@
   "aff": 12,
   "per": 399,
   "h2": 8,
-  "indeg": 13
+  "indeg": 16
  },
  {
   "file": "japan-shinkansen-jr-pass-guide.html",
@@ -969,7 +1005,7 @@
   "aff": 7,
   "per": 589,
   "h2": 7,
-  "indeg": 12
+  "indeg": 14
  },
  {
   "file": "japan-shopping-gift-list.html",
@@ -993,7 +1029,7 @@
   "aff": 8,
   "per": 467,
   "h2": 8,
-  "indeg": 5
+  "indeg": 6
  },
  {
   "file": "japan-souvenir-list.html",
@@ -1101,6 +1137,18 @@
   "aff": 7,
   "per": 560,
   "h2": 7,
+  "indeg": 4
+ },
+ {
+  "file": "kobe-arima-onsen-rokkosan-course.html",
+  "slug": "kobe-arima-onsen-rokkosan-course",
+  "title": "고베·아리마온천 1박2일 코스 | 720엔·온천 800엔·롯코산 | 트립픽",
+  "h1": "고베·아리마는 1박2일 이 맞습니다 — 산노미야에서 30분",
+  "desc": "고베·아리마온천 1박2일. 지하철+고베전철 720엔, 킨노유 800·긴노유 700엔(2관권 1,200), 롯코-아리마 로프웨이 1,400엔, 고베 숙소 5곳, 2인 경비 22만~35만원.",
+  "chars": 4568,
+  "aff": 10,
+  "per": 457,
+  "h2": 8,
   "indeg": 3
  },
  {
@@ -1137,7 +1185,7 @@
   "aff": 12,
   "per": 337,
   "h2": 7,
-  "indeg": 9
+  "indeg": 8
  },
  {
   "file": "kyoto-bustour-vs-diy.html",
@@ -1161,7 +1209,7 @@
   "aff": 8,
   "per": 591,
   "h2": 11,
-  "indeg": 10
+  "indeg": 13
  },
  {
   "file": "la-las-vegas-grand-canyon-course.html",
@@ -1236,6 +1284,18 @@
   "indeg": 8
  },
  {
+  "file": "madrid-toledo-segovia-3n4d-course.html",
+  "slug": "madrid-toledo-segovia-3n4d-course",
+  "title": "마드리드·톨레도·세고비아 3박4일 | 프라도 15유로 | 트립픽",
+  "h1": "프라도 15유로, 왕궁 18유로 — 무료 시간 은 조건이 다릅니다",
+  "desc": "마드리드 3박4일. 프라도 15유로·무료 시간, 왕궁 18유로, 톨레도 대성당 12유로, 세고비아 알카사르 7·10유로, 아반트·버스 요금과 2인 경비 계산.",
+  "chars": 4937,
+  "aff": 10,
+  "per": 494,
+  "h2": 8,
+  "indeg": 4
+ },
+ {
   "file": "malaysia-kuala-lumpur-2n3d-guide.html",
   "slug": "malaysia-kuala-lumpur-2n3d-guide",
   "title": "쿠알라룸푸르 2박3일 — KLIA 55링깃·바투동굴·페트로나스 (2026) | 트립픽",
@@ -1269,6 +1329,18 @@
   "aff": 7,
   "per": 524,
   "h2": 7,
+  "indeg": 7
+ },
+ {
+  "file": "milan-como-verona-course-guide.html",
+  "slug": "milan-como-verona-course-guide",
+  "title": "밀라노·꼬모·베로나 3박4일 | 최후의 만찬·두오모 테라스·말펜사 | 트립픽",
+  "h1": "밀라노 3박4일은 최후의 만찬 예약일이 결정합니다",
+  "desc": "밀라노·꼬모·베로나 3박4일. 말펜사 익스프레스 15유로(카도르나 37분), 두오모 테라스 계단 16·리프트 18유로, 최후의 만찬 15유로 예약법, 꼬모 유람선 12유로, 베로나 아레나 12유로.",
+  "chars": 4571,
+  "aff": 11,
+  "per": 416,
+  "h2": 8,
   "indeg": 6
  },
  {
@@ -1281,7 +1353,7 @@
   "aff": 14,
   "per": 311,
   "h2": 9,
-  "indeg": 4
+  "indeg": 5
  },
  {
   "file": "nagoya-3n4d-course-budget.html",
@@ -1293,7 +1365,19 @@
   "aff": 7,
   "per": 658,
   "h2": 7,
-  "indeg": 5
+  "indeg": 6
+ },
+ {
+  "file": "nagoya-ghibli-shirakawago-takayama-course.html",
+  "slug": "nagoya-ghibli-shirakawago-takayama-course",
+  "title": "지브리파크 티켓 7종·시라카와고 겨울 3박4일 | 트립픽",
+  "h1": "지브리파크는 예약일 이, 시라카와고는 버스 가 일정을 정합니다",
+  "desc": "지브리파크 티켓 7종 비교와 프리미엄·스탠다드 손익, 나고야에서 다카야마·시라카와고 가는 법(히다 6,140엔·노히버스 2,900엔), 2027 라이트업 4회 일정, 2인 경비.",
+  "chars": 7638,
+  "aff": 11,
+  "per": 694,
+  "h2": 12,
+  "indeg": 1
  },
  {
   "file": "narita-haneda-transfer.html",
@@ -1318,6 +1402,18 @@
   "per": 634,
   "h2": 6,
   "indeg": 7
+ },
+ {
+  "file": "newzealand-south-island-queenstown-milford.html",
+  "slug": "newzealand-south-island-queenstown-milford",
+  "title": "뉴질랜드 남섬 6박7일 | 밀포드 크루즈 179 | 트립픽",
+  "h1": "밀포드는 테아나우에서 , 퀸스타운은 곤돌라 69 에서 시작합니다",
+  "desc": "뉴질랜드 남섬 6박7일. NZeTA 17+IVL100, 밀포드사운드 크루즈 179·코치 236~319, 테아나우 글로우웜 154, 퀸스타운 곤돌라 69, 렌터카·엑시스·연료 비용.",
+  "chars": 4702,
+  "aff": 10,
+  "per": 470,
+  "h2": 8,
+  "indeg": 3
  },
  {
   "file": "nha-trang-dalat-3n4d-course.html",
@@ -1377,7 +1473,7 @@
   "aff": 7,
   "per": 351,
   "h2": 5,
-  "indeg": 18
+  "indeg": 21
  },
  {
   "file": "okinawa-3n4d-course.html",
@@ -1425,7 +1521,7 @@
   "aff": 7,
   "per": 389,
   "h2": 7,
-  "indeg": 9
+  "indeg": 10
  },
  {
   "file": "osaka-amazing-pass.html",
@@ -1461,7 +1557,7 @@
   "aff": 7,
   "per": 520,
   "h2": 8,
-  "indeg": 8
+  "indeg": 10
  },
  {
   "file": "osaka-kyoto-3n4d.html",
@@ -1473,7 +1569,7 @@
   "aff": 7,
   "per": 696,
   "h2": 8,
-  "indeg": 50
+  "indeg": 52
  },
  {
   "file": "osaka-usj-transfer.html",
@@ -1509,7 +1605,7 @@
   "aff": 21,
   "per": 315,
   "h2": 10,
-  "indeg": 11
+  "indeg": 10
  },
  {
   "file": "overseas-roaming-esim-install-troubleshooting.html",
@@ -1677,7 +1773,7 @@
   "aff": 7,
   "per": 529,
   "h2": 7,
-  "indeg": 6
+  "indeg": 7
  },
  {
   "file": "rome-vatican-colosseum-booking-guide.html",
@@ -1689,7 +1785,7 @@
   "aff": 7,
   "per": 549,
   "h2": 6,
-  "indeg": 7
+  "indeg": 10
  },
  {
   "file": "saipan-3n4d-course-budget.html",
@@ -1761,7 +1857,7 @@
   "aff": 11,
   "per": 500,
   "h2": 8,
-  "indeg": 46
+  "indeg": 48
  },
  {
   "file": "seoul-seongsu-bukchon-1d.html",
@@ -1869,7 +1965,7 @@
   "aff": 8,
   "per": 510,
   "h2": 12,
-  "indeg": 5
+  "indeg": 6
  },
  {
   "file": "spain-barcelona-madrid.html",
@@ -1881,7 +1977,7 @@
   "aff": 10,
   "per": 350,
   "h2": 6,
-  "indeg": 22
+  "indeg": 23
  },
  {
   "file": "spain-portugal-9-vs-11.html",
@@ -1920,6 +2016,18 @@
   "indeg": 3
  },
  {
+  "file": "swiss-travel-pass-vs-half-fare-guide.html",
+  "slug": "swiss-travel-pass-vs-half-fare-guide",
+  "title": "스위스 트래블 패스 vs 하프 페어 카드 | 2026 가격·손익 | 트립픽",
+  "h1": "스위스는 융프라우 를 가면 하프 페어 카드가 이깁니다",
+  "desc": "2026 스위스 트래블 패스(254·309·399·439·499프랑)와 하프 페어 카드 150프랑 비교. 융프라우 25%/50%, 고르너그라트·쉴트호른·골든패스, 일정별 손익 분기표.",
+  "chars": 6153,
+  "aff": 11,
+  "per": 559,
+  "h2": 10,
+  "indeg": 4
+ },
+ {
   "file": "switzerland-jungfrau-zermatt-pass.html",
   "slug": "switzerland-jungfrau-zermatt-pass",
   "title": "스위스 4박5일 — 융프라우·체르마트 패스 손익 | 트립픽",
@@ -1929,7 +2037,7 @@
   "aff": 7,
   "per": 561,
   "h2": 6,
-  "indeg": 8
+  "indeg": 10
  },
  {
   "file": "sydney-4n5d-course.html",
@@ -1953,7 +2061,7 @@
   "aff": 12,
   "per": 517,
   "h2": 8,
-  "indeg": 13
+  "indeg": 15
  },
  {
   "file": "taipei-food-route.html",
@@ -1977,7 +2085,7 @@
   "aff": 7,
   "per": 583,
   "h2": 11,
-  "indeg": 5
+  "indeg": 7
  },
  {
   "file": "taipei-yehliu.html",
@@ -2004,6 +2112,18 @@
   "indeg": 17
  },
  {
+  "file": "taiwan-hualien-yilan-east-coast-guide.html",
+  "slug": "taiwan-hualien-yilan-east-coast-guide",
+  "title": "대만 화롄·이란 1박2일 | 기차 583·타로코 | 트립픽",
+  "h1": "타로코는 부분 개방 , 대신 치싱탄 과 자오시가 있습니다",
+  "desc": "대만 동부 1박2일. 기차 583 TWD, 타로코 개방 현황(폐쇄 보행로·복구 2029~2031), 310선 154·250, 치싱탄, 자오시 온천 무료 족욕과 80 TWD 대중탕.",
+  "chars": 4854,
+  "aff": 11,
+  "per": 441,
+  "h2": 8,
+  "indeg": 1
+ },
+ {
   "file": "taiwan-souvenir-list.html",
   "slug": "taiwan-souvenir-list",
   "title": "대만 펑리수·기념품 리스트 2026 (치아더·써니힐스 가격, 유통기한 15일 주의) | 트립픽",
@@ -2013,7 +2133,7 @@
   "aff": 7,
   "per": 396,
   "h2": 5,
-  "indeg": 15
+  "indeg": 17
  },
  {
   "file": "taiwan-transport-thsr-guide.html",
@@ -2025,7 +2145,7 @@
   "aff": 7,
   "per": 573,
   "h2": 7,
-  "indeg": 9
+  "indeg": 12
  },
  {
   "file": "thailand-cities-comparison-guide.html",
@@ -2037,7 +2157,7 @@
   "aff": 7,
   "per": 522,
   "h2": 7,
-  "indeg": 10
+  "indeg": 12
  },
  {
   "file": "thailand-souvenir-list.html",
@@ -2061,7 +2181,7 @@
   "aff": 7,
   "per": 647,
   "h2": 8,
-  "indeg": 19
+  "indeg": 22
  },
  {
   "file": "tokyo-disney-parks.html",
@@ -2097,7 +2217,7 @@
   "aff": 7,
   "per": 424,
   "h2": 7,
-  "indeg": 16
+  "indeg": 18
  },
  {
   "file": "tokyo-kamakura-enoshima-daytrip.html",
@@ -2133,7 +2253,7 @@
   "aff": 7,
   "per": 417,
   "h2": 6,
-  "indeg": 38
+  "indeg": 40
  },
  {
   "file": "tokyo-winter-illumination-yearend-guide.html",
@@ -2217,7 +2337,7 @@
   "aff": 7,
   "per": 657,
   "h2": 8,
-  "indeg": 50
+  "indeg": 53
  },
  {
   "file": "travel-medication-rules-guide.html",
@@ -2328,6 +2448,18 @@
   "indeg": 7
  },
  {
+  "file": "venice-dolomites-northern-italy-course.html",
+  "slug": "venice-dolomites-northern-italy-course",
+  "title": "베네치아·돌로미티 4박5일 | 바포레토 9.50유로 | 트립픽",
+  "h1": "베네치아는 바포레토 , 돌로미티는 버스 가 예산을 정합니다",
+  "desc": "베네치아·돌로미티 4박5일. 바포레토 9.50·24시간 25유로, 곤돌라 90·110유로, 산마르코 10·두칼레 30유로, 2026 입장세 종료, 코르티나 버스 15유로, 케이블카 요금.",
+  "chars": 6010,
+  "aff": 11,
+  "per": 546,
+  "h2": 11,
+  "indeg": 4
+ },
+ {
   "file": "vietnam-4cities-comparison-guide.html",
   "slug": "vietnam-4cities-comparison-guide",
   "title": "베트남 4대 도시 비교 — 하노이·다낭·나트랑·푸꾸옥 계절·물가·숙소 (2026) | 트립픽",
@@ -2397,7 +2529,7 @@
   "aff": 11,
   "per": 361,
   "h2": 7,
-  "indeg": 9
+  "indeg": 10
  },
  {
   "file": "winter-december-best6.html",
@@ -2446,6 +2578,18 @@
   "per": 490,
   "h2": 7,
   "indeg": 16
+ },
+ {
+  "file": "yufuin-ryokan-beppu-hell-onsen-guide.html",
+  "slug": "yufuin-ryokan-beppu-hell-onsen-guide",
+  "title": "유후인 료칸·벳푸 지옥 7탕 | 공통권 2,400엔 | 트립픽",
+  "h1": "유후인 료칸은 전세탕 과 식사 시간 으로 갈립니다",
+  "desc": "유후인 료칸 고르는 5가지(전세탕·가이세키·원천·위치), 유후인노모리 예약법, 벳푸 지옥 7탕 비교와 공통권 2,400엔, 벳푸 온천·모래찜질 요금과 1박2일 일정.",
+  "chars": 4664,
+  "aff": 11,
+  "per": 424,
+  "h2": 8,
+  "indeg": 1
  },
  {
   "file": "zhangjiajie-special-terms.html",
