@@ -39,7 +39,7 @@ check('href="assets/site.css?v=62"' in index, "홈이 assets/site.css?v=62 를 �
 
 # 2. 크기·들여쓰기
 size = len(index.encode())
-check(size < 1_520_000, f"홈 HTML {size:,}B < 1,520,000B (상품 138건 반영)")
+check(size < 1_520_000, f"홈 HTML {size:,}B < 1,520,000B (상품 174건 반영)")
 masked = re.sub(r"<(script|style|pre|textarea)\b[^>]*>.*?</\1>", "", index, flags=re.S | re.I)
 lead = len(re.findall(r"(?m)^[ \t]+", masked))
 check(lead == 0, f"본문 들여쓰기 줄 {lead}개(기대 0)")
@@ -63,7 +63,7 @@ check(".pick-idx" in css and ".pidx" in css, "site.css 에 .pick-idx/.pidx 규�
 check(index.count('class="pick"') == 21, "코스 카드 21장 유지")
 check(index.count('class="cguide"') == 42, f"코스 가이드 링크 {index.count('class=\"cguide\"')}개(기대 42)")
 sm = (OUT / "sitemap.xml").read_text(encoding="utf-8")
-check(sm.count("<loc>") == 265, f"sitemap {sm.count('<loc>')} URL(기대 265)")
+check(sm.count("<loc>") == 271, f"sitemap {sm.count('<loc>')} URL(기대 271)")
 
 print()
 print("실패 없음" if not fails else "실패:\n  - " + "\n  - ".join(fails))

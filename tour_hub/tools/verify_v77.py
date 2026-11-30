@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""v77 검증 — 고검색량 가이드 8편 신규(217편·사이트맵 265).
+"""v77 검증 — 고검색량 가이드 8편 신규(217편·사이트맵 271).
 
     python3 tools/verify_v77.py
 
-1. 규모 — 가이드 217 · 허브 32 · 상품 138(도시 47) · 숙소 226(지역 53) · 사이트맵 265(core 15·hubs 32·guides 218)
+1. 규모 — 가이드 223 · 허브 32 · 상품 174(도시 47) · 숙소 226(지역 53) · 사이트맵 271(core 15·hubs 32·guides 218)
 2. 신규 8편 — 본문 4,000자·표 10개·h2 6개·FAQ 5문항·제휴 링크 10건·이미지 1200×800/OG 1200×630/WebP 720
    · 화면 FAQ 5문항(details.fq)·FAQPage JSON-LD 5문항·@FAQ 미치환 0
 3. 확인값 — 각 편의 핵심 숫자(요금·시각·시간)가 본문에 있는지
@@ -53,23 +53,23 @@ stays = load("stays.json")
 extra = load("guide_extra.json")["guides"]
 
 print("[1] 규모")
-check(len(guides) == 217, f"가이드 {len(guides)}편 (기대 217)")
+check(len(guides) == 223, f"가이드 {len(guides)}편 (기대 223)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳")
-check(len(tours["tours"]) == 138 and len(tours["cities"]) == 47, "제휴 상품 138건 · 도시 47곳")
+check(len(tours["tours"]) == 174 and len(tours["cities"]) == 47, "제휴 상품 174건 · 도시 47곳")
 check(len(stays["hotels"]) == 226 and len(stays["regions"]) == 53, "찐숙소 226곳 · 지역 53곳")
 
-print("[2] 사이트맵 265")
+print("[2] 사이트맵 271")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 265, f"sitemap.xml {len(locs)} URL (기대 265)")
+check(len(locs) == 271, f"sitemap.xml {len(locs)} URL (기대 271)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 idx = ET.fromstring(read(OUT / "sitemap-index.xml"))
 parts = [e.text for e in idx.findall("sm:sitemap/sm:loc", NS)]
 tot = 0
 for p in parts:
     tot += len(re.findall(r"<loc>", read(OUT / p.rsplit("/", 1)[-1])))
-check(len(parts) == 3 and tot == 265, f"sitemap-index {len(parts)}분할 합계 {tot}")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 218, "sitemap-guides 218")
+check(len(parts) == 3 and tot == 271, f"sitemap-index {len(parts)}분할 합계 {tot}")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 224, "sitemap-guides 224")
 
 print("[3] 신규 8편")
 NEW = {
@@ -148,12 +148,12 @@ for src, dst in BACK.items():
 
 print("[5] 표기")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("가이드 217편" in gi, "/guides/ 217편 표기")
+check("가이드 223편" in gi, "/guides/ 217편 표기")
 idx_items = json.loads(read(OUT / "search_index.json"))["items"]
 counts: dict = {}
 for it in idx_items:
     counts[it["k"]] = counts.get(it["k"], 0) + 1
-check(counts.get("guide") == 217, f"검색 색인 가이드 {counts.get('guide')}건")
+check(counts.get("guide") == 223, f"검색 색인 가이드 {counts.get('guide')}건")
 
 print("[6] 서치콘솔 action.md")
 act = read(Path("/workspace/scheduled-actions/🔍-구글-서치콘솔-색인-요청-재시도/action.md"))
@@ -167,4 +167,4 @@ if fails:
     for f in fails:
         print("  -", f)
     raise SystemExit(1)
-print(f"[verify_v77] PASS — 가이드 217 · 사이트맵 265 · 신규 8편(본문 4,000자·표 10+·FAQ 5)")
+print(f"[verify_v77] PASS — 가이드 223 · 사이트맵 271 · 신규 8편(본문 4,000자·표 10+·FAQ 5)")

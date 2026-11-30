@@ -181,7 +181,7 @@ function applyFilters() {
       const box = document.createElement('div');
       box.id = 'noResult';
       box.className = 'soon-strip';
-      box.innerHTML = '<h3>조건에 맞는 상품이 없습니다</h3><p>검색어나 필터를 조금 넓혀보세요. 전체 138개 상품 중에서 다시 찾아드릴게요.</p>'
+      box.innerHTML = '<h3>조건에 맞는 상품이 없습니다</h3><p>검색어나 필터를 조금 넓혀보세요. 전체 174개 상품 중에서 다시 찾아드릴게요.</p>'
         + (state.query ? '<a class="soon-link" href="guides/?q=' + encodeURIComponent(state.query) + '">가이드 전체에서 “' + state.query.replace(/[<>&"]/g, '') + '” 찾기 →</a>' : '');
       document.getElementById('sections').prepend(box);
     }

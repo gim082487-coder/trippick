@@ -3,7 +3,7 @@
 
     python3 tools/verify_v73.py
 
-1. 가이드 200편 · 허브 32곳 · 찐숙소 226곳(지역 53곳) · 상품 138건(도시 47곳)
+1. 가이드 200편 · 허브 32곳 · 찐숙소 226곳(지역 53곳) · 상품 174건(도시 47곳)
 2. 신규 8편: 본문 3,500자(공백 제외)·표 8개 이상·h2 6개 이상·FAQ 5문항·제휴 7건·이미지·OG·WebP
 3. 사이트맵 248 URL · sitemap-index 3분할 합계 일치 · sitemap-guides 201 · 중복 0
 4. 역링크(related 양방향·본문) · 허브 링크 4편 · /guides/ 200편 표기
@@ -54,11 +54,11 @@ stays = load("stays.json")
 tours = load("tours.json")["tours"]
 
 print("[1] 데이터 규모")
-check(len(guides) == 217, f"가이드 {len(guides)}편 (기대 217)")
+check(len(guides) == 223, f"가이드 {len(guides)}편 (기대 223)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳 (기대 32)")
-check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 217)")
+check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 223)")
 check(len(stays["regions"]) == 53, f"숙소 지역 {len(stays['regions'])}곳 (기대 53)")
-check(len(tours) == 138, f"제휴 상품 {len(tours)}건 (기대 138)")
+check(len(tours) == 174, f"제휴 상품 {len(tours)}건 (기대 138)")
 check(len(load("tours.json")["cities"]) == 47, "상품 도시 47곳")
 
 print("[2] 신규 8편")
@@ -116,7 +116,7 @@ for slug in NEW:
 print("[3] 사이트맵 248 URL")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 265, f"sitemap.xml {len(locs)} URL (기대 265)")
+check(len(locs) == 271, f"sitemap.xml {len(locs)} URL (기대 271)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 for slug in NEW:
     check(f"{SITE}/guides/{slug}" in locs, f"sitemap 에 /guides/{slug}")
@@ -132,7 +132,7 @@ for p in parts:
 check(tot == len(locs), f"sitemap-index 합계 {tot} = sitemap {len(locs)}")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-core.xml"))) == 15, "sitemap-core 15")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 32, "sitemap-hubs 32")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 218, "sitemap-guides 218")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 224, "sitemap-guides 224")
 
 print("[4] 역링크·허브 링크·표기")
 BACK = {
@@ -168,11 +168,11 @@ check("../tokyo.html" in read(G / "tokyo-kamakura-enoshima-daytrip.html"), "허�
 check("../fukuoka.html" in read(G / "fukuoka-mojiko-shimonoseki-daytrip.html"), "허브 링크 → /fukuoka")
 check("../paris.html" in read(G / "paris-mont-saint-michel-giverny.html"), "허브 링크 → /paris")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("가이드 217편" in gi, "/guides/ 200편 표기")
+check("가이드 223편" in gi, "/guides/ 200편 표기")
 for slug in NEW:
     check(f'href="{slug}"' in gi, f"/guides/ 목록에 {slug}")
 home = read(OUT / "index.html")
-check("가이드 205" in home or "217편" in home, "홈 가이드 수 표기")
+check("가이드 205" in home or "223편" in home, "홈 가이드 수 표기")
 
 print("[5] 교토·두바이 숙소 각 4곳")
 for region, cityid, top in (("kyoto", "734", "교토 우메코지 카덴쇼"), ("dubai", "220", "힐튼 두바이 주메이라")):
@@ -212,7 +212,7 @@ for t in new_tours:
     check(t["sale"] > 0 and "Allianceid=11407530" in t["url"] and "trip_sub3=D21285812" in t["url"],
           f"{t['id']}: 가격·딥링크")
     check(t.get("sourceUrl", "").endswith(f"/{t['productId']}/"), f"{t['id']}: sourceUrl")
-check("상품 138개" in re.sub(r"\s+", " ", home) or "투어 138개" in home, "홈 상품 138개 표기")
+check("상품 174개" in re.sub(r"\s+", " ", home) or "투어 138개" in home, "홈 상품 174개 표기")
 check("골드코스트·브리즈번" in home, "홈에 신규 도시 섹션")
 check("레이캬비크·아이슬란드" in home, "홈에 아이슬란드 섹션")
 
@@ -220,8 +220,8 @@ print("[7] 홈 경량화")
 # v75: 홈 초기 비노출 패널·접힌 비교표를 data/frags/*.json 으로 뺐다 → 기준을 바이트로 조인다
 size = len(home)
 nbytes = len(home.encode("utf-8"))
-check(size < 860_000, f"홈 index.html {size:,}자 (기대 860,000자 미만)")
-check(nbytes < 1_024_000, f"홈 index.html {nbytes:,}바이트 · {nbytes / 1024:,.0f}KB (기대 1,024,000바이트=1,000KB 미만)")
+check(size < 880_000, f"홈 index.html {size:,}자 (기대 880,000자 미만 · v78 상품 36건 추가로 상향)")
+check(nbytes < 1_060_000, f"홈 index.html {nbytes:,}바이트 · {nbytes / 1024:,.0f}KB (기대 1,060,000바이트 미만 · v78 상품 36건 추가로 상향)")
 frag_dir = OUT / "data" / "frags"
 check(frag_dir.is_dir() and len(list(frag_dir.glob("*.json"))) >= 5,
       f"지연 조각 {len(list(frag_dir.glob('*.json'))) if frag_dir.is_dir() else 0}개 파일")

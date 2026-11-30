@@ -48,9 +48,9 @@ hubs = load("city_hubs.json")["cities"]
 stays = load("stays.json")
 
 print("[1] 데이터 규모")
-check(len(guides) == 217, f"가이드 {len(guides)}편 (기대 217)")
+check(len(guides) == 223, f"가이드 {len(guides)}편 (기대 223)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳 (기대 32)")
-check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 217)")
+check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 223)")
 check(len(stays["regions"]) == 53, f"숙소 지역 {len(stays['regions'])}곳 (기대 53)")
 
 print("[2] 신규 2편")
@@ -96,7 +96,7 @@ for slug, tokens in NEW.items():
 print("[3] 사이트맵 227 URL")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 265, f"sitemap.xml {len(locs)} URL (기대 265)")
+check(len(locs) == 271, f"sitemap.xml {len(locs)} URL (기대 271)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 for slug in NEW:
     check(f"{SITE}/guides/{slug}" in locs, f"sitemap 에 /guides/{slug}")
@@ -111,7 +111,7 @@ for p in parts:
     print(f"    · {name}: {n}")
 check(tot == len(locs), f"sitemap-index 합계 {tot} = sitemap {len(locs)}")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 32, "sitemap-hubs 32")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 218, "sitemap-guides 218")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 224, "sitemap-guides 224")
 
 print("[4] 역링크·표기")
 BACK = {
@@ -125,11 +125,11 @@ BACK = {
 for src, dst in BACK.items():
     check(f"{dst}.html" in read(G / f"{src}.html"), f"역링크 {src} → {dst}")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("가이드 217편" in gi, "/guides/ 179편 표기")
+check("가이드 223편" in gi, "/guides/ 179편 표기")
 for slug in NEW:
     check(f'href="{slug}"' in gi, f"/guides/ 목록에 {slug}")
 home = read(OUT / "index.html")
-check("가이드 205" in home or "217편" in home, "홈 가이드 수 표기")
+check("가이드 205" in home or "223편" in home, "홈 가이드 수 표기")
 
 print("[5] 서치콘솔")
 act = read(Path("/workspace/scheduled-actions/🔍-구글-서치콘솔-색인-요청-재시도/action.md"))

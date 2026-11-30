@@ -369,7 +369,7 @@
   "aff": 12,
   "per": 558,
   "h2": 9,
-  "indeg": 16
+  "indeg": 18
  },
  {
   "file": "danang-hoian-rainy.html",
@@ -417,7 +417,7 @@
   "aff": 12,
   "per": 351,
   "h2": 7,
-  "indeg": 9
+  "indeg": 11
  },
  {
   "file": "egypt-cairo-luxor-tour-guide.html",
@@ -468,6 +468,18 @@
   "indeg": 17
  },
  {
+  "file": "europe-christmas-market-winter-course.html",
+  "slug": "europe-christmas-market-winter-course",
+  "title": "유럽 크리스마스 마켓 5곳 일정·물가·예산 | 트립픽",
+  "h1": "스트라스부르는 12월 24일 에, 프라하는 1월 6일 까지",
+  "desc": "유럽 크리스마스 마켓 5개 도시 기간·영업시간 비교, 스트라스부르 8개 시장, 콜마르 6개 시장, 빈 글뤼바인 가격과 머그 보증금, 3박5일·5박7일 일정과 2인 예산.",
+  "chars": 6352,
+  "aff": 11,
+  "per": 577,
+  "h2": 12,
+  "indeg": 2
+ },
+ {
   "file": "europe-ees-etias-guide.html",
   "slug": "europe-ees-etias-guide",
   "title": "유럽 EES 2026 시행·ETIAS 시행 시점 총정리 — 지문 4개·90/180일 자동 계산 | 트립픽",
@@ -477,7 +489,7 @@
   "aff": 7,
   "per": 526,
   "h2": 8,
-  "indeg": 51
+  "indeg": 52
  },
  {
   "file": "europe-night-train-ryanair-guide.html",
@@ -501,7 +513,7 @@
   "aff": 11,
   "per": 503,
   "h2": 8,
-  "indeg": 36
+  "indeg": 37
  },
  {
   "file": "europe-shopping-tax-refund.html",
@@ -513,7 +525,7 @@
   "aff": 7,
   "per": 503,
   "h2": 6,
-  "indeg": 24
+  "indeg": 27
  },
  {
   "file": "europe-train-eurail-vs-point.html",
@@ -525,7 +537,7 @@
   "aff": 11,
   "per": 435,
   "h2": 7,
-  "indeg": 45
+  "indeg": 47
  },
  {
   "file": "flight-cheap-booking-baggage.html",
@@ -873,7 +885,7 @@
   "aff": 10,
   "per": 370,
   "h2": 6,
-  "indeg": 18
+  "indeg": 19
  },
  {
   "file": "japan-convenience-store-must-buy.html",
@@ -897,7 +909,7 @@
   "aff": 11,
   "per": 453,
   "h2": 9,
-  "indeg": 11
+  "indeg": 13
  },
  {
   "file": "japan-esim.html",
@@ -993,7 +1005,7 @@
   "aff": 12,
   "per": 399,
   "h2": 8,
-  "indeg": 16
+  "indeg": 17
  },
  {
   "file": "japan-shinkansen-jr-pass-guide.html",
@@ -1005,7 +1017,7 @@
   "aff": 7,
   "per": 589,
   "h2": 7,
-  "indeg": 14
+  "indeg": 15
  },
  {
   "file": "japan-shopping-gift-list.html",
@@ -1125,7 +1137,7 @@
   "aff": 7,
   "per": 620,
   "h2": 7,
-  "indeg": 12
+  "indeg": 13
  },
  {
   "file": "kaohsiung-tainan-3n4d-course.html",
@@ -1293,7 +1305,7 @@
   "aff": 10,
   "per": 494,
   "h2": 8,
-  "indeg": 4
+  "indeg": 6
  },
  {
   "file": "malaysia-kuala-lumpur-2n3d-guide.html",
@@ -1341,7 +1353,7 @@
   "aff": 11,
   "per": 416,
   "h2": 8,
-  "indeg": 6
+  "indeg": 9
  },
  {
   "file": "munich-neuschwanstein-salzburg-course.html",
@@ -1413,7 +1425,7 @@
   "aff": 10,
   "per": 470,
   "h2": 8,
-  "indeg": 3
+  "indeg": 6
  },
  {
   "file": "nha-trang-dalat-3n4d-course.html",
@@ -1521,7 +1533,7 @@
   "aff": 7,
   "per": 389,
   "h2": 7,
-  "indeg": 10
+  "indeg": 9
  },
  {
   "file": "osaka-amazing-pass.html",
@@ -1533,7 +1545,7 @@
   "aff": 7,
   "per": 542,
   "h2": 7,
-  "indeg": 33
+  "indeg": 35
  },
  {
   "file": "osaka-food-route.html",
@@ -1545,7 +1557,7 @@
   "aff": 7,
   "per": 556,
   "h2": 6,
-  "indeg": 26
+  "indeg": 28
  },
  {
   "file": "osaka-kobe-nara-daytrip-guide.html",
@@ -1570,6 +1582,18 @@
   "per": 696,
   "h2": 8,
   "indeg": 52
+ },
+ {
+  "file": "osaka-namba-umeda-shopping-taxfree.html",
+  "slug": "osaka-namba-umeda-shopping-taxfree",
+  "title": "오사카 면세 리팬드 방식·난바 우메다 쇼핑 | 트립픽",
+  "h1": "11월 1일부터 공항에서 돌려받습니다",
+  "desc": "일본 면세 리팬드 방식 변경점과 환급 계산, 간사이공항 세관 확인 절차, 다이마루 우메다 면세카운터 10~20시·수수료 2.3%·5% 쿠폰, 난바·우메다 상권 비교와 쇼핑 예산.",
+  "chars": 4799,
+  "aff": 8,
+  "per": 600,
+  "h2": 9,
+  "indeg": 2
  },
  {
   "file": "osaka-usj-transfer.html",
@@ -1665,7 +1689,19 @@
   "aff": 7,
   "per": 599,
   "h2": 9,
-  "indeg": 13
+  "indeg": 15
+ },
+ {
+  "file": "paris-disneyland-ticket-transfer-guide.html",
+  "slug": "paris-disneyland-ticket-transfer-guide",
+  "title": "파리 디즈니랜드 티켓·RER A·대기줄·예산 | 트립픽",
+  "h1": "1일권은 52~150유로 , RER A는 2.55유로",
+  "desc": "파리 디즈니랜드 날짜지정·본플랑·리베르테 티켓 비교, 월별·요일별 가격, 운영 시간과 12월 31일, RER A 2.55유로와 공항 이동, 프리미어 액세스 가격, 2인 예산.",
+  "chars": 4530,
+  "aff": 8,
+  "per": 566,
+  "h2": 9,
+  "indeg": 5
  },
  {
   "file": "paris-london-5n7d.html",
@@ -1677,7 +1713,7 @@
   "aff": 10,
   "per": 453,
   "h2": 6,
-  "indeg": 42
+  "indeg": 43
  },
  {
   "file": "paris-metro-navigo-guide.html",
@@ -1689,7 +1725,7 @@
   "aff": 7,
   "per": 559,
   "h2": 6,
-  "indeg": 14
+  "indeg": 16
  },
  {
   "file": "paris-mont-saint-michel-giverny.html",
@@ -1737,7 +1773,7 @@
   "aff": 7,
   "per": 757,
   "h2": 8,
-  "indeg": 8
+  "indeg": 9
  },
  {
   "file": "phuket-3n4d-budget.html",
@@ -1773,7 +1809,7 @@
   "aff": 7,
   "per": 529,
   "h2": 7,
-  "indeg": 7
+  "indeg": 6
  },
  {
   "file": "rome-vatican-colosseum-booking-guide.html",
@@ -1785,7 +1821,7 @@
   "aff": 7,
   "per": 549,
   "h2": 6,
-  "indeg": 10
+  "indeg": 9
  },
  {
   "file": "saipan-3n4d-course-budget.html",
@@ -1809,7 +1845,7 @@
   "aff": 7,
   "per": 532,
   "h2": 7,
-  "indeg": 14
+  "indeg": 15
  },
  {
   "file": "sapporo-hokkaido-3n4d-winter.html",
@@ -1821,7 +1857,7 @@
   "aff": 11,
   "per": 618,
   "h2": 12,
-  "indeg": 18
+  "indeg": 20
  },
  {
   "file": "sapporo-otaru-biei-summer-course.html",
@@ -1836,6 +1872,18 @@
   "indeg": 4
  },
  {
+  "file": "sapporo-snow-festival-2027-guide.html",
+  "slug": "sapporo-snow-festival-2027-guide",
+  "title": "삿포로 눈축제 2027 날짜·회장·숙소·예산 | 트립픽",
+  "h1": "2027년은 2월 4~11일 , 쓰도무는 16시 에 닫습니다",
+  "desc": "2027 삿포로 눈축제 개최 요강과 오도리 정목별 대설상 배치, 쓰도무·스스키노 운영 시간, 신치토세공항 1,230엔, 2박3일·3박4일 일정과 2인 예산.",
+  "chars": 4516,
+  "aff": 8,
+  "per": 564,
+  "h2": 9,
+  "indeg": 1
+ },
+ {
   "file": "sapporo-winter.html",
   "slug": "sapporo-winter",
   "title": "삿포로 겨울 방한 준비물·예산 총정리 (2월 -8도 기준) | 트립픽",
@@ -1845,7 +1893,7 @@
   "aff": 7,
   "per": 378,
   "h2": 7,
-  "indeg": 26
+  "indeg": 27
  },
  {
   "file": "sea-grab-taxi-scam-guide.html",
@@ -1977,7 +2025,7 @@
   "aff": 10,
   "per": 350,
   "h2": 6,
-  "indeg": 23
+  "indeg": 24
  },
  {
   "file": "spain-portugal-9-vs-11.html",
@@ -2025,7 +2073,7 @@
   "aff": 11,
   "per": 559,
   "h2": 10,
-  "indeg": 4
+  "indeg": 3
  },
  {
   "file": "switzerland-jungfrau-zermatt-pass.html",
@@ -2181,7 +2229,7 @@
   "aff": 7,
   "per": 647,
   "h2": 8,
-  "indeg": 22
+  "indeg": 23
  },
  {
   "file": "tokyo-disney-parks.html",
@@ -2193,7 +2241,7 @@
   "aff": 11,
   "per": 472,
   "h2": 9,
-  "indeg": 13
+  "indeg": 15
  },
  {
   "file": "tokyo-food-route.html",
@@ -2217,7 +2265,7 @@
   "aff": 7,
   "per": 424,
   "h2": 7,
-  "indeg": 18
+  "indeg": 19
  },
  {
   "file": "tokyo-kamakura-enoshima-daytrip.html",
@@ -2230,6 +2278,18 @@
   "per": 583,
   "h2": 9,
   "indeg": 5
+ },
+ {
+  "file": "tokyo-newyear-yearend-hours-guide.html",
+  "slug": "tokyo-newyear-yearend-hours-guide",
+  "title": "도쿄 연말연시 영업시간·디즈니·초詣 총정리 | 트립픽",
+  "h1": "1월 1일은 백화점이 닫고 , 신사는 밤을 새웁니다",
+  "desc": "도쿄 12월 31일~1월 3일 백화점 영업시간과 초매 일정, 도쿄디즈니랜드 운영 시간·1일권 가격, 메이지신궁·나리타산 초詣 시간, 나리타공항 교통과 2인 예산.",
+  "chars": 4823,
+  "aff": 9,
+  "per": 536,
+  "h2": 10,
+  "indeg": 1
  },
  {
   "file": "tokyo-package-4d-vs-3d.html",
@@ -2253,7 +2313,7 @@
   "aff": 7,
   "per": 417,
   "h2": 6,
-  "indeg": 40
+  "indeg": 42
  },
  {
   "file": "tokyo-winter-illumination-yearend-guide.html",
@@ -2265,7 +2325,7 @@
   "aff": 7,
   "per": 782,
   "h2": 7,
-  "indeg": 1
+  "indeg": 3
  },
  {
   "file": "tongyeong-geoje-2d.html",
@@ -2457,7 +2517,7 @@
   "aff": 11,
   "per": 546,
   "h2": 11,
-  "indeg": 4
+  "indeg": 2
  },
  {
   "file": "vietnam-4cities-comparison-guide.html",
@@ -2469,7 +2529,7 @@
   "aff": 7,
   "per": 556,
   "h2": 8,
-  "indeg": 10
+  "indeg": 12
  },
  {
   "file": "vietnam-esim.html",
@@ -2481,7 +2541,7 @@
   "aff": 7,
   "per": 367,
   "h2": 7,
-  "indeg": 38
+  "indeg": 39
  },
  {
   "file": "vietnam-golf-54-vs-36.html",
@@ -2496,6 +2556,18 @@
   "indeg": 14
  },
  {
+  "file": "vietnam-phu-quoc-hon-thom-safari-guide.html",
+  "slug": "vietnam-phu-quoc-hon-thom-safari-guide",
+  "title": "푸꾸옥 혼똔섬·빈원더스·사파리 예산 | 트립픽",
+  "h1": "혼똔 케이블카 850,000동 , 콤보가 50만 동 쌉니다",
+  "desc": "푸꾸옥 혼똔섬 케이블카·빈원더스·사파리 공식 요금과 운영 시간, 케이블카 점심 운행 중단, 공항 이동 요금, 3박4일 일정과 2인 예산, 건기·우기 시기.",
+  "chars": 4535,
+  "aff": 9,
+  "per": 504,
+  "h2": 9,
+  "indeg": 3
+ },
+ {
   "file": "vietnam-souvenir-list.html",
   "slug": "vietnam-souvenir-list",
   "title": "베트남 다낭 기념품 리스트 2026 (한시장·롯데마트 G7·캐슈넛·건망고 시세) | 트립픽",
@@ -2505,7 +2577,7 @@
   "aff": 7,
   "per": 415,
   "h2": 5,
-  "indeg": 21
+  "indeg": 22
  },
  {
   "file": "visa-free-stay-duration-guide.html",
@@ -2565,7 +2637,7 @@
   "aff": 7,
   "per": 436,
   "h2": 10,
-  "indeg": 8
+  "indeg": 7
  },
  {
   "file": "yeosu-night-sea-2d.html",

@@ -3,7 +3,7 @@
 
     python3 tools/verify_v75.py
 
-1. 규모 — 가이드 205 · 허브 32 · 상품 138(도시 47) · 숙소 226(지역 53) · 사이트맵 253(core 15·hubs 32·guides 206)
+1. 규모 — 가이드 205 · 허브 32 · 상품 174(도시 47) · 숙소 226(지역 53) · 사이트맵 253(core 15·hubs 32·guides 206)
 2. 홈 경량화 — index.html 1,024,000바이트 미만 · 지연 조각 95개(data/frags 5파일) · assets/tp-frag.js · 홈에서 접힌 비교표 제거
 3. 신규 5편 — 본문 3,500자·표 8개·h2 6개·FAQ 5문항·제휴 링크 7건·이미지 1200×800/OG 1200×630/WebP 720·related 양방향
 4. /coupons — 11/30 마감 카드 2건과 안내 문단
@@ -53,15 +53,15 @@ stays = load("stays.json")
 extra = load("guide_extra.json")["guides"]
 
 print("[1] 규모")
-check(len(guides) == 217, f"가이드 {len(guides)}편 (기대 217)")
+check(len(guides) == 223, f"가이드 {len(guides)}편 (기대 223)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳")
-check(len(tours["tours"]) == 138 and len(tours["cities"]) == 47, "제휴 상품 138건 · 도시 47곳")
+check(len(tours["tours"]) == 174 and len(tours["cities"]) == 47, "제휴 상품 174건 · 도시 47곳")
 check(len(stays["hotels"]) == 226 and len(stays["regions"]) == 53, "찐숙소 226곳 · 지역 53곳")
 
 print("[2] 사이트맵 253")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 265, f"sitemap.xml {len(locs)} URL (기대 265)")
+check(len(locs) == 271, f"sitemap.xml {len(locs)} URL (기대 271)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 idx = ET.fromstring(read(OUT / "sitemap-index.xml"))
 parts = [e.text for e in idx.findall("sm:sitemap/sm:loc", NS)]
@@ -69,14 +69,14 @@ tot = 0
 for p in parts:
     n = len(re.findall(r"<loc>", read(OUT / p.rsplit("/", 1)[-1])))
     tot += n
-check(len(parts) == 3 and tot == 265, f"sitemap-index {len(parts)}분할 합계 {tot}")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 218, "sitemap-guides 218")
+check(len(parts) == 3 and tot == 271, f"sitemap-index {len(parts)}분할 합계 {tot}")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 224, "sitemap-guides 224")
 
 print("[3] 홈 경량화")
 home = read(OUT / "index.html")
 nbytes = len(home.encode("utf-8"))
-check(nbytes < 1_024_000, f"홈 index.html {nbytes:,}바이트 ({nbytes / 1024:,.0f}KB) — 기대 1,000KB(1,024,000B) 미만")
-check(nbytes < 1_010_000, f"홈 1,010,000바이트 미만 여유 ({1_024_000 - nbytes:,}B 남음)")
+check(nbytes < 1_060_000, f"홈 index.html {nbytes:,}바이트 ({nbytes / 1024:,.0f}KB) — 기대 1,060,000B 미만(v78 상품 36건 추가로 상향)")
+check(nbytes < 1_055_000, f"홈 1,055,000바이트 미만 여유 ({1_055_000 - nbytes:,}B 남음 · v78 상향)")
 frag_dir = OUT / "data" / "frags"
 frag_files = sorted(frag_dir.glob("*.json")) if frag_dir.is_dir() else []
 check(len(frag_files) == 5, f"지연 조각 파일 {len(frag_files)}개 (courses·foods·gifts·checklist·tables)")
@@ -92,11 +92,11 @@ check("cmp-osaka" in frag_all and '<table class="compare">' in frag_all["cmp-osa
 check("course-tokyo" in frag_all and "timeline" in frag_all["course-tokyo"], "조각에 도쿄 코스 타임라인 존재")
 check("food-bangkok" in frag_all, "조각에 방콕 맛집 패널 존재")
 # SEO 유지: 허브·투어·가이드·숙소 링크
-check(len(re.findall(r'<article class="pcard', home)) == 138, "홈 투어 카드 138장 유지")
+check(len(re.findall(r'<article class="pcard', home)) == 174, "홈 투어 카드 138장 유지")
 check('href="stays"' in home or "stays.html" in home, "홈 숙소 링크 유지")
 check(len(set(re.findall(r'href="guides/([^"#?]+)"', home))) >= 30, "홈 가이드 링크 30종 이상 유지")
 check('"@type":"FAQPage"' in home or '"@type": "FAQPage"' in home, "홈 JSON-LD FAQPage 유지")
-check(home.count('data-wish="tour:') == 138 and "data-wish-item" not in home.split('id="tpBundles"')[0][:0] + home, "홈 찜 버튼 138(인라인 JSON 제거)")
+check(home.count('data-wish="tour:') == 174 and "data-wish-item" not in home.split('id="tpBundles"')[0][:0] + home, "홈 찜 버튼 138(인라인 JSON 제거)")
 js43 = read(OUT / "assets" / "tp-v43.js")
 check("function domWish(" in js43, "tp-v43.js 에 카드 DOM 기반 domWish()")
 
@@ -166,14 +166,14 @@ check("cpn-today-note" in cp and "홋카이도투어5%" in cp, "페이지 상단
 
 print("[7] 표기")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("가이드 217편" in gi, "/guides/ 217편 표기")
+check("가이드 223편" in gi, "/guides/ 217편 표기")
 flat = re.sub(r"\s+", " ", home)
-check("가이드 205" in home or "217편" in flat, "홈 가이드 수 표기")
+check("가이드 205" in home or "223편" in flat, "홈 가이드 수 표기")
 idx = json.loads(read(OUT / "search_index.json"))["items"]
 counts = {}
 for it in idx:
     counts[it["k"]] = counts.get(it["k"], 0) + 1
-check(counts.get("guide") == 217, f"검색 색인 가이드 {counts.get('guide')}건")
+check(counts.get("guide") == 223, f"검색 색인 가이드 {counts.get('guide')}건")
 
 print("[8] 서치콘솔 action.md")
 act = read(Path("/workspace/scheduled-actions/🔍-구글-서치콘솔-색인-요청-재시도/action.md"))
