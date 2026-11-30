@@ -1799,6 +1799,9 @@ def render_tripcom(tc: dict, klook: dict | None = None) -> str:
 
     네이버·쿠팡 링크와 섞지 않고 이 섹션 안에서만 노출한다.
     숙소 카드는 data-tags·data-city 를 달아 필터 탭과 지역 섹션의 딥링크가 같은 카드를 가리키게 한다.
+    v79: 입장권·공항픽업·eSIM·공항철도 카드 더미(179장, 합계 60KB)는 첫 화면 파싱에서 빼고
+    data/frags/tripcom.json 으로 옮긴다. 자리(div.lz)는 tp-frag.js 가 이 섹션이 화면 1,200px
+    앞에 오면 채우므로, 스크롤로 내려가는 사용자에게는 빈 곳이 보이지 않는다.
     """
     flights = "".join(
         f'<a class="tc-flight" href="{esc(f["url"])}" target="_blank" rel="noopener sponsored">'
@@ -1864,24 +1867,24 @@ def render_tripcom(tc: dict, klook: dict | None = None) -> str:
     </div>
     <div class="tc-group tc-group--act" data-tc-group="ticket" id="tcTickets">
       <div class="ess-ghead"><h3>🎟️ 입장권·액티비티</h3><span class="n">{len(tickets)}</span><span class="line" aria-hidden="true"></span><span class="ess-gnote">{esc(ticket_order)} · 한국어 페이지</span></div>
-      <div class="tc-acts">{ticket_cards}</div>
+      {frag("tc-ticket-acts", "tripcom.json", f'<div class="tc-acts">{ticket_cards}</div>', "near")}
       <p class="ess-cp-note">파크·전망대·크루즈별 실제 판매 상품과 가격은 트립닷컴 페이지에서 날짜를 넣어야 확정됩니다. 예약·결제는 트립닷컴에서 그대로 이루어지고, 트립픽은 가격에 아무것도 더하지 않습니다.</p>
     </div>
     {resort_html}
     {klook_html}
     <div class="tc-group tc-group--act" data-tc-group="transport" id="tcTransfers">
       <div class="ess-ghead"><h3>🚗 공항픽업·렌터카</h3><span class="n">{len(transfers) + len(cars)}</span><span class="line" aria-hidden="true"></span><span class="ess-gnote">{esc(transfer_order)}{" · 렌터카 " + str(len(cars)) + "곳" if cars else ""}</span></div>
-      <div class="tc-acts">{pickup_cards}</div>
+      {frag("tc-pickup-acts", "tripcom.json", f'<div class="tc-acts">{pickup_cards}</div>', "near")}
       <p class="ess-cp-note">공항픽업은 도착 공항과 시내 목적지를, 렌터카는 인수·반납 지점과 날짜를 넣어야 실제 요금이 나옵니다. 표시 요금은 트립닷컴 페이지 기준이고 차종·시간대에 따라 달라집니다. {esc(acts.get("rate", ""))}</p>
     </div>
     <div class="tc-group tc-group--act" data-tc-group="esim" id="tcEsim">
       <div class="ess-ghead"><h3>📶 eSIM·유심</h3><span class="n">{len(esims)}</span><span class="line" aria-hidden="true"></span><span class="ess-gnote">도착 전 설치 · 무료 취소 조건은 상품마다 다릅니다</span></div>
-      <div class="tc-acts">{esim_cards}</div>
+      {frag("tc-esim-acts", "tripcom.json", f'<div class="tc-acts">{esim_cards}</div>', "near")}
       <p class="ess-cp-note">eSIM은 기기가 eSIM을 지원해야 하고, 설치에 인터넷이 필요해 출발 6~12시간 전 설치가 안전합니다. 1일 500MB·1GB·2GB와 총량형이 같이 팔리므로, 테더링이 필요한 날이 있으면 무제한형을 고르세요.</p>
     </div>
     <div class="tc-group tc-group--act" data-tc-group="rail" id="tcRail">
       <div class="ess-ghead"><h3>🚄 공항철도·기차표</h3><span class="n">{len(rails)}</span><span class="line" aria-hidden="true"></span><span class="ess-gnote">나리타 스카이라이너 · 간사이공항 라피트</span></div>
-      <div class="tc-acts">{rail_cards}</div>
+      {frag("tc-rail-acts", "tripcom.json", f'<div class="tc-acts">{rail_cards}</div>', "near")}
       <p class="ess-cp-note">공항철도는 전자 바우처를 역 발매기·창구에서 실물 승차권으로 교환하는 방식입니다. 같은 구간을 현장에서 사는 값과 비교하려면 공항 이동 가이드를 함께 보세요.</p>
     </div>"""
 

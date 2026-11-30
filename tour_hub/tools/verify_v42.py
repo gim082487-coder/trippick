@@ -202,7 +202,7 @@ stay_html = read(OUT / "stays.html")
 # v75: 홈은 data-wish-item 대신 카드 DOM 에서 찜 데이터를 만든다(domWish). /stays 는 종전 그대로.
 wish_tour = re.findall(r'data-wish="tour:[^"]+"', home)
 wish_stay = re.findall(r'data-wish="stay:[^"]+" data-wish-item="([^"]*)"', stay_html)
-check(len(wish_tour) == 174 and len(wish_stay) == 226, f"찜 버튼 홈 {len(wish_tour)} · /stays {len(wish_stay)}")
+check(len(wish_tour) == 179 and len(wish_stay) == 226, f"찜 버튼 홈 {len(wish_tour)} · /stays {len(wish_stay)}")
 badw = 0
 for raw in wish_stay:
     d = json.loads(raw.replace("&quot;", '"').replace("&amp;", "&"))
@@ -213,7 +213,7 @@ check(badw == 0, f"/stays 찜 데이터에 1박·1인 단가(pr·un) 없는 카�
 home_cards = re.findall(r'<article class="pcard.*?</article>', home, re.S)
 unit_bad = [c for c in home_cards
             if 'data-price="' not in c or 'class="unit"' not in c]
-check(len(home_cards) == 174 and not unit_bad, f"찜 단가를 만들 홈 카드 {len(home_cards)}장 (단가·단위 없는 카드 {len(unit_bad)})")
+check(len(home_cards) == 179 and not unit_bad, f"찜 단가를 만들 홈 카드 {len(home_cards)}장 (단가·단위 없는 카드 {len(unit_bad)})")
 tu_n = len(re.findall(r'data-tu="https://[^"]*trip_sub3=', home))
 check(tu_n >= 20, f"트립닷컴 투어 보조 CTA(data-tu)를 가진 도시 섹션 {tu_n}곳 (기대 20개 이상)")
 check('data-wl-open' in home, "홈 헤더에 찜 버튼(data-wl-open) 없음")

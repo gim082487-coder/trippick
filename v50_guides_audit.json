@@ -9,7 +9,7 @@
   "aff": 9,
   "per": 759,
   "h2": 11,
-  "indeg": 53
+  "indeg": 54
  },
  {
   "file": "airport-checkin-customs-guide.html",
@@ -21,7 +21,7 @@
   "aff": 7,
   "per": 645,
   "h2": 8,
-  "indeg": 35
+  "indeg": 38
  },
  {
   "file": "airport-lounge-card-guide.html",
@@ -177,7 +177,7 @@
   "aff": 7,
   "per": 659,
   "h2": 7,
-  "indeg": 13
+  "indeg": 14
  },
  {
   "file": "bohol-3n4d-course.html",
@@ -213,7 +213,7 @@
   "aff": 7,
   "per": 524,
   "h2": 7,
-  "indeg": 21
+  "indeg": 22
  },
  {
   "file": "busan-yacht.html",
@@ -321,7 +321,7 @@
   "aff": 11,
   "per": 414,
   "h2": 6,
-  "indeg": 42
+  "indeg": 47
  },
  {
   "file": "daebudo-daytrip-1n2d-course.html",
@@ -345,7 +345,7 @@
   "aff": 7,
   "per": 582,
   "h2": 7,
-  "indeg": 1
+  "indeg": 2
  },
  {
   "file": "danang-food-route.html",
@@ -369,7 +369,7 @@
   "aff": 12,
   "per": 558,
   "h2": 9,
-  "indeg": 18
+  "indeg": 19
  },
  {
   "file": "danang-hoian-rainy.html",
@@ -393,7 +393,7 @@
   "aff": 19,
   "per": 295,
   "h2": 9,
-  "indeg": 13
+  "indeg": 14
  },
  {
   "file": "dubai-stopover-3n4d-guide.html",
@@ -597,7 +597,7 @@
   "aff": 11,
   "per": 507,
   "h2": 9,
-  "indeg": 24
+  "indeg": 26
  },
  {
   "file": "fukuoka-yufuin.html",
@@ -609,7 +609,7 @@
   "aff": 7,
   "per": 447,
   "h2": 7,
-  "indeg": 25
+  "indeg": 27
  },
  {
   "file": "gangwon-bustour.html",
@@ -705,7 +705,7 @@
   "aff": 7,
   "per": 545,
   "h2": 7,
-  "indeg": 19
+  "indeg": 20
  },
  {
   "file": "hakone-kawaguchiko-fuji-onsen-course.html",
@@ -784,10 +784,10 @@
   "slug": "hongkong-macau-3n4d-course",
   "title": "홍콩·마카오 3박4일 코스 — 교통·숙소·2인 경비 (2026) | 트립픽",
   "h1": "홍콩·마카오 3박4일, 셔틀 65홍콩달러 와 페리 194의 차이",
-  "desc": "홍콩·마카오 3박4일 코스를 에어포트익스프레스 73~120홍콩달러, 대교 셔틀 65·페리 194홍콩달러, 옥토퍼스 200, 피크트램 116, 디즈니 669~939홍콩달러로 계산했습니다. 숙소 실제 가격과 2인 현지 경비까지 2026년 11월 기준.",
-  "chars": 5796,
+  "desc": "홍콩·마카오 3박4일 코스를 에어포트익스프레스 73~120홍콩달러, 대교 셔틀 65·페리 194홍콩달러, 옥토퍼스 대여형 200·판매형 39, 피크트램 116으로 계산했습니다. 홍콩 2박·마카오 1박 숙소와 2인 경비까지 2026-11-30 확인값.",
+  "chars": 6127,
   "aff": 11,
-  "per": 527,
+  "per": 557,
   "h2": 10,
   "indeg": 23
  },
@@ -796,10 +796,10 @@
   "slug": "hongkong-octopus-ael-guide",
   "title": "홍콩 교통 총정리 — 공항철도 요금·2~4인 그룹티켓·옥토퍼스·A21 버스 (2026) | 트립픽",
   "h1": "홍콩 공항철도, 2인 그룹이면 HK$170",
-  "desc": "홍콩 교통(2026-11). AEL 홍콩역 120·가우룽 105·칭이 73, 그룹 2/3/4인 170/230/280, 옥토퍼스 150, A21 34.6·N21 23.8, 3박4일 2인 12만~18만 원.",
-  "chars": 3860,
+  "desc": "홍콩 교통(2026-11-30 확인). AEL 홍콩역 120·가우룽 105·칭이 73, 그룹 2/3/4인 170/230/280, 옥토퍼스 대여형 200·판매형 39, A21 34.6·N21 23.8, 3박4일 2인 14만~20만 원.",
+  "chars": 4265,
   "aff": 7,
-  "per": 551,
+  "per": 609,
   "h2": 6,
   "indeg": 7
  },
@@ -816,6 +816,18 @@
   "indeg": 21
  },
  {
+  "file": "incheon-airport-fast-track-t1-t2-guide.html",
+  "slug": "incheon-airport-fast-track-t1-t2-guide",
+  "title": "인천공항 출국 수속 — 스마트패스·SES·우대출구 | 트립픽",
+  "h1": "인천공항 출국, 스마트패스는 출국장 입구 만 줄여 줍니다",
+  "desc": "인천공항 T1·T2 출국 절차를 스마트패스·자동출입국심사(SES)·교통약자·다자녀 우대출구로 나눠 정리했습니다. 등록 조건, 전용 출국장 위치, 공항철도·리무진·심야버스 요금과 07시 비행기 첫차 계산까지 2026-11-30 확인값.",
+  "chars": 5961,
+  "aff": 6,
+  "per": 994,
+  "h2": 9,
+  "indeg": 5
+ },
+ {
   "file": "incheon-airport-parking-bus.html",
   "slug": "incheon-airport-parking-bus",
   "title": "인천공항 주차·예약주차·발렛·심야버스 총정리 2026 | 트립픽",
@@ -825,7 +837,7 @@
   "aff": 7,
   "per": 741,
   "h2": 8,
-  "indeg": 8
+  "indeg": 9
  },
  {
   "file": "incheon-airport-smartpass-lounge.html",
@@ -837,7 +849,7 @@
   "aff": 9,
   "per": 531,
   "h2": 7,
-  "indeg": 11
+  "indeg": 12
  },
  {
   "file": "incheon-yeongjongdo-2d.html",
@@ -849,7 +861,7 @@
   "aff": 11,
   "per": 414,
   "h2": 8,
-  "indeg": 10
+  "indeg": 11
  },
  {
   "file": "international-driving-permit-guide.html",
@@ -909,7 +921,7 @@
   "aff": 11,
   "per": 453,
   "h2": 9,
-  "indeg": 13
+  "indeg": 14
  },
  {
   "file": "japan-esim.html",
@@ -933,7 +945,7 @@
   "aff": 11,
   "per": 438,
   "h2": 9,
-  "indeg": 36
+  "indeg": 38
  },
  {
   "file": "japan-mobile-suica-pasmo-icoca-guide.html",
@@ -1005,7 +1017,7 @@
   "aff": 12,
   "per": 399,
   "h2": 8,
-  "indeg": 17
+  "indeg": 18
  },
  {
   "file": "japan-shinkansen-jr-pass-guide.html",
@@ -1017,7 +1029,19 @@
   "aff": 7,
   "per": 589,
   "h2": 7,
-  "indeg": 15
+  "indeg": 18
+ },
+ {
+  "file": "japan-shinkansen-smart-ex-luggage-guide.html",
+  "slug": "japan-shinkansen-smart-ex-luggage-guide",
+  "title": "신칸센 스마트EX 예약·특대 수하물·좌석 요금 | 트립픽",
+  "h1": "신칸센 특대 수하물, 예약은 무료 인데 안 하면 1,000엔입니다",
+  "desc": "신칸센 스마트EX 요금표와 특대 수하물 규정을 2026-11-30 확인값으로 정리했습니다. 구간별 자유석·지정석·그린차, 시즌 변동, EX 하야토쿠 21·7, 캐리어 크기별 판정, 예약 실수까지.",
+  "chars": 4366,
+  "aff": 7,
+  "per": 624,
+  "h2": 7,
+  "indeg": 2
  },
  {
   "file": "japan-shopping-gift-list.html",
@@ -1041,7 +1065,7 @@
   "aff": 8,
   "per": 467,
   "h2": 8,
-  "indeg": 6
+  "indeg": 9
  },
  {
   "file": "japan-souvenir-list.html",
@@ -1101,7 +1125,7 @@
   "aff": 7,
   "per": 406,
   "h2": 6,
-  "indeg": 22
+  "indeg": 21
  },
  {
   "file": "jeju-east-west-rental-car-course.html",
@@ -1173,7 +1197,19 @@
   "aff": 8,
   "per": 485,
   "h2": 9,
-  "indeg": 4
+  "indeg": 6
+ },
+ {
+  "file": "korea-tax-free-overseas-card-dcc-guide.html",
+  "slug": "korea-tax-free-overseas-card-dcc-guide",
+  "title": "해외결제 DCC 차단·트래블카드·면세한도 | 트립픽",
+  "h1": "원화로 결제하면 3~8% 를 더 냅니다",
+  "desc": "해외결제 DCC 3~8% 구조와 차단 방법, 트래블카드 5종 조건 비교, 해외 ATM·원화 환급 수수료, 입국 면세한도 800달러와 주류·담배·향수 기준, 자진신고 감면 계산을 2026-11-30 확인값으로.",
+  "chars": 4375,
+  "aff": 7,
+  "per": 625,
+  "h2": 6,
+  "indeg": 3
  },
  {
   "file": "kota-kinabalu-3n4d-course.html",
@@ -1186,6 +1222,18 @@
   "per": 567,
   "h2": 7,
   "indeg": 4
+ },
+ {
+  "file": "kumamoto-aso-mount-kurokawa-onsen-course.html",
+  "slug": "kumamoto-aso-mount-kurokawa-onsen-course",
+  "title": "구마모토·아소·쿠로카와 온천 2박3일 코스 | 트립픽",
+  "h1": "아소 화구는 지금 못 봅니다 — 쿠사센리·쿠로카와 로 갑니다",
+  "desc": "구마모토 2박3일을 아소 화구 규제(2026-11 레벨 2)에 맞춰 다시 짰습니다. 아소 등산선·규슈횡단버스 시각과 요금, 쿠로카와 입욕 테가타, 렌터카 비교, 2인 예산까지.",
+  "chars": 4610,
+  "aff": 7,
+  "per": 659,
+  "h2": 8,
+  "indeg": 1
  },
  {
   "file": "kyoto-2n3d-course-budget.html",
@@ -1221,7 +1269,7 @@
   "aff": 8,
   "per": 591,
   "h2": 11,
-  "indeg": 13
+  "indeg": 16
  },
  {
   "file": "la-las-vegas-grand-canyon-course.html",
@@ -1581,7 +1629,7 @@
   "aff": 7,
   "per": 696,
   "h2": 8,
-  "indeg": 52
+  "indeg": 55
  },
  {
   "file": "osaka-namba-umeda-shopping-taxfree.html",
@@ -1877,9 +1925,9 @@
   "title": "삿포로 눈축제 2027 날짜·회장·숙소·예산 | 트립픽",
   "h1": "2027년은 2월 4~11일 , 쓰도무는 16시 에 닫습니다",
   "desc": "2027 삿포로 눈축제 개최 요강과 오도리 정목별 대설상 배치, 쓰도무·스스키노 운영 시간, 신치토세공항 1,230엔, 2박3일·3박4일 일정과 2인 예산.",
-  "chars": 4516,
+  "chars": 4523,
   "aff": 8,
-  "per": 564,
+  "per": 565,
   "h2": 9,
   "indeg": 1
  },
@@ -1905,7 +1953,7 @@
   "aff": 11,
   "per": 500,
   "h2": 8,
-  "indeg": 48
+  "indeg": 49
  },
  {
   "file": "seoul-seongsu-bukchon-1d.html",
@@ -1917,7 +1965,19 @@
   "aff": 7,
   "per": 507,
   "h2": 6,
-  "indeg": 23
+  "indeg": 26
+ },
+ {
+  "file": "seoul-yeouido-hannam-seongsu-2n3d-course.html",
+  "slug": "seoul-yeouido-hannam-seongsu-2n3d-course",
+  "title": "서울 2박3일 코스 — 성수·한남·여의도·경복궁 | 트립픽",
+  "h1": "서울 2박3일, 강북과 강남을 언제 넘느냐 가 절반입니다",
+  "desc": "서울 2박3일 코스를 권역별로 끊어 정리했습니다. 일자별 시간표, 궁궐 요금·휴관, 북촌 관람시간, 한강·전망대 요금, 숙소 2박 실제 최저가와 2인 예산까지 2026-11-30 확인값.",
+  "chars": 4311,
+  "aff": 5,
+  "per": 862,
+  "h2": 9,
+  "indeg": 4
  },
  {
   "file": "shanghai-2n3d-3n4d-course.html",
@@ -2109,7 +2169,7 @@
   "aff": 12,
   "per": 517,
   "h2": 8,
-  "indeg": 15
+  "indeg": 16
  },
  {
   "file": "taipei-food-route.html",
@@ -2133,7 +2193,7 @@
   "aff": 7,
   "per": 583,
   "h2": 11,
-  "indeg": 7
+  "indeg": 8
  },
  {
   "file": "taipei-yehliu.html",
@@ -2145,7 +2205,7 @@
   "aff": 7,
   "per": 391,
   "h2": 7,
-  "indeg": 23
+  "indeg": 25
  },
  {
   "file": "taiwan-hongkong-gift-list.html",
@@ -2172,6 +2232,18 @@
   "indeg": 1
  },
  {
+  "file": "taiwan-lucky-land-5000-ntd-guide.html",
+  "slug": "taiwan-lucky-land-5000-ntd-guide",
+  "title": "대만 여행지원금 2026 신청·수령·사용처 | 트립픽",
+  "h1": "대만 럭키랜드는 끝났고, 2026년 10월 부터 새 사업입니다",
+  "desc": "대만 여행지원금을 2026-11-30 공식 사이트로 확인했습니다. 기존 럭키랜드와 달라진 점, 재방문·동행 자격, 등록 입력 항목, 추첨·당첨·24시간 인증·7-ELEVEN 수령 절차, 사용처까지.",
+  "chars": 4325,
+  "aff": 6,
+  "per": 721,
+  "h2": 8,
+  "indeg": 1
+ },
+ {
   "file": "taiwan-souvenir-list.html",
   "slug": "taiwan-souvenir-list",
   "title": "대만 펑리수·기념품 리스트 2026 (치아더·써니힐스 가격, 유통기한 15일 주의) | 트립픽",
@@ -2181,7 +2253,7 @@
   "aff": 7,
   "per": 396,
   "h2": 5,
-  "indeg": 17
+  "indeg": 19
  },
  {
   "file": "taiwan-transport-thsr-guide.html",
@@ -2193,7 +2265,19 @@
   "aff": 7,
   "per": 573,
   "h2": 7,
-  "indeg": 12
+  "indeg": 14
+ },
+ {
+  "file": "takamatsu-naoshima-art-island-course.html",
+  "slug": "takamatsu-naoshima-art-island-course",
+  "title": "다카마쓰·나오시마 2박3일 — 페리·지추 예약 | 트립픽",
+  "h1": "나오시마는 배 시간 이 일정을 정합니다",
+  "desc": "다카마쓰·나오시마 예술섬 2박3일 코스입니다. 페리·고속선 시각과 요금, 지추·이에·미나미데라 예약 규칙, 데시마 겨울 휴관, 사누키 우동 가격과 2인 예산까지 2026-11-30 확인값.",
+  "chars": 4133,
+  "aff": 7,
+  "per": 590,
+  "h2": 9,
+  "indeg": 1
  },
  {
   "file": "thailand-cities-comparison-guide.html",
@@ -2229,7 +2313,7 @@
   "aff": 7,
   "per": 647,
   "h2": 8,
-  "indeg": 23
+  "indeg": 25
  },
  {
   "file": "tokyo-disney-parks.html",
@@ -2265,7 +2349,7 @@
   "aff": 7,
   "per": 424,
   "h2": 7,
-  "indeg": 19
+  "indeg": 21
  },
  {
   "file": "tokyo-kamakura-enoshima-daytrip.html",
@@ -2285,9 +2369,9 @@
   "title": "도쿄 연말연시 영업시간·디즈니·초詣 총정리 | 트립픽",
   "h1": "1월 1일은 백화점이 닫고 , 신사는 밤을 새웁니다",
   "desc": "도쿄 12월 31일~1월 3일 백화점 영업시간과 초매 일정, 도쿄디즈니랜드 운영 시간·1일권 가격, 메이지신궁·나리타산 초詣 시간, 나리타공항 교통과 2인 예산.",
-  "chars": 4823,
+  "chars": 4840,
   "aff": 9,
-  "per": 536,
+  "per": 538,
   "h2": 10,
   "indeg": 1
  },
@@ -2301,7 +2385,7 @@
   "aff": 7,
   "per": 470,
   "h2": 7,
-  "indeg": 18
+  "indeg": 19
  },
  {
   "file": "tokyo-subway-ticket.html",
@@ -2349,7 +2433,7 @@
   "aff": 7,
   "per": 516,
   "h2": 7,
-  "indeg": 7
+  "indeg": 6
  },
  {
   "file": "travel-card-fees-comparison.html",
@@ -2361,7 +2445,7 @@
   "aff": 7,
   "per": 833,
   "h2": 11,
-  "indeg": 34
+  "indeg": 37
  },
  {
   "file": "travel-card-packing-guide.html",
@@ -2541,7 +2625,7 @@
   "aff": 7,
   "per": 367,
   "h2": 7,
-  "indeg": 39
+  "indeg": 41
  },
  {
   "file": "vietnam-golf-54-vs-36.html",
@@ -2553,7 +2637,19 @@
   "aff": 7,
   "per": 392,
   "h2": 6,
-  "indeg": 14
+  "indeg": 15
+ },
+ {
+  "file": "vietnam-grab-payment-card-scam-guide.html",
+  "slug": "vietnam-grab-payment-card-scam-guide",
+  "title": "베트남 그랩 결제 4%·공항 픽업·택시 사기 | 트립픽",
+  "h1": "베트남 그랩, 해외 카드는 4% 더 나갑니다",
+  "desc": "베트남 그랩 결제 수수료 4%와 현금 비교, 공항별 픽업 레인, 미터 조작·가짜 기사 대처, 다낭–호이안·다낭–후에 등 도시 간 이동 요금을 2026-11-30 확인값으로 정리했습니다.",
+  "chars": 4765,
+  "aff": 6,
+  "per": 794,
+  "h2": 7,
+  "indeg": 1
  },
  {
   "file": "vietnam-phu-quoc-hon-thom-safari-guide.html",

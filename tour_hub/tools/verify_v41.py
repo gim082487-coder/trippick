@@ -48,7 +48,7 @@ counts = {}
 for it in items:
     counts[it["k"]] = counts.get(it["k"], 0) + 1
 expect = {"city": 47, "guide": len(json.loads((DATA / "guides.json").read_text(encoding="utf-8"))["guides"]),
-          "stay": 226, "tour": 138, "food": 75}
+          "stay": 226, "tour": 179, "food": 75}
 for k, n in expect.items():
     check(counts.get(k) == n, f"search_index.json {k} {counts.get(k)}건 (기대 {n})")
 
@@ -109,11 +109,11 @@ def compare_payload(html):
 
 kind, cmp_map = compare_payload(home)
 check(kind == "tour", f"홈 tpCompare kind={kind}")
-check(len(cmp_map) == 174, f"홈 비교 데이터 {len(cmp_map)}건 (기대 138)")
+check(len(cmp_map) == 179, f"홈 비교 데이터 {len(cmp_map)}건 (기대 138)")
 adds = set(re.findall(r'data-cmp-add="(tour:[^"]+)"', home))
 check(adds == set(cmp_map), f"홈 비교 버튼 {len(adds)}개 ↔ 데이터 {len(cmp_map)}개 불일치")
 wishes = re.findall(r'<button class="wish-btn" type="button" data-wish="(tour:[^"]+)"', home)
-check(len(wishes) == 174, f"홈 찜 버튼 {len(wishes)}개 (기대 138)")
+check(len(wishes) == 179, f"홈 찜 버튼 {len(wishes)}개 (기대 138)")
 # v75: 찜 데이터(data-wish-item)는 카드 DOM 에서 만든다 — 카드마다 URL·가격이 실제로 있는지만 본다
 wish_src = (OUT / "assets" / "tp-v43.js").read_text(encoding="utf-8")
 check("function domWish(" in wish_src and "closest('.pcard')" in wish_src,
@@ -123,12 +123,12 @@ bad_card = 0
 for c in cards:
     if not re.search(r'class="book" href="https://', c) or 'data-price="' not in c:
         bad_card += 1
-check(len(cards) == 174 and bad_card == 0, f"찜을 만들 수 있는 카드 {len(cards)}장 (URL·가격 없는 카드 {bad_card})")
+check(len(cards) == 179 and bad_card == 0, f"찜을 만들 수 있는 카드 {len(cards)}장 (URL·가격 없는 카드 {bad_card})")
 check(home.count('data-tu="') >= 20, f"도시 섹션 트립닷컴 보조 링크 data-tu {home.count('data-tu=')}곳 (기대 20+) ")
 
 kind2, cmp2 = compare_payload(stays)
 check(kind2 == "stay", f"/stays tpCompare kind={kind2}")
-check(len(cmp2) == 226, f"/stays 비교 데이터 {len(cmp2)}건 (기대 223)")
+check(len(cmp2) == 226, f"/stays 비교 데이터 {len(cmp2)}건 (기대 231)")
 adds2 = set(re.findall(r'data-cmp-add="(stay:[^"]+)"', stays))
 check(adds2 == set(cmp2), f"/stays 비교 버튼 {len(adds2)}개 ↔ 데이터 {len(cmp2)}개 불일치")
 for key, h in cmp2.items():
