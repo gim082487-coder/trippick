@@ -169,7 +169,10 @@ def run(width):
 
         # ---- /passes
         page, errs = open_page(ctx, "passes.html", width)
-        page.wait_for_timeout(500)
+        # v77: /passes 묶음은 v76부터 데이터를 지연 로드한다(스크롤·유휴 시). 카드가 도착할 때까지 기다린다.
+        page.evaluate("() => document.querySelector('[data-tp-bundle=\"kit\"]').scrollIntoView({block:'center'})")
+        page.wait_for_selector('[data-tp-bundle="kit"] .tp-b-card', timeout=10000)
+        page.wait_for_timeout(300)
         ps = page.evaluate("""() => [...document.querySelectorAll('[data-tp-bundle="kit"]')].map(h=>({
             city:h.getAttribute('data-tp-city'), hidden:h.hidden, cards:h.querySelectorAll('.tp-b-card').length}))""")
         check(all((not h["hidden"]) and h["cards"] >= 2 for h in ps), f"/passes 도시별 묶음 {len(ps)}개 · " + ", ".join(f"{h['city']}:{h['cards']}" for h in ps))
