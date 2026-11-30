@@ -160,6 +160,7 @@ for slug, tokens in NEW.items():
               f"{slug}: 도시 허브 링크 /{hub} (렌더 페이지)")
     check(bool(ex.get("takeaway")) and len(ex["takeaway"]) > 60, f"{slug}: guide_extra takeaway")
     check(page.count('"@type": "Question"') == 5, f"{slug}: FAQPage JSON-LD 5문항")
+    check(page.count('details class="fq"') == 5, f"{slug}: 화면 FAQ 5문항 ({page.count('details class=\"fq\"')})")
     check('rel="noopener sponsored"' in page, f"{slug}: 제휴 rel 표기")
     check("<!-- @FAQ -->" not in page, f"{slug}: FAQ 토큰 미치환")
 
