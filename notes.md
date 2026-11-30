@@ -35,6 +35,13 @@
 - `v50_content_audit` → 231편 **1,800자 미만 0편**
 - `tools/v79_shots.py` 로컬 1280·390: 신규 8편·홍콩 2편·`/guides/`·`/stays#seoul`·홈 **가로 넘침 0·깨진 이미지 0·pageerror 0**, 신규편 FAQ 5·표 12~15, `#tripcom` 스크롤 시 지연 조각 **tc-act 94장 로드**
 
+### 4. 배포·라이브 검증
+- 커밋 **`1be401e`** → `main` 푸시(`89b1a72..1be401e`), Cloudflare Pages 반영(전파 약 2분)
+- 라이브 HTTP **200**: 신규 8편(63,910~71,750B)·`/guides/`(580,096B·"가이드 231편")·홈(1,012,610B·`data-frag="tc-ticket-acts"` 확인)·홍콩 2편(170.5321·2박 합계 반영)
+- **사이트맵 279 URL 전부 HTTP 200**(중복 0) · `sitemap-guides.xml` 232 · core 15 · hubs 32 · `robots.txt` 200
+- **IndexNow 13 URL**(신규 8·수정 홍콩 2·`/guides/`·사이트맵 2) 제출 **HTTP 200**, 키 파일 200
+- 라이브 1280·390 렌더(`tools/v79_shots.py --live`): 14뷰 + 사이트맵 6종 **가로 넘침 0·깨진 이미지 0·pageerror 0**, 신규편 FAQ 5·표 12~15, 홈 `#tripcom` 지연 조각 **tc-act 94장 로드**. 스크린샷 `v79_shots/live_pc_*`·`live_mo_*`, 리포트 `v79_shots/live_report.json`
+
 ## v78 — 2026-11-30 · 투어 상품 41건(138→179·13개 도시) + 유입형 가이드 6편(223편·사이트맵 271)
 
 ### 배포
