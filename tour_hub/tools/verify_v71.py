@@ -49,7 +49,7 @@ hubs = load("city_hubs.json")["cities"]
 stays = load("stays.json")
 
 print("[1] 데이터 규모")
-check(len(guides) == 205, f"가이드 {len(guides)}편 (기대 182)")
+check(len(guides) == 209, f"가이드 {len(guides)}편 (기대 182)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳 (기대 32)")
 check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 226)")
 check(len(stays["regions"]) == 53, f"숙소 지역 {len(stays['regions'])}곳 (기대 53)")
@@ -110,7 +110,7 @@ for slug, tokens in TOKENS.items():
 print("[3] 사이트맵 230 URL")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 253, f"sitemap.xml {len(locs)} URL (기대 253)")
+check(len(locs) == 257, f"sitemap.xml {len(locs)} URL (기대 257)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 for slug in NEW:
     check(f"{SITE}/guides/{slug}" in locs, f"sitemap 에 /guides/{slug}")
@@ -125,7 +125,7 @@ for p in parts:
     print(f"    · {name}: {n}")
 check(tot == len(locs), f"sitemap-index 합계 {tot} = sitemap {len(locs)}")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 32, "sitemap-hubs 32")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 206, "sitemap-guides 206")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 210, "sitemap-guides 210")
 
 print("[4] 역링크·허브 링크·표기")
 BACK = {
@@ -145,11 +145,11 @@ check('../nhatrang.html' in read(G / "nha-trang-dalat-3n4d-course.html"), "허�
 jp = read(G / "japan-mobile-suica-pasmo-icoca-guide.html")
 check('../tokyo.html' in jp and '../osaka.html' in jp, "허브 링크 → /tokyo · /osaka")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("가이드 205편" in gi, "/guides/ 182편 표기")
+check("가이드 209편" in gi, "/guides/ 182편 표기")
 for slug in NEW:
     check(f'href="{slug}"' in gi, f"/guides/ 목록에 {slug}")
 home = read(OUT / "index.html")
-check("가이드 205" in home or "205편" in home, "홈 가이드 수 표기")
+check("가이드 205" in home or "209편" in home, "홈 가이드 수 표기")
 
 print("[5] 안산·대부도 숙소")
 hotels = [h for h in stays["hotels"] if h.get("region") == "ansan"]

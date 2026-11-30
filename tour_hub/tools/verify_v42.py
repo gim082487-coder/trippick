@@ -153,10 +153,17 @@ check("SGD" in page and "0.60" in page, "/passes 화면에 싱가포르 요금/�
 # ---------------------------------------------------------------- 4. 파인더
 home = read(OUT / "index.html")
 check('id="find"' in home, "홈에 파인더 섹션(#find) 없음")
-m = re.search(r'<script type="application/json" id="tpFinder">(.*?)</script>', home, re.S)
-check(bool(m), "홈에 tpFinder 데이터 없음")
-if m:
-    fd = json.loads(m.group(1).replace("<\\/", "</"))
+# v76: 파인더 JSON 은 정적 파일(data/home-finder.json)로 빠지고 홈에는 <script id data-src> 자리만 남는다
+check('id="tpFinder"' in home, "홈에 tpFinder 자리 없음")
+m = re.search(r'<script type="application/json" id="tpFinder"[^>]*>(.*?)</script>', home, re.S)
+check(bool(m), "홈에 tpFinder 자리 없음")
+_fd_raw = (m.group(1) if m else "").strip()
+if not _fd_raw:
+    _fd_file = Path(OUT) / "data" / "home-finder.json"
+    check(_fd_file.exists(), "data/home-finder.json 없음")
+    _fd_raw = _fd_file.read_text(encoding="utf-8") if _fd_file.exists() else ""
+if _fd_raw:
+    fd = json.loads(_fd_raw.replace("<\\/", "</"))
     cities = fd.get("cities") or []
     check(len(cities) >= 10, f"파인더 도시 {len(cities)}곳 (기대 10곳 이상)")
     check([s["code"] for s in fd.get("seasons") or []] == ["spring", "summer", "autumn", "winter"], "파인더 시즌 4개 아님")
@@ -234,7 +241,7 @@ else:
     fails.append(f"action.md 없음: {ACTION}")
 
 print(f"가이드 {len(guides)}편 · 신규 3편 제휴 링크 " + " / ".join(f"{s.split('-')[0]} {len(v)}" for s, v in sponsored_by_guide.items()))
-print(f"sitemap {len(locs)} URL · 파인더 {len((json.loads(m.group(1).replace('<\\\\/', '</')).get('cities') or [])) if m else 0}개 도시")
+print(f"sitemap {len(locs)} URL · 파인더 {len(fd.get('cities') or []) if _fd_raw else 0}개 도시")
 if fails:
     print("\n실패:")
     for f in fails:

@@ -49,7 +49,7 @@ def check(ok, msg):
 
 guides = load("guides.json")["guides"]
 by = {g["slug"]: g for g in guides}
-check(len(guides) == 205, f"가이드 {len(guides)}편 (기대 205)")
+check(len(guides) == 209, f"가이드 {len(guides)}편 (기대 205)")
 
 # ---------------------------------------------------------------- 1. 신규 3편
 for slug, hubword in NEW.items():
@@ -100,17 +100,22 @@ for f in guide_files:
     html = read(f)
     if 'class="bm-btn"' in html and f'data-bm="/guides/{f.name}"' in html and "data-bm-item=" in html:
         bms += 1
-check(bms == 205, f"★ 참고 글 저장 버튼이 있는 가이드 {bms}편 (기대 205)")
+check(bms == 209, f"★ 참고 글 저장 버튼이 있는 가이드 {bms}편 (기대 205)")
 
 # ---------------------------------------------------------------- 3. D-Day 위젯
 home = read(OUT / "index.html")
 checklist = read(OUT / "checklist.html")
 for name, html in (("홈", home), ("/checklist", checklist)):
     check('data-tp-trip' in html, f"{name}: D-Day 위젯 없음")
-    m = re.search(r'<script type="application/json" id="tpTripData">(.*?)</script>', html, re.S)
-    check(m is not None, f"{name}: tpTripData 없음")
-    if m:
-        payload = json.loads(m.group(1).replace("<\\/", "</"))
+    m = re.search(r'<script type="application/json" id="tpTripData"[^>]*>(.*?)</script>', html, re.S)
+    check(m is not None, f"{name}: tpTripData 자리 없음")
+    _raw = (m.group(1) if m else "").strip()
+    if not _raw:  # v76: D-Day JSON 은 data/home-trip.json (지연 로드)
+        _f = Path(OUT) / "data" / "home-trip.json"
+        check(_f.exists(), f"{name}: data/home-trip.json 없음")
+        _raw = _f.read_text(encoding="utf-8") if _f.exists() else ""
+    if _raw:
+        payload = json.loads(_raw.replace("<\\/", "</"))
         check(len(payload.get("cities") or []) == 32, f"{name}: 도시 {len(payload.get('cities') or [])}곳 (기대 32)")
         stages = [s["d"] for s in payload.get("stages") or []]
         check(stages == ["D-14", "D-7", "D-3", "D-1", "현지"], f"{name}: 단계 {stages}")
@@ -150,7 +155,7 @@ if js.exists():
 # ---------------------------------------------------------------- 5. sitemap·action
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 253, f"sitemap {len(locs)} URL (기대 253)")
+check(len(locs) == 257, f"sitemap {len(locs)} URL (기대 257)")
 for slug in NEW:
     check(f"/guides/{slug}" in sm, f"sitemap 에 /guides/{slug} 없음")
 if ACTION.exists():

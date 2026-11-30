@@ -52,8 +52,8 @@ FORMSPREE = "https://formspree.io/f/xwlolrod"
 TODAY = datetime.now(ZoneInfo("Asia/Seoul")).date()   # v47: 하드코딩 제거 — 실행 시점 KST 날짜(사이트맵 lastmod·최종 검증일)
 CSS_V = "62"   # assets/site.css 캐시 버전 — CSS·디자인을 바꿀 때 함께 올린다 (v47: 폰트 대체 메트릭·D-Day 필)
 JS_V = "26"    # assets/trip-save.js (v25 이어보기·공유) 캐시 버전
-JS_V35 = "36"  # assets/tp-v35.js (제휴 클릭 추적 tp_clicks_v1 · 묶음 CTA) 캐시 버전
-JS_V43 = "5"   # assets/tp-v43.js (통합 퀵서치 · 파인더 · 찜 견적서 · 내 여행 D-Day · ★ 참고 글 저장) 캐시 버전
+JS_V35 = "37"  # assets/tp-v35.js (제휴 클릭 추적 tp_clicks_v1 · 묶음 CTA) 캐시 버전
+JS_V43 = "6"   # assets/tp-v43.js (통합 퀵서치 · 파인더 · 찜 견적서 · 내 여행 D-Day · ★ 참고 글 저장) 캐시 버전
 JS_V44 = "2"   # assets/tp-v44.js (/sos 국가 전환 · 현지어 큰 글씨 카드 · v45 ?country= 프리셋) 캐시 버전
 
 
@@ -454,11 +454,20 @@ def clean_site_urls(text: str, site: str) -> str:
 
 
 def bundles_payload() -> str:
-    """v34 — data/bundles.json(도시별 제휴 묶음)을 페이지에 심을 JSON 문자열로."""
+    """v34 — data/bundles.json(도시별 제휴 묶음)을 페이지에 심을 JSON 문자열로.
+
+    v76: 묶음이 있는 페이지(/checklist·/passes·/exchange)도 인라인 대신 정적 파일을 가리키는
+    <script id data-src> 자리만 둔다(약 24KB 절약, tp-v35.js 가 필요할 때 fetch).
+    """
     path = DATA / "bundles.json"
     if not path.exists():
         return "{}"
     return path.read_text(encoding="utf-8").replace("</", "<\\/")
+
+
+def bundles_script(up: str = "") -> str:
+    """v76 — 묶음 JSON 자리(지연 로드). 실데이터는 data/home-bundles.json."""
+    return f'<script type="application/json" id="tpBundles" data-src="{up}data/home-bundles.json"></script>'
 
 
 def page(
@@ -550,7 +559,7 @@ def page(
 </main>
 {footer_html(up)}
 <script src="{up}assets/trip-save.js?v={JS_V}" defer></script>
-{f'<script type="application/json" id="tpBundles">{bundles_payload()}</script>' if "data-tp-bundle" in body else ''}
+{f'{bundles_script(up)}' if "data-tp-bundle" in body else ''}
 <script src="{up}assets/tp-v35.js?v={JS_V35}" defer></script>
 <script src="{up}assets/tp-v43.js?v={JS_V43}" defer></script>
 {f'<script src="{up}assets/tp-v44.js?v={JS_V44}" defer></script>' if 'id="sosPanels"' in body else ''}
@@ -6317,7 +6326,8 @@ def main():
     if home.exists() and home.resolve() != (out_root / "index.html").resolve():
         shutil.copy2(home, out_root / "index.html")
     # v50: 홈이 fetch 하는 정적 JSON(tp-data·tp-plans·tp-search·tp-compare)
-    for _f in ("tp-data.json", "tp-plans.json", "tp-search.json", "tp-compare.json"):
+    for _f in ("tp-data.json", "tp-plans.json", "tp-search.json", "tp-compare.json",
+               "home-bundles.json", "home-finder.json", "home-trip.json"):
         _src = ROOT / "data" / _f
         _dst = out_root / "data" / _f
         if _src.exists() and _src.resolve() != _dst.resolve():

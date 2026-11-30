@@ -69,7 +69,10 @@ HOME_JS2 = ""        # v73: 홈 검색 드롭다운 스크립트 → assets/tp-h
 #      FRAGS[파일명][조각 id] = 본문 HTML. 자리에는 <div class="lz" data-frag=...> 만 남는다.
 FRAGS: dict[str, dict[str, str]] = {}
 FRAG_DIR = "data/frags"
-FRAG_V = "75"         # assets/tp-frag.js 캐시 버전
+FRAG_V = "75"         # assets/tp-frag.js 캐시 버전(내용 그대로 — v76에서도 75)
+# v76: 홈에 인라인으로 심던 JSON 세 덩어리(tpBundles·tpFinder·tpTripData, 약 56KB)를
+#      data/*.json 으로 빼고 <script id data-src> 자리만 남긴다. 소비 스크립트가 필요할 때 fetch 한다.
+LAZY: dict[str, str] = {}
 FOOD_COUNT = 0       # data/restaurants.json 로드 시 채운다(main).
 FOOD_CITY = 0
 HUB_LIST = []        # data/city_hubs.json 의 도시 페이지 7곳(main).
@@ -1495,9 +1498,14 @@ def trip_widget_payload(hubs: list, guides: list, ess_by_id: dict) -> dict:
 
 
 def trip_widget_html(hubs: list, guides: list, ess_by_id: dict) -> str:
-    """홈(#planner 위)·/checklist 상단의 D-Day 위젯. 값이 없으면 JS 가 입력 바만 보여 준다."""
+    """홈(#planner 위)·/checklist 상단의 D-Day 위젯. 값이 없으면 JS 가 입력 바만 보여 준다.
+
+    v76: 도시별 단계별 할 일 JSON(약 18KB)은 첫 화면을 막지 않도록 정적 파일로 빼고
+    <script id> 자리만 남긴다(tp-v43.js 의 tripData() 가 필요할 때 fetch 해서 채운다).
+    """
     payload = json.dumps(trip_widget_payload(hubs, guides, ess_by_id), ensure_ascii=False,
                          separators=(",", ":")).replace("</", "<\\/")
+    LAZY["home-trip.json"] = payload
     opts = "".join(f'<option value="{esc(c["s"])}">{esc(c["short"])}</option>' for c in trip_widget_payload(hubs, guides, ess_by_id)["cities"])
     return f"""<section class="tp-trip" id="tpTrip" aria-label="내 여행 D-Day">
   <div class="wrap">
@@ -1514,7 +1522,7 @@ def trip_widget_html(hubs: list, guides: list, ess_by_id: dict) -> str:
       </form>
       <div class="tp-trip-saved" data-tp-trip-saved hidden></div>
     </div>
-    <script type="application/json" id="tpTripData">{payload}</script>
+    {lazy_json_script("tpTripData", "data/home-trip.json")}
   </div>
 </section>"""
 
@@ -2258,13 +2266,18 @@ def lazy_json_script(eid: str, src: str, extra: str = "") -> str:
 
 
 def render_bundles_json() -> str:
-    """v34 — data/bundles.json(도시별 제휴 묶음)을 JSON 스크립트로 심는다."""
+    """v34 — data/bundles.json(도시별 제휴 묶음)을 JSON 스크립트로 심는다.
+
+    v76: 24KB짜리 묶음 링크 표는 첫 화면 파싱에서 빼고 정적 파일로 둔다(<script id> 자리만 유지).
+    tp-v35.js 가 화면에 묶음 자리가 가까워지거나 사용자가 누를 때 fetch 해서 채운다.
+    """
     path = DATA / "bundles.json"
     if not path.exists():
         return ""
     raw = json.dumps(json.loads(path.read_text(encoding="utf-8")),
                      ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    return f'<script type="application/json" id="tpBundles">{raw}</script>'
+    LAZY["home-bundles.json"] = raw
+    return lazy_json_script("tpBundles", "data/home-bundles.json")
 
 
 def render_plans_json(plans: dict, notes: dict) -> str:
@@ -2881,6 +2894,7 @@ def finder_payload() -> str:
 
 def render_finder() -> str:
     payload = finder_payload()
+    LAZY["home-finder.json"] = payload
     fd_list_html, fd_note_html = finder_default_view(json.loads(payload))
     season_btns = "".join(
         f'<button type="button" class="pc-chip" data-fd-season="{code}" aria-pressed="false">{name}</button>'
@@ -2924,7 +2938,7 @@ def render_finder() -> str:
       <noscript><p class="fd-note">추천 계산은 자바스크립트로 동작합니다. 스크립트가 꺼져 있으면 <a href="/calendar">월별 시즌 캘린더</a>에서 같은 값을 직접 볼 수 있습니다.</p></noscript>
     </div>
   </div>
-  <script type="application/json" id="tpFinder">{payload}</script>
+  <script type="application/json" id="tpFinder" data-src="data/home-finder.json"></script>
 </section>"""
 
 
@@ -3009,6 +3023,7 @@ def extern_home_css(html: str) -> str:
 def main() -> int:
     global GIFT_COUNTRIES, GUIDES_COUNT, STAYS_COUNT
     FRAGS.clear()
+    LAZY.clear()
     check = "--check" in sys.argv
     data = json.loads((DATA / "tours.json").read_text(encoding="utf-8"))
     courses = json.loads((DATA / "courses.json").read_text(encoding="utf-8"))
@@ -3168,6 +3183,13 @@ def main() -> int:
         for d in {(ROOT / "data" / "frags"), (out_path.parent / "data" / "frags")}:
             d.mkdir(parents=True, exist_ok=True)
             (d / fname).write_text(raw, encoding="utf-8")
+    # v76: 홈 인라인 JSON 세 덩어리(묶음·파인더·D-Day)를 data/*.json 으로 내보낸다
+    for fname, raw in LAZY.items():
+        for d in {(ROOT / "data"), (out_path.parent / "data")}:
+            d.mkdir(parents=True, exist_ok=True)
+            (d / fname).write_text(raw, encoding="utf-8")
+    if LAZY:
+        print(f"  · 지연 JSON {len(LAZY)}개 ({', '.join(f'{k} {len(v.encode())}B' for k, v in LAZY.items())})")
     if FRAGS:
         print(f"  · 지연 조각 {sum(len(v) for v in FRAGS.values())}개 "
               f"({', '.join(f'{k} {len(v)}' for k, v in FRAGS.items())})")

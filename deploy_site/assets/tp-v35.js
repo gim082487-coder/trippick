@@ -169,10 +169,51 @@
   };
 
   /* ======================= 2. 묶음 CTA ======================= */
+  /* v76: 묶음 JSON(data/home-bundles.json, 약 24KB)은 첫 화면에서 fetch 한다 — 묶음 자리가 화면
+     1,000px 앞으로 오거나 사용자가 묶음 칩·링크를 누를 때, 또는 유휴 시간에. 그 전에 계산기가
+     도시를 알려 주면(setCity) 기억해 두었다가 데이터가 온 뒤 그린다. */
   var dataEl = document.getElementById('tpBundles');
-  if (!dataEl) return;
-  var BD;
-  try { BD = JSON.parse(dataEl.textContent); } catch (e) { return; }
+  var bundleReady = false;
+  var bundleLoading = false;
+  var bundleQueue = [];
+  window.tpBundle = {
+    setCity: function (id, name) { bundleQueue.push([id, name]); }
+  };
+
+  /* 홈은 template.html 의 window.tpLazy 를 쓰고, 다른 페이지는 같은 규칙을 작은 fetch 로 대신한다 */
+  function loadJsonNow(el, cb) {
+    if (!el) return;
+    if ((el.textContent || '').trim()) return cb();
+    var src = el.getAttribute('data-src');
+    if (!src) return;
+    fetch(src, { credentials: 'same-origin' })
+      .then(function (r) { return r.ok ? r.text() : ''; })
+      .then(function (t) { if (t) el.textContent = t; cb(); })
+      .catch(function () {});
+  }
+  function armBundles(el, cb) {
+    if (window.tpLazy) {
+      window.tpLazy(['tpBundles'], cb, {
+        target: '[data-tp-bundle]', rootMargin: '1000px 0px', idle: 1200,
+        on: ['pointerdown:[data-tp-bundle]', 'pointerdown:[data-tp-chip]', 'change:#fxCur']
+      });
+      return;
+    }
+    var go = function () {
+      if (bundleReady || bundleLoading) return;
+      bundleLoading = true;
+      loadJsonNow(el, function () { bundleLoading = false; cb(); });
+    };
+    document.addEventListener('pointerdown', function (e) {
+      if (e.target && e.target.closest && e.target.closest('[data-tp-bundle],[data-tp-chip]')) go();
+    }, true);
+    var fx = document.getElementById('fxCur');
+    if (fx) fx.addEventListener('change', go);
+    var arm = function () { setTimeout(go, 1000); };
+    if (document.readyState === 'complete') arm(); else window.addEventListener('load', arm);
+  }
+
+  function bundleBoot(BD) {
   var CITIES = BD.cities || {};
   var ALIAS = BD.alias || {};
   var KIND = {
@@ -352,5 +393,28 @@
     var sel = document.getElementById('fxCur');
     if (sel) sel.addEventListener('change', drawFx);
     drawFx();
+  }
+
+  /* 계산기가 먼저 알려 준 도시를 데이터가 온 뒤에 그린다 */
+    bundleQueue.splice(0).forEach(function (p) {
+      try { window.tpBundle.setCity(p[0], p[1]); } catch (e) {}
+    });
+  }
+
+  function bundleStart() {
+    if (bundleReady || !dataEl) return;
+    var raw = (dataEl.textContent || '').trim();
+    if (!raw) return;
+    var BD = null;
+    try { BD = JSON.parse(raw); } catch (e) { BD = null; }
+    if (!BD) return;
+    bundleReady = true;
+    bundleBoot(BD);
+  }
+
+  if (dataEl) {
+    var hasHost = !!document.querySelector('[data-tp-bundle]');
+    if ((dataEl.textContent || '').trim()) bundleStart();
+    else if (hasHost) armBundles(dataEl, bundleStart);
   }
 })();

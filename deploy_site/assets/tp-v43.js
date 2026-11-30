@@ -556,9 +556,16 @@
      3. 어디든지 1초 추천 파인더 (홈)
      ========================================================= */
   var FD_EL = D.getElementById('tpFinder');
-  if (FD_EL) {
+  /* v76: 파인더 JSON(data/home-finder.json, 약 14KB)은 정적 파일이다. 화면 900px 앞이나
+     유휴 시간에 받고, 그 전에 칩을 누르면 그 칩을 기억해 두었다가 도착한 뒤에 눌러 준다. */
+  var fdReady = false;
+  var fdPending = [];
+  function fdBoot() {
+    if (fdReady || !FD_EL) return;
     var FD = null;
-    try { FD = JSON.parse(FD_EL.textContent); } catch (e) { FD = null; }
+    try { FD = JSON.parse(FD_EL.textContent || ''); } catch (e) { FD = null; }
+    if (!FD) return;
+    fdReady = true;
     var fdList = D.getElementById('fdList');
     var fdNote = D.getElementById('fdNote');
     var FD_BUDGET = {
@@ -671,6 +678,44 @@
     });
     fdSync();
     fdRender();
+    fdPending.splice(0).forEach(function (el) {
+      if (el && el.isConnected !== false) { try { el.click(); } catch (e) {} }
+    });
+  }
+  if (FD_EL) {
+    var fdLoading = false;
+    if ((FD_EL.textContent || '').trim()) fdBoot();
+    else if (window.tpLazy) {
+      var goFd = window.tpLazy(['tpFinder'], fdBoot, {
+        target: '#find', rootMargin: '900px 0px', idle: 1600
+      });
+      D.addEventListener('click', function (e) {
+        if (fdReady || !e.target.closest) return;
+        var el = e.target.closest('[data-fd-season],[data-fd-people],[data-fd-budget]');
+        if (!el) return;
+        fdPending.push(el);
+        goFd();
+      }, true);
+    } else {
+      /* 홈이 아닌 곳(tpLazy 정의가 없는 페이지)에서도 같은 규칙으로 동작하게 */
+      var goFd2 = function () {
+        if (fdReady || fdLoading) return;
+        fdLoading = true;
+        fetch(FD_EL.getAttribute('data-src') || '', { credentials: 'same-origin' })
+          .then(function (r) { return r.ok ? r.text() : ''; })
+          .then(function (t) { if (t) FD_EL.textContent = t; fdLoading = false; fdBoot(); })
+          .catch(function () { fdLoading = false; });
+      };
+      D.addEventListener('click', function (e) {
+        if (fdReady || !e.target.closest) return;
+        var el = e.target.closest('[data-fd-season],[data-fd-people],[data-fd-budget]');
+        if (!el) return;
+        fdPending.push(el);
+        goFd2();
+      }, true);
+      var armFd = function () { setTimeout(goFd2, 1200); };
+      if (D.readyState === 'complete') armFd(); else window.addEventListener('load', armFd);
+    }
   }
 
   /* =========================================================
@@ -775,12 +820,42 @@
     return null;
   }
   var _td = null;
+  var _tdWait = false;
+  var _tdHooks = [];
   function tripData() {
     if (_td) return _td;
     var el = D.getElementById('tpTripData');
     if (!el) return null;
-    try { _td = JSON.parse(el.textContent); } catch (e) { _td = null; }
-    return _td;
+    var raw = (el.textContent || '').trim();
+    if (raw) {
+      try { _td = JSON.parse(raw); } catch (e) { _td = null; }
+      return _td;
+    }
+    /* v76: D-Day JSON(data/home-trip.json)은 정적 파일 — 처음 한 번만 받고, 도착하면 기다린
+       그리기를 다시 부른다(D-Day 필과 /checklist 위젯이 빈 채로 남지 않게). */
+    if (_tdWait || !el.getAttribute('data-src')) return null;
+    _tdWait = true;
+    var done = function (t) {
+      try { _td = JSON.parse(t || ''); } catch (e) { _td = null; }
+      _tdWait = false;
+      if (_td) _tdHooks.splice(0).forEach(function (cb) { try { cb(); } catch (e) {} });
+    };
+    if (window.tpLazy) {
+      window.tpLazy(['tpTripData'], function (els) {
+        done((els.tpTripData && els.tpTripData.textContent) || '');
+      }, { idle: 500, target: '[data-tp-trip]' });
+    } else {
+      fetch(el.getAttribute('data-src'), { credentials: 'same-origin' })
+        .then(function (r) { return r.ok ? r.text() : ''; })
+        .then(function (t) { el.textContent = t; done(t); })
+        .catch(function () { _tdWait = false; });
+    }
+    return null;
+  }
+  function onTripData(cb) {
+    if (_td) { try { cb(); } catch (e) {} return; }
+    _tdHooks.push(cb);
+    tripData();
   }
 
   function stageIndex(n) {
@@ -902,8 +977,10 @@
       }
     });
     tripRender();
+    onTripData(tripRender);
   }
   tripStrip();
+  onTripData(tripStrip);
 
   /* =========================================================
      3. 나란히 비교 (홈 투어 · /stays 숙소)
