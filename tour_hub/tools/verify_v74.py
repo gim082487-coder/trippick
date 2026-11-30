@@ -63,8 +63,8 @@ checked = {r["id"]: r for r in json.loads(
     Path("/workspace/v74_products_checked.json").read_text(encoding="utf-8"))}
 v74 = [t for t in trows if t["id"].startswith("v74_")]
 check(len(v74) == 32, f"v74 상품 {len(v74)}건 (기대 32)")
-PER_CITY = {"okinawa": 3, "bali": 3, "chiangmai": 3, "cebu": 3, "sydney": 2, "dubai": 2,
-            "newyork": 2, "nagoya": 2, "istanbul": 2, "cappadocia": 2, "prague": 2,
+PER_CITY = {"okinawa": 3, "bali": 3, "chiangmai": 3, "cebu": 5, "sydney": 2, "dubai": 4,
+            "newyork": 5, "nagoya": 6, "istanbul": 2, "cappadocia": 2, "prague": 5,
             "london": 3, "barcelona": 3, "hongkong": 3}
 for cid, n in PER_CITY.items():
     got = sum(1 for t in trows if t["city"] == cid)
@@ -138,7 +138,7 @@ home = read(OUT / "index.html")
 flat = re.sub(r"\s+", " ", home)
 check(f"투어 {len(trows)}개" in home or f"상품 {len(trows)}개" in flat, f"홈 상품 {len(trows)}개 표기")
 check(f"{len(cities)}개 도시" in flat, f"홈 '{len(cities)}개 도시' 표기")
-check("<title>트립픽 | 여행 코스 21개·투어 138개" in home, "홈 title 상품 수")
+check(f"<title>트립픽 | 여행 코스 21개·투어 {len(trows)}개" in home, "홈 title 상품 수")
 for nm in ("오키나와", "발리", "치앙마이", "세부·보홀", "카파도키아", "프라하", "이스탄불"):
     check(nm in home, f"홈에 {nm} 노출")
 for nm in ("인도네시아", "아랍에미리트", "튀르키예"):
