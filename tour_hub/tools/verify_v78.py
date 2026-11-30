@@ -3,7 +3,7 @@
 
     python3 tools/verify_v78.py
 
-1. 규모 — 가이드 223 · 허브 32 · 상품 174(도시 47) · 사이트맵 271(core 15·hubs 32·guides 224)
+1. 규모 — 가이드 223 · 허브 32 · 상품 179(도시 47) · 사이트맵 271(core 15·hubs 32·guides 224)
 2. 신규 가이드 6편 — 본문 4,000자·표 10개·h2 6개·FAQ 5문항·제휴 링크 10건·이미지 1200×800/OG 1200×630/WebP 720
    · 화면 FAQ 5문항(details.fq)·FAQPage JSON-LD 5문항·@FAQ 미치환 0
 3. 확인값 — 각 편의 핵심 숫자(요금·시각·날짜)가 본문에 있는지
@@ -55,8 +55,8 @@ extra = load("guide_extra.json")["guides"]
 print("[1] 규모")
 check(len(guides) == 223, f"가이드 {len(guides)}편 (기대 223)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳")
-check(len(tours["tours"]) == 174 and len(tours["cities"]) == 47,
-      f"제휴 상품 {len(tours['tours'])}건 · 도시 {len(tours['cities'])}곳 (기대 174·47)")
+check(len(tours["tours"]) == 179 and len(tours["cities"]) == 47,
+      f"제휴 상품 {len(tours['tours'])}건 · 도시 {len(tours['cities'])}곳 (기대 179·47)")
 
 print("[2] 사이트맵 271")
 sm = read(OUT / "sitemap.xml")
@@ -124,9 +124,9 @@ for slug, tokens in NEW.items():
     check('rel="noopener sponsored"' in page, f"{slug}: 제휴 rel 표기")
     check("<!-- @FAQ -->" not in page, f"{slug}: FAQ 토큰 미치환")
 
-print("[4] 신규 상품 36건")
+print("[4] 신규 상품 41건")
 new = [x for x in tours["tours"] if x["id"].startswith("v78_")]
-check(len(new) == 36, f"v78 상품 {len(new)}건 (기대 36)")
+check(len(new) == 41, f"v78 상품 {len(new)}건 (기대 41)")
 pids = [x.get("productId") for x in new]
 check(len(set(pids)) == len(pids), "신규 productId 중복 0")
 allpids = [x.get("productId") for x in tours["tours"] if x.get("productId")]
@@ -141,7 +141,7 @@ for x in new:
     check((ROOT / x["img"]).exists() and (ROOT / x["imgLg"]).exists(), f"{x['id']}: 이미지 파일 2종")
     check(bool(x.get("cancel")) and bool(x.get("guide")), f"{x['id']}: 취소·언어 표기")
     check(bool(x.get("sourceUrl")) and x["productId"] in x["sourceUrl"], f"{x['id']}: 출처 URL")
-check(len({x["city"] for x in new}) == 12, f"신규 상품 도시 {len({x['city'] for x in new})}곳 (기대 12)")
+check(len({x["city"] for x in new}) == 13, f"신규 상품 도시 {len({x['city'] for x in new})}곳 (기대 13)")
 check(sum(1 for x in tours["tours"] if x["city"] == "nagoya") == 6, "나고야 상품 6건")
 
 print("[5] related 양방향")
@@ -174,8 +174,8 @@ for it in idx_items:
     counts[it["k"]] = counts.get(it["k"], 0) + 1
 check(counts.get("guide") == 223, f"검색 색인 가이드 {counts.get('guide')}건")
 home = read(OUT / "index.html")
-check(home.count('class="pcard"') == 170, f"홈 상품 카드 {home.count('class=\"pcard\"')}장 (기대 170 · 패키지 4건은 홈 카드 제외)")
-check(all(x["id"] in home for x in new), "신규 상품 36건 홈 카드 노출")
+check(len(re.findall(r'<article class="pcard', home)) == 179, f"홈 상품 카드 {len(re.findall(r'<article class=\"pcard', home))}장 (기대 179)")
+check(all(x["id"] in home for x in new), "신규 상품 41건 홈 카드 노출")
 
 print("[7] 서치콘솔 action.md")
 act = read(Path("/workspace/scheduled-actions/🔍-구글-서치콘솔-색인-요청-재시도/action.md"))
@@ -189,4 +189,4 @@ if fails:
     for f in fails:
         print("  -", f)
     raise SystemExit(1)
-print("[verify_v78] PASS — 가이드 223 · 사이트맵 271 · 상품 174(신규 36) · 신규 6편(본문 4,000자·표 10+·FAQ 5)")
+print("[verify_v78] PASS — 가이드 223 · 사이트맵 271 · 상품 179(신규 41) · 신규 6편(본문 4,000자·표 10+·FAQ 5)")

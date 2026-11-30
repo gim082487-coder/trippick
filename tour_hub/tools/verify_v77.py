@@ -55,7 +55,7 @@ extra = load("guide_extra.json")["guides"]
 print("[1] 규모")
 check(len(guides) == 223, f"가이드 {len(guides)}편 (기대 223)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳")
-check(len(tours["tours"]) == 174 and len(tours["cities"]) == 47, "제휴 상품 174건 · 도시 47곳")
+check(len(tours["tours"]) == 179 and len(tours["cities"]) == 47, "제휴 상품 179건 · 도시 47곳")
 check(len(stays["hotels"]) == 226 and len(stays["regions"]) == 53, "찐숙소 226곳 · 지역 53곳")
 
 print("[2] 사이트맵 271")

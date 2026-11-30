@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""v78 제휴 상품 36건 — 트립닷컴 액티비티 상세 페이지에서 값(한국어 제목·KRW 최저가·평점·취소·언어)을 확인해 tours.json 에 넣는다.
+"""v78 제휴 상품 41건 — 트립닷컴 액티비티 상세 페이지에서 값(한국어 제목·KRW 최저가·평점·취소·언어)을 확인해 tours.json 에 넣는다.
 
     python3 tools/apply_v78_products.py
 
@@ -182,7 +182,29 @@ TOURS = [
          title="바오펑호·황룽동 장자제 당일 투어",
          theme="바오펑호·황룽동", tags=["바오펑호", "황룽동"],
          label="데이투어", meetShort="장가계 시내 집합", meet="장가계 시내 집합 장소(예약 확정 후 안내)"),
+    # 경주·화롄 (v78 보강)
+    dict(id="v78_gyeongju_winter_tour", pid="79013887", city="gyeongju", type="데이투어", duration="1일",
+         title="경주 겨울왕국 투어 (국립힐링공원·역사유적지, 부산 출발)",
+         theme="경주 겨울왕국", tags=["경주", "부산출발", "유적"],
+         label="데이투어", meetShort="부산 시내 집합", meet="부산 시내 집합 장소(예약 확정 후 바우처 안내)"),
+    dict(id="v78_gyeongju_cheongsong", pid="79664426", city="gyeongju", type="데이투어", duration="1일",
+         title="청송 얼음골·포항 스페이스 오디세이·경주 유적지 (부산 출발)",
+         theme="청송·포항·경주", tags=["경주", "청송", "부산출발"],
+         label="데이투어", meetShort="부산 시내 집합", meet="부산 시내 집합 장소(예약 확정 후 바우처 안내)"),
+    dict(id="v78_gyeongju_hanbok", pid="85341625", city="gyeongju", type="레저·액티비티", duration="1일",
+         title="경주 교복 대여 (경주월드점·감성 교복)",
+         theme="경주 교복대여", tags=["경주", "교복", "대여"],
+         label="대여", meetShort="경주월드점", meet="경주월드점 매장에서 수령(예약 확정 후 안내)"),
+    dict(id="v78_hualien_taroko", pid="115657437", city="taipei", type="데이투어", duration="1일",
+         title="화롄 출발 타이루거 당일 투어 (청수단애·상덕사·칠성담)",
+         theme="타이루거 협곡", tags=["화롄", "타이루거", "소그룹"],
+         label="소그룹", meetShort="화롄 시내 집합", meet="화롄 시내 집합 장소(예약 확정 후 바우처 안내)"),
+    dict(id="v78_hualien_atv", pid="101942587", city="taipei", type="레저·액티비티", duration="1~2시간",
+         title="화롄 스카이미러 ATV (만파성진·신청역 무료 셔틀)",
+         theme="화롄 ATV", tags=["화롄", "ATV", "액티비티"],
+         label="ATV", meetShort="화롄 시내 셔틀", meet="신청 기차역 지역 무료 셔틀(예약 확정 후 안내)"),
 ]
+
 
 CITY_META = {
     "nagoya": ("나고야", "1일 · 28분"),
@@ -197,6 +219,7 @@ CITY_META = {
     "prague": ("프라하", "1일 · 3시간"),
     "newyork": ("뉴욕", "3시간~1일"),
     "zhangjiajie": ("장가계·원가계", "3박 5일"),
+    "gyeongju": ("경주", "당일 12시간"),
 }
 
 
@@ -358,8 +381,8 @@ def main() -> int:
     t["meta"]["cities"] = len(t["cities"])
     t["meta"]["updated"] = CHECKED
     t["meta"]["note"] = ("가격은 여행 커넥트·트립닷컴 상품 목록 기준 출발일 최저가. "
-                        "v78에서 트립닷컴 액티비티 36건(나고야·도쿄 근교·마드리드·베네치아·후쿠오카·"
-                        "뉴질랜드 남섬·타이베이·세부·두바이·프라하·뉴욕·장가계)을 2026-11-30 상세페이지로 확인해 추가했습니다.")
+                        "v78에서 트립닷컴 액티비티 41건(나고야·도쿄 근교·마드리드·베네치아·후쿠오카·"
+                        "뉴질랜드 남섬·타이베이·화롄·세부·두바이·프라하·뉴욕·장가계·경주)을 2026-11-30 상세페이지로 확인해 추가했습니다.")
     p.write_text(json.dumps(t, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     Path("/workspace/v78_products_checked.json").write_text(
         json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")

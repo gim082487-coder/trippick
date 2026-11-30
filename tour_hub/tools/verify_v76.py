@@ -54,7 +54,7 @@ extra = load("guide_extra.json")["guides"]
 print("[1] 규모")
 check(len(guides) == 223, f"가이드 {len(guides)}편 (기대 209)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳")
-check(len(tours["tours"]) == 174 and len(tours["cities"]) == 47, "제휴 상품 174건 · 도시 47곳")
+check(len(tours["tours"]) == 179 and len(tours["cities"]) == 47, "제휴 상품 179건 · 도시 47곳")
 check(len(stays["hotels"]) == 226 and len(stays["regions"]) == 53, "찐숙소 226곳 · 지역 53곳")
 
 print("[2] 사이트맵 257")
@@ -74,8 +74,8 @@ check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 224, "sitem
 print("[3] 홈 경량화 — 인라인 JSON 3덩어리 → data/*.json")
 home = read(OUT / "index.html")
 nbytes = len(home.encode("utf-8"))
-check(nbytes < 1_060_000, f"홈 index.html {nbytes:,}바이트 ({nbytes / 1024:,.0f}KB) — 기대 1,060,000B 미만(v78 상품 36건 추가로 상향)")
-check(nbytes < 1_055_000, f"홈 1,055,000바이트 미만 ({1_055_000 - nbytes:,}B 여유)")
+check(nbytes < 1_080_000, f"홈 index.html {nbytes:,}바이트 ({nbytes / 1024:,.0f}KB) — 기대 1,080,000B 미만(v78 상품 41건 추가로 상향)")
+check(nbytes < 1_075_000, f"홈 1,055,000바이트 미만 ({1_055_000 - nbytes:,}B 여유)")
 for eid, fname in (("tpBundles", "home-bundles.json"), ("tpFinder", "home-finder.json"),
                    ("tpTripData", "home-trip.json")):
     m = re.search(rf'<script type="application/json" id="{eid}"[^>]*data-src="([^"]+)"[^>]*>(.*?)</script>',
@@ -108,11 +108,11 @@ check(len(frag_all) == 95, f"지연 조각 {len(frag_all)}개 유지 (기대 95)
 check(home.count('class="lz" data-frag=') == 95, "홈 자리(div.lz) 95개")
 check((OUT / "assets" / "tp-frag.js").exists(), "assets/tp-frag.js 배포")
 # SEO 유지
-check(len(re.findall(r'<article class="pcard', home)) == 174, "홈 투어 카드 138장 유지")
+check(len(re.findall(r'<article class="pcard', home)) == 179, "홈 투어 카드 179장 유지")
 check("stays" in home, "홈 숙소 링크 유지")
 check(len(set(re.findall(r'href="guides/([^"#?]+)"', home))) >= 30, "홈 가이드 링크 30종 이상 유지")
 check('"@type":"FAQPage"' in home or '"@type": "FAQPage"' in home, "홈 JSON-LD FAQPage 유지")
-check(home.count('data-wish="tour:') == 174, "홈 찜 버튼 138")
+check(home.count('data-wish="tour:') == 179, "홈 찜 버튼 179")
 js43 = read(OUT / "assets" / "tp-v43.js")
 js35 = read(OUT / "assets" / "tp-v35.js")
 check("function tripData()" in js43 and "data-src" in js43, "tp-v43.js D-Day JSON 지연 로드")

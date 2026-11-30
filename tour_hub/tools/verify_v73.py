@@ -58,7 +58,7 @@ check(len(guides) == 223, f"가이드 {len(guides)}편 (기대 223)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳 (기대 32)")
 check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 223)")
 check(len(stays["regions"]) == 53, f"숙소 지역 {len(stays['regions'])}곳 (기대 53)")
-check(len(tours) == 174, f"제휴 상품 {len(tours)}건 (기대 138)")
+check(len(tours) == 179, f"제휴 상품 {len(tours)}건 (기대 179)")
 check(len(load("tours.json")["cities"]) == 47, "상품 도시 47곳")
 
 print("[2] 신규 8편")
@@ -212,7 +212,7 @@ for t in new_tours:
     check(t["sale"] > 0 and "Allianceid=11407530" in t["url"] and "trip_sub3=D21285812" in t["url"],
           f"{t['id']}: 가격·딥링크")
     check(t.get("sourceUrl", "").endswith(f"/{t['productId']}/"), f"{t['id']}: sourceUrl")
-check("상품 174개" in re.sub(r"\s+", " ", home) or "투어 138개" in home, "홈 상품 174개 표기")
+check("투어 179개" in home or "상품 179개" in home, "홈 상품 179개 표기")
 check("골드코스트·브리즈번" in home, "홈에 신규 도시 섹션")
 check("레이캬비크·아이슬란드" in home, "홈에 아이슬란드 섹션")
 
@@ -220,8 +220,8 @@ print("[7] 홈 경량화")
 # v75: 홈 초기 비노출 패널·접힌 비교표를 data/frags/*.json 으로 뺐다 → 기준을 바이트로 조인다
 size = len(home)
 nbytes = len(home.encode("utf-8"))
-check(size < 880_000, f"홈 index.html {size:,}자 (기대 880,000자 미만 · v78 상품 36건 추가로 상향)")
-check(nbytes < 1_060_000, f"홈 index.html {nbytes:,}바이트 · {nbytes / 1024:,.0f}KB (기대 1,060,000바이트 미만 · v78 상품 36건 추가로 상향)")
+check(size < 900_000, f"홈 index.html {size:,}자 (기대 900,000자 미만 · v78 상품 41건 추가로 상향)")
+check(nbytes < 1_080_000, f"홈 index.html {nbytes:,}바이트 · {nbytes / 1024:,.0f}KB (기대 1,080,000바이트 미만 · v78 상품 41건 추가로 상향)")
 frag_dir = OUT / "data" / "frags"
 check(frag_dir.is_dir() and len(list(frag_dir.glob("*.json"))) >= 5,
       f"지연 조각 {len(list(frag_dir.glob('*.json'))) if frag_dir.is_dir() else 0}개 파일")

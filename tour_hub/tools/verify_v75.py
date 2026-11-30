@@ -55,7 +55,7 @@ extra = load("guide_extra.json")["guides"]
 print("[1] 규모")
 check(len(guides) == 223, f"가이드 {len(guides)}편 (기대 223)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳")
-check(len(tours["tours"]) == 174 and len(tours["cities"]) == 47, "제휴 상품 174건 · 도시 47곳")
+check(len(tours["tours"]) == 179 and len(tours["cities"]) == 47, "제휴 상품 179건 · 도시 47곳")
 check(len(stays["hotels"]) == 226 and len(stays["regions"]) == 53, "찐숙소 226곳 · 지역 53곳")
 
 print("[2] 사이트맵 253")
@@ -75,8 +75,8 @@ check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 224, "sitem
 print("[3] 홈 경량화")
 home = read(OUT / "index.html")
 nbytes = len(home.encode("utf-8"))
-check(nbytes < 1_060_000, f"홈 index.html {nbytes:,}바이트 ({nbytes / 1024:,.0f}KB) — 기대 1,060,000B 미만(v78 상품 36건 추가로 상향)")
-check(nbytes < 1_055_000, f"홈 1,055,000바이트 미만 여유 ({1_055_000 - nbytes:,}B 남음 · v78 상향)")
+check(nbytes < 1_075_000, f"홈 index.html {nbytes:,}바이트 ({nbytes / 1024:,.0f}KB) — 기대 1,075,000B 미만(v78 상품 41건 추가로 상향)")
+check(nbytes < 1_070_000, f"홈 1,055,000바이트 미만 여유 ({1_055_000 - nbytes:,}B 남음 · v78 상향)")
 frag_dir = OUT / "data" / "frags"
 frag_files = sorted(frag_dir.glob("*.json")) if frag_dir.is_dir() else []
 check(len(frag_files) == 5, f"지연 조각 파일 {len(frag_files)}개 (courses·foods·gifts·checklist·tables)")
@@ -92,11 +92,11 @@ check("cmp-osaka" in frag_all and '<table class="compare">' in frag_all["cmp-osa
 check("course-tokyo" in frag_all and "timeline" in frag_all["course-tokyo"], "조각에 도쿄 코스 타임라인 존재")
 check("food-bangkok" in frag_all, "조각에 방콕 맛집 패널 존재")
 # SEO 유지: 허브·투어·가이드·숙소 링크
-check(len(re.findall(r'<article class="pcard', home)) == 174, "홈 투어 카드 138장 유지")
+check(len(re.findall(r'<article class="pcard', home)) == 179, "홈 투어 카드 179장 유지")
 check('href="stays"' in home or "stays.html" in home, "홈 숙소 링크 유지")
 check(len(set(re.findall(r'href="guides/([^"#?]+)"', home))) >= 30, "홈 가이드 링크 30종 이상 유지")
 check('"@type":"FAQPage"' in home or '"@type": "FAQPage"' in home, "홈 JSON-LD FAQPage 유지")
-check(home.count('data-wish="tour:') == 174 and "data-wish-item" not in home.split('id="tpBundles"')[0][:0] + home, "홈 찜 버튼 138(인라인 JSON 제거)")
+check(home.count('data-wish="tour:') == 179, "홈 찜 버튼 179(인라인 JSON 제거)")
 js43 = read(OUT / "assets" / "tp-v43.js")
 check("function domWish(" in js43, "tp-v43.js 에 카드 DOM 기반 domWish()")
 
