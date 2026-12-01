@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""v80 검증 — 고검색량 가이드 3편(231→234편·사이트맵 282) + 홈 960KB 이하(필수품 지연 조각).
+"""v80 검증 — 고검색량 가이드 3편(231→242편·사이트맵 282) + 홈 960KB 이하(필수품 지연 조각).
 
     python3 tools/verify_v80.py
 
@@ -8,7 +8,7 @@
 3. 확인값 — 각 편의 핵심 숫자(요금·시각·날짜)가 본문에 있는지
 4. 홈 경량화 — index.html 983,040바이트 이하, 필수품 지연 조각 1개·카드 65장
 5. related 양방향(기존 6편 이상이 신규 3편을 가리킴) · guide_extra 메타
-6. 서치콘솔 action.md — 282개·235 반영
+6. 서치콘솔 action.md — 290개·235 반영
 """
 from __future__ import annotations
 
@@ -59,15 +59,15 @@ NEW = [
 ]
 
 print("[1] 규모")
-check(len(guides) == 234, f"가이드 {len(guides)}편 (기대 234)")
+check(len(guides) == 242, f"가이드 {len(guides)}편 (기대 242)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 282 and len(set(locs)) == 282, f"sitemap {len(locs)} URL 중복 0 (기대 282)")
+check(len(locs) == 290 and len(set(locs)) == 290, f"sitemap {len(locs)} URL 중복 0 (기대 290)")
 idx = ET.fromstring(read(OUT / "sitemap-index.xml"))
 parts = [e.text for e in idx.findall("sm:sitemap/sm:loc", NS)]
 tot = sum(len(re.findall(r"<loc>", read(OUT / p.rsplit("/", 1)[-1]))) for p in parts)
-check(len(parts) == 3 and tot == 282, f"sitemap-index {len(parts)}분할 합계 {tot}")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 235, "sitemap-guides 235")
+check(len(parts) == 3 and tot == 290, f"sitemap-index {len(parts)}분할 합계 {tot}")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 243, "sitemap-guides 243")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 32, "sitemap-hubs 32")
 
 print("[2] 신규 3편")
@@ -134,12 +134,12 @@ back = {"sapporo-hokkaido-3n4d-winter": "hokkaido-asahikawa-noboribetsu-winter-c
 missed = [s for s, t in back.items() if t not in (by_slug[s].get("related") or [])]
 check(not missed, f"기존 {len(back)}편 → 신규 역링크 (없는 것 {missed})")
 gi = read(OUT / "guides" / "index.html")
-check("가이드 234편" in gi, "/guides/ 234편 표기")
-check("234편" in home, "홈 가이드 수 표기 234편")
+check("가이드 242편" in gi, "/guides/ 242편 표기")
+check("242편" in home, "홈 가이드 수 표기 242편")
 
 print("[6] 서치콘솔 action.md")
 act = read(ACT)
-check("282개" in act and "235" in act, "action.md 282개·235 반영")
+check("290개" in act and "235" in act, "action.md 290개·235 반영")
 check("hokkaido-asahikawa-noboribetsu-winter-course" in act, "action.md 신규 3편 목록")
 
 print()

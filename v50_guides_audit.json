@@ -1,5 +1,17 @@
 [
  {
+  "file": "airplane-seat-upgrade-mileage-lounge-guide.html",
+  "slug": "airplane-seat-upgrade-mileage-lounge-guide",
+  "title": "항공권 좌석·마일리지·라운지 총정리 — 레그룸 30,000원·출발 48시간·PP vs 더라운지 | 트립픽",
+  "h1": "레그룸은 3만 원과 15만 원 , 라운지는 실적이 조건입니다",
+  "desc": "항공권 좌석과 마일리지, 공항 라운지를 2026년 공식 안내로 정리했습니다. 유료 좌석 3구간 요금과 무료 조건, 비상구 제한, 취소·환불 규칙, 아시아나 마일리지 공제표와 성수기 50% 추가, 대한항공-아시아나 통합 내용, 라운지 카드별 실적·횟수·동반 조건.",
+  "chars": 4870,
+  "aff": 9,
+  "per": 541,
+  "h2": 8,
+  "indeg": 1
+ },
+ {
   "file": "airport-arrival-city-transfer-guide.html",
   "slug": "airport-arrival-city-transfer-guide",
   "title": "공항에서 시내까지 6도시 — 오사카 970엔·도쿄 1,060엔·막차 (2026) | 트립픽",
@@ -33,7 +45,7 @@
   "aff": 7,
   "per": 606,
   "h2": 8,
-  "indeg": 7
+  "indeg": 9
  },
  {
   "file": "autumn-travel-destinations.html",
@@ -105,7 +117,7 @@
   "aff": 7,
   "per": 568,
   "h2": 5,
-  "indeg": 26
+  "indeg": 28
  },
  {
   "file": "bangkok-airport.html",
@@ -129,7 +141,7 @@
   "aff": 11,
   "per": 435,
   "h2": 8,
-  "indeg": 3
+  "indeg": 5
  },
  {
   "file": "bangkok-pattaya-3n5d-course-budget.html",
@@ -177,7 +189,7 @@
   "aff": 7,
   "per": 659,
   "h2": 7,
-  "indeg": 14
+  "indeg": 17
  },
  {
   "file": "bohol-3n4d-course.html",
@@ -285,7 +297,7 @@
   "aff": 10,
   "per": 545,
   "h2": 9,
-  "indeg": 13
+  "indeg": 14
  },
  {
   "file": "chiangmai-chiangrai-white-temple-tour.html",
@@ -297,7 +309,7 @@
   "aff": 11,
   "per": 437,
   "h2": 9,
-  "indeg": 1
+  "indeg": 2
  },
  {
   "file": "china-visa-free-alipay-wechat-pay-guide.html",
@@ -532,7 +544,7 @@
   "slug": "europe-switzerland-italy-rail-luggage-guide",
   "title": "스위스 SBB·이탈리아 기차 예약·수하물·역 짐 보관 가이드 | 트립픽",
   "h1": "유럽 기차, 예약 5프랑 과 짐 보관 6시간이 돈을 가릅니다",
-  "desc": "스위스 SBB와 이탈리아 트레니탈리아·이탈로를 탈 때 필요한 예약 규칙, 수하물 크기, 역 짐 보관 요금을 2026년 12월 1일 공식 안내로 정리했습니다. 레조날레 승차 전 체크인, Bagaglio Facile €20, SBB 여행센터 위탁, 키포인트 보관, 야간열차·소매치기 대응까지.",
+  "desc": "스위스 SBB·이탈리아 기차의 예약·수하물·역 보관을 2026년 공식 안내로 정리했습니다. 좌석 CHF 5, 이탈로 75×53×30cm, 라커 6시간 CHF 5~6, 키포인트 하루 €6~10.",
   "chars": 5380,
   "aff": 11,
   "per": 489,
@@ -729,7 +741,7 @@
   "aff": 10,
   "per": 616,
   "h2": 11,
-  "indeg": 1
+  "indeg": 2
  },
  {
   "file": "hanoi-halong-3n4d-course.html",
@@ -741,7 +753,7 @@
   "aff": 7,
   "per": 624,
   "h2": 7,
-  "indeg": 5
+  "indeg": 7
  },
  {
   "file": "hawaii-hyatt-vs-sheraton.html",
@@ -784,7 +796,7 @@
   "slug": "hokkaido-asahikawa-noboribetsu-winter-course",
   "title": "홋카이도 아사히카와·노보리벹·도야 3박4일 겨울 코스 — JR 요금·펭귄 산책·입탕세 | 트립픽",
   "h1": "아사히야마 펭귄 산책은 11시와 14시 30분 뿐입니다",
-  "desc": "삿포로 출발 아사히카와·노보리벹·도야 3박4일 겨울 코스를 2026년 11~12월 공식 안내로 정리했습니다. 동물원 개원 시간과 펭귄 산책, 아사히카와역 버스 670엔, 전 좌석 지정석이 된 특급 요금, 곰목장·지옥계곡·유람선 입장료, 입탕세와 홋카이도 숙박세, 2인 확정 지출까지.",
+  "desc": "삿포로 출발 아사히카와·노보리벹·도야 3박4일 겨울 코스를 2026년 공식 안내로 정리했습니다. 펭귄 산책 11:00·14:30, 특급 5,440엔, 입탕세 300엔, 홋카이도 숙박세와 2인 확정 지출까지.",
   "chars": 6945,
   "aff": 10,
   "per": 694,
@@ -849,7 +861,7 @@
   "aff": 6,
   "per": 994,
   "h2": 9,
-  "indeg": 5
+  "indeg": 6
  },
  {
   "file": "incheon-airport-parking-bus.html",
@@ -873,7 +885,7 @@
   "aff": 9,
   "per": 531,
   "h2": 7,
-  "indeg": 12
+  "indeg": 13
  },
  {
   "file": "incheon-yeongjongdo-2d.html",
@@ -969,7 +981,7 @@
   "aff": 11,
   "per": 438,
   "h2": 9,
-  "indeg": 39
+  "indeg": 40
  },
  {
   "file": "japan-mobile-suica-pasmo-icoca-guide.html",
@@ -1017,7 +1029,7 @@
   "aff": 11,
   "per": 537,
   "h2": 10,
-  "indeg": 29
+  "indeg": 31
  },
  {
   "file": "japan-restaurant-reservation-guide.html",
@@ -1041,7 +1053,7 @@
   "aff": 12,
   "per": 399,
   "h2": 8,
-  "indeg": 18
+  "indeg": 20
  },
  {
   "file": "japan-shinkansen-jr-pass-guide.html",
@@ -1053,7 +1065,7 @@
   "aff": 7,
   "per": 589,
   "h2": 7,
-  "indeg": 19
+  "indeg": 23
  },
  {
   "file": "japan-shinkansen-smart-ex-luggage-guide.html",
@@ -1065,7 +1077,7 @@
   "aff": 7,
   "per": 624,
   "h2": 7,
-  "indeg": 3
+  "indeg": 6
  },
  {
   "file": "japan-shopping-gift-list.html",
@@ -1078,6 +1090,18 @@
   "per": 819,
   "h2": 8,
   "indeg": 10
+ },
+ {
+  "file": "japan-ski-niseko-hakuba-gala-yuzawa-guide.html",
+  "slug": "japan-ski-niseko-hakuba-gala-yuzawa-guide",
+  "title": "일본 스키장 비교 2026-27 — 니세코·하쿠바·갈라·루스츠 리프트 값 | 트립픽",
+  "h1": "리프트 1일권이 8,000엔과 16,700엔 으로 갈립니다",
+  "desc": "2026-27 일본 스키장 4곳을 공식 요금표로 비교했습니다. 니세코 기간별 1일권과 H/H권, 하쿠바八方·밸리 공통권, 갈라유자와 리프트·렌탈·남쪽 에어리어 휴업, 루스츠 요금, 도쿄 당일치기 비용, 2인 2일 예산까지.",
+  "chars": 4982,
+  "aff": 9,
+  "per": 554,
+  "h2": 7,
+  "indeg": 1
  },
  {
   "file": "japan-small-cities-comparison.html",
@@ -1113,7 +1137,7 @@
   "aff": 11,
   "per": 394,
   "h2": 8,
-  "indeg": 13
+  "indeg": 16
  },
  {
   "file": "jeju-3n4d-course-budget.html",
@@ -1185,7 +1209,7 @@
   "aff": 7,
   "per": 620,
   "h2": 7,
-  "indeg": 14
+  "indeg": 15
  },
  {
   "file": "kaohsiung-tainan-3n4d-course.html",
@@ -1209,7 +1233,19 @@
   "aff": 10,
   "per": 457,
   "h2": 8,
-  "indeg": 3
+  "indeg": 6
+ },
+ {
+  "file": "kobe-himeji-kinosaki-onsen-course.html",
+  "slug": "kobe-himeji-kinosaki-onsen-course",
+  "title": "고베·히메지·기노사키 온천 2박3일 — 히메지성 2,500엔·유메파 1,500엔 | 트립픽",
+  "h1": "히메지성은 2,500엔 , 기노사키 외탕은 6곳입니다",
+  "desc": "고베·히메지성·기노사키 온천 2박 3일과 1박 2일 압축안을 2026년 공식 안내로 정리했습니다. 히메지성 인상 요금과 휴성일, 대천수 1시간 1,000명 제한, 외탕 6곳 특징과 유메파 손익, 기노사키 로프웨이 운임·시간, 고베 반나절 동선, 2인 확정 지출.",
+  "chars": 4876,
+  "aff": 10,
+  "per": 488,
+  "h2": 8,
+  "indeg": 2
  },
  {
   "file": "korea-customs-duty-free-limit-guide.html",
@@ -1233,7 +1269,7 @@
   "aff": 7,
   "per": 625,
   "h2": 6,
-  "indeg": 3
+  "indeg": 4
  },
  {
   "file": "kota-kinabalu-3n4d-course.html",
@@ -1257,7 +1293,7 @@
   "aff": 7,
   "per": 659,
   "h2": 8,
-  "indeg": 1
+  "indeg": 2
  },
  {
   "file": "kyoto-2n3d-course-budget.html",
@@ -1269,14 +1305,14 @@
   "aff": 12,
   "per": 337,
   "h2": 7,
-  "indeg": 10
+  "indeg": 12
  },
  {
   "file": "kyoto-arashiyama-fushimi-inari-1day-course.html",
   "slug": "kyoto-arashiyama-fushimi-inari-1day-course",
   "title": "교토 아라시야마·후시미이나리·청수사 1일 동선 — 란덴·토롯코·교통권 비교 | 트립픽",
   "h1": "아라시야마는 JR 240엔 17분 , 순서만 바꾸면 세 곳을 봅니다",
-  "desc": "교토 아라시야마·후시미이나리·청수사를 하루에 도는 동선을 2026년 12월 공식 안내로 정리했습니다. JR 사가노선 240엔, 란덴 250엔·1일권 700엔, 버스 단독 1일권 폐지와 지하철·버스 1일권 1,100엔, 사가노 토롯코 880엔과 겨울 운휴, 덴류지·오코치 산장 입장료, 2인 예산표.",
+  "desc": "교토 아라시야마·후시미이나리·청수사 1일 동선을 2026년 12월 공식 안내로 정리했습니다. JR 240엔·17분, 란덴 1일 700엔, 토롯코 880엔, 덴류지 500엔, 2인 예산표까지.",
   "chars": 5690,
   "aff": 10,
   "per": 569,
@@ -1414,6 +1450,18 @@
   "per": 583,
   "h2": 11,
   "indeg": 3
+ },
+ {
+  "file": "matsuyama-dogo-onsen-shimanami-course.html",
+  "slug": "matsuyama-dogo-onsen-shimanami-course",
+  "title": "마쓰야마 도고온천 본관 요금·시마나미 자전거 2박3일 — 신노유 700엔·무료 셔틀 | 트립픽",
+  "h1": "도고온천은 700엔과 2,000엔 이 다른 건물이 아닙니다",
+  "desc": "도고온천 본관 1층 700엔·2층석 1,300엔·영노유 2층석 2,000엔, 시내전차 250엔. 시마나미 렌터사이클 1일 3,000엔(전동 4,000엔), 마쓰야마공항 국제선 무료 셔틀까지.",
+  "chars": 5572,
+  "aff": 9,
+  "per": 619,
+  "h2": 9,
+  "indeg": 1
  },
  {
   "file": "melbourne-sydney-6n7d-guide.html",
@@ -1581,7 +1629,7 @@
   "aff": 7,
   "per": 807,
   "h2": 7,
-  "indeg": 19
+  "indeg": 21
  },
  {
   "file": "okinawa-churaumi-northern-course.html",
@@ -1593,7 +1641,7 @@
   "aff": 7,
   "per": 587,
   "h2": 11,
-  "indeg": 5
+  "indeg": 7
  },
  {
   "file": "okinawa-rental-car-bus-guide.html",
@@ -1605,7 +1653,19 @@
   "aff": 7,
   "per": 533,
   "h2": 7,
-  "indeg": 8
+  "indeg": 10
+ },
+ {
+  "file": "okinawa-winter-whale-watching-course.html",
+  "slug": "okinawa-winter-whale-watching-course",
+  "title": "오키나와 겨울 3박4일 — 혹등고래 투어 5,500엔·야에다케 벚꽃 1/16~31 | 트립픽",
+  "h1": "오키나와 겨울은 바다가 아니라 고래와 벚꽃 입니다",
+  "desc": "오키나와 겨울 3박 4일을 2026년 12월 공식 안내로 정리했습니다. 출항지별 고래 투어 요금과 환불 조건, 예약·픽업 규칙, 야에다케 벚꽃 축제와 무료 셔틀 시간표, 츄라우미 수족관 요금·부분개원, 렌터카 필요성, 2인 확정 지출.",
+  "chars": 4899,
+  "aff": 9,
+  "per": 544,
+  "h2": 8,
+  "indeg": 4
  },
  {
   "file": "osaka-3d-package.html",
@@ -1617,7 +1677,7 @@
   "aff": 7,
   "per": 389,
   "h2": 7,
-  "indeg": 9
+  "indeg": 8
  },
  {
   "file": "osaka-amazing-pass.html",
@@ -1653,7 +1713,7 @@
   "aff": 7,
   "per": 520,
   "h2": 8,
-  "indeg": 10
+  "indeg": 12
  },
  {
   "file": "osaka-kyoto-3n4d.html",
@@ -1941,7 +2001,7 @@
   "aff": 11,
   "per": 618,
   "h2": 12,
-  "indeg": 21
+  "indeg": 24
  },
  {
   "file": "sapporo-otaru-biei-summer-course.html",
@@ -1990,6 +2050,18 @@
   "per": 500,
   "h2": 8,
   "indeg": 49
+ },
+ {
+  "file": "sendai-zao-snow-monster-ginzan-onsen-course.html",
+  "slug": "sendai-zao-snow-monster-ginzan-onsen-course",
+  "title": "센다이·자오 수빙·긴잔 온천 3박4일 — 로프웨이 4,600엔·셔틀 예약·센잔선 1,230엔 | 트립픽",
+  "h1": "센다이에서 야마가타로 가는 신칸센은 없습니다",
+  "desc": "자오 로프웨이 정상역 왕복 4,600엔, 긴잔 온천은 12/19~3/7 셔틀 예약제(왕복 700~1,200엔). 센다이↔야마가타는 센잔선 1,230엔·1시간 21분입니다.",
+  "chars": 6428,
+  "aff": 9,
+  "per": 714,
+  "h2": 10,
+  "indeg": 1
  },
  {
   "file": "seoul-seongsu-bukchon-1d.html",
@@ -2097,7 +2169,7 @@
   "aff": 7,
   "per": 666,
   "h2": 10,
-  "indeg": 10
+  "indeg": 11
  },
  {
   "file": "spain-andalusia-seville-granada.html",
@@ -2313,7 +2385,19 @@
   "aff": 7,
   "per": 590,
   "h2": 9,
-  "indeg": 1
+  "indeg": 4
+ },
+ {
+  "file": "thai-songkran-chiangmai-bangkok-guide.html",
+  "slug": "thai-songkran-chiangmai-bangkok-guide",
+  "title": "태국 송끄란 2027 — 4월 13~15일 방콕·치앙마이 준비물·교통·주의사항 | 트립픽",
+  "h1": "송끄란은 4월 13~15일 , 물놀이는 밤 10시에 끝납니다",
+  "desc": "태국 송끄란 2027을 2026년 12월 공식 자료로 정리했습니다. 확정된 공휴일과 입국 규정(TDAC·무비자 90일), 방콕 실롬·카오산 운영 시간, 치앙마이 의식과 해자 물놀이, 금지 규칙과 성추행 처벌, 준비물 가격, 교통 요금, 숙소 위치 판단.",
+  "chars": 4689,
+  "aff": 9,
+  "per": 521,
+  "h2": 9,
+  "indeg": 2
  },
  {
   "file": "thailand-cities-comparison-guide.html",
@@ -2325,7 +2409,7 @@
   "aff": 7,
   "per": 522,
   "h2": 7,
-  "indeg": 12
+  "indeg": 14
  },
  {
   "file": "thailand-souvenir-list.html",
@@ -2445,7 +2529,7 @@
   "aff": 7,
   "per": 782,
   "h2": 7,
-  "indeg": 3
+  "indeg": 6
  },
  {
   "file": "tongyeong-geoje-2d.html",
@@ -2649,7 +2733,7 @@
   "aff": 7,
   "per": 556,
   "h2": 8,
-  "indeg": 12
+  "indeg": 13
  },
  {
   "file": "vietnam-esim.html",
@@ -2661,7 +2745,7 @@
   "aff": 7,
   "per": 367,
   "h2": 7,
-  "indeg": 41
+  "indeg": 42
  },
  {
   "file": "vietnam-golf-54-vs-36.html",
@@ -2685,7 +2769,7 @@
   "aff": 6,
   "per": 794,
   "h2": 7,
-  "indeg": 1
+  "indeg": 2
  },
  {
   "file": "vietnam-phu-quoc-hon-thom-safari-guide.html",
@@ -2698,6 +2782,18 @@
   "per": 504,
   "h2": 9,
   "indeg": 3
+ },
+ {
+  "file": "vietnam-sapa-fansipan-sleeper-train-guide.html",
+  "slug": "vietnam-sapa-fansipan-sleeper-train-guide",
+  "title": "사파 판시판 케이블카 850,000동·하노이 야간열차 SP15 2박3일 | 트립픽",
+  "h1": "사파에 기차역은 없습니다 — 라오까이에서 1시간 더",
+  "desc": "하노이에서 사파·판시판 2박 3일을 2026년 12월 공식 자료로 정리했습니다. 2026년 10월 개편된 야간열차 시간표와 등급별 요금, 민간 객차 비교, 라오까이~사파 교통, 판시판 케이블카·모노레일·푸니쿨라 요금과 콤보, 운행 시간과 점검, 2인 확정 지출.",
+  "chars": 5116,
+  "aff": 9,
+  "per": 568,
+  "h2": 7,
+  "indeg": 1
  },
  {
   "file": "vietnam-souvenir-list.html",
@@ -2757,7 +2853,7 @@
   "aff": 7,
   "per": 456,
   "h2": 9,
-  "indeg": 5
+  "indeg": 6
  },
  {
   "file": "winter-warm-resorts5.html",
