@@ -405,8 +405,10 @@ def main() -> int:
         for x in g["guides"]:
             if x["slug"] == src:
                 rel = x.setdefault("related", [])
-                if dst not in rel:
-                    rel.append(dst)
+                if dst in rel:
+                    rel.remove(dst)
+                # 가이드 페이지는 related 앞 5개만 렌더하므로 앞쪽에 넣는다
+                rel.insert(1 if rel else 0, dst)
     for x in g["guides"]:
         rel = [r for r in (x.get("related") or []) if r in known]
         x["related"] = rel
