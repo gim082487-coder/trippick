@@ -139,7 +139,7 @@ for k, v in report.items():
         bad.append(f"{k} 깨진 이미지 {v['broken']}")
     if v.get("pageerrors"):
         bad.append(f"{k} pageerror {v['pageerrors']}")
-    base = k.split("_", 1)[1]
+    base = k.split("_", 1)[1] if "_" in k else ""
     if base in NEW:
         if v.get("faq", 0) != 5:
             bad.append(f"{k} FAQ {v.get('faq')} (기대 5)")
