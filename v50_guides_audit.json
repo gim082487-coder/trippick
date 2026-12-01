@@ -9,7 +9,7 @@
   "aff": 9,
   "per": 541,
   "h2": 8,
-  "indeg": 1
+  "indeg": 4
  },
  {
   "file": "airport-arrival-city-transfer-guide.html",
@@ -21,7 +21,7 @@
   "aff": 9,
   "per": 759,
   "h2": 11,
-  "indeg": 54
+  "indeg": 52
  },
  {
   "file": "airport-checkin-customs-guide.html",
@@ -33,7 +33,7 @@
   "aff": 7,
   "per": 645,
   "h2": 8,
-  "indeg": 38
+  "indeg": 35
  },
  {
   "file": "airport-lounge-card-guide.html",
@@ -46,6 +46,18 @@
   "per": 606,
   "h2": 8,
   "indeg": 9
+ },
+ {
+  "file": "aomori-hakodate-tohoku-winter-course.html",
+  "slug": "aomori-hakodate-tohoku-winter-course",
+  "title": "아오모리·하코다테 3박4일 — 신칸센 24,200엔·패스 40,000엔·로프웨이 1,800엔 | 트립픽",
+  "h1": "도쿄에서 하코다테까지 3시간 57분",
+  "desc": "아오모리·하코다테 3박 4일을 2026년 공식 요금으로 계산했습니다. 하야부사 요금과 소요, 패스 2종 비교, 하코다테라이너 470엔, 로프웨이·고료카쿠타워·와랏세 요금, 겨울 산길 폐쇄, 오누마 반나절, 2인 예산까지.",
+  "chars": 5099,
+  "aff": 11,
+  "per": 464,
+  "h2": 9,
+  "indeg": 6
  },
  {
   "file": "autumn-travel-destinations.html",
@@ -69,7 +81,7 @@
   "aff": 7,
   "per": 520,
   "h2": 6,
-  "indeg": 3
+  "indeg": 4
  },
  {
   "file": "bali-ubud-seminyak-3n4d-course.html",
@@ -93,7 +105,7 @@
   "aff": 7,
   "per": 423,
   "h2": 7,
-  "indeg": 26
+  "indeg": 25
  },
  {
   "file": "bangkok-3n4d-budget.html",
@@ -129,7 +141,7 @@
   "aff": 7,
   "per": 390,
   "h2": 6,
-  "indeg": 28
+  "indeg": 27
  },
  {
   "file": "bangkok-ayutthaya-floating-market-guide.html",
@@ -189,7 +201,7 @@
   "aff": 7,
   "per": 659,
   "h2": 7,
-  "indeg": 17
+  "indeg": 16
  },
  {
   "file": "bohol-3n4d-course.html",
@@ -333,7 +345,7 @@
   "aff": 11,
   "per": 414,
   "h2": 6,
-  "indeg": 47
+  "indeg": 45
  },
  {
   "file": "daebudo-daytrip-1n2d-course.html",
@@ -405,7 +417,7 @@
   "aff": 19,
   "per": 295,
   "h2": 9,
-  "indeg": 14
+  "indeg": 13
  },
  {
   "file": "dubai-stopover-3n4d-guide.html",
@@ -420,6 +432,18 @@
   "indeg": 6
  },
  {
+  "file": "dubrovnik-split-plitvice-croatia-course.html",
+  "slug": "dubrovnik-split-plitvice-croatia-course",
+  "title": "크로아티아 5박6일 — 두브로브니크 성벽 20유로(12월)·플리트비체 10유로·패스 40유로 | 트립픽",
+  "h1": "성벽은 40유로에서 20유로 로 내려갔습니다",
+  "desc": "크로아티아 두브로브니크·스플리트·플리트비체 5박 6일을 2026년 공식 요금으로 정리했습니다. 성벽·두브로브니크 패스 계절 요금, 플리트비체 1일·2일권, 공항 셔틀 10유로, 스플리트~두브로브니크 버스와 카타마란 시즌, 2인 예산까지.",
+  "chars": 5098,
+  "aff": 11,
+  "per": 463,
+  "h2": 10,
+  "indeg": 8
+ },
+ {
   "file": "eastern-europe-prague-vienna-budapest.html",
   "slug": "eastern-europe-prague-vienna-budapest",
   "title": "동유럽 6박7일 — 프라하·비엔나·부다페스트 기차 | 트립픽",
@@ -429,7 +453,7 @@
   "aff": 12,
   "per": 351,
   "h2": 7,
-  "indeg": 11
+  "indeg": 12
  },
  {
   "file": "egypt-cairo-luxor-tour-guide.html",
@@ -453,7 +477,7 @@
   "aff": 7,
   "per": 919,
   "h2": 11,
-  "indeg": 87
+  "indeg": 84
  },
  {
   "file": "esim-roaming-insurance-guide.html",
@@ -501,7 +525,7 @@
   "aff": 7,
   "per": 526,
   "h2": 8,
-  "indeg": 52
+  "indeg": 53
  },
  {
   "file": "europe-night-train-ryanair-guide.html",
@@ -537,7 +561,7 @@
   "aff": 7,
   "per": 503,
   "h2": 6,
-  "indeg": 27
+  "indeg": 28
  },
  {
   "file": "europe-switzerland-italy-rail-luggage-guide.html",
@@ -549,7 +573,7 @@
   "aff": 11,
   "per": 489,
   "h2": 8,
-  "indeg": 2
+  "indeg": 3
  },
  {
   "file": "europe-train-eurail-vs-point.html",
@@ -561,7 +585,7 @@
   "aff": 11,
   "per": 435,
   "h2": 7,
-  "indeg": 49
+  "indeg": 50
  },
  {
   "file": "flight-cheap-booking-baggage.html",
@@ -573,7 +597,7 @@
   "aff": 10,
   "per": 670,
   "h2": 8,
-  "indeg": 22
+  "indeg": 20
  },
  {
   "file": "flight-delay-card-lost-emergency.html",
@@ -657,7 +681,7 @@
   "aff": 7,
   "per": 537,
   "h2": 7,
-  "indeg": 15
+  "indeg": 14
  },
  {
   "file": "gangwon-ski.html",
@@ -669,7 +693,7 @@
   "aff": 7,
   "per": 382,
   "h2": 6,
-  "indeg": 19
+  "indeg": 20
  },
  {
   "file": "goldcoast-brisbane-4n5d-course.html",
@@ -753,7 +777,7 @@
   "aff": 7,
   "per": 624,
   "h2": 7,
-  "indeg": 7
+  "indeg": 5
  },
  {
   "file": "hawaii-hyatt-vs-sheraton.html",
@@ -777,7 +801,7 @@
   "aff": 7,
   "per": 514,
   "h2": 8,
-  "indeg": 4
+  "indeg": 5
  },
  {
   "file": "hawaii-oahu-5n7d-course.html",
@@ -789,7 +813,7 @@
   "aff": 15,
   "per": 391,
   "h2": 9,
-  "indeg": 12
+  "indeg": 13
  },
  {
   "file": "hokkaido-asahikawa-noboribetsu-winter-course.html",
@@ -801,7 +825,7 @@
   "aff": 10,
   "per": 694,
   "h2": 9,
-  "indeg": 2
+  "indeg": 3
  },
  {
   "file": "hongkong-christmas-newyear-fireworks-guide.html",
@@ -897,7 +921,7 @@
   "aff": 11,
   "per": 414,
   "h2": 8,
-  "indeg": 11
+  "indeg": 10
  },
  {
   "file": "international-driving-permit-guide.html",
@@ -933,7 +957,7 @@
   "aff": 10,
   "per": 370,
   "h2": 6,
-  "indeg": 19
+  "indeg": 21
  },
  {
   "file": "japan-convenience-store-must-buy.html",
@@ -960,6 +984,18 @@
   "indeg": 14
  },
  {
+  "file": "japan-drugstore-matsukiyo-donki-shopping-guide.html",
+  "slug": "japan-drugstore-matsukiyo-donki-shopping-guide",
+  "title": "일본 드럭스토어 면세 2026 — 11월 1일 환급 방식·5,000엔·돈키 쿠폰 5~7% | 트립픽",
+  "h1": "면세는 이제 출국 후 환급 입니다",
+  "desc": "일본 드럭스토어 돈키호테·마츠키요·츠루하·선드럭을 2026년 11월 제도 개편 기준으로 비교했습니다. 환급 방식과 기한, 5,000엔 기준, 쿠폰 조건과 중복 규칙, 30,000엔 계산 예시, 봉투값, 한국 반입 제한 성분까지.",
+  "chars": 5322,
+  "aff": 10,
+  "per": 532,
+  "h2": 10,
+  "indeg": 8
+ },
+ {
   "file": "japan-esim.html",
   "slug": "japan-esim",
   "title": "일본 eSIM 4일 2인 총액 — 유심·포켓와이파이·속도제한 비교 (2026) | 트립픽",
@@ -969,7 +1005,7 @@
   "aff": 7,
   "per": 359,
   "h2": 6,
-  "indeg": 48
+  "indeg": 46
  },
  {
   "file": "japan-ic-card.html",
@@ -981,7 +1017,7 @@
   "aff": 11,
   "per": 438,
   "h2": 9,
-  "indeg": 40
+  "indeg": 37
  },
  {
   "file": "japan-mobile-suica-pasmo-icoca-guide.html",
@@ -993,7 +1029,7 @@
   "aff": 8,
   "per": 666,
   "h2": 9,
-  "indeg": 6
+  "indeg": 5
  },
  {
   "file": "japan-mounjaro-injection-guide.html",
@@ -1029,7 +1065,7 @@
   "aff": 11,
   "per": 537,
   "h2": 10,
-  "indeg": 31
+  "indeg": 30
  },
  {
   "file": "japan-restaurant-reservation-guide.html",
@@ -1053,7 +1089,7 @@
   "aff": 12,
   "per": 399,
   "h2": 8,
-  "indeg": 20
+  "indeg": 19
  },
  {
   "file": "japan-shinkansen-jr-pass-guide.html",
@@ -1065,7 +1101,7 @@
   "aff": 7,
   "per": 589,
   "h2": 7,
-  "indeg": 23
+  "indeg": 24
  },
  {
   "file": "japan-shinkansen-smart-ex-luggage-guide.html",
@@ -1077,7 +1113,7 @@
   "aff": 7,
   "per": 624,
   "h2": 7,
-  "indeg": 6
+  "indeg": 5
  },
  {
   "file": "japan-shopping-gift-list.html",
@@ -1101,7 +1137,7 @@
   "aff": 9,
   "per": 554,
   "h2": 7,
-  "indeg": 1
+  "indeg": 7
  },
  {
   "file": "japan-small-cities-comparison.html",
@@ -1113,7 +1149,7 @@
   "aff": 8,
   "per": 467,
   "h2": 8,
-  "indeg": 9
+  "indeg": 8
  },
  {
   "file": "japan-souvenir-list.html",
@@ -1125,7 +1161,7 @@
   "aff": 7,
   "per": 538,
   "h2": 5,
-  "indeg": 26
+  "indeg": 28
  },
  {
   "file": "japan-winter-clothing.html",
@@ -1137,7 +1173,7 @@
   "aff": 11,
   "per": 394,
   "h2": 8,
-  "indeg": 16
+  "indeg": 17
  },
  {
   "file": "jeju-3n4d-course-budget.html",
@@ -1200,6 +1236,18 @@
   "indeg": 5
  },
  {
+  "file": "kanazawa-shirakawago-toyama-alpine-course.html",
+  "slug": "kanazawa-shirakawago-toyama-alpine-course",
+  "title": "가나자와·시라카와고·다테야마 알펜루트 3박4일 — 시라카와고 버스 2,900엔·겐로쿠엔 320엔 | 트립픽",
+  "h1": "알펜루트는 12월 1일 지금 닫혀 있습니다",
+  "desc": "가나자와·시라카와고·다테야마 알펜루트 3박4일을 2026년 공식 요금으로 정리했습니다. 알펜루트 시즌, 구간 운임, 도야마·나가노 입구 비교, 호쿠리쿠 패스 3종, 겐로쿠엔 320엔, 12월 1일 인상된 시라카와고 버스 2,900엔, 2인 예산까지.",
+  "chars": 6197,
+  "aff": 11,
+  "per": 563,
+  "h2": 10,
+  "indeg": 4
+ },
+ {
   "file": "kansai-airport-osaka-kyoto-transfer.html",
   "slug": "kansai-airport-osaka-kyoto-transfer",
   "title": "간사이공항(KIX) → 난바·우메다·교토·USJ 이동 비교 — 요금·시간·막차 (2026) | 트립픽",
@@ -1209,7 +1257,7 @@
   "aff": 7,
   "per": 620,
   "h2": 7,
-  "indeg": 15
+  "indeg": 13
  },
  {
   "file": "kaohsiung-tainan-3n4d-course.html",
@@ -1245,7 +1293,7 @@
   "aff": 10,
   "per": 488,
   "h2": 8,
-  "indeg": 2
+  "indeg": 5
  },
  {
   "file": "korea-customs-duty-free-limit-guide.html",
@@ -1269,7 +1317,7 @@
   "aff": 7,
   "per": 625,
   "h2": 6,
-  "indeg": 4
+  "indeg": 5
  },
  {
   "file": "kota-kinabalu-3n4d-course.html",
@@ -1437,7 +1485,19 @@
   "aff": 7,
   "per": 519,
   "h2": 8,
-  "indeg": 3
+  "indeg": 5
+ },
+ {
+  "file": "malaysia-penang-ipoh-langkawi-course.html",
+  "slug": "malaysia-penang-ipoh-langkawi-course",
+  "title": "말레이시아 4박5일 — ETS 48링깃·페낭힐 40링깃·랑카위 스카이캡 55~87링깃 | 트립픽",
+  "h1": "랑카위로 가는 배는 하루 세 편 뿐입니다",
+  "desc": "말레이시아 페낭·이포·랑카위 4박 5일을 2026년 요금으로 정리했습니다. ETS 등급별 운임과 예약 규칙, 페낭 페리 2링깃, 페낭힐 요금·운행, 랑카위 페리 감편과 외국인 요금, 스카이캡 가격 편차와 정기점검, 2인 예산까지.",
+  "chars": 4828,
+  "aff": 11,
+  "per": 439,
+  "h2": 10,
+  "indeg": 6
  },
  {
   "file": "maldives-resort-transfer-budget.html",
@@ -1461,7 +1521,7 @@
   "aff": 9,
   "per": 619,
   "h2": 9,
-  "indeg": 1
+  "indeg": 6
  },
  {
   "file": "melbourne-sydney-6n7d-guide.html",
@@ -1521,7 +1581,7 @@
   "aff": 11,
   "per": 694,
   "h2": 12,
-  "indeg": 1
+  "indeg": 3
  },
  {
   "file": "narita-haneda-transfer.html",
@@ -1545,7 +1605,7 @@
   "aff": 7,
   "per": 634,
   "h2": 6,
-  "indeg": 7
+  "indeg": 9
  },
  {
   "file": "newzealand-south-island-queenstown-milford.html",
@@ -1608,6 +1668,18 @@
   "indeg": 3
  },
  {
+  "file": "norway-fjords-flam-bergen-oslo-course.html",
+  "slug": "norway-fjords-flam-bergen-oslo-course",
+  "title": "노르웨이 피오르드 4박5일 — 베르겐선 359크로네·플롬산악열차 538·크루즈 550 | 트립픽",
+  "h1": "같은 피오르드가 359크로네와 2,698크로네 로 갈립니다",
+  "desc": "노르웨이 오슬로·플롬·베르겐 4박 5일을 2026년 요금으로 계산했습니다. 베르겐선 등급과 요금, 플롬산악열차, 네뢰이피오르드 크루즈, 노르웨이 인 어 너트셸 패키지와 직접 예약 비교, 플뢰이바넨·오슬로패스, 2인 예산까지.",
+  "chars": 4881,
+  "aff": 11,
+  "per": 444,
+  "h2": 10,
+  "indeg": 6
+ },
+ {
   "file": "oceania-eta-nzeta.html",
   "slug": "oceania-eta-nzeta",
   "title": "호주·뉴질랜드 10일 실경비 (ETA AUD20·NZeTA NZD117~123) | 트립픽",
@@ -1665,7 +1737,7 @@
   "aff": 9,
   "per": 544,
   "h2": 8,
-  "indeg": 4
+  "indeg": 7
  },
  {
   "file": "osaka-3d-package.html",
@@ -1725,7 +1797,7 @@
   "aff": 7,
   "per": 696,
   "h2": 8,
-  "indeg": 57
+  "indeg": 55
  },
  {
   "file": "osaka-namba-umeda-shopping-taxfree.html",
@@ -1737,7 +1809,7 @@
   "aff": 8,
   "per": 600,
   "h2": 9,
-  "indeg": 2
+  "indeg": 1
  },
  {
   "file": "osaka-usj-transfer.html",
@@ -1761,7 +1833,7 @@
   "aff": 7,
   "per": 582,
   "h2": 7,
-  "indeg": 2
+  "indeg": 3
  },
  {
   "file": "osaka-vs-fukuoka-comparison.html",
@@ -1785,7 +1857,7 @@
   "aff": 9,
   "per": 554,
   "h2": 9,
-  "indeg": 27
+  "indeg": 26
  },
  {
   "file": "overseas-sick-hospital-insurance-claim.html",
@@ -1797,7 +1869,7 @@
   "aff": 7,
   "per": 1067,
   "h2": 7,
-  "indeg": 17
+  "indeg": 16
  },
  {
   "file": "packing-powerbank-liquid.html",
@@ -1809,7 +1881,7 @@
   "aff": 7,
   "per": 481,
   "h2": 5,
-  "indeg": 58
+  "indeg": 57
  },
  {
   "file": "palawan-el-nido-coron-course.html",
@@ -1857,7 +1929,7 @@
   "aff": 10,
   "per": 453,
   "h2": 6,
-  "indeg": 43
+  "indeg": 40
  },
  {
   "file": "paris-metro-navigo-guide.html",
@@ -1905,7 +1977,7 @@
   "aff": 7,
   "per": 921,
   "h2": 7,
-  "indeg": 12
+  "indeg": 11
  },
  {
   "file": "phu-quoc-3n4d-4n5d-course.html",
@@ -1965,7 +2037,7 @@
   "aff": 7,
   "per": 549,
   "h2": 6,
-  "indeg": 9
+  "indeg": 8
  },
  {
   "file": "saipan-3n4d-course-budget.html",
@@ -1989,7 +2061,7 @@
   "aff": 7,
   "per": 532,
   "h2": 7,
-  "indeg": 16
+  "indeg": 14
  },
  {
   "file": "sapporo-hokkaido-3n4d-winter.html",
@@ -2001,7 +2073,7 @@
   "aff": 11,
   "per": 618,
   "h2": 12,
-  "indeg": 24
+  "indeg": 26
  },
  {
   "file": "sapporo-otaru-biei-summer-course.html",
@@ -2025,7 +2097,7 @@
   "aff": 8,
   "per": 565,
   "h2": 9,
-  "indeg": 3
+  "indeg": 4
  },
  {
   "file": "sapporo-winter.html",
@@ -2037,7 +2109,7 @@
   "aff": 7,
   "per": 378,
   "h2": 7,
-  "indeg": 27
+  "indeg": 26
  },
  {
   "file": "sea-grab-taxi-scam-guide.html",
@@ -2049,7 +2121,7 @@
   "aff": 11,
   "per": 500,
   "h2": 8,
-  "indeg": 49
+  "indeg": 47
  },
  {
   "file": "sendai-zao-snow-monster-ginzan-onsen-course.html",
@@ -2061,7 +2133,19 @@
   "aff": 9,
   "per": 714,
   "h2": 10,
-  "indeg": 1
+  "indeg": 6
+ },
+ {
+  "file": "seoul-lotteworld-everland-ticket-transfer-guide.html",
+  "slug": "seoul-lotteworld-everland-ticket-transfer-guide",
+  "title": "에버랜드·롯데월드 입장료 2026 — 55,000원·온라인 46,900원·Q-PASS | 트립픽",
+  "h1": "에버랜드는 12월이 16,000원 쌉니다",
+  "desc": "에버랜드·롯데월드·한국민속촌·서울스카이를 2026년 12월 기준 실제 지불 가격으로 비교했습니다. 월별 정가와 할인, Plan-it·매직패스·Q-PASS, 광역버스 3,200원과 셔틀 12,000원, 주차, 겨울 운휴까지.",
+  "chars": 5412,
+  "aff": 10,
+  "per": 541,
+  "h2": 9,
+  "indeg": 10
  },
  {
   "file": "seoul-seongsu-bukchon-1d.html",
@@ -2073,7 +2157,7 @@
   "aff": 7,
   "per": 507,
   "h2": 6,
-  "indeg": 26
+  "indeg": 28
  },
  {
   "file": "seoul-yeouido-hannam-seongsu-2n3d-course.html",
@@ -2085,7 +2169,7 @@
   "aff": 5,
   "per": 862,
   "h2": 9,
-  "indeg": 4
+  "indeg": 6
  },
  {
   "file": "shanghai-2n3d-3n4d-course.html",
@@ -2109,7 +2193,7 @@
   "aff": 11,
   "per": 551,
   "h2": 9,
-  "indeg": 11
+  "indeg": 12
  },
  {
   "file": "sokcho-yangyang-2d.html",
@@ -2133,7 +2217,7 @@
   "aff": 13,
   "per": 439,
   "h2": 8,
-  "indeg": 12
+  "indeg": 11
  },
  {
   "file": "southeast-asia-gift-list.html",
@@ -2241,7 +2325,7 @@
   "aff": 11,
   "per": 559,
   "h2": 10,
-  "indeg": 5
+  "indeg": 7
  },
  {
   "file": "switzerland-jungfrau-zermatt-pass.html",
@@ -2253,7 +2337,7 @@
   "aff": 7,
   "per": 561,
   "h2": 6,
-  "indeg": 11
+  "indeg": 10
  },
  {
   "file": "sydney-4n5d-course.html",
@@ -2397,7 +2481,7 @@
   "aff": 9,
   "per": 521,
   "h2": 9,
-  "indeg": 2
+  "indeg": 7
  },
  {
   "file": "thailand-cities-comparison-guide.html",
@@ -2409,7 +2493,7 @@
   "aff": 7,
   "per": 522,
   "h2": 7,
-  "indeg": 14
+  "indeg": 15
  },
  {
   "file": "thailand-souvenir-list.html",
@@ -2421,7 +2505,7 @@
   "aff": 7,
   "per": 374,
   "h2": 5,
-  "indeg": 15
+  "indeg": 14
  },
  {
   "file": "tokyo-3n4d-course-budget.html",
@@ -2469,7 +2553,7 @@
   "aff": 7,
   "per": 424,
   "h2": 7,
-  "indeg": 21
+  "indeg": 20
  },
  {
   "file": "tokyo-kamakura-enoshima-daytrip.html",
@@ -2517,7 +2601,7 @@
   "aff": 7,
   "per": 417,
   "h2": 6,
-  "indeg": 42
+  "indeg": 39
  },
  {
   "file": "tokyo-winter-illumination-yearend-guide.html",
@@ -2565,7 +2649,7 @@
   "aff": 7,
   "per": 833,
   "h2": 11,
-  "indeg": 37
+  "indeg": 38
  },
  {
   "file": "travel-card-packing-guide.html",
@@ -2601,7 +2685,7 @@
   "aff": 7,
   "per": 657,
   "h2": 8,
-  "indeg": 53
+  "indeg": 51
  },
  {
   "file": "travel-medication-rules-guide.html",
@@ -2685,7 +2769,7 @@
   "aff": 7,
   "per": 375,
   "h2": 5,
-  "indeg": 25
+  "indeg": 24
  },
  {
   "file": "usa-rental-car-insurance-guide.html",
@@ -2697,7 +2781,19 @@
   "aff": 7,
   "per": 727,
   "h2": 6,
-  "indeg": 11
+  "indeg": 12
+ },
+ {
+  "file": "usa-sanfrancisco-yosemite-monterey-course.html",
+  "slug": "usa-sanfrancisco-yosemite-monterey-course",
+  "title": "샌프란시스코·요세미티·몬터레이 4박5일 — 요세미티 비거주자 $100·알카트라즈 $47.95 | 트립픽",
+  "h1": "요세미티는 예약 없이 들어가고, 대신 1인 $100",
+  "desc": "미국 샌프란시스코·요세미티·몬터레이 4박 5일을 2026년 공식 요금으로 계산했습니다. 요세미티 예약 폐지와 비거주자 요금, 인원별 비교, 알카트라즈 투어, 뮤니·BART·클리퍼, 수족관 65달러와 17마일 드라이브, 2인 예산까지.",
+  "chars": 4659,
+  "aff": 10,
+  "per": 466,
+  "h2": 9,
+  "indeg": 7
  },
  {
   "file": "usj-express-pass.html",
@@ -2733,7 +2829,7 @@
   "aff": 7,
   "per": 556,
   "h2": 8,
-  "indeg": 13
+  "indeg": 14
  },
  {
   "file": "vietnam-esim.html",
@@ -2793,7 +2889,7 @@
   "aff": 9,
   "per": 568,
   "h2": 7,
-  "indeg": 1
+  "indeg": 3
  },
  {
   "file": "vietnam-souvenir-list.html",
@@ -2817,7 +2913,7 @@
   "aff": 7,
   "per": 575,
   "h2": 7,
-  "indeg": 26
+  "indeg": 25
  },
  {
   "file": "visit-japan-web-guide.html",
@@ -2853,7 +2949,7 @@
   "aff": 7,
   "per": 456,
   "h2": 9,
-  "indeg": 6
+  "indeg": 5
  },
  {
   "file": "winter-warm-resorts5.html",
