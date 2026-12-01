@@ -128,7 +128,7 @@ check(home.count('data-tu="') >= 20, f"도시 섹션 트립닷컴 보조 링크 
 
 kind2, cmp2 = compare_payload(stays)
 check(kind2 == "stay", f"/stays tpCompare kind={kind2}")
-check(len(cmp2) == 226, f"/stays 비교 데이터 {len(cmp2)}건 (기대 231)")
+check(len(cmp2) == 226, f"/stays 비교 데이터 {len(cmp2)}건 (기대 234)")
 adds2 = set(re.findall(r'data-cmp-add="(stay:[^"]+)"', stays))
 check(adds2 == set(cmp2), f"/stays 비교 버튼 {len(adds2)}개 ↔ 데이터 {len(cmp2)}개 불일치")
 for key, h in cmp2.items():

@@ -1051,8 +1051,10 @@ def render_essentials(essentials: dict) -> str:
       </div>
       {cp_note}
     </div>""")
+    # v80: 준비물 카드 65장(약 46KB)은 첫 화면 파싱에서 빼고 data/frags/essentials.json 으로 옮긴다.
+    # 자리(div.lz)는 tp-frag.js 가 이 섹션이 화면 1,200px 앞에 오면 채운다.
     return ('<div class="ess-flow" data-mf="3" data-mf-label="eSIM·교통패스·입장권·공항픽업 더 보기">'
-            + "\n    ".join(blocks) + "</div>")
+            + frag("ess-flow-groups", "essentials.json", "\n    ".join(blocks), "near") + "</div>")
 
 
 # ---------------------------------------------------------------- 나라별 선물·기념품

@@ -501,7 +501,7 @@
   "aff": 7,
   "per": 520,
   "h2": 8,
-  "indeg": 6
+  "indeg": 7
  },
  {
   "file": "europe-pickpocket-tax-refund-guide.html",
@@ -513,7 +513,7 @@
   "aff": 11,
   "per": 503,
   "h2": 8,
-  "indeg": 37
+  "indeg": 38
  },
  {
   "file": "europe-shopping-tax-refund.html",
@@ -528,6 +528,18 @@
   "indeg": 27
  },
  {
+  "file": "europe-switzerland-italy-rail-luggage-guide.html",
+  "slug": "europe-switzerland-italy-rail-luggage-guide",
+  "title": "스위스 SBB·이탈리아 기차 예약·수하물·역 짐 보관 가이드 | 트립픽",
+  "h1": "유럽 기차, 예약 5프랑 과 짐 보관 6시간이 돈을 가릅니다",
+  "desc": "스위스 SBB와 이탈리아 트레니탈리아·이탈로를 탈 때 필요한 예약 규칙, 수하물 크기, 역 짐 보관 요금을 2026년 12월 1일 공식 안내로 정리했습니다. 레조날레 승차 전 체크인, Bagaglio Facile €20, SBB 여행센터 위탁, 키포인트 보관, 야간열차·소매치기 대응까지.",
+  "chars": 5380,
+  "aff": 11,
+  "per": 489,
+  "h2": 8,
+  "indeg": 2
+ },
+ {
   "file": "europe-train-eurail-vs-point.html",
   "slug": "europe-train-eurail-vs-point",
   "title": "유레일패스 vs 구간권 2026 — 인터레일 통합·가격·좌석예약비·소매치기 | 트립픽",
@@ -537,7 +549,7 @@
   "aff": 11,
   "per": 435,
   "h2": 7,
-  "indeg": 47
+  "indeg": 49
  },
  {
   "file": "flight-cheap-booking-baggage.html",
@@ -768,6 +780,18 @@
   "indeg": 12
  },
  {
+  "file": "hokkaido-asahikawa-noboribetsu-winter-course.html",
+  "slug": "hokkaido-asahikawa-noboribetsu-winter-course",
+  "title": "홋카이도 아사히카와·노보리벹·도야 3박4일 겨울 코스 — JR 요금·펭귄 산책·입탕세 | 트립픽",
+  "h1": "아사히야마 펭귄 산책은 11시와 14시 30분 뿐입니다",
+  "desc": "삿포로 출발 아사히카와·노보리벹·도야 3박4일 겨울 코스를 2026년 11~12월 공식 안내로 정리했습니다. 동물원 개원 시간과 펭귄 산책, 아사히카와역 버스 670엔, 전 좌석 지정석이 된 특급 요금, 곰목장·지옥계곡·유람선 입장료, 입탕세와 홋카이도 숙박세, 2인 확정 지출까지.",
+  "chars": 6945,
+  "aff": 10,
+  "per": 694,
+  "h2": 9,
+  "indeg": 2
+ },
+ {
   "file": "hongkong-christmas-newyear-fireworks-guide.html",
   "slug": "hongkong-christmas-newyear-fireworks-guide",
   "title": "홍콩 크리스마스·연말 불꽃놀이 2026-27 | 윈터페스트·야경·페리 | 트립픽",
@@ -945,7 +969,7 @@
   "aff": 11,
   "per": 438,
   "h2": 9,
-  "indeg": 38
+  "indeg": 39
  },
  {
   "file": "japan-mobile-suica-pasmo-icoca-guide.html",
@@ -1029,7 +1053,7 @@
   "aff": 7,
   "per": 589,
   "h2": 7,
-  "indeg": 18
+  "indeg": 19
  },
  {
   "file": "japan-shinkansen-smart-ex-luggage-guide.html",
@@ -1041,7 +1065,7 @@
   "aff": 7,
   "per": 624,
   "h2": 7,
-  "indeg": 2
+  "indeg": 3
  },
  {
   "file": "japan-shopping-gift-list.html",
@@ -1161,7 +1185,7 @@
   "aff": 7,
   "per": 620,
   "h2": 7,
-  "indeg": 13
+  "indeg": 14
  },
  {
   "file": "kaohsiung-tainan-3n4d-course.html",
@@ -1245,7 +1269,19 @@
   "aff": 12,
   "per": 337,
   "h2": 7,
-  "indeg": 8
+  "indeg": 10
+ },
+ {
+  "file": "kyoto-arashiyama-fushimi-inari-1day-course.html",
+  "slug": "kyoto-arashiyama-fushimi-inari-1day-course",
+  "title": "교토 아라시야마·후시미이나리·청수사 1일 동선 — 란덴·토롯코·교통권 비교 | 트립픽",
+  "h1": "아라시야마는 JR 240엔 17분 , 순서만 바꾸면 세 곳을 봅니다",
+  "desc": "교토 아라시야마·후시미이나리·청수사를 하루에 도는 동선을 2026년 12월 공식 안내로 정리했습니다. JR 사가노선 240엔, 란덴 250엔·1일권 700엔, 버스 단독 1일권 폐지와 지하철·버스 1일권 1,100엔, 사가노 토롯코 880엔과 겨울 운휴, 덴류지·오코치 산장 입장료, 2인 예산표.",
+  "chars": 5690,
+  "aff": 10,
+  "per": 569,
+  "h2": 10,
+  "indeg": 3
  },
  {
   "file": "kyoto-bustour-vs-diy.html",
@@ -1257,7 +1293,7 @@
   "aff": 7,
   "per": 485,
   "h2": 7,
-  "indeg": 7
+  "indeg": 9
  },
  {
   "file": "kyushu-rail-pass-yufuin-beppu.html",
@@ -1353,7 +1389,7 @@
   "aff": 10,
   "per": 494,
   "h2": 8,
-  "indeg": 6
+  "indeg": 7
  },
  {
   "file": "malaysia-kuala-lumpur-2n3d-guide.html",
@@ -1401,7 +1437,7 @@
   "aff": 11,
   "per": 416,
   "h2": 8,
-  "indeg": 9
+  "indeg": 10
  },
  {
   "file": "munich-neuschwanstein-salzburg-course.html",
@@ -1473,7 +1509,7 @@
   "aff": 10,
   "per": 470,
   "h2": 8,
-  "indeg": 6
+  "indeg": 5
  },
  {
   "file": "nha-trang-dalat-3n4d-course.html",
@@ -1629,7 +1665,7 @@
   "aff": 7,
   "per": 696,
   "h2": 8,
-  "indeg": 55
+  "indeg": 57
  },
  {
   "file": "osaka-namba-umeda-shopping-taxfree.html",
@@ -1653,7 +1689,7 @@
   "aff": 7,
   "per": 429,
   "h2": 7,
-  "indeg": 18
+  "indeg": 17
  },
  {
   "file": "osaka-usj-winter-super-nintendo-guide.html",
@@ -1893,7 +1929,7 @@
   "aff": 7,
   "per": 532,
   "h2": 7,
-  "indeg": 15
+  "indeg": 16
  },
  {
   "file": "sapporo-hokkaido-3n4d-winter.html",
@@ -1905,7 +1941,7 @@
   "aff": 11,
   "per": 618,
   "h2": 12,
-  "indeg": 20
+  "indeg": 21
  },
  {
   "file": "sapporo-otaru-biei-summer-course.html",
@@ -1929,7 +1965,7 @@
   "aff": 8,
   "per": 565,
   "h2": 9,
-  "indeg": 1
+  "indeg": 3
  },
  {
   "file": "sapporo-winter.html",
@@ -2133,7 +2169,7 @@
   "aff": 11,
   "per": 559,
   "h2": 10,
-  "indeg": 3
+  "indeg": 5
  },
  {
   "file": "switzerland-jungfrau-zermatt-pass.html",
@@ -2145,7 +2181,7 @@
   "aff": 7,
   "per": 561,
   "h2": 6,
-  "indeg": 10
+  "indeg": 11
  },
  {
   "file": "sydney-4n5d-course.html",

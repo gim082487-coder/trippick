@@ -49,7 +49,7 @@ def check(ok, msg):
 
 guides = load("guides.json")["guides"]
 by = {g["slug"]: g for g in guides}
-check(len(guides) == 231, f"가이드 {len(guides)}편 (기대 231)")
+check(len(guides) == 234, f"가이드 {len(guides)}편 (기대 234)")
 
 # ---------------------------------------------------------------- 1. 신규 3편
 for slug, hubword in NEW.items():
@@ -100,7 +100,7 @@ for f in guide_files:
     html = read(f)
     if 'class="bm-btn"' in html and f'data-bm="/guides/{f.name}"' in html and "data-bm-item=" in html:
         bms += 1
-check(bms == 231, f"★ 참고 글 저장 버튼이 있는 가이드 {bms}편 (기대 231)")
+check(bms == 234, f"★ 참고 글 저장 버튼이 있는 가이드 {bms}편 (기대 234)")
 
 # ---------------------------------------------------------------- 3. D-Day 위젯
 home = read(OUT / "index.html")
@@ -155,7 +155,7 @@ if js.exists():
 # ---------------------------------------------------------------- 5. sitemap·action
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 279, f"sitemap {len(locs)} URL (기대 279)")
+check(len(locs) == 282, f"sitemap {len(locs)} URL (기대 282)")
 for slug in NEW:
     check(f"/guides/{slug}" in sm, f"sitemap 에 /guides/{slug} 없음")
 if ACTION.exists():

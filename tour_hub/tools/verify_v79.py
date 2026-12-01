@@ -3,7 +3,7 @@
 
     python3 tools/verify_v79.py
 
-1. 규모 — 가이드 231 · 사이트맵 279(core 15·hubs 32·guides 232)
+1. 규모 — 가이드 231 · 사이트맵 279(core 15·hubs 32·guides 235)
 2. 신규 8편 — 본문 3,500자·표 10개·h2 6개·FAQ 5문항·제휴 링크 7건·이미지/OG/WebP
 3. 확인값 — 각 편의 핵심 숫자(요금·시각·날짜)가 본문에 있는지
 4. 홍콩·마카오 교정 — 옥토퍼스 200(보증금 50+충전 150)·판매형 39·환율 170.5321원·숙소 2박/1박 표기
@@ -50,15 +50,15 @@ by_slug = {g["slug"]: g for g in guides}
 extra = load("guide_extra.json")["guides"]
 
 print("[1] 규모")
-check(len(guides) == 231, f"가이드 {len(guides)}편 (기대 231)")
+check(len(guides) == 234, f"가이드 {len(guides)}편 (기대 234)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 279 and len(set(locs)) == 279, f"sitemap {len(locs)} URL 중복 0 (기대 279)")
+check(len(locs) == 282 and len(set(locs)) == 282, f"sitemap {len(locs)} URL 중복 0 (기대 282)")
 idx = ET.fromstring(read(OUT / "sitemap-index.xml"))
 parts = [e.text for e in idx.findall("sm:sitemap/sm:loc", NS)]
 tot = sum(len(re.findall(r"<loc>", read(OUT / p.rsplit("/", 1)[-1]))) for p in parts)
-check(len(parts) == 3 and tot == 279, f"sitemap-index {len(parts)}분할 합계 {tot}")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 232, "sitemap-guides 232")
+check(len(parts) == 3 and tot == 282, f"sitemap-index {len(parts)}분할 합계 {tot}")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 235, "sitemap-guides 235")
 
 print("[2] 신규 8편")
 NEW = {
@@ -154,12 +154,12 @@ for src, dst in BACK.items():
 
 print("[6] 표기·검색")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("가이드 231편" in gi, "/guides/ 231편 표기")
-check("231편" in home, "홈 가이드 수 표기 231편")
+check("가이드 234편" in gi, "/guides/ 234편 표기")
+check("234편" in home, "홈 가이드 수 표기 234편")
 
 print("[7] 서치콘솔 action.md")
 act = read(Path("/workspace/scheduled-actions/🔍-구글-서치콘솔-색인-요청-재시도/action.md"))
-check("279개" in act and "232" in act, "action.md 279개·232 반영")
+check("282개" in act and "235" in act, "action.md 282개·235 반영")
 
 print()
 if fails:
