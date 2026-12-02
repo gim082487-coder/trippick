@@ -1182,13 +1182,18 @@ def guide_bm(g: dict) -> str:
 
 
 def guide_tool_hub(g: dict):
-    """v45: 가이드가 다루는 도시(첫 투어의 city) → 도시 허브. 없으면 None."""
+    """v45: 가이드가 다루는 도시(첫 투어의 city) → 도시 허브. 없으면 None.
+
+    v84: guides.json 에 toolHub 키가 있으면 그 값을 먼저 믿는다.
+    `"toolHub": null` 은 ‘도시를 특정하지 않는 글’이라는 명시라, 투어에서 도시를
+    끌어오지 않고 중립 도구 바로 둔다(여권·보험·카드처럼 목적지가 없는 글).
+    """
     order = {}
     for h in hub_list():
         for cid in (h.get("cityIds") or [h["slug"]]):
             order[cid] = h
-    if g.get("toolHub") and g["toolHub"] in order:
-        return order[g["toolHub"]]
+    if "toolHub" in g:
+        return order.get(g["toolHub"])
     for tid in g.get("tours") or []:
         t = next((x for x in TOURS if x["id"] == tid), None)
         if t and t.get("city") in order:

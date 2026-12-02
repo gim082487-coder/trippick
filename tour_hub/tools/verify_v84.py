@@ -131,6 +131,21 @@ print("[6] 홈 크기")
 size = (OUT / "index.html").stat().st_size
 check(size <= 993280, f"홈 index.html {size:,}B (기대 993,280B = 970KB 이하)")
 
+print("[7] 도구 바 프리셋 — 목적지 없는 글은 중립, 목적지 글은 그 도시")
+NEUTRAL = ["passport-application-guide", "entry-immigration-guide", "travel-insurance-guide",
+           "currency-payment-fees", "travel-adapter-voltage-world-guide", "europe-shopping-tax-refund",
+           "southeast-asia-injection-guide", "malaysia-penang-ipoh-langkawi-course"]
+NAMED = {"seoul-yeouido-hannam-seongsu-2n3d-course": "서울",
+         "danang-hoian-3n5d": "다낭",
+         "takamatsu-naoshima-art-island-course": "오사카",
+         "luggage-size-weight-airline-guide": "서울"}
+for slug in NEUTRAL:
+    h = read(OUT / "guides" / f"{slug}.html")
+    check("<b>여행지</b> 바로 쓰는 도구" in h, f"{slug} — 중립 도구 바(여행지)")
+for slug, label in NAMED.items():
+    h = read(OUT / "guides" / f"{slug}.html")
+    check(f"<b>{label}" in h and "바로 쓰는 도구" in h, f"{slug} — 도시 프리셋({label})")
+
 print()
 if fails:
     print(f"[verify_v84] 실패 {len(fails)}건")

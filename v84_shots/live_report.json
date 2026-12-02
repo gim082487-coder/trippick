@@ -1,0 +1,122 @@
+{
+ "pc_g_takamatsu": {
+  "url": "/guides/takamatsu-naoshima-art-island-course",
+  "http": 200,
+  "overflow": 0,
+  "broken": 0,
+  "sideProd": 4,
+  "inline": 7,
+  "sponsored": 11,
+  "h1": "나오시마는 배 시간이 일정을 정합니다",
+  "pageerrors": [],
+  "shot": "/workspace/trippick_repo/v84_shots/live_pc_g_takamatsu.png"
+ },
+ "pc_g_passport": {
+  "url": "/guides/passport-application-guide",
+  "http": 200,
+  "overflow": 0,
+  "broken": 0,
+  "sideProd": 4,
+  "inline": 7,
+  "sponsored": 11,
+  "h1": "여권 재발급, 10년 58면 52,000원과 8일",
+  "pageerrors": [],
+  "shot": "/workspace/trippick_repo/v84_shots/live_pc_g_passport.png"
+ },
+ "pc_g_seoul2n3d": {
+  "url": "/guides/seoul-yeouido-hannam-seongsu-2n3d-course",
+  "http": 200,
+  "overflow": 0,
+  "broken": 0,
+  "sideProd": 4,
+  "inline": 8,
+  "sponsored": 12,
+  "h1": "서울 2박3일, 강북과 강남을 언제 넘느냐가 절반입니다",
+  "pageerrors": [],
+  "shot": "/workspace/trippick_repo/v84_shots/live_pc_g_seoul2n3d.png"
+ },
+ "pc_g_taiwanlucky": {
+  "url": "/guides/taiwan-lucky-land-5000-ntd-guide",
+  "http": 200,
+  "overflow": 0,
+  "broken": 0,
+  "sideProd": 4,
+  "inline": 9,
+  "sponsored": 16,
+  "h1": "대만 럭키랜드는 끝났고, 2026년 10월부터 새 사업입니다",
+  "pageerrors": [],
+  "shot": "/workspace/trippick_repo/v84_shots/live_pc_g_taiwanlucky.png"
+ },
+ "pc_guides_index": {
+  "url": "/guides/",
+  "http": 200,
+  "overflow": 0,
+  "broken": 0,
+  "sideProd": 0,
+  "inline": 0,
+  "sponsored": 0,
+  "h1": "예약 전에 숫자로 확인하는 여행 가이드",
+  "pageerrors": [],
+  "shot": "/workspace/trippick_repo/v84_shots/live_pc_guides_index.png"
+ },
+ "mo_g_takamatsu": {
+  "url": "/guides/takamatsu-naoshima-art-island-course",
+  "http": 200,
+  "overflow": 0,
+  "broken": 0,
+  "sideProd": 4,
+  "inline": 7,
+  "sponsored": 11,
+  "h1": "나오시마는 배 시간이 일정을 정합니다",
+  "pageerrors": [],
+  "shot": "/workspace/trippick_repo/v84_shots/live_mo_g_takamatsu.png"
+ },
+ "mo_g_passport": {
+  "url": "/guides/passport-application-guide",
+  "http": 200,
+  "overflow": 0,
+  "broken": 0,
+  "sideProd": 4,
+  "inline": 7,
+  "sponsored": 11,
+  "h1": "여권 재발급, 10년 58면 52,000원과 8일",
+  "pageerrors": [],
+  "shot": "/workspace/trippick_repo/v84_shots/live_mo_g_passport.png"
+ },
+ "mo_g_seoul2n3d": {
+  "url": "/guides/seoul-yeouido-hannam-seongsu-2n3d-course",
+  "http": 200,
+  "overflow": 0,
+  "broken": 0,
+  "sideProd": 4,
+  "inline": 8,
+  "sponsored": 12,
+  "h1": "서울 2박3일, 강북과 강남을 언제 넘느냐가 절반입니다",
+  "pageerrors": [],
+  "shot": "/workspace/trippick_repo/v84_shots/live_mo_g_seoul2n3d.png"
+ },
+ "mo_g_taiwanlucky": {
+  "url": "/guides/taiwan-lucky-land-5000-ntd-guide",
+  "http": 200,
+  "overflow": 0,
+  "broken": 0,
+  "sideProd": 4,
+  "inline": 9,
+  "sponsored": 16,
+  "h1": "대만 럭키랜드는 끝났고, 2026년 10월부터 새 사업입니다",
+  "pageerrors": [],
+  "shot": "/workspace/trippick_repo/v84_shots/live_mo_g_taiwanlucky.png"
+ },
+ "mo_guides_index": {
+  "url": "/guides/",
+  "http": 200,
+  "overflow": 0,
+  "broken": 0,
+  "sideProd": 0,
+  "inline": 0,
+  "sponsored": 0,
+  "h1": "예약 전에 숫자로 확인하는 여행 가이드",
+  "pageerrors": [],
+  "shot": "/workspace/trippick_repo/v84_shots/live_mo_guides_index.png"
+ }
+}

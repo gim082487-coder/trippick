@@ -1685,7 +1685,8 @@
    "ctaTitle": "내 여행지 입국서류까지 한 번에 확인하기",
    "ctaText": "나라를 고르면 입국서류·수수료·기내 규정·준비물 체크리스트가 한 화면에 나옵니다.",
    "fxNote": "규정 확인 2026.11.20",
-   "imageCredit": "이미지: 트립픽 생성"
+   "imageCredit": "이미지: 트립픽 생성",
+   "toolHub": null
   },
   {
    "slug": "japan-souvenir-list",
@@ -1962,7 +1963,8 @@
    ],
    "ctaTitle": "여수 숙소, 이순신광장과 엑스포역 중 어디?",
    "ctaText": "밤바다를 걸으려면 광장 쪽, 기차로 바로 나가려면 엑스포역 쪽입니다. 날짜별 1박 최저가를 비교합니다.",
-   "fxNote": "가격 확인 2026.11.20 · 원화"
+   "fxNote": "가격 확인 2026.11.20 · 원화",
+   "toolHub": null
   },
   {
    "slug": "gyeongju-hwangridangil-2d",
@@ -2061,7 +2063,8 @@
    ],
    "ctaTitle": "전주 숙소, 한옥마을 안과 밖의 차이는?",
    "ctaText": "밤 산책이 목적이면 도보권, 주차와 조식이 중요하면 객사 쪽입니다. 날짜별 1박 최저가를 같은 기준으로 비교합니다.",
-   "fxNote": "가격 확인 2026.11.20 · 원화"
+   "fxNote": "가격 확인 2026.11.20 · 원화",
+   "toolHub": null
   },
   {
    "slug": "tongyeong-geoje-2d",
@@ -2094,7 +2097,8 @@
    ],
    "ctaTitle": "통영·거제 숙소, 원도심·도남항·일운 중 어디?",
    "ctaText": "다찌와 시장을 걸으려면 통영 원도심, 오션뷰면 도남항·일운, 마지막 날 버스가 급하면 거제 고현입니다. 날짜별 1박 최저가를 비교합니다.",
-   "fxNote": "가격 확인 2026.11.20 · 원화"
+   "fxNote": "가격 확인 2026.11.20 · 원화",
+   "toolHub": null
   },
   {
    "slug": "incheon-yeongjongdo-2d",
@@ -2307,7 +2311,8 @@
    "ctaTitle": "내 여행 총액으로 다시 계산하기",
    "ctaText": "인원과 지역을 넣으면 항공·숙소·투어·eSIM에 환전·수하물 비용까지 같은 기준으로 계산합니다.",
    "fxNote": "환율·수수료 2026.11.20",
-   "imageCredit": "사진: Timur Weber / Pexels"
+   "imageCredit": "사진: Timur Weber / Pexels",
+   "toolHub": null
   },
   {
    "slug": "passport-application-guide",
@@ -2344,7 +2349,8 @@
    ],
    "ctaTitle": "내 여권 만료일로 입국 가능 여부를 계산하면?",
    "ctaText": "출국일과 여권 만료일을 넣으면 나라별 6개월·3개월 기준과 재발급 접수 마감일을 같은 표에서 계산합니다. 신청 전에 근무일 8일을 빼서 D-day를 잡아 보세요.",
-   "fxNote": "1달러 = 1,335.11원 · 2026-11-18 고시"
+   "fxNote": "1달러 = 1,335.11원 · 2026-11-18 고시",
+   "toolHub": null
   },
   {
    "slug": "entry-immigration-guide",
@@ -2398,7 +2404,8 @@
    ],
    "ctaTitle": "내 여행지에 필요한 서류만 모아 보면?",
    "ctaText": "나라와 출국일을 넣으면 입국신고서·전자허가·여권 유효기간을 제출 시점 순서로 정리합니다. 무료 공식 주소와 대행 사이트를 구분해 보여줍니다.",
-   "fxNote": "1달러 = 1,335.11원 · 1파운드 = 1,763.67원 · 2026-11-18 고시"
+   "fxNote": "1달러 = 1,335.11원 · 1파운드 = 1,763.67원 · 2026-11-18 고시",
+   "toolHub": null
   },
   {
    "slug": "airport-checkin-customs-guide",
@@ -2439,7 +2446,8 @@
    ],
    "ctaTitle": "내 짐과 면세액을 미리 계산하면?",
    "ctaText": "보조배터리 Wh와 면세 초과액을 넣으면 기내 반입 가능 여부와 과세 대상 금액을 계산합니다. 자진신고 감면까지 반영해 보세요.",
-   "fxNote": "1달러 = 1,335.11원 · 2026-11-18 고시"
+   "fxNote": "1달러 = 1,335.11원 · 2026-11-18 고시",
+   "toolHub": "seoul"
   },
   {
    "slug": "esim-roaming-insurance-guide",
@@ -2476,7 +2484,8 @@
    ],
    "ctaTitle": "내 기기와 여행지에 맞는 eSIM은?",
    "ctaText": "기기·여행지·일수를 넣으면 eSIM·유심·포켓와이파이·로밍 총액을 같은 기준으로 계산합니다. 보험은 의료비·휴대품·지연 한도부터 비교하세요.",
-   "fxNote": "1달러 = 1,335.11원 · 2026-11-18 고시"
+   "fxNote": "1달러 = 1,335.11원 · 2026-11-18 고시",
+   "toolHub": null
   },
   {
    "slug": "spring-travel-destinations",
@@ -2791,7 +2800,8 @@
    "ctaTitle": "선물 값까지 넣어서 총액 보기",
    "ctaText": "인원과 도시를 넣으면 항공·숙소·투어에 선물 예산까지 같은 기준으로 계산합니다. 환급액은 나라별 세율로 따로 계산됩니다.",
    "fxNote": "1유로 = 1,472.04원 · 1파운드 = 1,757.98원 · 2026-11-20 ECB",
-   "imageCredit": "사진: Arlind D / Pexels"
+   "imageCredit": "사진: Arlind D / Pexels",
+   "toolHub": null
   },
   {
    "slug": "visit-japan-web-guide",
@@ -2867,7 +2877,8 @@
    ],
    "ctaTitle": "내 출국일로 준비물을 다시 점검하면?",
    "ctaText": "출국일과 목적지를 넣으면 입국서류·환전·수하물 규정·공항 이동을 제출 시점 순서로 정리합니다.",
-   "fxNote": "1달러 = 1,335.11원 · 2026-11-18 고시"
+   "fxNote": "1달러 = 1,335.11원 · 2026-11-18 고시",
+   "toolHub": "seoul"
   },
   {
    "slug": "europe-train-eurail-vs-point",
@@ -3467,7 +3478,8 @@
      "해외원화결제 차단은 해외에서 원화로 들어오는 승인만 거절합니다. 현지 통화 결제와 국내 결제는 그대로 됩니다. 카드사 앱에서 '해외원화결제 차단' 또는 'DCC'로 검색해 카드번호별로 설정하고, 출국 전에 켜 두세요."
     ]
    ],
-   "ogImage": "images/og/v40-hotel-timing-og.jpg"
+   "ogImage": "images/og/v40-hotel-timing-og.jpg",
+   "toolHub": null
   },
   {
    "slug": "japan-ryokan-onsen-etiquette-budget",
@@ -3708,7 +3720,8 @@
      "짐을 넣고 지퍼를 닫은 뒤 바퀴 끝에서 접은 손잡이 윗면까지(높이), 옆 손잡이 포함 가장 넓은 곳(폭), 앞주머니가 가장 불룩한 곳(두께)을 잽니다. 확장 지퍼가 있으면 연 상태도 따로 재 두세요. 열면 두께가 5cm 늘어 세 변 합이 115cm를 넘을 수 있습니다."
     ]
    ],
-   "ogImage": "images/og/v42-luggage-og.jpg"
+   "ogImage": "images/og/v42-luggage-og.jpg",
+   "toolHub": "seoul"
   },
   {
    "slug": "airport-arrival-city-transfer-guide",
@@ -3776,7 +3789,8 @@
      "2인이면 리무진버스가 먼저입니다. 오사카 난바 1,300~1,400엔, 도쿄 하네다 신주쿠 1,400엔으로 짐을 트렁크에 넣고 환승 없이 갑니다. 3~4인이면 택시 1대 총액이 1인당으로 철도와 비슷해집니다."
     ]
    ],
-   "ogImage": "images/og/v43-airport-transfer-og.jpg"
+   "ogImage": "images/og/v43-airport-transfer-og.jpg",
+   "toolHub": "seoul"
   },
   {
    "slug": "japan-convenience-store-must-buy",
@@ -3892,7 +3906,8 @@
      "대부분 안 됩니다. QR은 1회용이고, ‘eSIM 삭제’를 누르면 재설치가 안 되는 상품이 많습니다. 설치 전 QR 화면을 캡처해 두고, 설치 후에는 회선을 지우지 마세요."
     ]
    ],
-   "ogImage": "images/og/v43-esim-troubleshoot-og.jpg"
+   "ogImage": "images/og/v43-esim-troubleshoot-og.jpg",
+   "toolHub": null
   },
   {
    "slug": "passport-phone-lost-emergency",
@@ -3949,7 +3964,8 @@
      "휴대품 손해 특약은 도난·파손만 보상하고 단순 분실은 제외합니다. 도난 사실을 증명하려면 현지 경찰서의 Police Report와 사건번호·물품 목록이 필요합니다. 구입 영수증, IMEI·통신사 가입증명, 여권 사본을 함께 내야 하며 물품별 한도와 자기부담금, 감가상각이 적용됩니다."
     ]
    ],
-   "ogImage": "images/og/v44-passport-lost-og.jpg"
+   "ogImage": "images/og/v44-passport-lost-og.jpg",
+   "toolHub": null
   },
   {
    "slug": "overseas-sick-hospital-insurance-claim",
@@ -4008,7 +4024,8 @@
      "보험금 청구권은 3년이지만 보험사가 정한 접수 기한이 따로 있을 수 있습니다. 삼성화재 다이렉트는 서류 접수일부터 3영업일 이내 지급을 안내합니다. 원본 영수증·세부내역·진단서·처방전을 귀국 전에 모두 받아 두고 바로 청구하세요."
     ]
    ],
-   "ogImage": "images/og/v44-sick-hotel-og.jpg"
+   "ogImage": "images/og/v44-sick-hotel-og.jpg",
+   "toolHub": null
   },
   {
    "slug": "travel-hacks-hotel-flight-restaurant",
@@ -4066,7 +4083,8 @@
      "동쪽으로 갈수록 하루 1시간, 서쪽은 1.5시간 정도 몸이 적응합니다. 도착 첫날 낮잠은 20~30분으로 제한하고 동쪽 여행은 아침 강한 빛을 피해 오후 햇빛을 쬐세요. 멜라토닌은 0.5~1mg이 안내되지만 복용 중인 약이 있으면 의사와 상담하세요."
     ]
    ],
-   "ogImage": "images/og/v44-travel-hacks-og.jpg"
+   "ogImage": "images/og/v44-travel-hacks-og.jpg",
+   "toolHub": null
   },
   {
    "slug": "danang-hoian-3n5d",
@@ -4266,7 +4284,8 @@
      "여행 후 남은 외화는 어떻게 하는 게 좋나요?",
      "환급수수료 1%(트래블카드 계열)와 현찰 재환전 스프레드를 비교하세요. 금액이 작으면 다음 여행까지 두는 편이 낫고, 카드에 충전된 외화는 현지 결제로 소진하는 것이 가장 손실이 적습니다. 현찰은 공항보다 시내 은행 영업점에서 바꾸는 편이 유리합니다."
     ]
-   ]
+   ],
+   "toolHub": null
   },
   {
    "slug": "guam-vs-saipan-comparison",
@@ -4509,7 +4528,8 @@
      "기존 신용카드만 써도 되나요?",
      "3만엔을 한 번 인출하면 일반 카드는 국제브랜드 1%(2,536원)와 건당 3달러(4,032원)로 6,568원이 붙습니다. 100만원을 결제하면 약 1만 5천원 차이입니다."
     ]
-   ]
+   ],
+   "toolHub": null
   },
   {
    "slug": "travel-insurance-guide",
@@ -4573,7 +4593,8 @@
      "실손보험이 있는데 국내 의료비 담보를 빼도 되나요?",
      "이미 실손의료보험이 있으면 여행자보험의 국내 의료비 담보는 중복 보상되지 않습니다. 이 담보를 빼면 보험료가 조금 내려가는 상품도 있습니다."
     ]
-   ]
+   ],
+   "toolHub": null
   },
   {
    "slug": "incheon-airport-parking-bus",
@@ -4627,7 +4648,8 @@
      "공항철도 막차는 몇 시인가요?",
      "T1 기준 직통열차 22:48, 일반열차 23:38입니다. 23:56(T1) 출발 열차는 디지털미디어시티에서 운행을 끝내 서울역에 가지 않으니 종착역을 확인해야 합니다."
     ]
-   ]
+   ],
+   "toolHub": "seoul"
   },
   {
    "slug": "travel-medication-rules-guide",
@@ -4686,7 +4708,8 @@
      "약을 다른 통에 옮겨 담으면 안 되나요?",
      "권장하지 않습니다. 성분·이름이 표시된 원래 포장을 유지해야 세관 확인이 빠릅니다. 성분 표시가 없는 용기에 담긴 약은 의심을 받기 쉽고, 수하물로 부치면 압수 시 대응이 어렵습니다."
     ]
-   ]
+   ],
+   "toolHub": null
   },
   {
    "slug": "europe-ees-etias-guide",
@@ -4748,7 +4771,8 @@
      "여권 도장이 없어지면 체류일은 어떻게 확인하나요?",
      "EES가 입·출국 일시와 장소를 전자 기록하고 90/180일을 자동 계산합니다. 초과하면 과태료가 부과되고 재입국이 제한될 수 있으므로, 출국일을 기준으로 180일 창을 미리 계산해 두는 편이 안전합니다."
     ]
-   ]
+   ],
+   "toolHub": null
   },
   {
    "slug": "airport-lounge-card-guide",
@@ -4807,7 +4831,8 @@
      "라운지에 들어가려면 무엇을 준비해야 하나요?",
      "더라운지는 앱에서 카드 등록 후 QR 이용권을 발급해 이용권·탑승권·여권을 제시합니다. PP는 실물 또는 디지털 멤버십 카드와 탑승권을 냅니다. 이용권과 탑승권의 영문 이름이 같아야 하고, 보통 출발 3시간 전부터 입장할 수 있습니다."
     ]
-   ]
+   ],
+   "toolHub": "seoul"
   },
   {
    "slug": "japan-winter-clothing",
@@ -5688,7 +5713,8 @@
      "동남아 더위에서 보관은 어떻게 하나요?",
      "마운자로는 2~8℃ 냉장이 원칙이고, 부득이하면 30℃를 넘지 않는 곳에서 최대 21일입니다. 얼리면 안 됩니다. 공항에서 호텔까지는 보냉백과 젤 아이스팩(용기 100mL·1인 1L 지퍼백)을 쓰고, 호텔에서는 미니바 가운데 칸에 상자째 넣으세요. 냉동실에 붙은 칸은 과냉이 됩니다."
     ]
-   ]
+   ],
+   "toolHub": null
   },
   {
    "slug": "bangkok-3n4d-course",
@@ -6412,7 +6438,8 @@
      "융프라우 트래블 패스는 어떤가요?",
      "3일 210프랑(하프 페어·트래블 패스 소지 시 165프랑)이고 융프라우 지역 기차·곤돌라·유람선이 포함되지만 융프라우요흐는 추가권 63프랑(여름 89프랑)입니다. 그린델발트에 3일 머물며 산악 교통을 많이 탈 때 유리합니다."
     ]
-   ]
+   ],
+   "toolHub": null
   },
   {
    "slug": "eastern-europe-prague-vienna-budapest",
@@ -6664,7 +6691,8 @@
      "무비자로 일해도 되나요?",
      "안 됩니다. 무비자는 관광·친지 방문·단기 회의 목적이고, 현지에서 돈을 버는 활동은 목적에 맞는 비자가 필요합니다. 말레이시아는 2026년 2월 공지에서 무사증 입국은 비영리 목적에 한정된다고 다시 강조했고, 적발되면 추방·입국금지로 이어집니다."
     ]
-   ]
+   ],
+   "toolHub": null
   },
   {
    "slug": "southeast-asia-rental-car-license-guide",
@@ -6723,7 +6751,8 @@
      "보증금과 면책금은 얼마나 봐야 하나요?",
      "일일 요금보다 보증금·면책금이 총액을 좌우합니다. 보증금은 카드 홀드인지 현금인지, 면책금은 사고 시 내가 무는 최대 금액인지, 타이어·유리가 보험에서 빠지는지를 계약 전에 확인하세요. 여권을 보증금 대신 맡기는 일은 피해야 합니다."
     ]
-   ]
+   ],
+   "toolHub": null
   },
   {
    "slug": "us-esta-application-guide",
@@ -8157,7 +8186,8 @@
      "보조배터리는 기내에 들고 갈 수 있나요?",
      "100Wh 이하만 기내 반입이 가능하고 위탁수하물로는 못 보냅니다. 무선 고데기도 배터리를 분리하면 기내 반입이 됩니다."
     ]
-   ]
+   ],
+   "toolHub": null
   },
   {
    "slug": "bali-driver-nusa-penida-guide",
@@ -8750,7 +8780,8 @@
      "푸둥공항에서 시내까지 얼마인가요?",
      "자기부상열차가 룽양루까지 8분에 50위안(당일 탑승권 제시 40위안), 지하철 2호선은 인민광장까지 7위안에 60~75분입니다. 자기부상 막차는 21:42, 2호선은 22:30입니다."
     ]
-   ]
+   ],
+   "toolHub": null
   },
   {
    "slug": "boracay-3n4d-course-budget",
@@ -9344,7 +9375,8 @@
      "신고서는 꼭 작성해야 하나요?",
      "신고할 물품이 없으면 작성하지 않아도 됩니다(2023-05-01부터). 신고 대상이 있으면 종이 신고서나 '여행자 세관신고' 앱으로 내야 하고, 앱으로 내면 QR로 자동심사대를 통과하고 모바일로 세금을 낼 수 있습니다."
     ]
-   ]
+   ],
+   "toolHub": null
   },
   {
    "slug": "kyushu-rail-pass-yufuin-beppu",
@@ -9943,7 +9975,8 @@
      "예산을 줄이려면 어떻게 하나요?",
      "마푸시 같은 로컬섬 게스트하우스로 바꾸면 2인 4박 객실 $400 안팎, 그린택스 $48, 전송 $80~280이면 끝납니다. 대신 전용 해변·수상 빌라는 없습니다."
     ]
-   ]
+   ],
+   "toolHub": null
   },
   {
    "slug": "lisbon-porto-4n5d-course",
@@ -10767,7 +10800,8 @@
    ],
    "published": "2026-11-30",
    "updated": "2026-11-30",
-   "read": 12
+   "read": 12,
+   "toolHub": null
   },
   {
    "slug": "kobe-arima-onsen-rokkosan-course",
@@ -12239,7 +12273,8 @@
    ],
    "published": "2026-12-01",
    "updated": "2026-12-01",
-   "read": 12
+   "read": 12,
+   "toolHub": null
   },
   {
    "slug": "hokkaido-asahikawa-noboribetsu-winter-course",
@@ -12377,7 +12412,7 @@
    "ogImage": "images/og/v80-europe-rail-og.jpg",
    "imageAlt": "밀라노 첸트랄레 역에 정차한 트레니탈리아 프레차로사",
    "imageCredit": "사진: Sabas88 / Wikimedia Commons, CC BY-SA 4.0",
-   "toolHub": null,
+   "toolHub": "rome",
    "tours": [
     "it_vat_guided",
     "it_colosseum"
@@ -12438,7 +12473,7 @@
    "ogImage": "images/og/v81-zao-og.jpg",
    "imageAlt": "눈과 서리가 붙어 만들어진 자오의 수빙 지대",
    "imageCredit": "사진: Suz-b / Wikimedia Commons, CC BY-SA 3.0",
-   "toolHub": null,
+   "toolHub": "tokyo",
    "tours": [
     "tk_g",
     "v73_kamakura_enoden"
@@ -12498,7 +12533,7 @@
    "ogImage": "images/og/v81-dogo-og.jpg",
    "imageAlt": "마쓰야마 도고온천 본관의 목조 삼층 건물",
    "imageCredit": "사진: z tanuki / Wikimedia Commons, CC BY 3.0",
-   "toolHub": null,
+   "toolHub": "osaka",
    "tours": [
     "os_g",
     "osaka_kyoto_nara_small"
@@ -12738,7 +12773,7 @@
    "ogImage": "images/og/v81-fansipan-og.jpg",
    "imageAlt": "사파 계단식 논 위로 이어지는 판시판 케이블카",
    "imageCredit": "사진: Vivu Vietnam / Wikimedia Commons, CC BY-SA 4.0",
-   "toolHub": null,
+   "toolHub": "danang",
    "tours": [
     "dn_p2",
     "na_p1"
@@ -12798,7 +12833,7 @@
    "ogImage": "images/og/v81-ski-og.jpg",
    "imageAlt": "설면이 펼쳐진 니세코 스키장 슬로프",
    "imageCredit": "사진: Excellent moniteur de ski / Wikimedia Commons, CC BY-SA 4.0",
-   "toolHub": null,
+   "toolHub": "sapporo",
    "tours": [
     "sp_p1",
     "sp_biei_trip",
@@ -12859,7 +12894,7 @@
    "ogImage": "images/og/v81-lounge-og.jpg",
    "imageAlt": "공항 라운지의 좌석과 창가 전망",
    "imageCredit": "사진: Randy Breese / Wikimedia Commons, CC BY 2.0",
-   "toolHub": null,
+   "toolHub": "fukuoka",
    "tours": [
     "v73_fuk_airport_bus",
     "v74_hongkong_airport_express"
@@ -12919,7 +12954,7 @@
    "ogImage": "images/og/v82-kanazawa-og.jpg",
    "imageAlt": "눈이 덮인 겐로쿠엔 정원의 등롱과 소나무",
    "imageCredit": "사진: tab2_dawa / Wikimedia Commons, CC BY 2.0",
-   "toolHub": null,
+   "toolHub": "nagoya",
    "tours": [
     "v74_nagoya_takayama",
     "v78_nagoya_shirakawago_bus"
@@ -12979,7 +13014,7 @@
    "ogImage": "images/og/v82-hakodate-og.jpg",
    "imageAlt": "하코다테산에서 내려다본 하코다테 야경",
    "imageCredit": "사진: Satellizer / Wikimedia Commons, CC BY-SA 4.0",
-   "toolHub": null,
+   "toolHub": "sapporo",
    "tours": [
     "sp_otaru_trip",
     "sp_biei_trip"
@@ -13039,7 +13074,7 @@
    "ogImage": "images/og/v82-croatia-og.jpg",
    "imageAlt": "두브로브니크 구시가와 성벽, 붉은 지붕",
    "imageCredit": "사진: donald judge / Wikimedia Commons, CC BY 2.0",
-   "toolHub": null,
+   "toolHub": "rome",
    "tours": [
     "v78_venice_murano_burano",
     "v78_venice_doges_palace"

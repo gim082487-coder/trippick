@@ -215,6 +215,65 @@ FIX_DANGLING = {
 }
 
 
+# slug -> toolHub (None = 도시 프리셋 없이 중립 도구 바)
+# v84: 제휴 카드를 붙인 뒤 첫 투어 도시가 도구 바 프리셋으로 잡히는데, 목적지가 없는
+# 글(여권·보험·카드·수하물)에 '홍콩/뮌휀' 같은 도시가 박히면 어색하다.
+#  - None  : 목적지 없는 글 → 중립 도구 바(12개 통화)
+#  - seoul : 인천공항·국내 출국 절차 글 → 서울 프리셋
+#  - 값    : 기존에 투어에서 도시를 끌어오던 글을 그대로 유지(명시 고정)
+TOOLHUB: dict[str, str | None] = {
+    # 목적지 없는 준비물·경비
+    "packing-powerbank-liquid": None,
+    "travel-card-packing-guide": None,
+    "passport-application-guide": None,
+    "entry-immigration-guide": None,
+    "esim-roaming-insurance-guide": None,
+    "hotel-booking-timing-refund-tips": None,
+    "overseas-roaming-esim-install-troubleshooting": None,
+    "passport-phone-lost-emergency": None,
+    "overseas-sick-hospital-insurance-claim": None,
+    "travel-hacks-hotel-flight-restaurant": None,
+    "currency-payment-fees": None,
+    "travel-card-fees-comparison": None,
+    "travel-insurance-guide": None,
+    "travel-medication-rules-guide": None,
+    "visa-free-stay-duration-guide": None,
+    "travel-adapter-voltage-world-guide": None,
+    "korea-customs-duty-free-limit-guide": None,
+    "korea-tax-free-overseas-card-dcc-guide": None,
+    "europe-shopping-tax-refund": None,
+    "europe-ees-etias-guide": None,
+    "jeonju-hanok-food-2d": None,
+    "yeosu-night-sea-2d": None,
+    "tongyeong-geoje-2d": None,
+    # 목적지가 여러 나라/지역인 글(통화가 틀리게 잡힘)
+    "southeast-asia-rental-car-license-guide": None,
+    "southeast-asia-injection-guide": None,
+    "malaysia-penang-ipoh-langkawi-course": None,
+    "maldives-resort-transfer-budget": None,
+    "china-visa-free-alipay-wechat-pay-guide": None,
+    "switzerland-jungfrau-zermatt-pass": None,
+    "swiss-travel-pass-vs-half-fare-guide": None,
+    # 인천공항·출국 절차
+    "airport-checkin-customs-guide": "seoul",
+    "luggage-size-weight-airline-guide": "seoul",
+    "airport-lounge-card-guide": "seoul",
+    "airport-arrival-city-transfer-guide": "seoul",
+    "incheon-airport-smartpass-lounge": "seoul",
+    "incheon-airport-parking-bus": "seoul",
+    # 기존에 투어에서 도시를 끌어오던 글 — 화면을 그대로 두려고 명시 고정
+    "europe-switzerland-italy-rail-luggage-guide": "rome",
+    "sendai-zao-snow-monster-ginzan-onsen-course": "tokyo",
+    "matsuyama-dogo-onsen-shimanami-course": "osaka",
+    "vietnam-sapa-fansipan-sleeper-train-guide": "danang",
+    "japan-ski-niseko-hakuba-gala-yuzawa-guide": "sapporo",
+    "kanazawa-shirakawago-toyama-alpine-course": "nagoya",
+    "aomori-hakodate-tohoku-winter-course": "sapporo",
+    "dubrovnik-split-plitvice-croatia-course": "rome",
+    "airplane-seat-upgrade-mileage-lounge-guide": "fukuoka",
+}
+
+
 def pool_for(field: str) -> set[str]:
     name = "tours.json" if field == "tours" else "essentials.json"
     doc = json.loads((DATA / name).read_text(encoding="utf-8"))
@@ -249,6 +308,14 @@ def main() -> None:
             fixed.append(f"{slug}:{old}→{new}")
     if fixed:
         print("끊어진 상품 ID 교정 —", ", ".join(fixed))
+
+    hubs = {c["slug"] for c in json.loads((DATA / "city_hubs.json").read_text(encoding="utf-8"))["cities"]}
+    for slug, hub in TOOLHUB.items():
+        if slug not in by_slug:
+            raise SystemExit(f"toolHub: 없는 슬러그 {slug}")
+        if hub is not None and hub not in hubs:
+            raise SystemExit(f"toolHub: 없는 허브 {hub} ({slug})")
+        by_slug[slug]["toolHub"] = hub
 
     added_t = added_e = 0
     for slug, ids in TOUR_ADD.items():
