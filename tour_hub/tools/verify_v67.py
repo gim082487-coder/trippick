@@ -48,9 +48,9 @@ hubs = load("city_hubs.json")["cities"]
 stays = load("stays.json")
 
 print("[1] 데이터 규모")
-check(len(guides) == 258, f"가이드 {len(guides)}편 (기대 258)")
+check(len(guides) == 266, f"가이드 {len(guides)}편 (기대 266)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳 (기대 32)")
-check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 258)")
+check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 266)")
 
 print("[2] 신규 5편")
 NEW = {
@@ -113,7 +113,7 @@ check("37건" in cp, "본문 37건 표기")
 print("[4] 사이트맵 225 URL")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 306, f"sitemap.xml {len(locs)} URL (기대 306)")
+check(len(locs) == 314, f"sitemap.xml {len(locs)} URL (기대 314)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 for slug in NEW:
     check(f"{SITE}/guides/{slug}" in locs, f"sitemap 에 /guides/{slug}")
@@ -128,7 +128,7 @@ for p in parts:
     print(f"    · {name}: {n}")
 check(tot == len(locs), f"sitemap-index 합계 {tot} = sitemap {len(locs)}")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 32, "sitemap-hubs 32")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 259, "sitemap-guides 259")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 267, "sitemap-guides 267")
 
 print("[5] 허브·역링크")
 HUB = {"paris": "paris-4n5d-budget", "bangkok": "bangkok-3n4d-budget", "osaka": "osaka-kobe-nara-daytrip-guide",
@@ -158,7 +158,7 @@ check("/guides/danang-hoian-3n5d" in read(OUT / "danang.html"), "/danang 허브�
 
 print("[7] 표기 숫자")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("258편" in gi, "/guides/ 171편 표기")
+check("266편" in gi, "/guides/ 171편 표기")
 check("226" in read(OUT / "stays.html"), "/stays 226곳 표기")
 
 print()

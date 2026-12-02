@@ -6070,6 +6070,158 @@
      "194달러"
     ]
    ]
+  },
+  "japan-visit-japan-web-qr-code-entry-guide": {
+   "hub": "",
+   "regions": [],
+   "tags": [
+    "입국",
+    "면세"
+   ],
+   "takeaway": "VJW는 의무가 아니지만 QR 하나로 입국·세관을 끝냅니다. 2026-11-01부터 면세는 출국 환급, 출국세는 3,000엔입니다.",
+   "facts": [
+    [
+     "출국세",
+     "3,000엔"
+    ],
+    [
+     "면세 환급",
+     "2026-11-01"
+    ]
+   ]
+  },
+  "osaka-kansai-airport-haruka-vs-rapit-guide": {
+   "hub": "osaka",
+   "regions": [],
+   "tags": [
+    "공항이동",
+    "경비"
+   ],
+   "takeaway": "난바 970엔(급행)·1,410엔(라피트 디지털), 우메다 1,900엔, 교토 2,700엔(하루카 할인). 하루카 할인권은 2026-11-01 인상.",
+   "facts": [
+    [
+     "교토 하루카",
+     "2,700엔"
+    ],
+    [
+     "라피트",
+     "1,410엔"
+    ]
+   ]
+  },
+  "fukuoka-yufuin-no-mori-vs-bus-reservation-guide": {
+   "hub": "fukuoka",
+   "regions": [],
+   "tags": [
+    "예약",
+    "교통"
+   ],
+   "takeaway": "유후인노모리 6,130엔(넷 5,600), 버스 3,250엔(조기 2,880). 기차는 1개월 전 10:00, 버스는 전월 같은 날 08:00 예약 오픈.",
+   "facts": [
+    [
+     "기차",
+     "6,130엔"
+    ],
+    [
+     "버스",
+     "3,250엔"
+    ]
+   ]
+  },
+  "bangkok-airport-suvarnabhumi-vs-donmueang-transfer-guide": {
+   "hub": "bangkok",
+   "regions": [],
+   "tags": [
+    "공항이동",
+    "경비"
+   ],
+   "takeaway": "수완나품 ARL 45밧, 돈므앙 A1·A2 30밧·레드라인 33밧. 2인까지 철도, 4인은 차량이 편합니다.",
+   "facts": [
+    [
+     "ARL",
+     "45밧"
+    ],
+    [
+     "A1 버스",
+     "30밧"
+    ]
+   ]
+  },
+  "da-nang-hoian-grab-vs-charter-car-price-guide": {
+   "hub": "danang",
+   "regions": [],
+   "tags": [
+    "교통",
+    "경비"
+   ],
+   "takeaway": "그랩 4인승 280,000~380,000동, 단독차 5인승 220,000~270,000동. 4인이면 7인승 단독차가 그랩보다 쌀 수 있습니다.",
+   "facts": [
+    [
+     "그랩",
+     "28만~38만동"
+    ],
+    [
+     "단독차",
+     "18달러"
+    ]
+   ]
+  },
+  "singapore-ez-link-vs-tourist-pass-vs-contactless-guide": {
+   "hub": "singapore",
+   "regions": [],
+   "tags": [
+    "교통패스",
+    "경비"
+   ],
+   "takeaway": "1~8일 컨택트리스(하루 S$0.60), 9일 이상 이지링크, 하루 7회 이상이면 3일 패스 S$29. 12/26부터 12~13전 인상.",
+   "facts": [
+    [
+     "이지링크",
+     "S$10"
+    ],
+    [
+     "3일 패스",
+     "S$29"
+    ]
+   ]
+  },
+  "hongkong-airport-express-ael-vs-bus-guide": {
+   "hub": "hongkong",
+   "regions": [],
+   "tags": [
+    "공항이동",
+    "경비"
+   ],
+   "takeaway": "AEL HK$120(24분), A21 HK$34.6(84분). 2인 그룹 HK$170, 4인 그룹 1인당 HK$70. 같은 날 왕복은 돌아오는 편 무료.",
+   "facts": [
+    [
+     "AEL",
+     "HK$120"
+    ],
+    [
+     "A21",
+     "HK$34.6"
+    ]
+   ]
+  },
+  "taiwan-taipei-airport-mrt-vs-kuokuang-bus-guide": {
+   "hub": "taipei",
+   "regions": [],
+   "tags": [
+    "공항이동",
+    "경비"
+   ],
+   "takeaway": "공항 MRT 160대만달러(35~39분), 1819 133~164대만달러(55분). 23:35 이후는 1819, 이지카드 값 NT$100은 환불 불가.",
+   "facts": [
+    [
+     "MRT",
+     "NT$160"
+    ],
+    [
+     "1819",
+     "NT$133"
+    ]
+   ]
   }
  }
 }

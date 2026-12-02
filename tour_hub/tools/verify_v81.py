@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""v81 검증 — 고검색량 가이드 8편(234→258편·사이트맵 298) + 홈 1,000KB 이하 유지.
+"""v81 검증 — 고검색량 가이드 8편(234→266편·사이트맵 298) + 홈 1,000KB 이하 유지.
 
     python3 tools/verify_v81.py
 
-1. 규모 — 가이드 250 · 사이트맵 306(core 15·hubs 32·guides 259)
+1. 규모 — 가이드 250 · 사이트맵 306(core 15·hubs 32·guides 267)
 2. 신규 8편 — 본문 4,000자·표 10~15개·h2 6개·FAQ 5문항·제휴 링크 9건·이미지/OG/WebP 3종
 3. 확인값 — 각 편의 핵심 숫자(요금·시각·날짜)가 본문에 있는지
 4. 홈 — index.html 1,024,000바이트 이하
@@ -68,15 +68,15 @@ NEW = [
 ]
 
 print("[1] 규모")
-check(len(guides) == 258, f"가이드 {len(guides)}편 (기대 258)")
+check(len(guides) == 266, f"가이드 {len(guides)}편 (기대 266)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 306 and len(set(locs)) == 306, f"sitemap {len(locs)} URL 중복 0 (기대 306)")
+check(len(locs) == 314 and len(set(locs)) == 314, f"sitemap {len(locs)} URL 중복 0 (기대 314)")
 idx = ET.fromstring(read(OUT / "sitemap-index.xml"))
 parts = [e.text for e in idx.findall("sm:sitemap/sm:loc", NS)]
 tot = sum(len(re.findall(r"<loc>", read(OUT / p.rsplit("/", 1)[-1]))) for p in parts)
-check(len(parts) == 3 and tot == 306, f"sitemap-index {len(parts)}분할 합계 {tot}")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 259, "sitemap-guides 259")
+check(len(parts) == 3 and tot == 314, f"sitemap-index {len(parts)}분할 합계 {tot}")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 267, "sitemap-guides 267")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 32, "sitemap-hubs 32")
 
 print("[2] 신규 8편")
@@ -133,8 +133,8 @@ back_map = _mod.BACK
 missed = [s for s, t in back_map.items() if t not in (by_slug[s].get("related") or [])]
 check(not missed, f"기존 {len(back_map)}편 → 신규 역링크 (없는 것 {missed})")
 gi = read(OUT / "guides" / "index.html")
-check("가이드 258편" in gi, "/guides/ 258편 표기")
-check("258편" in home, "홈 가이드 수 표기 258편")
+check("가이드 266편" in gi, "/guides/ 266편 표기")
+check("266편" in home, "홈 가이드 수 표기 266편")
 
 print("[6] 서치콘솔 action.md")
 act = read(ACT)

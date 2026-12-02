@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""v85 검증 — 가이드 258편 구매 전환(CRO) 레이어.
+"""v85 검증 — 가이드 266편 구매 전환(CRO) 레이어.
 
     python3 build.py
     python3 build_pages.py --out ../deploy_site --base https://trippick.pages.dev --check-links
     python3 tools/verify_v85.py
 
 검사 항목
- 1. 규모 — 가이드 258 · 사이트맵 306 · 투어 179 · 필수품 65(변동 없음)
- 2. 258편 전부 상단 퀵딜(data-gqd·a.qd 2장 이상) + 하단 딜박스(data-gdb) + 모바일 바(data-gqbar)
+ 1. 규모 — 가이드 266 · 사이트맵 306 · 투어 179 · 필수품 65(변동 없음)
+ 2. 266편 전부 상단 퀵딜(data-gqd·a.qd 2장 이상) + 하단 딜박스(data-gdb) + 모바일 바(data-gqbar)
  3. 퀵딜 카드 — 가격 표기·행동 버튼 문구·target=_blank rel=sponsored / noopener
  4. 정가·할인가가 다른 상품은 취소선(pr-was) + 할인율(pr-off) 표기
  5. 사이드 카드 — '함께 예약하면 좋은 상품' 제목 + 행마다 '최저가/예약' CTA(sp-cta)
@@ -67,16 +67,16 @@ tours = {t["id"]: t for t in load("tours.json")["tours"]}
 ess = {e["id"]: e for e in load("essentials.json")["products"]}
 
 print("[1] 규모")
-check(len(guides) == 258, f"가이드 {len(guides)}편 (기대 258)")
+check(len(guides) == 266, f"가이드 {len(guides)}편 (기대 266)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 306 and len(set(locs)) == 306, f"sitemap {len(locs)} URL (기대 306, 중복 0)")
+check(len(locs) == 314 and len(set(locs)) == 314, f"sitemap {len(locs)} URL (기대 314, 중복 0)")
 check(len(tours) == 179, f"제휴 투어 {len(tours)}건 유지 (기대 179)")
 check(len(ess) == 65, f"필수품 {len(ess)}건 유지 (기대 65)")
 
 CTA_WORDS = ("할인가 확인하고 예약", "특가·잔여석 보기", "쿠팡 최저가 보기", "최저가 확인하기")
 
-print("[2] 258편 전부 — 상단 퀵딜 · 하단 딜박스 · 모바일 바")
+print("[2] 266편 전부 — 상단 퀵딜 · 하단 딜박스 · 모바일 바")
 no_qd, no_box, no_bar, bad_count = [], [], [], []
 for g in guides:
     h = read(OUT / "guides" / f"{g['slug']}.html")
@@ -194,7 +194,7 @@ check(not leak, f"가이드 외 페이지에 CRO 블록 {len(leak)}건 {leak[:3]
 dupe = [g["slug"] for g in guides if read(OUT / "guides" / f"{g['slug']}.html").count('id="gqbar"') != 1]
 check(not dupe, f"gqbar id 개수 이상 {len(dupe)}편 {dupe[:3]}")
 bar_js = sum(1 for g in guides if 'assets/tp-v85.js' in read(OUT / "guides" / f"{g['slug']}.html"))
-check(bar_js == 258, f"tp-v85.js 로드 {bar_js}편 (기대 258)")
+check(bar_js == 266, f"tp-v85.js 로드 {bar_js}편 (기대 266)")
 
 print("[10] 내부 메모 누출 0 · 홈 크기")
 INTERNAL = ("쇼핑 커넥트 최고 요율", "노출 위치 조정", "리스크를 감안", "검색 카드 표기")
@@ -214,4 +214,4 @@ if fails:
     for f in fails:
         print("  -", f)
     raise SystemExit(1)
-print("[verify_v85] PASS — 가이드 258편 상단 퀵딜·하단 딜박스·모바일 바·사이드 CTA·하단 밴드 전수 적용")
+print("[verify_v85] PASS — 가이드 266편 상단 퀵딜·하단 딜박스·모바일 바·사이드 CTA·하단 밴드 전수 적용")

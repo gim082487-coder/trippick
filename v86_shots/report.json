@@ -1,0 +1,402 @@
+{
+ "pc_g_vjw": {
+  "url": "/guides/japan-visit-japan-web-qr-code-entry-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 16,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 0,
+  "barDisplay": "none",
+  "sponsored": 18,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v86_shots/pc_g_vjw_top.png",
+   "/workspace/trippick_repo/v86_shots/pc_g_vjw_scroll.png"
+  ]
+ },
+ "pc_g_kix": {
+  "url": "/guides/osaka-kansai-airport-haruka-vs-rapit-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 15,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 0,
+  "barDisplay": "none",
+  "sponsored": 23,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v86_shots/pc_g_kix_top.png",
+   "/workspace/trippick_repo/v86_shots/pc_g_kix_scroll.png"
+  ]
+ },
+ "pc_g_yufuin": {
+  "url": "/guides/fukuoka-yufuin-no-mori-vs-bus-reservation-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 15,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 0,
+  "barDisplay": "none",
+  "sponsored": 24,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v86_shots/pc_g_yufuin_top.png",
+   "/workspace/trippick_repo/v86_shots/pc_g_yufuin_scroll.png"
+  ]
+ },
+ "pc_g_bangkok": {
+  "url": "/guides/bangkok-airport-suvarnabhumi-vs-donmueang-transfer-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 16,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 0,
+  "barDisplay": "none",
+  "sponsored": 22,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v86_shots/pc_g_bangkok_top.png",
+   "/workspace/trippick_repo/v86_shots/pc_g_bangkok_scroll.png"
+  ]
+ },
+ "pc_g_hoian": {
+  "url": "/guides/da-nang-hoian-grab-vs-charter-car-price-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 15,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 0,
+  "barDisplay": "none",
+  "sponsored": 22,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v86_shots/pc_g_hoian_top.png",
+   "/workspace/trippick_repo/v86_shots/pc_g_hoian_scroll.png"
+  ]
+ },
+ "pc_g_singapore": {
+  "url": "/guides/singapore-ez-link-vs-tourist-pass-vs-contactless-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 15,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 0,
+  "barDisplay": "none",
+  "sponsored": 19,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v86_shots/pc_g_singapore_top.png",
+   "/workspace/trippick_repo/v86_shots/pc_g_singapore_scroll.png"
+  ]
+ },
+ "pc_g_hk": {
+  "url": "/guides/hongkong-airport-express-ael-vs-bus-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 15,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 0,
+  "barDisplay": "none",
+  "sponsored": 19,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v86_shots/pc_g_hk_top.png",
+   "/workspace/trippick_repo/v86_shots/pc_g_hk_scroll.png"
+  ]
+ },
+ "pc_g_taipei": {
+  "url": "/guides/taiwan-taipei-airport-mrt-vs-kuokuang-bus-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 16,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 0,
+  "barDisplay": "none",
+  "sponsored": 22,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v86_shots/pc_g_taipei_top.png",
+   "/workspace/trippick_repo/v86_shots/pc_g_taipei_scroll.png"
+  ]
+ },
+ "pc_guides_index": {
+  "url": "/guides/index.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 0,
+  "gdb": false,
+  "tables": 0,
+  "barHidden_top": null,
+  "barHidden_scroll": null,
+  "barH": null,
+  "barDisplay": null,
+  "sponsored": 0,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v86_shots/pc_guides_index_top.png",
+   "/workspace/trippick_repo/v86_shots/pc_guides_index_scroll.png"
+  ]
+ },
+ "pc_home": {
+  "url": "/index.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 0,
+  "gdb": false,
+  "tables": 0,
+  "barHidden_top": null,
+  "barHidden_scroll": null,
+  "barH": null,
+  "barDisplay": null,
+  "sponsored": 479,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v86_shots/pc_home_top.png",
+   "/workspace/trippick_repo/v86_shots/pc_home_scroll.png"
+  ]
+ },
+ "mo_g_vjw": {
+  "url": "/guides/japan-visit-japan-web-qr-code-entry-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 16,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 62,
+  "barDisplay": "flex",
+  "sponsored": 18,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v86_shots/mo_g_vjw_top.png",
+   "/workspace/trippick_repo/v86_shots/mo_g_vjw_scroll.png"
+  ]
+ },
+ "mo_g_kix": {
+  "url": "/guides/osaka-kansai-airport-haruka-vs-rapit-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 15,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 62,
+  "barDisplay": "flex",
+  "sponsored": 23,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v86_shots/mo_g_kix_top.png",
+   "/workspace/trippick_repo/v86_shots/mo_g_kix_scroll.png"
+  ]
+ },
+ "mo_g_yufuin": {
+  "url": "/guides/fukuoka-yufuin-no-mori-vs-bus-reservation-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 15,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 62,
+  "barDisplay": "flex",
+  "sponsored": 24,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v86_shots/mo_g_yufuin_top.png",
+   "/workspace/trippick_repo/v86_shots/mo_g_yufuin_scroll.png"
+  ]
+ },
+ "mo_g_bangkok": {
+  "url": "/guides/bangkok-airport-suvarnabhumi-vs-donmueang-transfer-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 16,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 62,
+  "barDisplay": "flex",
+  "sponsored": 22,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v86_shots/mo_g_bangkok_top.png",
+   "/workspace/trippick_repo/v86_shots/mo_g_bangkok_scroll.png"
+  ]
+ },
+ "mo_g_hoian": {
+  "url": "/guides/da-nang-hoian-grab-vs-charter-car-price-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 15,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 62,
+  "barDisplay": "flex",
+  "sponsored": 22,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v86_shots/mo_g_hoian_top.png",
+   "/workspace/trippick_repo/v86_shots/mo_g_hoian_scroll.png"
+  ]
+ },
+ "mo_g_singapore": {
+  "url": "/guides/singapore-ez-link-vs-tourist-pass-vs-contactless-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 15,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 62,
+  "barDisplay": "flex",
+  "sponsored": 19,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v86_shots/mo_g_singapore_top.png",
+   "/workspace/trippick_repo/v86_shots/mo_g_singapore_scroll.png"
+  ]
+ },
+ "mo_g_hk": {
+  "url": "/guides/hongkong-airport-express-ael-vs-bus-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 15,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 62,
+  "barDisplay": "flex",
+  "sponsored": 19,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v86_shots/mo_g_hk_top.png",
+   "/workspace/trippick_repo/v86_shots/mo_g_hk_scroll.png"
+  ]
+ },
+ "mo_g_taipei": {
+  "url": "/guides/taiwan-taipei-airport-mrt-vs-kuokuang-bus-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 16,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 62,
+  "barDisplay": "flex",
+  "sponsored": 22,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v86_shots/mo_g_taipei_top.png",
+   "/workspace/trippick_repo/v86_shots/mo_g_taipei_scroll.png"
+  ]
+ },
+ "mo_guides_index": {
+  "url": "/guides/index.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 0,
+  "gdb": false,
+  "tables": 0,
+  "barHidden_top": null,
+  "barHidden_scroll": null,
+  "barH": null,
+  "barDisplay": null,
+  "sponsored": 0,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v86_shots/mo_guides_index_top.png",
+   "/workspace/trippick_repo/v86_shots/mo_guides_index_scroll.png"
+  ]
+ },
+ "mo_home": {
+  "url": "/index.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 0,
+  "gdb": false,
+  "tables": 0,
+  "barHidden_top": null,
+  "barHidden_scroll": null,
+  "barH": null,
+  "barDisplay": null,
+  "sponsored": 479,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v86_shots/mo_home_top.png",
+   "/workspace/trippick_repo/v86_shots/mo_home_scroll.png"
+  ]
+ }
+}

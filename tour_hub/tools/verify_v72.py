@@ -51,9 +51,9 @@ hubs = load("city_hubs.json")["cities"]
 stays = load("stays.json")
 
 print("[1] 데이터 규모")
-check(len(guides) == 258, f"가이드 {len(guides)}편 (기대 258)")
+check(len(guides) == 266, f"가이드 {len(guides)}편 (기대 266)")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳 (기대 32)")
-check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 258)")
+check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 266)")
 check(len(stays["regions"]) == 53, f"숙소 지역 {len(stays['regions'])}곳 (기대 53)")
 dalat = next((r for r in stays["regions"] if r["id"] == "dalat"), None)
 check(dalat is not None, "달랏 지역 항목")
@@ -124,7 +124,7 @@ for slug in NEW:
 print("[3] 사이트맵 248 URL")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 306, f"sitemap.xml {len(locs)} URL (기대 306)")
+check(len(locs) == 314, f"sitemap.xml {len(locs)} URL (기대 314)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 for slug in NEW:
     check(f"{SITE}/guides/{slug}" in locs, f"sitemap 에 /guides/{slug}")
@@ -140,7 +140,7 @@ for p in parts:
 check(tot == len(locs), f"sitemap-index 합계 {tot} = sitemap {len(locs)}")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-core.xml"))) == 15, "sitemap-core 15")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 32, "sitemap-hubs 32")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 259, "sitemap-guides 259")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 267, "sitemap-guides 267")
 
 print("[4] 역링크·허브 링크·표기")
 BACK = {
@@ -179,11 +179,11 @@ check("../taipei.html" in read(G / "taipei-jiufen-shifen-pingxi-guide.html"), "�
 check("../okinawa.html" in read(G / "okinawa-churaumi-northern-course.html"), "허브 링크 → /okinawa")
 check("../jeju.html" in read(G / "jeju-east-west-rental-car-course.html"), "허브 링크 → /jeju")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("258편" in gi, "/guides/ 192편 표기")
+check("266편" in gi, "/guides/ 192편 표기")
 for slug in NEW:
     check(f'href="{slug}"' in gi, f"/guides/ 목록에 {slug}")
 home = read(OUT / "index.html")
-check("258편" in home, "홈 가이드 수 표기")
+check("266편" in home, "홈 가이드 수 표기")
 
 print("[5] 달랏 숙소 4곳")
 hotels = [h for h in stays["hotels"] if h.get("region") == "dalat"]

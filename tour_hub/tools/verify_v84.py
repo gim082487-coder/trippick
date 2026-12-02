@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""v84 검증 — 가이드 258편 전수 제휴 세팅(투어 카드·준비물 카드·본문 인라인 7건 이상).
+"""v84 검증 — 가이드 266편 전수 제휴 세팅(투어 카드·준비물 카드·본문 인라인 7건 이상).
 
     python3 build.py
     python3 build_pages.py --out ../deploy_site --base https://trippick.pages.dev --check-links
     python3 tools/verify_v84.py
 
 검사 항목
- 1. 규모 — 가이드 258 · 사이트맵 306(변동 없음)
- 2. 데이터 — 258편 전부 tours >= 2 · essentials >= 2, 없는 상품 ID 0, 한 글 안 중복 0
- 3. 화면 — 258편 전부 사이드 상품 카드 존재, 투어 카드 2~3장
+ 1. 규모 — 가이드 266 · 사이트맵 306(변동 없음)
+ 2. 데이터 — 266편 전부 tours >= 2 · essentials >= 2, 없는 상품 ID 0, 한 글 안 중복 0
+ 3. 화면 — 266편 전부 사이드 상품 카드 존재, 투어 카드 2~3장
     (v85에서 제목을 '함께 예약하면 좋은 상품'으로 다듬어 두 제목 모두 통과로 본다)
- 4. 본문 인라인 제휴 링크 — 258편 전부 7건 이상
+ 4. 본문 인라인 제휴 링크 — 266편 전부 7건 이상
  5. 제휴 링크 속성 — 사이트 전체(trip.com·klook·coupang·naver.me) rel=sponsored + target=_blank 누락 0
  6. 홈 — index.html 993,280바이트(970KB) 이하 유지
 """
@@ -61,11 +61,11 @@ tours = {t["id"] for t in load("tours.json")["tours"]}
 ess = {e["id"] for e in load("essentials.json")["products"]}
 
 print("[1] 규모")
-check(len(guides) == 258, f"가이드 {len(guides)}편 (기대 258)")
+check(len(guides) == 266, f"가이드 {len(guides)}편 (기대 266)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 306 and len(set(locs)) == 306, f"sitemap {len(locs)} URL (기대 306, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 259, "sitemap-guides 259")
+check(len(locs) == 314 and len(set(locs)) == 314, f"sitemap {len(locs)} URL (기대 314, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 267, "sitemap-guides 267")
 check(len(tours) == 179, f"제휴 상품 {len(tours)}건 유지 (기대 179)")
 check(len(ess) == 65, f"필수품 {len(ess)}건 유지 (기대 65)")
 
@@ -155,4 +155,4 @@ if fails:
     for f in fails:
         print("  -", f)
     raise SystemExit(1)
-print("[verify_v84] PASS — 가이드 258편 전수 tours 2+ · essentials 2+ · 본문 제휴 7+ · sponsored 누락 0")
+print("[verify_v84] PASS — 가이드 266편 전수 tours 2+ · essentials 2+ · 본문 제휴 7+ · sponsored 누락 0")

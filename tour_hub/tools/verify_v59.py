@@ -71,13 +71,13 @@ def main() -> None:
     gspec = load("guides.json")
     guides = gspec["guides"]
     by = {g["slug"]: g for g in guides}
-    check(len(guides) == 258, f"가이드 {len(guides)}편 (기대 258)")
+    check(len(guides) == 266, f"가이드 {len(guides)}편 (기대 266)")
 
     hubs = {c["slug"]: c for c in load("city_hubs.json")["cities"]}
     check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳 (기대 32)")
 
     stays = load("stays.json")
-    check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 258)")
+    check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 266)")
     check(len(stays["regions"]) == 53, f"숙소 지역 {len(stays['regions'])}곳 (기대 53)")
 
     extra = load("guide_extra.json")["guides"]
@@ -197,7 +197,7 @@ def main() -> None:
     sm = read(OUT / "sitemap.xml")
     locs = re.findall(r"<loc>([^<]+)</loc>", sm)
     lastmods = set(re.findall(r"<lastmod>([^<]+)</lastmod>", sm))
-    check(len(locs) == 306, f"sitemap {len(locs)} URL (기대 306)")
+    check(len(locs) == 314, f"sitemap {len(locs)} URL (기대 314)")
     check(lastmods == {LASTMOD}, f"lastmod {sorted(lastmods)}")
     for slug in NEW:
         check(f"{SITE}/guides/{slug}" in locs, f"sitemap 에 /guides/{slug} 없음")
