@@ -1,0 +1,322 @@
+{
+ "pc_g_osaka": {
+  "url": "/guides/osaka-travel-tips-mistake-prevention-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 16,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 0,
+  "barDisplay": "none",
+  "sponsored": 23,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v87_shots/pc_g_osaka_top.png",
+   "/workspace/trippick_repo/v87_shots/pc_g_osaka_scroll.png"
+  ]
+ },
+ "pc_g_fukuoka": {
+  "url": "/guides/fukuoka-travel-tips-local-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 16,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 0,
+  "barDisplay": "none",
+  "sponsored": 23,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v87_shots/pc_g_fukuoka_top.png",
+   "/workspace/trippick_repo/v87_shots/pc_g_fukuoka_scroll.png"
+  ]
+ },
+ "pc_g_japan": {
+  "url": "/guides/japan-travel-tips-2026-essentials-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 16,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 0,
+  "barDisplay": "none",
+  "sponsored": 17,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v87_shots/pc_g_japan_top.png",
+   "/workspace/trippick_repo/v87_shots/pc_g_japan_scroll.png"
+  ]
+ },
+ "pc_g_gift": {
+  "url": "/guides/osaka-fukuoka-local-gift-list-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 16,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 0,
+  "barDisplay": "none",
+  "sponsored": 23,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v87_shots/pc_g_gift_top.png",
+   "/workspace/trippick_repo/v87_shots/pc_g_gift_scroll.png"
+  ]
+ },
+ "pc_g_budget": {
+  "url": "/guides/japan-budget-gift-list-coworker-parents-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 16,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 0,
+  "barDisplay": "none",
+  "sponsored": 17,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v87_shots/pc_g_budget_top.png",
+   "/workspace/trippick_repo/v87_shots/pc_g_budget_scroll.png"
+  ]
+ },
+ "pc_g_apps": {
+  "url": "/guides/japan-travel-apps-qr-checklist-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 16,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 0,
+  "barDisplay": "none",
+  "sponsored": 17,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v87_shots/pc_g_apps_top.png",
+   "/workspace/trippick_repo/v87_shots/pc_g_apps_scroll.png"
+  ]
+ },
+ "pc_guides_index": {
+  "url": "/guides/index.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 0,
+  "gdb": false,
+  "tables": 0,
+  "barHidden_top": null,
+  "barHidden_scroll": null,
+  "barH": null,
+  "barDisplay": null,
+  "sponsored": 0,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v87_shots/pc_guides_index_top.png",
+   "/workspace/trippick_repo/v87_shots/pc_guides_index_scroll.png"
+  ]
+ },
+ "pc_home": {
+  "url": "/index.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 0,
+  "gdb": false,
+  "tables": 0,
+  "barHidden_top": null,
+  "barHidden_scroll": null,
+  "barH": null,
+  "barDisplay": null,
+  "sponsored": 479,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v87_shots/pc_home_top.png",
+   "/workspace/trippick_repo/v87_shots/pc_home_scroll.png"
+  ]
+ },
+ "mo_g_osaka": {
+  "url": "/guides/osaka-travel-tips-mistake-prevention-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 16,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 62,
+  "barDisplay": "flex",
+  "sponsored": 23,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v87_shots/mo_g_osaka_top.png",
+   "/workspace/trippick_repo/v87_shots/mo_g_osaka_scroll.png"
+  ]
+ },
+ "mo_g_fukuoka": {
+  "url": "/guides/fukuoka-travel-tips-local-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 16,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 62,
+  "barDisplay": "flex",
+  "sponsored": 23,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v87_shots/mo_g_fukuoka_top.png",
+   "/workspace/trippick_repo/v87_shots/mo_g_fukuoka_scroll.png"
+  ]
+ },
+ "mo_g_japan": {
+  "url": "/guides/japan-travel-tips-2026-essentials-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 16,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 62,
+  "barDisplay": "flex",
+  "sponsored": 17,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v87_shots/mo_g_japan_top.png",
+   "/workspace/trippick_repo/v87_shots/mo_g_japan_scroll.png"
+  ]
+ },
+ "mo_g_gift": {
+  "url": "/guides/osaka-fukuoka-local-gift-list-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 16,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 62,
+  "barDisplay": "flex",
+  "sponsored": 23,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v87_shots/mo_g_gift_top.png",
+   "/workspace/trippick_repo/v87_shots/mo_g_gift_scroll.png"
+  ]
+ },
+ "mo_g_budget": {
+  "url": "/guides/japan-budget-gift-list-coworker-parents-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 16,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 62,
+  "barDisplay": "flex",
+  "sponsored": 17,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v87_shots/mo_g_budget_top.png",
+   "/workspace/trippick_repo/v87_shots/mo_g_budget_scroll.png"
+  ]
+ },
+ "mo_g_apps": {
+  "url": "/guides/japan-travel-apps-qr-checklist-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gdb": true,
+  "tables": 16,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 62,
+  "barDisplay": "flex",
+  "sponsored": 17,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v87_shots/mo_g_apps_top.png",
+   "/workspace/trippick_repo/v87_shots/mo_g_apps_scroll.png"
+  ]
+ },
+ "mo_guides_index": {
+  "url": "/guides/index.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 0,
+  "gdb": false,
+  "tables": 0,
+  "barHidden_top": null,
+  "barHidden_scroll": null,
+  "barH": null,
+  "barDisplay": null,
+  "sponsored": 0,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v87_shots/mo_guides_index_top.png",
+   "/workspace/trippick_repo/v87_shots/mo_guides_index_scroll.png"
+  ]
+ },
+ "mo_home": {
+  "url": "/index.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 0,
+  "gdb": false,
+  "tables": 0,
+  "barHidden_top": null,
+  "barHidden_scroll": null,
+  "barH": null,
+  "barDisplay": null,
+  "sponsored": 479,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v87_shots/mo_home_top.png",
+   "/workspace/trippick_repo/v87_shots/mo_home_scroll.png"
+  ]
+ }
+}

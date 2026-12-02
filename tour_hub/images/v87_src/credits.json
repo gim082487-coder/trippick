@@ -1,0 +1,55 @@
+{
+ "osaka": {
+  "title": "File:Dotombori from northwest of Ebisubashi Bridge at night.JPG",
+  "width": 3264,
+  "height": 2448,
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Dotombori_from_northwest_of_Ebisubashi_Bridge_at_night.JPG/1920px-Dotombori_from_northwest_of_Ebisubashi_Bridge_at_night.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "そらみみ",
+  "license": "CC BY-SA 3.0",
+  "desc": "道頓堀・グリコネオン"
+ },
+ "fukuoka": {
+  "title": "File:Hakata yatai and yatai food - 2024 Sept 24 various.jpeg",
+  "width": 4032,
+  "height": 3024,
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Hakata_yatai_and_yatai_food_-_2024_Sept_24_various.jpeg/1920px-Hakata_yatai_and_yatai_food_-_2024_Sept_24_various.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "Nesnad",
+  "license": "CC BY 4.0",
+  "desc": "福岡市博多区中洲1丁目にある清流公園の屋台街 (The food stalls at Seiryu Park in Nakasu 1-chome, Hakata, Fukuoka)"
+ },
+ "japan": {
+  "title": "File:KIX Duty free in Kansai Airport Terminal 2025.JPG",
+  "width": 4032,
+  "height": 3024,
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/KIX_Duty_free_in_Kansai_Airport_Terminal_2025.JPG/1920px-KIX_Duty_free_in_Kansai_Airport_Terminal_2025.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "Fotointheworld",
+  "license": "CC BY 4.0",
+  "desc": "KIX Duty free in Kansai Airport Terminal"
+ },
+ "gift": {
+  "title": "File:Depachika.jpg",
+  "width": 2272,
+  "height": 1704,
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Depachika.jpg/1920px-Depachika.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "ayustety",
+  "license": "CC BY-SA 2.0",
+  "desc": "\"Depachika\" at Lotte Department Store"
+ },
+ "budget": {
+  "title": "File:551 Horai shop by spinachdip in Kobe.jpg",
+  "width": 1600,
+  "height": 1200,
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/86/551_Horai_shop_by_spinachdip_in_Kobe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "artist": "spinachdip from Kobe",
+  "license": "CC BY-SA 2.0",
+  "desc": "best pork buns, like, anywhere"
+ },
+ "apps": {
+  "title": "File:Tokyo-Metro Iidabashi-STA Iidabashi-Gate.jpg",
+  "width": 5306,
+  "height": 3537,
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Tokyo-Metro_Iidabashi-STA_Iidabashi-Gate.jpg/1920px-Tokyo-Metro_Iidabashi-STA_Iidabashi-Gate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0"
+ }
+}

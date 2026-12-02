@@ -21,7 +21,7 @@
   "aff": 11,
   "per": 642,
   "h2": 11,
-  "indeg": 51
+  "indeg": 50
  },
  {
   "file": "airport-checkin-customs-guide.html",
@@ -33,7 +33,7 @@
   "aff": 9,
   "per": 526,
   "h2": 8,
-  "indeg": 35
+  "indeg": 34
  },
  {
   "file": "airport-lounge-card-guide.html",
@@ -213,7 +213,7 @@
   "aff": 9,
   "per": 536,
   "h2": 7,
-  "indeg": 15
+  "indeg": 12
  },
  {
   "file": "bohol-3n4d-course.html",
@@ -585,7 +585,7 @@
   "aff": 8,
   "per": 460,
   "h2": 6,
-  "indeg": 25
+  "indeg": 23
  },
  {
   "file": "europe-switzerland-italy-rail-luggage-guide.html",
@@ -645,7 +645,7 @@
   "aff": 9,
   "per": 438,
   "h2": 9,
-  "indeg": 6
+  "indeg": 9
  },
  {
   "file": "fukuoka-mojiko-shimonoseki-daytrip.html",
@@ -657,7 +657,19 @@
   "aff": 9,
   "per": 480,
   "h2": 10,
-  "indeg": 3
+  "indeg": 4
+ },
+ {
+  "file": "fukuoka-travel-tips-local-guide.html",
+  "slug": "fukuoka-travel-tips-local-guide",
+  "title": "후쿠오카 여행 꿀팁 2026 — 국제선 셔틀·하카타 락커·나카스 야타이 | 트립픽",
+  "h1": "후쿠오카, 국제선 에 내리면 셔틀부터",
+  "desc": "후쿠오카에서 실제로 걸리는 지점을 정리했습니다. 국제선·국내선 셔틀, 공항에서 하카타·텐진, 코인락커 요금, 나카스 야타이 규칙과 예산, 라멘 줄, 근교 배차까지 2026년 값으로.",
+  "chars": 4957,
+  "aff": 9,
+  "per": 551,
+  "h2": 10,
+  "indeg": 12
  },
  {
   "file": "fukuoka-yufuin-3n4d-course.html",
@@ -669,7 +681,7 @@
   "aff": 13,
   "per": 445,
   "h2": 9,
-  "indeg": 27
+  "indeg": 26
  },
  {
   "file": "fukuoka-yufuin-no-mori-vs-bus-reservation-guide.html",
@@ -681,7 +693,7 @@
   "aff": 10,
   "per": 473,
   "h2": 13,
-  "indeg": 12
+  "indeg": 14
  },
  {
   "file": "fukuoka-yufuin.html",
@@ -693,7 +705,7 @@
   "aff": 9,
   "per": 371,
   "h2": 7,
-  "indeg": 29
+  "indeg": 30
  },
  {
   "file": "gangwon-bustour.html",
@@ -969,7 +981,7 @@
   "aff": 9,
   "per": 601,
   "h2": 8,
-  "indeg": 8
+  "indeg": 7
  },
  {
   "file": "incheon-airport-smartpass-lounge.html",
@@ -1032,6 +1044,18 @@
   "indeg": 21
  },
  {
+  "file": "japan-budget-gift-list-coworker-parents-guide.html",
+  "slug": "japan-budget-gift-list-coworker-parents-guide",
+  "title": "일본 선물 대상별·예산별 2026 — 직장 81엔·부모님 698엔·아이 110엔 | 트립픽",
+  "h1": "누구에게 무엇을, 1,000엔 이하 부터",
+  "desc": "일본 선물을 대상별로 나눴습니다. 직장 답례 1,000엔 이하, 인원별 총액, 부모님·어른, 친구·연인, 아이, 면세 5,000엔과 세관 800달러까지 2026년 가격으로.",
+  "chars": 5346,
+  "aff": 8,
+  "per": 668,
+  "h2": 11,
+  "indeg": 8
+ },
+ {
   "file": "japan-convenience-store-must-buy.html",
   "slug": "japan-convenience-store-must-buy",
   "title": "일본 편의점 추천템 가격 — 파미치킨 248엔·나나치키 250엔 (2026) | 트립픽",
@@ -1053,7 +1077,7 @@
   "aff": 13,
   "per": 404,
   "h2": 9,
-  "indeg": 15
+  "indeg": 18
  },
  {
   "file": "japan-drugstore-matsukiyo-donki-shopping-guide.html",
@@ -1065,7 +1089,7 @@
   "aff": 12,
   "per": 465,
   "h2": 10,
-  "indeg": 8
+  "indeg": 10
  },
  {
   "file": "japan-esim.html",
@@ -1077,7 +1101,7 @@
   "aff": 9,
   "per": 308,
   "h2": 6,
-  "indeg": 42
+  "indeg": 41
  },
  {
   "file": "japan-ic-card.html",
@@ -1089,7 +1113,7 @@
   "aff": 13,
   "per": 391,
   "h2": 9,
-  "indeg": 34
+  "indeg": 36
  },
  {
   "file": "japan-mobile-suica-pasmo-icoca-guide.html",
@@ -1101,7 +1125,7 @@
   "aff": 10,
   "per": 555,
   "h2": 9,
-  "indeg": 5
+  "indeg": 7
  },
  {
   "file": "japan-mounjaro-injection-guide.html",
@@ -1149,7 +1173,7 @@
   "aff": 9,
   "per": 462,
   "h2": 7,
-  "indeg": 5
+  "indeg": 7
  },
  {
   "file": "japan-ryokan-onsen-etiquette-budget.html",
@@ -1161,7 +1185,7 @@
   "aff": 14,
   "per": 359,
   "h2": 8,
-  "indeg": 19
+  "indeg": 17
  },
  {
   "file": "japan-shinkansen-jr-pass-guide.html",
@@ -1173,7 +1197,7 @@
   "aff": 9,
   "per": 483,
   "h2": 7,
-  "indeg": 25
+  "indeg": 24
  },
  {
   "file": "japan-shinkansen-smart-ex-luggage-guide.html",
@@ -1233,7 +1257,31 @@
   "aff": 9,
   "per": 446,
   "h2": 5,
-  "indeg": 28
+  "indeg": 31
+ },
+ {
+  "file": "japan-travel-apps-qr-checklist-guide.html",
+  "slug": "japan-travel-apps-qr-checklist-guide",
+  "title": "일본 여행 앱 2026 — 비짓재팬웹 QR·모바일 스이카·GO·eSIM | 트립픽",
+  "h1": "출발 전 앱 6개 만 세팅하면 끝",
+  "desc": "일본 여행 전에 세팅할 앱을 순서대로 정리했습니다. 구글 지도 오프라인, 타베로그, 파파고, GO 택시, 비짓재팬웹, 모바일 스이카·이코카, eSIM까지 2026년 기준.",
+  "chars": 4889,
+  "aff": 8,
+  "per": 611,
+  "h2": 12,
+  "indeg": 8
+ },
+ {
+  "file": "japan-travel-tips-2026-essentials-guide.html",
+  "slug": "japan-travel-tips-2026-essentials-guide",
+  "title": "일본 여행 주의사항 2026 — 면세 환급·출국세 3,000엔·오토시·쓰레기 | 트립픽",
+  "h1": "2026년 일본, 세금 부터 달라졌습니다",
+  "desc": "2026년 일본 여행의 제도 변화와 현지 매너를 정리했습니다. 면세 리펀드 4단계, 출국세 3,000엔, 오사카 숙박세, ATM 수수료, 오토시, 쓰레기·흡연 규칙, 긴급 연락처까지.",
+  "chars": 5052,
+  "aff": 8,
+  "per": 632,
+  "h2": 13,
+  "indeg": 6
  },
  {
   "file": "japan-visit-japan-web-qr-code-entry-guide.html",
@@ -1245,7 +1293,7 @@
   "aff": 9,
   "per": 621,
   "h2": 14,
-  "indeg": 8
+  "indeg": 10
  },
  {
   "file": "japan-winter-clothing.html",
@@ -1401,7 +1449,7 @@
   "aff": 8,
   "per": 567,
   "h2": 6,
-  "indeg": 5
+  "indeg": 4
  },
  {
   "file": "kota-kinabalu-3n4d-course.html",
@@ -1449,7 +1497,7 @@
   "aff": 12,
   "per": 496,
   "h2": 10,
-  "indeg": 4
+  "indeg": 3
  },
  {
   "file": "kyoto-bustour-vs-diy.html",
@@ -1665,7 +1713,7 @@
   "aff": 9,
   "per": 535,
   "h2": 7,
-  "indeg": 6
+  "indeg": 5
  },
  {
   "file": "nagoya-ghibli-shirakawago-takayama-course.html",
@@ -1797,7 +1845,7 @@
   "aff": 9,
   "per": 652,
   "h2": 7,
-  "indeg": 21
+  "indeg": 20
  },
  {
   "file": "okinawa-churaumi-northern-course.html",
@@ -1845,7 +1893,7 @@
   "aff": 9,
   "per": 332,
   "h2": 7,
-  "indeg": 7
+  "indeg": 5
  },
  {
   "file": "osaka-amazing-pass.html",
@@ -1857,7 +1905,7 @@
   "aff": 9,
   "per": 447,
   "h2": 7,
-  "indeg": 31
+  "indeg": 29
  },
  {
   "file": "osaka-food-route.html",
@@ -1869,7 +1917,19 @@
   "aff": 9,
   "per": 462,
   "h2": 6,
-  "indeg": 26
+  "indeg": 25
+ },
+ {
+  "file": "osaka-fukuoka-local-gift-list-guide.html",
+  "slug": "osaka-fukuoka-local-gift-list-guide",
+  "title": "오사카·후쿠오카 한정 선물 2026 — 551·리쿠로·通りもん·공항 면세 | 트립픽",
+  "h1": "오사카·후쿠오카, 그 지역에서만 사는 선물",
+  "desc": "오사카·후쿠오카에서만 살 수 있는 선물을 공식 가격으로 정리했습니다. 간사이공항·후쿠오카공항 면세점 한정, 하카타 한큐 한정, 액체·육가공품 반입 규정까지.",
+  "chars": 5418,
+  "aff": 9,
+  "per": 602,
+  "h2": 9,
+  "indeg": 13
  },
  {
   "file": "osaka-hankyu-hanshin-pass-vs-icoca-guide.html",
@@ -1881,7 +1941,7 @@
   "aff": 12,
   "per": 407,
   "h2": 10,
-  "indeg": 11
+  "indeg": 9
  },
  {
   "file": "osaka-kansai-airport-haruka-vs-rapit-guide.html",
@@ -1889,11 +1949,11 @@
   "title": "간사이공항 이동 비교 — 하루카 2,700엔 vs 라피트 1,670엔 | 트립픽",
   "h1": "간사이공항, 난바 970엔 ·교토 2,700엔",
   "desc": "간사이공항에서 난바·우메다·교토로 가는 하루카·라피트·공항급행·리무진버스를 2026년 요금으로 비교했습니다. 2인 총액과 막차, 터미널별 동선까지.",
-  "chars": 4945,
+  "chars": 5050,
   "aff": 10,
-  "per": 494,
+  "per": 505,
   "h2": 12,
-  "indeg": 14
+  "indeg": 16
  },
  {
   "file": "osaka-kobe-nara-daytrip-guide.html",
@@ -1917,7 +1977,7 @@
   "aff": 9,
   "per": 567,
   "h2": 8,
-  "indeg": 55
+  "indeg": 49
  },
  {
   "file": "osaka-namba-umeda-shopping-taxfree.html",
@@ -1929,7 +1989,19 @@
   "aff": 10,
   "per": 506,
   "h2": 9,
-  "indeg": 1
+  "indeg": 2
+ },
+ {
+  "file": "osaka-travel-tips-mistake-prevention-guide.html",
+  "slug": "osaka-travel-tips-mistake-prevention-guide",
+  "title": "오사카 여행 꿀팁 2026 — 난바 vs 우메다·짐 배송·USJ·도톤보리 줄 | 트립픽",
+  "h1": "오사카, 숙소 위치 가 절반입니다",
+  "desc": "오사카 여행에서 실제로 틀리는 지점만 모았습니다. 난바·우메다 숙소 선택, 공항 이동, 코인락커와 당일 배송, USJ 12월 혼잡과 1일권 가격, 도톤보리 웨이팅, 교통패스 본전까지 2026년 값으로.",
+  "chars": 6473,
+  "aff": 10,
+  "per": 647,
+  "h2": 11,
+  "indeg": 15
  },
  {
   "file": "osaka-usj-transfer.html",
@@ -1941,7 +2013,7 @@
   "aff": 9,
   "per": 365,
   "h2": 7,
-  "indeg": 18
+  "indeg": 16
  },
  {
   "file": "osaka-usj-winter-super-nintendo-guide.html",
@@ -1953,7 +2025,7 @@
   "aff": 9,
   "per": 480,
   "h2": 7,
-  "indeg": 3
+  "indeg": 5
  },
  {
   "file": "osaka-vs-fukuoka-comparison.html",
@@ -2001,7 +2073,7 @@
   "aff": 8,
   "per": 442,
   "h2": 5,
-  "indeg": 55
+  "indeg": 52
  },
  {
   "file": "palawan-el-nido-coron-course.html",
@@ -2241,7 +2313,7 @@
   "aff": 9,
   "per": 321,
   "h2": 7,
-  "indeg": 26
+  "indeg": 25
  },
  {
   "file": "sea-grab-taxi-scam-guide.html",
@@ -2337,7 +2409,7 @@
   "aff": 9,
   "per": 520,
   "h2": 15,
-  "indeg": 8
+  "indeg": 7
  },
  {
   "file": "singapore-sentosa-universal-studios-guide.html",
@@ -2709,7 +2781,7 @@
   "aff": 9,
   "per": 352,
   "h2": 6,
-  "indeg": 25
+  "indeg": 24
  },
  {
   "file": "tokyo-fuji-tour.html",
@@ -2781,7 +2853,7 @@
   "aff": 9,
   "per": 353,
   "h2": 6,
-  "indeg": 39
+  "indeg": 38
  },
  {
   "file": "tokyo-winter-illumination-yearend-guide.html",
@@ -2841,7 +2913,7 @@
   "aff": 8,
   "per": 600,
   "h2": 8,
-  "indeg": 27
+  "indeg": 26
  },
  {
   "file": "travel-hacks-hotel-flight-restaurant.html",
@@ -3117,7 +3189,7 @@
   "aff": 13,
   "per": 323,
   "h2": 7,
-  "indeg": 12
+  "indeg": 11
  },
  {
   "file": "winter-december-best6.html",
@@ -3177,7 +3249,7 @@
   "aff": 13,
   "per": 379,
   "h2": 8,
-  "indeg": 3
+  "indeg": 2
  },
  {
   "file": "zhangjiajie-special-terms.html",
