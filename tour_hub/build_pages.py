@@ -954,8 +954,9 @@ def guide_sticky_bar(g: dict) -> str:
         return ""
 
     def _ess_bar(e, primary: bool) -> str:
-        k = {"eSIM": "eSIM", "여행장비": "여행장비", "여행용품": "준비물", "여행필수템": "준비물",
-             "교통": "교통", "교통패스": "교통패스", "공항픽업": "픽업", "입장권": "입장권"}.get(e.get("category"), "준비물")
+        # 두 버튼이 같은 '준비물'로 겹치지 않게 상품 라벨의 짧은 이름을 쓴다
+        k = (e.get("categoryLabel") or e.get("category") or "준비물").split("(")[0].strip()
+        k = k if len(k) <= 12 else k[:11] + "…"
         cls = "gqbar-a" if primary else "gqbar-b"
         return (f'<a class="{cls}" href="{_ess_link(e)}" target="_blank" rel="noopener sponsored">'
                 f'<span>{esc(k)}</span><b>최저가 보기 →</b></a>')
