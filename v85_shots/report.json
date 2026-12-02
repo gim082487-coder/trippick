@@ -1,0 +1,212 @@
+{
+ "pc_g_osaka3n4d": {
+  "url": "/guides/osaka-kyoto-3n4d.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gqd_top_px": 397,
+  "gdb": true,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 0,
+  "barDisplay": "none",
+  "bodyPadB": "0px",
+  "sponsored": 23,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v85_shots/pc_g_osaka3n4d_top.png",
+   "/workspace/trippick_repo/v85_shots/pc_g_osaka3n4d_scroll.png"
+  ]
+ },
+ "pc_g_adapter": {
+  "url": "/guides/travel-adapter-voltage-world-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 2,
+  "gqd_top_px": 372,
+  "gdb": true,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 0,
+  "barDisplay": "none",
+  "bodyPadB": "0px",
+  "sponsored": 16,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v85_shots/pc_g_adapter_top.png",
+   "/workspace/trippick_repo/v85_shots/pc_g_adapter_scroll.png"
+  ]
+ },
+ "pc_g_takamatsu": {
+  "url": "/guides/takamatsu-naoshima-art-island-course.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gqd_top_px": 344,
+  "gdb": true,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 0,
+  "barDisplay": "none",
+  "bodyPadB": "0px",
+  "sponsored": 19,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v85_shots/pc_g_takamatsu_top.png",
+   "/workspace/trippick_repo/v85_shots/pc_g_takamatsu_scroll.png"
+  ]
+ },
+ "pc_g_passport": {
+  "url": "/guides/passport-application-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 2,
+  "gqd_top_px": 372,
+  "gdb": true,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 0,
+  "barDisplay": "none",
+  "bodyPadB": "0px",
+  "sponsored": 16,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v85_shots/pc_g_passport_top.png",
+   "/workspace/trippick_repo/v85_shots/pc_g_passport_scroll.png"
+  ]
+ },
+ "pc_g_seoul": {
+  "url": "/guides/seoul-yeouido-hannam-seongsu-2n3d-course.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gqd_top_px": 344,
+  "gdb": true,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 0,
+  "barDisplay": "none",
+  "bodyPadB": "0px",
+  "sponsored": 20,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v85_shots/pc_g_seoul_top.png",
+   "/workspace/trippick_repo/v85_shots/pc_g_seoul_scroll.png"
+  ]
+ },
+ "mo_g_osaka3n4d": {
+  "url": "/guides/osaka-kyoto-3n4d.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gqd_top_px": 401,
+  "gdb": true,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 62,
+  "barDisplay": "flex",
+  "bodyPadB": "66px",
+  "sponsored": 23,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v85_shots/mo_g_osaka3n4d_top.png",
+   "/workspace/trippick_repo/v85_shots/mo_g_osaka3n4d_scroll.png"
+  ]
+ },
+ "mo_g_adapter": {
+  "url": "/guides/travel-adapter-voltage-world-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 2,
+  "gqd_top_px": 477,
+  "gdb": true,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 62,
+  "barDisplay": "flex",
+  "bodyPadB": "66px",
+  "sponsored": 16,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v85_shots/mo_g_adapter_top.png",
+   "/workspace/trippick_repo/v85_shots/mo_g_adapter_scroll.png"
+  ]
+ },
+ "mo_g_takamatsu": {
+  "url": "/guides/takamatsu-naoshima-art-island-course.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gqd_top_px": 401,
+  "gdb": true,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 62,
+  "barDisplay": "flex",
+  "bodyPadB": "66px",
+  "sponsored": 19,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v85_shots/mo_g_takamatsu_top.png",
+   "/workspace/trippick_repo/v85_shots/mo_g_takamatsu_scroll.png"
+  ]
+ },
+ "mo_g_passport": {
+  "url": "/guides/passport-application-guide.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 2,
+  "gqd_top_px": 477,
+  "gdb": true,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 62,
+  "barDisplay": "flex",
+  "bodyPadB": "66px",
+  "sponsored": 16,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v85_shots/mo_g_passport_top.png",
+   "/workspace/trippick_repo/v85_shots/mo_g_passport_scroll.png"
+  ]
+ },
+ "mo_g_seoul": {
+  "url": "/guides/seoul-yeouido-hannam-seongsu-2n3d-course.html",
+  "http": 200,
+  "overflow_top": 0,
+  "overflow_scroll": 0,
+  "broken": 0,
+  "qd": 3,
+  "gqd_top_px": 401,
+  "gdb": true,
+  "barHidden_top": true,
+  "barHidden_scroll": false,
+  "barH": 62,
+  "barDisplay": "flex",
+  "bodyPadB": "66px",
+  "sponsored": 20,
+  "pageerrors": [],
+  "shots": [
+   "/workspace/trippick_repo/v85_shots/mo_g_seoul_top.png",
+   "/workspace/trippick_repo/v85_shots/mo_g_seoul_scroll.png"
+  ]
+ }
+}

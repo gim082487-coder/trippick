@@ -8,7 +8,8 @@
 검사 항목
  1. 규모 — 가이드 258 · 사이트맵 306(변동 없음)
  2. 데이터 — 258편 전부 tours >= 2 · essentials >= 2, 없는 상품 ID 0, 한 글 안 중복 0
- 3. 화면 — 258편 전부 사이드 '이 글에 나온 상품' 카드 존재, 투어 카드 2~3장
+ 3. 화면 — 258편 전부 사이드 상품 카드 존재, 투어 카드 2~3장
+    (v85에서 제목을 '함께 예약하면 좋은 상품'으로 다듬어 두 제목 모두 통과로 본다)
  4. 본문 인라인 제휴 링크 — 258편 전부 7건 이상
  5. 제휴 링크 속성 — 사이트 전체(trip.com·klook·coupang·naver.me) rel=sponsored + target=_blank 누락 0
  6. 홈 — index.html 993,280바이트(970KB) 이하 유지
@@ -90,7 +91,9 @@ for g in guides:
     if not h:
         no_card.append(g["slug"])
         continue
-    if '<div class="side-card">' not in h or "이 글에 나온 상품" not in h:
+    if '<div class="side-card"' not in h or not any(
+        t in h for t in ("이 글에 나온 상품", "함께 예약하면 좋은 상품")
+    ):
         no_card.append(g["slug"])
     n = len(re.findall(r'<a class="side-prod" href="[^"]+" target="_blank" rel="noopener sponsored">', h))
     if n < 2:

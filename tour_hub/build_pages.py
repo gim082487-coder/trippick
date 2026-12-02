@@ -50,11 +50,12 @@ SITE_TAGLINE = "여행 코스 · 가이드투어 비교"
 CONTACT_MAIL = "gim082487@gmail.com"
 FORMSPREE = "https://formspree.io/f/xwlolrod"
 TODAY = datetime.now(ZoneInfo("Asia/Seoul")).date()   # v47: 하드코딩 제거 — 실행 시점 KST 날짜(사이트맵 lastmod·최종 검증일)
-CSS_V = "62"   # assets/site.css 캐시 버전 — CSS·디자인을 바꿀 때 함께 올린다 (v47: 폰트 대체 메트릭·D-Day 필)
+CSS_V = "63"   # assets/site.css 캐시 버전 — CSS·디자인을 바꿀 때 함께 올린다 (v47: 폰트 대체 메트릭·D-Day 필)
 JS_V = "26"    # assets/trip-save.js (v25 이어보기·공유) 캐시 버전
 JS_V35 = "37"  # assets/tp-v35.js (제휴 클릭 추적 tp_clicks_v1 · 묶음 CTA) 캐시 버전
 JS_V43 = "6"   # assets/tp-v43.js (통합 퀵서치 · 파인더 · 찜 견적서 · 내 여행 D-Day · ★ 참고 글 저장) 캐시 버전
 JS_V44 = "2"   # assets/tp-v44.js (/sos 국가 전환 · 현지어 큰 글씨 카드 · v45 ?country= 프리셋) 캐시 버전
+JS_V85 = "1"   # assets/tp-v85.js (가이드 모바일 하단 퀵 CTA 바의 스크롤·닫기 처리) 캐시 버전
 
 
 def ga4_head() -> str:
@@ -563,6 +564,7 @@ def page(
 <script src="{up}assets/tp-v35.js?v={JS_V35}" defer></script>
 <script src="{up}assets/tp-v43.js?v={JS_V43}" defer></script>
 {f'<script src="{up}assets/tp-v44.js?v={JS_V44}" defer></script>' if 'id="sosPanels"' in body else ''}
+{f'<script src="{up}assets/tp-v85.js?v={JS_V85}" defer></script>' if 'data-gqbar' in body else ''}
 {scripts}
 </body>
 </html>
@@ -642,6 +644,147 @@ def won(n) -> str:
         return str(n)
 
 
+# ----------------------------------------------------------------------
+# v85 — 구매 전환(CRO): 상단 퀵딜 · 본문 하단 딜박스 · 사이드·하단 CTA
+#   카드에 쓰는 문구는 tours.json·essentials.json 의 값만 쓴다.
+#   caution·pitch 는 내부 메모라 화면에 내보내지 않고, 가격·취소·혜택 사실만 노출한다.
+# ----------------------------------------------------------------------
+def _off_pct(list_price, price) -> int:
+    """정가 대비 할인율 — 두 값이 실제로 있을 때만 계산한다."""
+    try:
+        lp, p = int(list_price or 0), int(price or 0)
+    except (TypeError, ValueError):
+        return 0
+    if lp > p > 0:
+        return max(1, round((lp - p) * 100 / lp))
+    return 0
+
+
+def _price_html(list_price, price, suffix: str = "~") -> str:
+    """v85: 정가 취소선 + 할인가 + 할인율 배지 — 아끼는 금액이 한눈에 보이게."""
+    pct = _off_pct(list_price, price)
+    if pct:
+        return (f'<s class="pr-was">{won(list_price)}원</s>'
+                f'<b class="pr-now">{won(price)}원{suffix}</b>'
+                f'<em class="pr-off">{pct}% 할인</em>')
+    return f'<b class="pr-now">{won(price)}원{suffix}</b>'
+
+
+def _booked_chip(t: dict) -> str:
+    """예약 성사율 85% 이상만 안심 근거로 쓴다(낮은 수치는 오히려 망설임을 만든다)."""
+    v = (t.get("booked") or "").strip()
+    if v.startswith("예약 성사율"):
+        try:
+            n = int(re.sub(r"[^0-9]", "", v))
+        except ValueError:
+            return ""
+        if n >= 85:
+            return v
+    return ""
+
+
+def _tour_badges(t: dict) -> list:
+    """카드 상단 혜택 배지 — 상품 데이터의 무료취소·즉시확정·예약성사율만."""
+    out = []
+    cs = (t.get("cancelShort") or "").strip()
+    if "무료 취소" in cs or "전액 환불" in cs:
+        out.append(cs if len(cs) <= 14 else "무료 취소")
+    perks = t.get("perks") or ""
+    if "즉시 확정" in perks or "즉시 이용" in perks:
+        out.append("즉시 확정")
+    b = _booked_chip(t)
+    if b:
+        out.append(b)
+    return out[:2]
+
+
+def _tour_hook(t: dict) -> str:
+    """구매 직전 망설임을 줄이는 한 줄 — 상품 데이터에 있는 사실만 쓴다."""
+    typ = t.get("type") or ""
+    if typ in ("입장권", "패스") and "모바일" in (t.get("meeting") or ""):
+        return "모바일 바우처로 바로 입장"
+    perks = (t.get("perks") or "").strip()
+    if perks:
+        parts = [p.strip() for p in perks.split("·") if p.strip()]
+        s = " · ".join(parts[:2])
+        return s if len(s) <= 44 else parts[0]
+    if "무료 취소" in (t.get("cancelShort") or ""):
+        return "무료 취소로 날짜 먼저 잡아두기"
+    return ""
+
+
+def _tour_cta(t: dict) -> str:
+    if _off_pct(t.get("price"), t.get("sale")):
+        return "할인가 확인하고 예약"
+    return "특가·잔여석 보기"
+
+
+def _ess_link(e: dict) -> str:
+    return e.get("url") or e.get("naverMe") or ""
+
+
+def _ess_cta(e: dict) -> str:
+    u = _ess_link(e)
+    if "coupang" in u:
+        return "쿠팡 최저가 보기"
+    if "trip.com" in u:
+        return "할인가 확인하고 예약"
+    return "최저가 확인하기"
+
+
+def _ess_hook(e: dict) -> str:
+    badge = (e.get("badge") or "").strip()
+    if badge:
+        return badge
+    rv = e.get("reviews")
+    if isinstance(rv, int) and rv >= 500:
+        return f"리뷰 {won(rv)}건"
+    return ""
+
+
+def _ess_best(g: dict):
+    """이 글의 필수품 중 할인 폭이 가장 큰 1건(같으면 저렴한 쪽)."""
+    by = {e["id"]: e for e in ESSENTIALS}
+    pool = [by[p] for p in (g.get("essentials") or []) if p in by]
+    if not pool:
+        return None
+    return max(pool, key=lambda e: (_off_pct(e.get("listPrice"), e["price"]), -int(e["price"] or 0)))
+
+
+def _first_tour(g: dict):
+    by = {t["id"]: t for t in TOURS}
+    for pid in g.get("tours") or []:
+        if pid in by:
+            return by[pid]
+    return None
+
+
+def _cta_tour(g: dict):
+    """하단 CTA 밴드에 올릴 대표 투어 — 목적지 없는 글은 투어 없음(쿠폰·계산기만)."""
+    tours, _ = _deal_picks(g)
+    return tours[0] if tours else None
+
+
+def _deal_picks(g: dict):
+    """CRO 카드에 올릴 상품 고르기.
+
+    목적지가 있는 글은 투어를 앞세우고, 여권·보험·어댑터처럼 목적지가 없는 글은
+    도시가 다른 투어를 노출하지 않고 준비물(필수품)만 할인순으로 보여준다.
+    반환: (투어 리스트, 필수품 리스트)
+    """
+    # v84 가 명시한 `"toolHub": null` = 목적지를 특정하지 않는 글(여권·보험·어댑터 등).
+    #   도시 허브가 없는 목적지 글(미 서부·몰디브 등)은 투어가 그 지역 상품이므로 그대로 쓴다.
+    destless = "toolHub" in g and g.get("toolHub") is None
+    by_t = {t["id"]: t for t in TOURS}
+    tours = [by_t[p] for p in (g.get("tours") or []) if p in by_t]
+    by_e = {e["id"]: e for e in ESSENTIALS}
+    ess = sorted(
+        [by_e[p] for p in (g.get("essentials") or []) if p in by_e],
+        key=lambda e: (-_off_pct(e.get("listPrice"), e["price"]), int(e["price"] or 0)),
+    )
+    return ([], ess) if destless else (tours, ess)
+
+
 def product_cards(guide: dict) -> str:
     rows = []
     tours = {t["id"]: t for t in TOURS}
@@ -651,31 +794,187 @@ def product_cards(guide: dict) -> str:
         t = tours.get(pid)
         if not t:
             continue
+        hook = _tour_hook(t)
+        h = f'\n        <span class="sp-h">{esc(hook)}</span>' if hook else ""
         rows.append(
             f"""      <a class="side-prod" href="{t['url']}" target="_blank" rel="noopener sponsored">
         <span class="sp-top"><span class="sp-n">{esc(t['type'])}</span><span class="sp-m">{esc(t['duration'] if t.get('duration') else '')}</span></span>
         <span class="sp-t">{esc(t['title'])}</span>
-        <span class="sp-m"><span>{esc(t['seller'])}</span><span><b>{won(t['sale'])}원</b>~</span><span>제휴</span></span>
+        <span class="sp-p">{_price_html(t.get('price'), t.get('sale'))}</span>
+        <span class="sp-m"><span>{esc(t['seller'])}</span><span>제휴</span></span>{h}
+        <span class="sp-cta">{_tour_cta(t)} →</span>
       </a>"""
         )
     for pid in guide.get("essentials", [])[:2]:
         e = ess.get(pid)
         if not e:
             continue
+        hook = _ess_hook(e)
+        h = f'\n        <span class="sp-h">{esc(hook)}</span>' if hook else ""
         rows.append(
-            f"""      <a class="side-prod" href="{e.get('url') or e['naverMe']}" target="_blank" rel="noopener sponsored">
+            f"""      <a class="side-prod" href="{_ess_link(e)}" target="_blank" rel="noopener sponsored">
         <span class="sp-top"><span class="sp-n">{esc(e['categoryLabel'])}</span></span>
         <span class="sp-t">{esc(e['name'])}</span>
-        <span class="sp-m"><span>{esc(e['store'])}</span><span><b>{won(e['price'])}원</b></span><span>제휴</span></span>
+        <span class="sp-p">{_price_html(e.get('listPrice'), e['price'], suffix='')}</span>
+        <span class="sp-m"><span>{esc(e['store'])}</span><span>제휴</span></span>{h}
+        <span class="sp-cta">{_ess_cta(e)} →</span>
       </a>"""
         )
     if not rows:
         return ""
-    return f"""    <div class="side-card">
-      <h3>이 글에 나온 상품 <em>제휴</em></h3>
+    return f"""    <div class="side-card" data-side-deals>
+      <h3>함께 예약하면 좋은 상품 <em>제휴</em></h3>
 {chr(10).join(rows)}
-      <p class="side-note">가격은 2026-11-20 확인 기준 최저가입니다. 예약·구매 시점에 상세페이지에서 최종 확인하세요.</p>
+      <p class="side-note">표시가는 제휴사 판매가입니다. 예약·구매 시점의 최저가·잔여석은 상품 페이지에서 확인하세요.</p>
     </div>"""
+
+
+def _qd_tour(t: dict) -> str:
+    kick = " · ".join([x for x in (t.get("type"), t.get("duration")) if x])
+    pct = _off_pct(t.get("price"), t.get("sale"))
+    labels = ([f"{pct}% 할인"] if pct else []) + _tour_badges(t)
+    badges = "".join(
+        f'<em class="qd-b{" qd-b--off" if i == 0 and pct else ""}">{esc(b)}</em>'
+        for i, b in enumerate(labels[:2])
+    )
+    hook = _tour_hook(t)
+    h = f'\n      <span class="qd-h">{esc(hook)}</span>' if hook else ""
+    return f"""    <a class="qd" href="{t['url']}" target="_blank" rel="noopener sponsored">
+      <span class="qd-badges">{badges}</span>
+      <span class="qd-k">{esc(kick)}</span>
+      <span class="qd-t">{esc(t['title'])}</span>
+      <span class="qd-p">{_price_html(t.get('price'), t.get('sale'))}</span>{h}
+      <span class="qd-go">{_tour_cta(t)} <i aria-hidden="true">→</i></span>
+    </a>"""
+
+
+def _qd_ess(e: dict) -> str:
+    hook = _ess_hook(e)
+    h = f'\n      <span class="qd-h">{esc(hook)}</span>' if hook else ""
+    cat = e.get("category") or ""
+    if cat == "eSIM":
+        tag, cls = "eSIM", "qd-b"
+    elif cat in ("여행장비", "여행용품", "여행필수템"):
+        tag, cls = "준비물", "qd-b qd-b--pick"
+    else:
+        tag, cls = "미리 예약", "qd-b"
+    return f"""    <a class="qd" href="{_ess_link(e)}" target="_blank" rel="noopener sponsored">
+      <span class="qd-badges"><em class="{cls}">{tag}</em></span>
+      <span class="qd-k">{esc(e['categoryLabel'])}</span>
+      <span class="qd-t">{esc(e['name'])}</span>
+      <span class="qd-p">{_price_html(e.get('listPrice'), e['price'], suffix='')}</span>{h}
+      <span class="qd-go">{_ess_cta(e)} <i aria-hidden="true">→</i></span>
+    </a>"""
+
+
+def guide_quick_deals(g: dict) -> str:
+    """v85: 본문 상단(요약·목차 부근) 퀵딜 스트립 — 대표 투어 2 + 필수품 1.
+
+    목적지가 없는 준비물·비교 글은 필수품만 할인순으로(최대 3장) 보여줘
+    도시가 다른 투어가 먼저 보이는 어색함을 막는다.
+    """
+    tours, ess = _deal_picks(g)
+    destless = not tours
+    cards = []
+    if destless:
+        cards += [_qd_ess(e) for e in ess[:3]]
+    else:
+        cards += [_qd_tour(t) for t in tours[:2]]
+        if ess:
+            cards.append(_qd_ess(ess[0]))
+    if not cards:
+        return ""
+    intl = destless or any((t.get("country") or "kr") != "kr" for t in tours)
+    noun = "준비물" if destless else "예약·준비물"
+    title = (f"출국 전 미리 챙기면 아끼는 {noun}" if intl
+             else f"여행 전 미리 챙기면 아끼는 {noun}")
+    return f"""<section class="gqd" data-gqd aria-label="이 글의 예약·준비물 바로가기">
+  <div class="gqd-h">
+    <p class="gqd-title"><b>{title}</b><span>이 글에서 비교한 상품 {len(cards)}개 · 지금 판매가 기준</span></p>
+    <a class="gqd-coupon" href="../coupons.html">무료 쿠폰·혜택 보기 →</a>
+  </div>
+  <div class="gqd-row gqd-row--{min(len(cards), 3)}">
+{chr(10).join(cards)}
+  </div>
+  <p class="gqd-note">표시가는 제휴사 판매가입니다. 예약·구매 시점의 최저가와 잔여석은 상품 페이지에서 확인하세요.</p>
+</section>"""
+
+
+def guide_deal_box(g: dict) -> str:
+    """v85: 결론·FAQ 직전 전환 박스 — 대표 상품 1~2개 + 무료 쿠폰."""
+    tours, ess = _deal_picks(g)
+    rows = []
+    if tours:
+        t = tours[0]
+        hook = _tour_hook(t)
+        h = f'\n      <span class="gdb-h">{esc(hook)}</span>' if hook else ""
+        rows.append(
+            f"""    <a class="gdb-i" href="{t['url']}" target="_blank" rel="noopener sponsored">
+      <span class="gdb-k">{esc(t.get('type') or '투어')}</span>
+      <span class="gdb-t">{esc(t['title'])}</span>
+      <span class="gdb-p">{_price_html(t.get('price'), t.get('sale'))}</span>{h}
+      <span class="gdb-go">{_tour_cta(t)} →</span>
+    </a>"""
+        )
+    best = ess[0] if ess else None
+    if best:
+        hook = _ess_hook(best)
+        h = f'\n      <span class="gdb-h">{esc(hook)}</span>' if hook else ""
+        rows.append(
+            f"""    <a class="gdb-i" href="{_ess_link(best)}" target="_blank" rel="noopener sponsored">
+      <span class="gdb-k">{esc(best['categoryLabel'])}</span>
+      <span class="gdb-t">{esc(best['name'])}</span>
+      <span class="gdb-p">{_price_html(best.get('listPrice'), best['price'], suffix='')}</span>{h}
+      <span class="gdb-go">{_ess_cta(best)} →</span>
+    </a>"""
+        )
+    if not rows:
+        return ""
+    return f"""<div class="gdb" data-gdb aria-label="예약 전 최저가·쿠폰 체크">
+  <div class="gdb-top"><b>예약 전 최저가·쿠폰 체크</b><span>이 글에서 비교한 상품의 지금 판매가</span></div>
+  <div class="gdb-list">
+{chr(10).join(rows)}
+    <a class="gdb-i gdb-i--cpn" href="../coupons.html">
+      <span class="gdb-k">쿠폰</span>
+      <span class="gdb-t">트립닷컴·클룩 할인코드 + 일본 면세·현지 쿠폰</span>
+      <span class="gdb-h">결제 화면에서 코드만 넣어도 빠지는 금액</span>
+      <span class="gdb-go">쿠폰 확인 →</span>
+    </a>
+  </div>
+  <p class="gdb-note">가격·취소 조건은 제휴사 상품 페이지 기준이며, 예약 시점에 달라질 수 있습니다.</p>
+</div>"""
+
+
+def guide_sticky_bar(g: dict) -> str:
+    """v85: 모바일 하단 1줄 퀵 CTA(닫기 가능). 데스크톱에서는 CSS 로 숨긴다."""
+    tours, ess = _deal_picks(g)
+    tour = tours[0] if tours else None
+    best = ess[0] if ess else None
+    if not tour and not best:
+        return ""
+
+    def _ess_bar(e, primary: bool) -> str:
+        k = {"eSIM": "eSIM", "여행장비": "여행장비", "여행용품": "준비물", "여행필수템": "준비물",
+             "교통": "교통", "교통패스": "교통패스", "공항픽업": "픽업", "입장권": "입장권"}.get(e.get("category"), "준비물")
+        cls = "gqbar-a" if primary else "gqbar-b"
+        return (f'<a class="{cls}" href="{_ess_link(e)}" target="_blank" rel="noopener sponsored">'
+                f'<span>{esc(k)}</span><b>최저가 보기 →</b></a>')
+
+    if tour:
+        a = (f'<a class="gqbar-a" href="{tour["url"]}" target="_blank" rel="noopener sponsored">'
+             f'<span>대표 투어</span><b>{_tour_cta(tour)} →</b></a>')
+        b = _ess_bar(best, False) if best else (
+            '<a class="gqbar-b" href="../checklist.html"><span>준비물</span><b>체크리스트 →</b></a>')
+    else:
+        a = _ess_bar(best, True)
+        second = ess[1] if len(ess) > 1 else None
+        b = (_ess_bar(second, False) if second else
+             '<a class="gqbar-b" href="../coupons.html"><span>할인</span><b>무료 쿠폰 보기 →</b></a>')
+    return f"""<div class="gqbar" id="gqbar" data-gqbar hidden>
+  {a}
+  {b}
+  <button class="gqbar-x" type="button" aria-label="예약·준비 바로가기 닫기">×</button>
+</div>"""
 
 
 def related_guides(guide: dict) -> str:
@@ -698,12 +997,26 @@ def related_guides(guide: dict) -> str:
     </div>"""
 
 
-def cta_band(up: str, title: str, text: str) -> str:
+def cta_band(up: str, title: str, text: str, tour=None, coupons: bool = False) -> str:
+    """v85: 가이드 하단 CTA — 대표 투어·무료 쿠폰을 앞세우고 계산기·알림은 보조로.
+
+    tour 가 있으면 제휴 직링크를 첫 버튼으로, coupons=True 면 /coupons 로 바로 가는 버튼을 둔다.
+    """
+    btns = []
+    if tour:
+        btns.append(
+            f'<a class="buy" href="{esc(tour["url"])}" target="_blank" rel="noopener sponsored">'
+            f'{_tour_cta(tour)} →</a>'
+        )
+    if coupons:
+        btns.append(f'<a class="cpn" href="{up}coupons.html">무료 쿠폰·혜택 보기</a>')
+    line = "line" if (tour or coupons) else ""
+    btns.append(f'<a class="{line}" href="{up}index.html#planner">예산 계산기</a>')
+    btns.append(f'<a class="line" href="{up}index.html#alert">특가 알림 받기</a>')
     return f"""<div class="pg-cta">
   <div><b>{title}</b><p>{text}</p></div>
   <div class="btns">
-    <a href="{up}index.html#planner">예산 계산기</a>
-    <a class="line" href="{up}index.html#alert">특가 알림 받기</a>
+    {' '.join(btns)}
   </div>
 </div>"""
 
@@ -1230,6 +1543,7 @@ def guide_page(out_root: Path, g: dict, base: str) -> Path:
 
     # v38: guides.json 의 faq 배열 한 곳에서 화면 FAQ 와 FAQPage JSON-LD 를 같이 만든다
     faq_json = ""
+    faq_html = ""
     if g.get("faq"):
         faq_html = "".join(
             f'<details class="fq"><summary><span class="fq-q"><b>Q.</b> {esc(q)}</span>'
@@ -1237,7 +1551,6 @@ def guide_page(out_root: Path, g: dict, base: str) -> Path:
             f'<div class="fq-a">{esc(a)}</div></details>'
             for q, a in g["faq"]
         )
-        body_html = body_html.replace("<!-- @FAQ -->", faq_html)
         faq_json = json.dumps(
             {
                 "@context": "https://schema.org",
@@ -1250,6 +1563,12 @@ def guide_page(out_root: Path, g: dict, base: str) -> Path:
             },
             ensure_ascii=False,
         )
+    # v85: 결론·FAQ 직전에 '예약 전 최저가·쿠폰 체크' 박스를 넣는다(FAQ 없는 글은 본문 끝).
+    deal_box = guide_deal_box(g)
+    if "<!-- @FAQ -->" in body_html:
+        body_html = body_html.replace("<!-- @FAQ -->", deal_box + faq_html)
+    elif deal_box:
+        body_html += "\n" + deal_box
     body_html = inject_mid_ad(
         body_html,
         ad_slot(
@@ -1324,6 +1643,7 @@ def guide_page(out_root: Path, g: dict, base: str) -> Path:
         <span>읽는 시간 약 {g['read']}분</span><i></i>
         <span>{esc(g.get('fxNote') or '가격 확인 2026.11.20')}</span>
       </div>
+{guide_quick_deals(g)}
 {guide_bm(g)}
 {guide_tools(g)}
     </div>
@@ -1351,9 +1671,10 @@ def guide_page(out_root: Path, g: dict, base: str) -> Path:
 {guide_next(g)}
 {guide_actions(g)}
 {share_row('guide')}
-{cta_band('../', g.get('ctaTitle', '이 글의 계산, 내 일정으로 해보기'), g.get('ctaText', '인원과 지역을 넣으면 항공·숙소·투어·eSIM까지 같은 기준으로 총액을 계산합니다.'))}
+{cta_band('../', g.get('ctaTitle', '이 글의 계산, 내 일정으로 해보기'), g.get('ctaText', '인원과 지역을 넣으면 항공·숙소·투어·eSIM까지 같은 기준으로 총액을 계산합니다.'), tour=_cta_tour(g), coupons=True)}
   </div>
-</div>"""
+</div>
+{guide_sticky_bar(g)}"""
 
     body = body.replace(
         '<div class="pg-grid">',
@@ -6185,6 +6506,10 @@ def write_assets(style: str, out_root: Path):
     js44 = CONTENT / "v44.js"
     if js44.exists():
         shutil.copy2(js44, out_root / "assets" / "tp-v44.js")
+    # v85: 가이드 모바일 하단 퀵 CTA 바(스크롤 표시·닫기 기억)
+    js85 = CONTENT / "v85.js"
+    if js85.exists():
+        shutil.copy2(js85, out_root / "assets" / "tp-v85.js")
     # v73: 홈 인라인 스크립트를 분리한 assets/tp-home.js (build.py 가 생성) 도 함께 배포
     for _n in ("tp-home.js", "tp-home-search.js", "tp-frag.js"):
         js73 = ROOT / "assets" / _n
