@@ -839,7 +839,8 @@ def _qd_tour(t: dict) -> str:
     )
     hook = _tour_hook(t)
     h = f'\n      <span class="qd-h">{esc(hook)}</span>' if hook else ""
-    return f"""    <a class="qd" href="{t['url']}" target="_blank" rel="noopener sponsored">
+    lbl = esc(f"{_tour_cta(t)} · {t['title'][:38]}")
+    return f"""    <a class="qd" href="{t['url']}" data-tp-label="{lbl}" target="_blank" rel="noopener sponsored">
       <span class="qd-badges">{badges}</span>
       <span class="qd-k">{esc(kick)}</span>
       <span class="qd-t">{esc(t['title'])}</span>
@@ -858,7 +859,8 @@ def _qd_ess(e: dict) -> str:
         tag, cls = "준비물", "qd-b qd-b--pick"
     else:
         tag, cls = "미리 예약", "qd-b"
-    return f"""    <a class="qd" href="{_ess_link(e)}" target="_blank" rel="noopener sponsored">
+    lbl = esc(f"{_ess_cta(e)} · {e['name'][:38]}")
+    return f"""    <a class="qd" href="{_ess_link(e)}" data-tp-label="{lbl}" target="_blank" rel="noopener sponsored">
       <span class="qd-badges"><em class="{cls}">{tag}</em></span>
       <span class="qd-k">{esc(e['categoryLabel'])}</span>
       <span class="qd-t">{esc(e['name'])}</span>
@@ -888,7 +890,7 @@ def guide_quick_deals(g: dict) -> str:
     noun = "준비물" if destless else "예약·준비물"
     title = (f"출국 전 미리 챙기면 아끼는 {noun}" if intl
              else f"여행 전 미리 챙기면 아끼는 {noun}")
-    return f"""<section class="gqd" data-gqd aria-label="이 글의 예약·준비물 바로가기">
+    return f"""<section class="gqd" id="guide-quick-deals" data-gqd aria-label="이 글의 예약·준비물 바로가기">
   <div class="gqd-h">
     <p class="gqd-title"><b>{title}</b><span>이 글에서 비교한 상품 {len(cards)}개 · 지금 판매가 기준</span></p>
     <a class="gqd-coupon" href="../coupons.html">무료 쿠폰·혜택 보기 →</a>
@@ -909,7 +911,7 @@ def guide_deal_box(g: dict) -> str:
         hook = _tour_hook(t)
         h = f'\n      <span class="gdb-h">{esc(hook)}</span>' if hook else ""
         rows.append(
-            f"""    <a class="gdb-i" href="{t['url']}" target="_blank" rel="noopener sponsored">
+            f"""    <a class="gdb-i" href="{t['url']}" data-tp-label="{esc(_tour_cta(t) + ' · ' + t['title'][:38])}" target="_blank" rel="noopener sponsored">
       <span class="gdb-k">{esc(t.get('type') or '투어')}</span>
       <span class="gdb-t">{esc(t['title'])}</span>
       <span class="gdb-p">{_price_html(t.get('price'), t.get('sale'))}</span>{h}
@@ -921,7 +923,7 @@ def guide_deal_box(g: dict) -> str:
         hook = _ess_hook(best)
         h = f'\n      <span class="gdb-h">{esc(hook)}</span>' if hook else ""
         rows.append(
-            f"""    <a class="gdb-i" href="{_ess_link(best)}" target="_blank" rel="noopener sponsored">
+            f"""    <a class="gdb-i" href="{_ess_link(best)}" data-tp-label="{esc(_ess_cta(best) + ' · ' + best['name'][:38])}" target="_blank" rel="noopener sponsored">
       <span class="gdb-k">{esc(best['categoryLabel'])}</span>
       <span class="gdb-t">{esc(best['name'])}</span>
       <span class="gdb-p">{_price_html(best.get('listPrice'), best['price'], suffix='')}</span>{h}
@@ -930,7 +932,7 @@ def guide_deal_box(g: dict) -> str:
         )
     if not rows:
         return ""
-    return f"""<div class="gdb" data-gdb aria-label="예약 전 최저가·쿠폰 체크">
+    return f"""<div class="gdb" id="guide-deal-box" data-gdb aria-label="예약 전 최저가·쿠폰 체크">
   <div class="gdb-top"><b>예약 전 최저가·쿠폰 체크</b><span>이 글에서 비교한 상품의 지금 판매가</span></div>
   <div class="gdb-list">
 {chr(10).join(rows)}
@@ -958,11 +960,11 @@ def guide_sticky_bar(g: dict) -> str:
         k = (e.get("categoryLabel") or e.get("category") or "준비물").split("(")[0].strip()
         k = k if len(k) <= 12 else k[:11] + "…"
         cls = "gqbar-a" if primary else "gqbar-b"
-        return (f'<a class="{cls}" href="{_ess_link(e)}" target="_blank" rel="noopener sponsored">'
+        return (f'<a class="{cls}" href="{_ess_link(e)}" data-tp-label="모바일바 · {_ess_cta(e)} · {esc(e["name"][:32])}" target="_blank" rel="noopener sponsored">'
                 f'<span>{esc(k)}</span><b>최저가 보기 →</b></a>')
 
     if tour:
-        a = (f'<a class="gqbar-a" href="{tour["url"]}" target="_blank" rel="noopener sponsored">'
+        a = (f'<a class="gqbar-a" href="{tour["url"]}" data-tp-label="모바일바 · {_tour_cta(tour)} · {esc(tour["title"][:32])}" target="_blank" rel="noopener sponsored">'
              f'<span>대표 투어</span><b>{_tour_cta(tour)} →</b></a>')
         b = _ess_bar(best, False) if best else (
             '<a class="gqbar-b" href="../checklist.html"><span>준비물</span><b>체크리스트 →</b></a>')

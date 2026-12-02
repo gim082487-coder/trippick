@@ -86,7 +86,7 @@ for g in guides:
         no_box.append(g["slug"])
     if "data-gqbar" not in h:
         no_bar.append(g["slug"])
-    n = len(re.findall(r'<a class="qd" href="[^"]+" target="_blank" rel="noopener sponsored">', h))
+    n = len(re.findall(r'<a class="qd" href="[^"]+"[^>]*target="_blank" rel="noopener sponsored">', h))
     if n < 2:
         bad_count.append((g["slug"], n))
 check(not no_qd, f"퀵딜 스트립 없는 가이드 {len(no_qd)}편 {no_qd[:3]}")
