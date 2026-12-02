@@ -1,8 +1,8 @@
 {
   "api": "https://open.er-api.com/v6/latest/KRW",
   "apiNote": "open.er-api.com(ExchangeRate-API 무료 공개 엔드포인트) → 실패 시 cdn.jsdelivr.net/@fawazahmed0/currency-api — 하루 1회 갱신",
-  "fallbackUpdatedKst": "2026-12-01 09:02",
-  "fallbackSource": "2026-12-01 00:02 UTC(한국 09:02) open.er-api.com 고시값(1 KRW 기준 역산, time_last_update_utc=Tue, 01 Dec 2026 00:02:31 +0000). 주 API가 2026-11-23 이후 하루 1회 정상 갱신 중이라 jsDelivr 백업 없이 주 API 값을 씁니다. 전일(2026-11-30) 대비 변동은 모두 1.1% 미만(엔 -0.54%·동 -0.58%·바트 -0.37%·대만달러 -0.41%·페소 -0.43%·달러 -0.53%·유로 -0.87%·싱가포르달러 -0.51%·홍콩달러 -0.53%·위안 -0.52%·호주달러 -1.05%·파운드 -0.87%)으로, 고정 환산 기준(staticBasis)·planner.json fx는 그대로 유지했습니다.",
+  "fallbackUpdatedKst": "2026-12-02 09:02",
+  "fallbackSource": "2026-12-02 00:02 UTC(한국 09:02) open.er-api.com 고시값(1 KRW 기준 역산, time_last_update_utc=Wed, 02 Dec 2026 00:02:32 +0000). 주 API가 2026-11-23 이후 하루 1회 정상 갱신 중이라 jsDelivr 백업 없이 주 API 값을 씁니다. 전일(2026-12-01) 대비 변동은 모두 1% 미만(엔 -0.32%·동 -0.39%·바트 -0.08%·대만달러 +0.04%·페소 -0.17%·달러 +0.00%·유로 -0.14%·싱가포르달러 -0.10%·홍콩달러 -0.15%·위안 -0.81%·호주달러 +0.26%·파운드 -0.17%)으로, 고정 환산 기준(staticBasis)·planner.json fx는 그대로 유지했습니다.",
   "currencies": [
     {
       "code": "JPY",
@@ -11,7 +11,7 @@
       "symbol": "¥",
       "unit": 100,
       "decimals": 0,
-      "krw": 8.3233,
+      "krw": 8.2966,
       "presets": [
         1000,
         5000,
@@ -26,7 +26,7 @@
       "symbol": "₫",
       "unit": 100,
       "decimals": 0,
-      "krw": 0.0514,
+      "krw": 0.0512,
       "presets": [
         100000,
         500000,
@@ -41,7 +41,7 @@
       "symbol": "฿",
       "unit": 1,
       "decimals": 0,
-      "krw": 39.1742,
+      "krw": 39.1435,
       "presets": [
         500,
         1000,
@@ -56,7 +56,7 @@
       "symbol": "NT$",
       "unit": 1,
       "decimals": 0,
-      "krw": 40.3258,
+      "krw": 40.3437,
       "presets": [
         500,
         1000,
@@ -71,7 +71,7 @@
       "symbol": "₱",
       "unit": 1,
       "decimals": 1,
-      "krw": 20.813,
+      "krw": 20.7771,
       "presets": [
         1000,
         5000,
@@ -101,7 +101,7 @@
       "symbol": "€",
       "unit": 1,
       "decimals": 2,
-      "krw": 1447.178,
+      "krw": 1445.0867,
       "presets": [
         50,
         100,
@@ -116,7 +116,7 @@
       "symbol": "S$",
       "unit": 1,
       "decimals": 2,
-      "krw": 1028.8066,
+      "krw": 1027.7492,
       "presets": [
         50,
         100,
@@ -131,7 +131,7 @@
       "symbol": "HK$",
       "unit": 1,
       "decimals": 1,
-      "krw": 169.6353,
+      "krw": 169.3767,
       "presets": [
         500,
         1000,
@@ -146,7 +146,7 @@
       "symbol": "CN¥",
       "unit": 1,
       "decimals": 0,
-      "krw": 200.3606,
+      "krw": 198.7281,
       "presets": [
         500,
         1000,
@@ -161,7 +161,7 @@
       "symbol": "A$",
       "unit": 1,
       "decimals": 2,
-      "krw": 877.9631,
+      "krw": 880.2817,
       "presets": [
         100,
         200,
@@ -176,7 +176,7 @@
       "symbol": "£",
       "unit": 1,
       "decimals": 2,
-      "krw": 1733.1023,
+      "krw": 1730.1038,
       "presets": [
         50,
         100,
