@@ -74,7 +74,9 @@
     "pqc_golf36"
    ],
    "essentials": [
-    "vn-esim-usimsa-3d-phuquoc"
+    "vn-esim-usimsa-3d-phuquoc",
+    "cp-showerfilter-duvel",
+    "cp-waterproof-sinji"
    ],
    "related": [
     "vietnam-esim",
@@ -108,7 +110,8 @@
     "os_p2"
    ],
    "essentials": [
-    "osaka-nankai-rapit"
+    "osaka-nankai-rapit",
+    "jp-esim-usimsa-3d"
    ],
    "related": [
     "osaka-kyoto-3n4d",
@@ -144,7 +147,8 @@
     "tk_g"
    ],
    "essentials": [
-    "tokyo-metro-pass"
+    "tokyo-metro-pass",
+    "jp-esim-usimsa-3d"
    ],
    "related": [
     "tokyo-package-4d-vs-3d",
@@ -181,7 +185,8 @@
     "dn_p1"
    ],
    "essentials": [
-    "danang-airport-pickup"
+    "danang-airport-pickup",
+    "vn-esim-usimsa-3d"
    ],
    "related": [
     "airport-arrival-city-transfer-guide",
@@ -215,7 +220,8 @@
     "tw_p1"
    ],
    "essentials": [
-    "jp-esim-usimsa-3d"
+    "jp-esim-usimsa-3d",
+    "tw-esim-usimsa-3d"
    ],
    "related": [
     "airport-arrival-city-transfer-guide",
@@ -383,7 +389,8 @@
     "tk_p2"
    ],
    "essentials": [
-    "tokyo-metro-pass"
+    "tokyo-metro-pass",
+    "jp-esim-usimsa-3d"
    ],
    "related": [
     "tokyo-food-route",
@@ -422,7 +429,8 @@
     "fk_p2"
    ],
    "essentials": [
-    "jp-esim-usimsa-3d"
+    "jp-esim-usimsa-3d",
+    "cp-adapter-nemotab"
    ],
    "related": [
     "airport-arrival-city-transfer-guide",
@@ -462,10 +470,11 @@
     "sp_otaru_trip",
     "sp_g",
     "sp_p1",
-    "sp_p2"
+    "sp_p3"
    ],
    "essentials": [
-    "jp-esim-usimsa-3d"
+    "jp-esim-usimsa-3d",
+    "cp-adapter-nemotab"
    ],
    "related": [
     "packing-powerbank-liquid",
@@ -501,7 +510,10 @@
     "jeju_p3",
     "jeju_air"
    ],
-   "essentials": [],
+   "essentials": [
+    "cp-powerbank-spidy",
+    "cp-umbrella-crocodile"
+   ],
    "related": [
     "jeju-3n4d-course-budget",
     "jeju-aircarotel-3-packages",
@@ -534,7 +546,10 @@
     "busan_rivercruise",
     "busan_lana_private"
    ],
-   "essentials": [],
+   "essentials": [
+    "cp-powerbank-spidy",
+    "cp-waterproof-sinji"
+   ],
    "related": [
     "jeju-aircarotel-3-packages",
     "jeju-3n4d",
@@ -579,7 +594,10 @@
     "gangwon_james_shuttle",
     "gangwon_bustour"
    ],
-   "essentials": [],
+   "essentials": [
+    "cp-powerbank-spidy",
+    "cp-compress-urbantrip"
+   ],
    "related": [
     "jeju-aircarotel-3-packages",
     "seoul-lotteworld-everland-ticket-transfer-guide",
@@ -652,7 +670,10 @@
     "bk_p1",
     "bk_p3"
    ],
-   "essentials": [],
+   "essentials": [
+    "th-esim-usimsa-3d",
+    "cp-luggagescale-homeplanet"
+   ],
    "related": [
     "airport-arrival-city-transfer-guide",
     "bangkok-3n4d-course",
@@ -682,7 +703,10 @@
    "read": 8,
    "image": "",
    "imageAlt": "",
-   "tours": [],
+   "tours": [
+    "tk_g",
+    "os_g"
+   ],
    "essentials": [
     "jp-esim-usimsa-3d",
     "jp-esim-lingsim-1d"
@@ -761,7 +785,8 @@
     "os_p2"
    ],
    "essentials": [
-    "osaka-amazing-pass"
+    "osaka-amazing-pass",
+    "jp-esim-usimsa-3d"
    ],
    "related": [
     "osaka-kyoto-3n4d",
@@ -796,7 +821,8 @@
     "sp_p3"
    ],
    "essentials": [
-    "jp-esim-usimsa-1d"
+    "jp-esim-usimsa-1d",
+    "sp-esim-trip-45999298"
    ],
    "related": [
     "sapporo-winter",
@@ -871,7 +897,8 @@
     "os_p1"
    ],
    "essentials": [
-    "osaka-amazing-pass"
+    "osaka-amazing-pass",
+    "jp-esim-usimsa-3d"
    ],
    "related": [
     "osaka-food-route",
@@ -902,10 +929,12 @@
    "image": "images/n_ulleung_p3.jpg",
    "imageAlt": "울릉도·독도 여행 상품 이미지",
    "tours": [
-    "ulleung_p3"
+    "ulleung_p3",
+    "gangwon_bustour"
    ],
    "essentials": [
-    "cp-carrier-botn-20"
+    "cp-carrier-botn-20",
+    "cp-compress-urbantrip"
    ],
    "related": [
     "gangwon-bustour",
@@ -939,7 +968,10 @@
     "gangwon_bustour",
     "gangwon_gariwangsan"
    ],
-   "essentials": [],
+   "essentials": [
+    "cp-powerbank-spidy",
+    "cp-umbrella-crocodile"
+   ],
    "related": [
     "gangwon-ski",
     "jeju-aircarotel-3-packages",
@@ -971,7 +1003,10 @@
     "bk_p1",
     "bk_p3"
    ],
-   "essentials": [],
+   "essentials": [
+    "th-esim-usimsa-3d",
+    "cp-adapter-nemotab"
+   ],
    "related": [
     "bangkok-pattaya-3n5d-course-budget",
     "bangkok-3n4d-course",
@@ -1002,7 +1037,8 @@
    "image": "images/courses/danang_d2.jpg",
    "imageAlt": "다낭 시내와 해변 풍경",
    "tours": [
-    "dn_p2"
+    "dn_p2",
+    "dn_p1"
    ],
    "essentials": [
     "vn-esim-usimsa-1d",
@@ -1042,7 +1078,10 @@
     "tw_p2",
     "tw_p1"
    ],
-   "essentials": [],
+   "essentials": [
+    "tw-esim-usimsa-3d",
+    "cp-umbrella-crocodile"
+   ],
    "related": [
     "taipei-food-route",
     "taipei-3n4d-course-budget",
@@ -1077,7 +1116,10 @@
     "gu_p3",
     "gu_p1"
    ],
-   "essentials": [],
+   "essentials": [
+    "gu-esim-trip-101949204",
+    "cp-adapter-nemotab"
+   ],
    "related": [
     "hawaii-hyatt-vs-sheraton",
     "guam-saipan-rental-car-license-guide",
@@ -1113,7 +1155,10 @@
     "it_p3",
     "it_p2"
    ],
-   "essentials": [],
+   "essentials": [
+    "cp-adapter-nemotab",
+    "cp-neckpillow-rango"
+   ],
    "related": [
     "spain-portugal-9-vs-11",
     "norway-fjords-flam-bergen-oslo-course",
@@ -1422,7 +1467,8 @@
    "image": "images/n_zgj5.jpg",
    "imageAlt": "장가계·원가계 3박 5일 여행 상품 이미지",
    "tours": [
-    "zgj5"
+    "zgj5",
+    "v78_zjj_forest_park"
    ],
    "essentials": [
     "cp-passport-reindeer",
@@ -1615,7 +1661,10 @@
    "read": 10,
    "image": "images/guide_packing.jpg",
    "imageAlt": "보조배터리·멀티어댑터·지퍼백 등 여행 준비물 평면 사진",
-   "tours": [],
+   "tours": [
+    "v74_hongkong_airport_express",
+    "v73_fuk_airport_bus"
+   ],
    "essentials": [
     "cp-powerbank-spidy",
     "cp-adapter-nemotab"
@@ -1653,7 +1702,8 @@
    "image": "images/courses/osaka_d1.jpg",
    "imageAlt": "오사카 시내 상점가와 간판이 늘어선 거리",
    "tours": [
-    "os_g"
+    "os_g",
+    "tk_g"
    ],
    "essentials": [
     "cp-compress-urbantrip",
@@ -1689,7 +1739,8 @@
    "ogImage": "images/og/danang-og.jpg",
    "imageAlt": "다낭과 호이안의 시장 골목 풍경",
    "tours": [
-    "dn_p2"
+    "dn_p2",
+    "dn_p1"
    ],
    "essentials": [
     "vn-esim-usimsa-3d",
@@ -1722,10 +1773,12 @@
    "image": "images/n_tw_g.jpg",
    "imageAlt": "타이베이 예스진지 투어 차량과 대만 풍경",
    "tours": [
-    "tw_g"
+    "tw_g",
+    "v78_taipei_101_palace"
    ],
    "essentials": [
-    "cp-adapter-nemotab"
+    "cp-adapter-nemotab",
+    "tw-esim-usimsa-3d"
    ],
    "related": [
     "taipei-food-route",
@@ -1753,10 +1806,12 @@
    "image": "images/n_bk_p3.jpg",
    "imageAlt": "방콕 파타야 일정의 해변과 도시 풍경",
    "tours": [
-    "bk_p3"
+    "bk_p3",
+    "bk_p2"
    ],
    "essentials": [
-    "cp-carrier-botn-20"
+    "cp-carrier-botn-20",
+    "th-esim-usimsa-3d"
    ],
    "related": [
     "bangkok-airport",
@@ -1790,7 +1845,10 @@
     "seoul_nami_garden",
     "seoul_night_citybus"
    ],
-   "essentials": [],
+   "essentials": [
+    "cp-powerbank-spidy",
+    "cp-umbrella-crocodile"
+   ],
    "related": [
     "gyeongju-hwangridangil-2d",
     "seoul-lotteworld-everland-ticket-transfer-guide",
@@ -1824,7 +1882,10 @@
     "busan_lanayacht",
     "busan_rivercruise"
    ],
-   "essentials": [],
+   "essentials": [
+    "cp-powerbank-spidy",
+    "cp-waterproof-sinji"
+   ],
    "related": [
     "busan-yacht",
     "seoul-lotteworld-everland-ticket-transfer-guide",
@@ -1856,7 +1917,10 @@
     "gangwon_james_shuttle",
     "gangwon_bustour"
    ],
-   "essentials": [],
+   "essentials": [
+    "cp-powerbank-spidy",
+    "cp-umbrella-crocodile"
+   ],
    "related": [
     "gangwon-ski",
     "gangwon-bustour",
@@ -1882,8 +1946,14 @@
    "image": "images/v24/yeosu-night-sea.jpg",
    "imageAlt": "여수 바다와 해안 건물의 옥상",
    "imageCredit": "사진: Pexels (John One)",
-   "tours": [],
-   "essentials": [],
+   "tours": [
+    "busan_sunset_night",
+    "busan_rivercruise"
+   ],
+   "essentials": [
+    "cp-powerbank-spidy",
+    "cp-umbrella-crocodile"
+   ],
    "related": [
     "busan-haeundae-gwangalli-2d",
     "busan-yacht",
@@ -1910,9 +1980,14 @@
    "imageAlt": "경주 전통 누각과 노을",
    "imageCredit": "사진: Pexels (WON JONG LEE)",
    "tours": [
-    "gyeongju_day_busan"
+    "gyeongju_day_busan",
+    "v78_gyeongju_hanbok",
+    "v78_gyeongju_winter_tour"
    ],
-   "essentials": [],
+   "essentials": [
+    "cp-powerbank-spidy",
+    "cp-compress-urbantrip"
+   ],
    "related": [
     "busan-haeundae-gwangalli-2d",
     "seoul-seongsu-bukchon-1d",
@@ -1938,9 +2013,13 @@
    "imageAlt": "속초 대포항과 해안 산책로, 뒤로 동해 바다",
    "imageCredit": "사진: Wikimedia Commons (Bernard Gagnon, CC0)",
    "tours": [
-    "gangwon_bustour"
+    "gangwon_bustour",
+    "gangwon_gariwangsan"
    ],
-   "essentials": [],
+   "essentials": [
+    "cp-powerbank-spidy",
+    "cp-umbrella-crocodile"
+   ],
    "related": [
     "gangwon-gangneung-winter-sea-2d",
     "gangwon-ski",
@@ -1966,8 +2045,14 @@
    "image": "images/v27/jeonju-hanok-food-2d.jpg",
    "imageAlt": "전주 한옥마을 기와지붕과 골목, 한복 입은 사람들",
    "imageCredit": "사진: Wikimedia Commons (Bernard Gagnon, CC0)",
-   "tours": [],
-   "essentials": [],
+   "tours": [
+    "gyeongju_day_busan",
+    "v78_gyeongju_hanbok"
+   ],
+   "essentials": [
+    "cp-powerbank-spidy",
+    "cp-compress-urbantrip"
+   ],
    "related": [
     "seoul-seongsu-bukchon-1d",
     "gyeongju-hwangridangil-2d",
@@ -1993,8 +2078,14 @@
    "image": "images/v28/tongyeong-geoje-2d.jpg",
    "imageAlt": "통영 앞바다 다도해의 섬과 바다, 남해 풍경",
    "imageCredit": "이미지: 트립픽 제작",
-   "tours": [],
-   "essentials": [],
+   "tours": [
+    "busan_sunset_night",
+    "busan_withyacht"
+   ],
+   "essentials": [
+    "cp-waterproof-sinji",
+    "cp-powerbank-spidy"
+   ],
    "related": [
     "yeosu-night-sea-2d",
     "busan-haeundae-gwangalli-2d",
@@ -2020,9 +2111,13 @@
    "image": "images/v28/incheon-yeongjongdo-2d.jpg",
    "imageAlt": "인천대교와 서해 노을, 영종도 해안에서 본 풍경",
    "imageCredit": "이미지: 트립픽 제작",
-   "tours": [],
+   "tours": [
+    "seoul_night_citybus",
+    "seoul_nami_garden"
+   ],
    "essentials": [
-    "cp-powerbank-spidy"
+    "cp-powerbank-spidy",
+    "cp-compress-urbantrip"
    ],
    "related": [
     "seoul-seongsu-bukchon-1d",
@@ -2056,7 +2151,8 @@
     "na_p2"
    ],
    "essentials": [
-    "vn-esim-usimsa-3d"
+    "vn-esim-usimsa-3d",
+    "cp-showerfilter-duvel"
    ],
    "related": [
     "nhatrang-dalat-tour-vs-free",
@@ -2084,7 +2180,8 @@
    "image": "images/v29/japan-shopping-gift-list.jpg",
    "imageAlt": "일본 드럭스토어 앞면에 면세·할인 간판과 상품이 늘어선 모습",
    "tours": [
-    "os_g"
+    "os_g",
+    "tk_g"
    ],
    "essentials": [
     "cp-compress-urbantrip",
@@ -2119,7 +2216,8 @@
    "image": "images/v29/southeast-asia-gift-list.jpg",
    "imageAlt": "베트남 시장 바구니에 건과일을 말리고 있는 모습",
    "tours": [
-    "dn_p2"
+    "dn_p2",
+    "bk_p2"
    ],
    "essentials": [
     "vn-esim-usimsa-3d",
@@ -2190,7 +2288,10 @@
    "read": 12,
    "image": "images/v29/travel-card-packing-guide.jpg",
    "imageAlt": "옷과 여행용품을 넣은 캐리어와 압축 파우치",
-   "tours": [],
+   "tours": [
+    "v74_london_pass",
+    "v73_lisboa_card"
+   ],
    "essentials": [
     "cp-compress-urbantrip",
     "cp-luggagescale-homeplanet"
@@ -2223,9 +2324,13 @@
    "image": "images/v33/passport-application.jpg",
    "imageAlt": "여권 스탬프가 찍힌 여권 면을 손에 든 모습",
    "imageCredit": "사진: Ekaterina Belinskaya / Pexels",
-   "tours": [],
+   "tours": [
+    "v74_hongkong_airport_express",
+    "v73_munich_airport_bus"
+   ],
    "essentials": [
-    "cp-passport-reindeer"
+    "cp-passport-reindeer",
+    "cp-compress-urbantrip"
    ],
    "related": [
     "entry-immigration-guide",
@@ -2256,8 +2361,14 @@
    "image": "images/v33/entry-immigration.jpg",
    "imageAlt": "캐리어를 끌고 공항 도착층을 걷는 여행자들",
    "imageCredit": "사진: Mingyang LIU / Pexels",
-   "tours": [],
-   "essentials": [],
+   "tours": [
+    "v74_hongkong_airport_express",
+    "v74_nagoya_airport"
+   ],
+   "essentials": [
+    "cp-passport-reindeer",
+    "cp-compress-urbantrip"
+   ],
    "related": [
     "europe-ees-etias-guide",
     "southeast-asia-injection-guide",
@@ -2304,7 +2415,10 @@
    "image": "images/v33/airport-checkin.jpg",
    "imageAlt": "셀프 체크인 키오스크와 출발 안내판이 있는 공항 체크인 홀",
    "imageCredit": "사진: Brian James / Pexels",
-   "tours": [],
+   "tours": [
+    "v73_fuk_airport_bus",
+    "v74_hongkong_airport_express"
+   ],
    "essentials": [
     "cp-powerbank-spidy",
     "cp-adapter-nemotab"
@@ -2342,7 +2456,10 @@
    "image": "images/v33/esim-insurance.jpg",
    "imageAlt": "캐리어 손잡이를 잡은 채 eSIM 화면이 뜬 스마트폰을 든 여행자",
    "imageCredit": "사진: Jacob / Pexels",
-   "tours": [],
+   "tours": [
+    "v74_okinawa_monorail",
+    "v73_fuk_airport_bus"
+   ],
    "essentials": [
     "jp-esim-lingsim-1d",
     "vn-esim-usimsa-1d",
@@ -2654,7 +2771,10 @@
    "read": 14,
    "image": "images/v31/europe-shopping-tax-refund.jpg",
    "imageAlt": "겨울 저녁 불빛 아래 늘어선 유럽 크리스마스 마켓 노점",
-   "tours": [],
+   "tours": [
+    "v74_london_pass",
+    "v73_lisboa_card"
+   ],
    "essentials": [
     "cp-luggagescale-homeplanet",
     "cp-compress-urbantrip"
@@ -2724,7 +2844,10 @@
    "image": "images/v37/icn.jpg",
    "imageAlt": "인천공항 제1터미널 출국장 셀프체크인 키오스크와 체크인 카운터",
    "imageCredit": "사진: Arne Müseler / Wikimedia Commons (CC BY-SA 3.0 de)",
-   "tours": [],
+   "tours": [
+    "v74_hongkong_airport_express",
+    "v74_nagoya_airport"
+   ],
    "essentials": [
     "cp-neckpillow-rango",
     "cp-luggagescale-homeplanet",
@@ -3051,7 +3174,10 @@
    "image": "images/v39/flight-baggage.jpg",
    "imageAlt": "공항 체크인 카운터에서 캐리어 무게를 재는 여행자와 수하물 표지판",
    "imageCredit": "이미지: 트립픽 제작(2026)",
-   "tours": [],
+   "tours": [
+    "v73_bne_airtrain",
+    "v73_munich_airport_bus"
+   ],
    "essentials": [
     "cp-luggagescale-homeplanet",
     "cp-carrier-sm0320"
@@ -3118,7 +3244,8 @@
     "singapore_halfday"
    ],
    "essentials": [
-    "singapore-usj-existing"
+    "singapore-usj-existing",
+    "sg-esim-trip-46011732"
    ],
    "related": [
     "sea-grab-taxi-scam-guide",
@@ -3180,7 +3307,8 @@
     "sp_p3"
    ],
    "essentials": [
-    "jp-esim-usimsa-3d"
+    "jp-esim-usimsa-3d",
+    "sp-esim-trip-45999298"
    ],
    "related": [
     "sapporo-winter",
@@ -3297,9 +3425,13 @@
    "image": "images/v40/hotel-timing.jpg",
    "imageAlt": "호텔 프런트에서 카드 결제 화면의 통화를 고르는 여행자와 예약 확인서",
    "imageCredit": "이미지: 트립픽 제작(2026)",
-   "tours": [],
+   "tours": [
+    "v74_london_pass",
+    "v74_newyork_gocity"
+   ],
    "essentials": [
-    "sg-esim-trip-46011732"
+    "sg-esim-trip-46011732",
+    "cp-compress-urbantrip"
    ],
    "related": [
     "travel-hacks-hotel-flight-restaurant",
@@ -3358,7 +3490,8 @@
     "sp_biei_trip"
    ],
    "essentials": [
-    "jp-esim-usimsa-3d"
+    "jp-esim-usimsa-3d",
+    "cp-washbag-bromi"
    ],
    "related": [
     "fukuoka-yufuin",
@@ -3420,7 +3553,10 @@
     "jeju_p3",
     "jeju_p4"
    ],
-   "essentials": [],
+   "essentials": [
+    "cp-waterproof-sinji",
+    "cp-neckpillow-rango"
+   ],
    "related": [
     "jeju-3n4d",
     "jeju-aircarotel-3-packages",
@@ -3531,7 +3667,10 @@
    "image": "images/v42/luggage.jpg",
    "imageAlt": "크기가 다른 하드 캐리어 네 개와 줄자, 디지털 손저울이 놓인 밝은 방",
    "imageCredit": "이미지: 트립픽 제작(2026)",
-   "tours": [],
+   "tours": [
+    "v73_bne_airtrain",
+    "v73_fuk_airport_bus"
+   ],
    "essentials": [
     "cp-carrier-botn-20",
     "cp-luggagescale-homeplanet"
@@ -3586,7 +3725,11 @@
    "image": "images/v43/airport-transfer.jpg",
    "imageAlt": "간사이국제공항 난카이선 개찰구 앞에서 캐리어를 끌고 이동하는 여행자",
    "imageCredit": "사진: Wikimedia Commons (CC0, 2026)",
-   "tours": [],
+   "tours": [
+    "v74_hongkong_airport_express",
+    "v73_fuk_airport_bus",
+    "v74_nagoya_airport"
+   ],
    "essentials": [
     "osaka-nankai-rapit",
     "tokyo-skyliner"
@@ -3650,7 +3793,10 @@
    "image": "images/v43/convenience-store.jpg",
    "imageAlt": "일본 편의점 매장의 주먹밥 진열대에 놓인 연어·명란 주먹밥",
    "imageCredit": "사진: Markus Winkler / Pexels (2026)",
-   "tours": [],
+   "tours": [
+    "os_g",
+    "tk_g"
+   ],
    "essentials": [
     "jp-esim-usimsa-3d-tokyo",
     "cp-powerbank-spidy"
@@ -3704,7 +3850,10 @@
    "image": "images/v43/esim-troubleshoot.jpg",
    "imageAlt": "캐리어 위에서 아이폰 화면으로 eSIM을 활성화하는 여행자",
    "imageCredit": "사진: Joey Tran / Pexels (2026)",
-   "tours": [],
+   "tours": [
+    "v74_okinawa_monorail",
+    "v73_fuk_airport_bus"
+   ],
    "essentials": [
     "jp-esim-usimsa-3d",
     "vn-esim-usimsa-3d"
@@ -3760,7 +3909,10 @@
    "image": "images/v44/passport-lost.jpg",
    "imageAlt": "호텔 침대 위에 놓인 여권·휴대폰·지갑",
    "imageCredit": "이미지: 트립픽 제작(2026)",
-   "tours": [],
+   "tours": [
+    "v74_hongkong_airport_express",
+    "v73_fuk_airport_bus"
+   ],
    "essentials": [
     "cp-passport-reindeer",
     "cp-powerbank-anker-maggo"
@@ -3814,9 +3966,13 @@
    "image": "images/v44/sick-hotel.jpg",
    "imageAlt": "호텔 협탁 위에 놓인 체온계·물컵·약",
    "imageCredit": "이미지: 트립픽 제작(2026)",
-   "tours": [],
+   "tours": [
+    "v73_fuk_airport_bus",
+    "v74_okinawa_monorail"
+   ],
    "essentials": [
-    "cp-passport-reindeer"
+    "cp-passport-reindeer",
+    "cp-washbag-bromi"
    ],
    "related": [
     "travel-medication-rules-guide",
@@ -3869,7 +4025,10 @@
    "image": "images/v44/travel-hacks.jpg",
    "imageAlt": "호텔 창가 책상 위에 놓인 탑승권·여권·카드·커피",
    "imageCredit": "이미지: 트립픽 제작(2026)",
-   "tours": [],
+   "tours": [
+    "v74_london_pass",
+    "tk_g"
+   ],
    "essentials": [
     "cp-powerbank-anker-maggo",
     "cp-adapter-nemotab"
@@ -3930,7 +4089,8 @@
     "dn_p1"
    ],
    "essentials": [
-    "vn-esim-usimsa-3d"
+    "vn-esim-usimsa-3d",
+    "danang-bana-hills"
    ],
    "related": [
     "danang-hoian-rainy",
@@ -3993,7 +4153,8 @@
     "tw_p1"
    ],
    "essentials": [
-    "tw-esim-usimsa-3d"
+    "tw-esim-usimsa-3d",
+    "cp-adapter-nemotab"
    ],
    "related": [
     "taipei-yehliu",
@@ -4049,7 +4210,10 @@
    "image": "images/v45/currency-fees.jpg",
    "imageAlt": "카페 창가 나무 테이블 위 지갑과 카드, 엔화 지폐와 동전, 여권",
    "imageCredit": "이미지: 트립픽 제작(2026)",
-   "tours": [],
+   "tours": [
+    "v74_london_pass",
+    "v73_lisboa_card"
+   ],
    "essentials": [
     "vn-esim-usimsa-3d",
     "tw-esim-usimsa-3d"
@@ -4125,7 +4289,8 @@
     "gu_p1"
    ],
    "essentials": [
-    "gu-esim-trip-101949204"
+    "gu-esim-trip-101949204",
+    "cp-adapter-nemotab"
    ],
    "related": [
     "guam-resorts",
@@ -4185,7 +4350,8 @@
     "fk_p1"
    ],
    "essentials": [
-    "jp-esim-usimsa-3d"
+    "jp-esim-usimsa-3d",
+    "jp-esim-usimsa-kddi-1d"
    ],
    "related": [
     "osaka-kyoto-3n4d",
@@ -4246,7 +4412,8 @@
     "na_p2"
    ],
    "essentials": [
-    "vn-esim-usimsa-3d"
+    "vn-esim-usimsa-3d",
+    "vn-esim-lingsim-1d"
    ],
    "related": [
     "danang-hoian-3n5d",
@@ -4301,8 +4468,14 @@
    "imageAlt": "해외여행 카드 결제 — 카드 단말기에 카드를 갖다 대는 모습",
    "ogImage": "images/og/v48-travel-card-og.jpg",
    "imageCredit": "사진: Pexels (Towfiqu barbhuiya)",
-   "tours": [],
-   "essentials": [],
+   "tours": [
+    "v74_london_pass",
+    "v74_newyork_gocity"
+   ],
+   "essentials": [
+    "cp-passport-reindeer",
+    "cp-compress-urbantrip"
+   ],
    "related": [
     "currency-payment-fees",
     "london-oyster-vs-contactless-card-guide",
@@ -4353,8 +4526,14 @@
    "imageAlt": "여행자보험 약관과 청구 서류를 확인하는 모습",
    "ogImage": "images/og/v48-travel-insurance-og.jpg",
    "imageCredit": "사진: Pexels (Mikhail Nilov)",
-   "tours": [],
-   "essentials": [],
+   "tours": [
+    "v73_fuk_airport_bus",
+    "v74_hongkong_airport_express"
+   ],
+   "essentials": [
+    "cp-passport-reindeer",
+    "cp-washbag-bromi"
+   ],
    "related": [
     "travel-card-fees-comparison",
     "usa-sanfrancisco-yosemite-monterey-course",
@@ -4411,9 +4590,13 @@
    "imageAlt": "밤에 공항 여객터미널 앞으로 차가 들어오는 모습",
    "ogImage": "images/og/v48-airport-parking-og.jpg",
    "imageCredit": "사진: Pexels (Xlenz Creatives)",
-   "tours": [],
+   "tours": [
+    "v74_hongkong_airport_express",
+    "v74_nagoya_airport"
+   ],
    "essentials": [
-    "cp-luggagescale"
+    "cp-luggagescale-homeplanet",
+    "cp-neckpillow-rango"
    ],
    "related": [
     "airport-lounge-card-guide",
@@ -4462,9 +4645,13 @@
    "ogImage": "images/og/v50-medicine-og.jpg",
    "imageAlt": "흰 병과 알약이 놓인 파란 배경 — 여행 상비약",
    "imageCredit": "사진: Pexels (Tara Winstead)",
-   "tours": [],
+   "tours": [
+    "v73_fuk_airport_bus",
+    "v74_okinawa_monorail"
+   ],
    "essentials": [
-    "cp-washbag-bromi"
+    "cp-washbag-bromi",
+    "cp-compress-urbantrip"
    ],
    "related": [
     "overseas-sick-hospital-insurance-claim",
@@ -4517,9 +4704,13 @@
    "ogImage": "images/og/v50-ees-og.jpg",
    "imageAlt": "유럽연합 여권과 신분증이 놓인 사진 — EES 입국 절차",
    "imageCredit": "사진: Pexels (Marta Branco)",
-   "tours": [],
+   "tours": [
+    "v73_munich_airport_bus",
+    "v74_london_pass"
+   ],
    "essentials": [
-    "cp-passport-reindeer"
+    "cp-passport-reindeer",
+    "cp-compress-urbantrip"
    ],
    "related": [
     "entry-immigration-guide",
@@ -4575,8 +4766,15 @@
    "ogImage": "images/og/v50-lounge-og.jpg",
    "imageAlt": "창가 좌석이 늘어선 공항 라운지 내부",
    "imageCredit": "사진: Pexels (Lara)",
-   "tours": [],
-   "essentials": [],
+   "tours": [
+    "v73_fuk_airport_bus",
+    "v74_hongkong_airport_express",
+    "v74_nagoya_airport"
+   ],
+   "essentials": [
+    "cp-neckpillow-rango",
+    "cp-powerbank-spidy"
+   ],
    "related": [
     "incheon-airport-smartpass-lounge",
     "airplane-seat-upgrade-mileage-lounge-guide",
@@ -4878,7 +5076,8 @@
     "fk_p1"
    ],
    "essentials": [
-    "jp-esim-usimsa-3d"
+    "jp-esim-usimsa-3d",
+    "cp-adapter-nemotab"
    ],
    "related": [
     "fukuoka-yufuin",
@@ -4931,9 +5130,13 @@
    "imageAlt": "일본 도로를 달리는 렌터카 안에서 본 내비게이션과 마을 풍경",
    "ogImage": "images/og/v52-japan-rental-car-etc-guide-og.jpg",
    "imageCredit": "사진: Pexels (Faheem Ahamad)",
-   "tours": [],
+   "tours": [
+    "v73_jr_kyushu_pass",
+    "v74_okinawa_monorail"
+   ],
    "essentials": [
-    "jp-esim-usimsa-3d"
+    "jp-esim-usimsa-3d",
+    "cp-gan65w-homeplanet"
    ],
    "related": [
     "japan-ic-card",
@@ -4988,7 +5191,10 @@
     "v74_hongkong_peak428",
     "hongkong_peak_night"
    ],
-   "essentials": [],
+   "essentials": [
+    "hk-esim-trip-93409303",
+    "mo-esim-trip-100451304"
+   ],
    "related": [
     "entry-immigration-guide",
     "hongkong-macau-ferry-turbojet-cotai-guide",
@@ -5044,7 +5250,10 @@
     "v74_chiangmai_elephant",
     "v74_chiangmai_intanon"
    ],
-   "essentials": [],
+   "essentials": [
+    "th-esim-usimsa-3d",
+    "cp-umbrella-crocodile"
+   ],
    "related": [
     "bangkok-3-packages",
     "thai-songkran-chiangmai-bangkok-guide",
@@ -5099,7 +5308,10 @@
     "v74_bali_private_car",
     "v74_bali_batur_sunrise"
    ],
-   "essentials": [],
+   "essentials": [
+    "id-esim-trip-46278708",
+    "cp-waterproof-sinji"
+   ],
    "related": [
     "entry-immigration-guide",
     "sea-grab-taxi-scam-guide",
@@ -5146,8 +5358,14 @@
    "imageAlt": "와이탄에서 바라본 상하이 푸둥의 야경",
    "ogImage": "images/og/v53-shanghai-2n3d-3n4d-course-og.jpg",
    "imageCredit": "사진: Pexels (YFS Visuals)",
-   "tours": [],
-   "essentials": [],
+   "tours": [
+    "zgj5",
+    "v78_zjj_forest_park"
+   ],
+   "essentials": [
+    "cp-adapter-nemotab",
+    "cp-powerbank-spidy"
+   ],
    "related": [
     "entry-immigration-guide",
     "airport-arrival-city-transfer-guide",
@@ -5195,9 +5413,13 @@
    "ogImage": "images/og/v54-mounjaro-og.jpg",
    "imageAlt": "집에서 주사펜을 든 사람 — 여행 자가주사제 준비",
    "imageCredit": "사진: Pexels (Artem Podrez)",
-   "tours": [],
+   "tours": [
+    "v73_fuk_airport_bus",
+    "v74_nagoya_airport"
+   ],
    "essentials": [
-    "cp-washbag-bromi"
+    "cp-washbag-bromi",
+    "cp-compress-urbantrip"
    ],
    "related": [
     "travel-medication-rules-guide",
@@ -5255,7 +5477,8 @@
     "gu_p1"
    ],
    "essentials": [
-    "gu-esim-trip-101949204"
+    "gu-esim-trip-101949204",
+    "cp-adapter-nemotab"
    ],
    "related": [
     "guam-resorts",
@@ -5313,7 +5536,8 @@
     "hi_hyatt8"
    ],
    "essentials": [
-    "cp-neckpillow-rango"
+    "cp-neckpillow-rango",
+    "cp-sleepmask-slipfit"
    ],
    "related": [
     "hawaii-hyatt-vs-sheraton",
@@ -5372,7 +5596,8 @@
     "v74_okinawa_monorail"
    ],
    "essentials": [
-    "jp-esim-trip-37658069"
+    "jp-esim-trip-37658069",
+    "cp-adapter-nemotab"
    ],
    "related": [
     "japan-rental-car-etc-guide",
@@ -5424,9 +5649,13 @@
    "ogImage": "images/og/v56-injection-og.jpg",
    "imageAlt": "인슐린 펜과 줄자 — 여행 자가주사제 준비",
    "imageCredit": "사진: Pexels (Mikhail Nilov)",
-   "tours": [],
+   "tours": [
+    "dn_p2",
+    "v74_cebu_oslob_whale"
+   ],
    "essentials": [
-    "cp-washbag-bromi"
+    "cp-washbag-bromi",
+    "cp-compress-urbantrip"
    ],
    "related": [
     "japan-mounjaro-injection-guide",
@@ -5482,7 +5711,8 @@
     "bk_p1"
    ],
    "essentials": [
-    "th-esim-trip-46275998"
+    "th-esim-trip-46275998",
+    "cp-waterproof-sinji"
    ],
    "related": [
     "bangkok-ayutthaya-floating-market-guide",
@@ -5785,7 +6015,10 @@
    "ogImage": "images/og/v60-kaohsiung-og.jpg",
    "imageAlt": "가오슝 항구와 아시아신만구의 항공 전경",
    "imageCredit": "사진: 臺灣港務股份有限公司高雄港務分公司 / Wikimedia Commons, CC BY-SA 4.0",
-   "tours": [],
+   "tours": [
+    "tw_g",
+    "v78_taipei_101_palace"
+   ],
    "essentials": [
     "tw-esim-lingsim-1d",
     "cp-umbrella-crocodile"
@@ -5960,7 +6193,10 @@
    "ogImage": "images/og/v60-beijing-og.jpg",
    "imageAlt": "징산공원에서 내려다본 자금성",
    "imageCredit": "사진: Pixelflake / Wikimedia Commons, CC BY-SA 3.0",
-   "tours": [],
+   "tours": [
+    "zgj5",
+    "v78_zjj_canyon_tianmen"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-powerbank-spidy"
@@ -6015,7 +6251,10 @@
    "ogImage": "images/og/v60-qingdao-og.jpg",
    "imageAlt": "칭다오 맥주박물관이 있는 칭다오 맥주공장 옛 건물",
    "imageCredit": "사진: Lennartbj / Wikimedia Commons, CC BY-SA 4.0",
-   "tours": [],
+   "tours": [
+    "zgj5",
+    "v78_zjj_baofeng"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-powerbank-spidy"
@@ -6129,7 +6368,10 @@
    "ogImage": "images/og/v60-switzerland-og.jpg",
    "imageAlt": "융프라우요흐 스핑크스 전망대와 융프라우 봉우리",
    "imageCredit": "사진: Pmau / Wikimedia Commons, CC BY-SA 4.0",
-   "tours": [],
+   "tours": [
+    "it_p1",
+    "sw_it9_noshop"
+   ],
    "essentials": [
     "cp-carrier-sm0320",
     "cp-adapter-philips-70w"
@@ -6248,7 +6490,10 @@
    "ogImage": "images/og/v60-jr-pass-og.jpg",
    "imageAlt": "도카이도 신칸센을 달리는 N700S 노조미",
    "imageCredit": "사진: MaedaAkihiko / Wikimedia Commons, CC BY-SA 4.0",
-   "tours": [],
+   "tours": [
+    "v73_jr_kyushu_pass",
+    "v78_nagoya_takayama_ticket"
+   ],
    "essentials": [
     "jp-esim-lingsim-1d",
     "cp-luggagescale-homeplanet"
@@ -6378,7 +6623,10 @@
    "ogImage": "images/og/v63-visa-og.jpg",
    "imageAlt": "여권 스탬프가 찍힌 여권 면을 손에 든 모습",
    "imageCredit": "사진: Ekaterina Belinskaya / Pexels",
-   "tours": [],
+   "tours": [
+    "v74_hongkong_airport_express",
+    "v73_fuk_airport_bus"
+   ],
    "essentials": [
     "cp-passport-reindeer",
     "th-esim-usimsa-1d"
@@ -6433,7 +6681,10 @@
    "ogImage": "images/og/v63-rental-og.jpg",
    "imageAlt": "렌터카 차 안에서 본 내비게이션과 도로 풍경",
    "imageCredit": "사진: Pexels (Faheem Ahamad)",
-   "tours": [],
+   "tours": [
+    "v74_bali_private_car",
+    "v74_cebu_bohol_ferry"
+   ],
    "essentials": [
     "cp-passport-reindeer",
     "cp-powerbank-spidy"
@@ -6489,7 +6740,10 @@
    "ogImage": "images/og/v64-esta-og.jpg",
    "imageAlt": "여권 스탬프가 찍힌 여권 면을 손에 든 모습",
    "imageCredit": "사진: Ekaterina Belinskaya / Pexels",
-   "tours": [],
+   "tours": [
+    "use_ca10_ke",
+    "v74_newyork_gocity"
+   ],
    "essentials": [
     "cp-passport-reindeer",
     "cp-powerbank-spidy"
@@ -6544,7 +6798,10 @@
    "ogImage": "images/og/v64-eta-og.jpg",
    "imageAlt": "템스강 위 런던 타워 브리지",
    "imageCredit": "사진: David Pickup / Pexels",
-   "tours": [],
+   "tours": [
+    "v74_london_pass",
+    "uk_cotswolds"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-passport-reindeer"
@@ -6778,7 +7035,10 @@
    "ogImage": "images/og/v64-restaurant-og.jpg",
    "imageAlt": "도쿄 스시집에서 초밥을 만드는 셰프",
    "imageCredit": "사진: Lawrence Lam / Pexels",
-   "tours": [],
+   "tours": [
+    "v73_karato_mojiko",
+    "osaka_kyoto_nara_small"
+   ],
    "essentials": [
     "jp-esim-usimsa-kddi-1d",
     "cp-powerbank-spidy"
@@ -6833,7 +7093,10 @@
    "ogImage": "images/og/v64-macau-og.jpg",
    "imageAlt": "마카오 세나도 광장의 물결 무늬 보도",
    "imageCredit": "사진: Guillaume Kremer / Pexels",
-   "tours": [],
+   "tours": [
+    "v74_hongkong_peak428",
+    "v74_hongkong_airport_express"
+   ],
    "essentials": [
     "cp-passport-reindeer",
     "cp-powerbank-spidy"
@@ -7069,7 +7332,10 @@
    "ogImage": "images/og/v65-taiwan-og.jpg",
    "imageAlt": "타이베이 101과 도심 스카이라인",
    "imageCredit": "사진: 트립픽 보유 이미지(2026)",
-   "tours": [],
+   "tours": [
+    "v78_hualien_taroko",
+    "v78_taipei_yehliu_jiufen"
+   ],
    "essentials": [
     "tw-esim-lingsim-1d",
     "cp-adapter-nemotab"
@@ -7308,7 +7574,10 @@
    "ogImage": "images/og/v65-vietnam-og.jpg",
    "imageAlt": "푸꾸옥 해변과 리조트",
    "imageCredit": "사진: Pexels (Quang Nguyen Vinh)",
-   "tours": [],
+   "tours": [
+    "dn_p2",
+    "na_p1"
+   ],
    "essentials": [
     "vn-esim-usimsa-1d",
     "cp-adapter-nemotab"
@@ -7367,7 +7636,10 @@
    "ogImage": "images/og/v65-thailand-og.jpg",
    "imageAlt": "방콕 왓아룬과 짜오프라야강",
    "imageCredit": "사진: Pexels (Meaw Zara)",
-   "tours": [],
+   "tours": [
+    "bk_p2",
+    "v74_chiangmai_chiangrai"
+   ],
    "essentials": [
     "th-esim-usimsa-1d",
     "cp-adapter-nemotab"
@@ -7426,7 +7698,10 @@
    "ogImage": "images/og/v66-lasvegas-og.jpg",
    "imageAlt": "그랜드캐니언 사우스림의 협곡 전경",
    "imageCredit": "사진: Pexels",
-   "tours": [],
+   "tours": [
+    "usw9",
+    "use_ca10_ke"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-passport-reindeer"
@@ -7600,7 +7875,11 @@
    "ogImage": "images/og/v66-melbourne-og.jpg",
    "imageAlt": "멜버른 도심과 야라강",
    "imageCredit": "사진: Pexels",
-   "tours": [],
+   "tours": [
+    "v74_sydney_bluemountain",
+    "v74_sydney_skypoint",
+    "au_nz10"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-passport-reindeer"
@@ -7656,7 +7935,10 @@
    "ogImage": "images/og/v66-smallcities-og.jpg",
    "imageAlt": "일본 소도시의 거리와 전통 건물",
    "imageCredit": "사진: Pexels",
-   "tours": [],
+   "tours": [
+    "v74_nagoya_takayama",
+    "v78_fukuoka_dazaifu_yufuin"
+   ],
    "essentials": [
     "jp-esim-usimsa-3d",
     "cp-adapter-nemotab"
@@ -7774,7 +8056,10 @@
    "ogImage": "images/og/v66-railtrain-og.jpg",
    "imageAlt": "유럽 고속열차와 역 플랫폼",
    "imageCredit": "사진: Pexels",
-   "tours": [],
+   "tours": [
+    "v73_bne_airtrain",
+    "v73_munich_airport_bus"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-carrier-botn-20"
@@ -7831,7 +8116,10 @@
    "ogImage": "images/og/v66-adapter-og.jpg",
    "imageAlt": "여행용 멀티어댑터와 콘센트",
    "imageCredit": "사진: 트립픽 보유 이미지(2026)",
-   "tours": [],
+   "tours": [
+    "v73_munich_airport_bus",
+    "v74_hongkong_airport_express"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-adapter-philips-70w"
@@ -8066,7 +8354,10 @@
    "ogImage": "images/og/v66-hawaiiisland-og.jpg",
    "imageAlt": "하와이 해변과 화산 지형",
    "imageCredit": "사진: Pexels",
-   "tours": [],
+   "tours": [
+    "hi_hyatt8",
+    "hi_sheraton7"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-passport-reindeer"
@@ -8241,7 +8532,10 @@
    "ogImage": "images/og/v67-phuket-og.jpg",
    "imageAlt": "푸껫 해변과 맑은 바다",
    "imageCredit": "사진: Pexels",
-   "tours": [],
+   "tours": [
+    "bk_p2",
+    "bk_p1"
+   ],
    "essentials": [
     "th-esim-trip-46275998",
     "cp-adapter-nemotab"
@@ -8415,7 +8709,10 @@
    "ogImage": "images/og/v68-china-pay-og.jpg",
    "imageAlt": "네온이 켜진 상하이 거리 야경",
    "imageCredit": "사진: Pexels (Wilbur Ludlow)",
-   "tours": [],
+   "tours": [
+    "v74_hongkong_airport_express",
+    "zgj5"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-passport-reindeer"
@@ -8531,7 +8828,10 @@
    "ogImage": "images/og/v68-saipan-og.jpg",
    "imageAlt": "사이판 해변의 야자수와 노을",
    "imageCredit": "사진: Pexels (Rommell Buenaflor)",
-   "tours": [],
+   "tours": [
+    "gu_p1",
+    "gu_p3"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-waterproof-sinji"
@@ -8587,7 +8887,10 @@
    "ogImage": "images/og/v69-usa-car-og.jpg",
    "imageAlt": "모하비 사막을 달리는 차량과 도로",
    "imageCredit": "사진: Pexels (Ricky Esquivel)",
-   "tours": [],
+   "tours": [
+    "use_ca10_ke",
+    "usw9"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-powerbank-spidy"
@@ -8764,7 +9067,10 @@
    "ogImage": "images/og/v70-mounjaro-dest-og.jpg",
    "imageAlt": "교토 기요미즈데라의 탑과 단풍",
    "imageCredit": "사진: Pexels (Belle Co)",
-   "tours": [],
+   "tours": [
+    "sp_otaru_trip",
+    "v78_fukuoka_dazaifu_yufuin"
+   ],
    "essentials": [
     "cp-washbag-bromi",
     "cp-powerbank-spidy"
@@ -8819,7 +9125,10 @@
    "ogImage": "images/og/v70-daebudo-og.jpg",
    "imageAlt": "서해 갯벌 위로 지는 노을",
    "imageCredit": "사진: Pexels (Fu Shan Un)",
-   "tours": [],
+   "tours": [
+    "seoul_nami_garden",
+    "seoul_night_citybus"
+   ],
    "essentials": [
     "cp-umbrella-crocodile",
     "cp-waterproof-sinji"
@@ -8874,7 +9183,11 @@
    "ogImage": "images/og/v71-nhatrang-dalat-og.jpg",
    "imageAlt": "나트랑 해변과 남중국해",
    "imageCredit": "사진: Pexels (Thang Nguyen)",
-   "tours": [],
+   "tours": [
+    "nt_g",
+    "na_p1",
+    "na_p2"
+   ],
    "essentials": [
     "vn-esim-usimsa-3d",
     "cp-waterproof-sinji",
@@ -8930,7 +9243,10 @@
    "ogImage": "images/og/v71-suica-og.jpg",
    "imageAlt": "일본 JR 노선 개찰구",
    "imageCredit": "사진: Pexels (Tien Nguyen)",
-   "tours": [],
+   "tours": [
+    "v73_kamakura_enoden",
+    "tokyo_kamakura_enoshima"
+   ],
    "essentials": [
     "jp-esim-usimsa-3d",
     "cp-passport-reindeer",
@@ -8986,7 +9302,10 @@
    "ogImage": "images/og/v71-customs-og.jpg",
    "imageAlt": "공항 도착장의 여행객과 수하물",
    "imageCredit": "사진: Pexels (David Guerrero)",
-   "tours": [],
+   "tours": [
+    "v74_hongkong_airport_express",
+    "v73_fuk_airport_bus"
+   ],
    "essentials": [
     "cp-carrier-botn-20",
     "cp-luggagescale-homeplanet",
@@ -9104,7 +9423,10 @@
    "ogImage": "images/og/v72-palawan-og.jpg",
    "imageAlt": "엘니도 빅라군의 석회암 절벽과 에메랄드 바다",
    "imageCredit": "사진: Wikimedia Commons (Marciano Villavito, CC BY-SA 4.0)",
-   "tours": [],
+   "tours": [
+    "v74_cebu_bohol_day",
+    "v74_cebu_oslob_whale"
+   ],
    "essentials": [
     "cp-waterproof-sinji",
     "cp-powerbank-spidy",
@@ -9160,7 +9482,10 @@
    "ogImage": "images/og/v72-egypt-og.jpg",
    "imageAlt": "기자 피라미드 3기와 사막",
    "imageCredit": "사진: Wikimedia Commons (Ricardo Liberato, CC BY-SA 2.0)",
-   "tours": [],
+   "tours": [
+    "v73_giza_saqqara",
+    "v73_cairo_museum"
+   ],
    "essentials": [
     "cp-passport-reindeer",
     "cp-adapter-nemotab",
@@ -9336,7 +9661,11 @@
    "ogImage": "images/og/v72-iceland-og.jpg",
    "imageAlt": "커크윌산 위로 퍼지는 오로라",
    "imageCredit": "사진: Wikimedia Commons (vaidyanathan, CC BY-SA 4.0)",
-   "tours": [],
+   "tours": [
+    "v73_reykjavik_aurora",
+    "v73_blue_lagoon_transfer",
+    "v73_reykjavik_aurora_en"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-umbrella-crocodile",
@@ -9453,7 +9782,11 @@
    "ogImage": "images/og/v72-okinawa-north-og.jpg",
    "imageAlt": "츄라우미 수족관 대형 수조",
    "imageCredit": "사진: Wikimedia Commons (Jordy Meow, CC BY-SA 3.0)",
-   "tours": [],
+   "tours": [
+    "v74_okinawa_north_bus",
+    "v74_okinawa_north_group",
+    "v74_okinawa_monorail"
+   ],
    "essentials": [
     "jp-esim-usimsa-3d",
     "cp-waterproof-sinji",
@@ -9569,7 +9902,10 @@
    "ogImage": "images/og/v72-maldives-og.jpg",
    "imageAlt": "몰디브 환초와 수상 빌라 항공 전경",
    "imageCredit": "사진: Wikimedia Commons (Matheenfaiz, CC BY-SA 4.0)",
-   "tours": [],
+   "tours": [
+    "v74_dubai_marina_yacht",
+    "v74_dubai_desert_safari"
+   ],
    "essentials": [
     "cp-waterproof-sinji",
     "cp-adapter-nemotab",
@@ -9739,7 +10075,11 @@
    "imageAlt": "후라노 팜도미타의 보랏빛 라벤더 밭",
    "imageCredit": "사진: Wikimedia Commons (Douglas Perkins, CC BY 4.0)",
    "toolHub": "sapporo",
-   "tours": [],
+   "tours": [
+    "sp_biei_trip",
+    "sp_otaru_trip",
+    "sp_jozankei_trip"
+   ],
    "essentials": [
     "cp-luggagescale-homeplanet",
     "cp-umbrella-crocodile"
@@ -9853,7 +10193,8 @@
    "imageCredit": "사진: Wikimedia Commons (Jean-Pierre Dalbéra, CC BY 2.0)",
    "toolHub": "tokyo",
    "tours": [
-    "v73_kamakura_enoden"
+    "v73_kamakura_enoden",
+    "tokyo_kamakura_enoshima"
    ],
    "essentials": [
     "cp-neckpillow-rango",
@@ -9970,7 +10311,9 @@
    "imageCredit": "사진: Wikimedia Commons (Giladtop, CC BY-SA 4.0)",
    "toolHub": "paris",
    "tours": [
-    "v73_msm_daytour"
+    "v73_msm_daytour",
+    "fr_montsm",
+    "fr_seine_cruise"
    ],
    "essentials": [
     "cp-sleepmask-slipfit",
@@ -10026,7 +10369,10 @@
    "ogImage": "images/og/v73-idp-og.jpg",
    "imageAlt": "대한민국 국제운전면허증 표지",
    "imageCredit": "사진: Wikimedia Commons (IRTC1015 스캔, Public domain)",
-   "tours": [],
+   "tours": [
+    "v73_bne_airtrain",
+    "v73_munich_airport_bus"
+   ],
    "essentials": [
     "cp-passport-reindeer",
     "cp-adapter-nemotab"
@@ -10377,7 +10723,10 @@
    "ogImage": "images/og/v76-swiss-og.jpg",
    "imageAlt": "융프라우요흐 스핑크스 전망대와 아레트 빙하",
    "imageCredit": "사진: Roy Egloff / Wikimedia Commons, CC BY-SA 4.0",
-   "tours": [],
+   "tours": [
+    "it_p1",
+    "sw_it9_noshop"
+   ],
    "essentials": [
     "cp-carrier-sm0320",
     "cp-adapter-philips-70w"
@@ -10957,7 +11306,9 @@
    "imageAlt": "밀포드사운드 미터 피크",
    "imageCredit": "사진: MurielBendel / Wikimedia Commons, CC BY-SA 4.0",
    "tours": [
-    "au_nz10"
+    "au_nz10",
+    "v78_nz_milford_coach",
+    "v78_nz_cook_tekapo"
    ],
    "essentials": [
     "cp-adapter-nemotab",
@@ -11075,7 +11426,8 @@
     "v78_prague_vltava_lunch"
    ],
    "essentials": [
-    "cp-adapter-nemotab"
+    "cp-adapter-nemotab",
+    "cp-compress-urbantrip"
    ],
    "related": [
     "eastern-europe-prague-vienna-budapest",
@@ -11313,7 +11665,8 @@
     "v73_msm_daytour"
    ],
    "essentials": [
-    "cp-adapter-nemotab"
+    "cp-adapter-nemotab",
+    "cp-powerbank-spidy"
    ],
    "related": [
     "paris-4n5d-budget",
@@ -11782,7 +12135,10 @@
    "ogImage": "images/og/v79-naoshima-og.jpg",
    "imageAlt": "나오시마 미야노우라 해변과 노란 호박",
    "imageCredit": "사진: KimonBerlin / Wikimedia Commons, CC BY-SA 2.0",
-   "tours": [],
+   "tours": [
+    "os_g",
+    "tk_g"
+   ],
    "essentials": [
     "jp-esim-usimsa-3d",
     "cp-adapter-nemotab"
@@ -11838,7 +12194,10 @@
    "ogImage": "images/og/v79-dcc-og.jpg",
    "imageAlt": "해외 매장의 카드 결제 단말기",
    "imageCredit": "사진: Alper Çuğun / Wikimedia Commons, CC BY 2.0",
-   "tours": [],
+   "tours": [
+    "v74_london_pass",
+    "v73_lisboa_card"
+   ],
    "essentials": [
     "cp-passport-reindeer",
     "cp-washbag-bromi"
@@ -12080,7 +12439,10 @@
    "imageAlt": "눈과 서리가 붙어 만들어진 자오의 수빙 지대",
    "imageCredit": "사진: Suz-b / Wikimedia Commons, CC BY-SA 3.0",
    "toolHub": null,
-   "tours": [],
+   "tours": [
+    "tk_g",
+    "v73_kamakura_enoden"
+   ],
    "essentials": [
     "jp-esim-usimsa-3d",
     "cp-powerbank-spidy",
@@ -12137,7 +12499,10 @@
    "imageAlt": "마쓰야마 도고온천 본관의 목조 삼층 건물",
    "imageCredit": "사진: z tanuki / Wikimedia Commons, CC BY 3.0",
    "toolHub": null,
-   "tours": [],
+   "tours": [
+    "os_g",
+    "osaka_kyoto_nara_small"
+   ],
    "essentials": [
     "jp-esim-usimsa-3d",
     "cp-powerbank-spidy",
@@ -12374,7 +12739,10 @@
    "imageAlt": "사파 계단식 논 위로 이어지는 판시판 케이블카",
    "imageCredit": "사진: Vivu Vietnam / Wikimedia Commons, CC BY-SA 4.0",
    "toolHub": null,
-   "tours": [],
+   "tours": [
+    "dn_p2",
+    "na_p1"
+   ],
    "essentials": [
     "vn-esim-usimsa-3d",
     "cp-neckpillow-rango",
@@ -12432,7 +12800,9 @@
    "imageCredit": "사진: Excellent moniteur de ski / Wikimedia Commons, CC BY-SA 4.0",
    "toolHub": null,
    "tours": [
-    "sp_p1"
+    "sp_p1",
+    "sp_biei_trip",
+    "sp_jozankei_trip"
    ],
    "essentials": [
     "jp-esim-usimsa-3d",
@@ -12490,7 +12860,10 @@
    "imageAlt": "공항 라운지의 좌석과 창가 전망",
    "imageCredit": "사진: Randy Breese / Wikimedia Commons, CC BY 2.0",
    "toolHub": null,
-   "tours": [],
+   "tours": [
+    "v73_fuk_airport_bus",
+    "v74_hongkong_airport_express"
+   ],
    "essentials": [
     "cp-neckpillow-rango",
     "cp-carrier-botn-20",
@@ -12547,7 +12920,10 @@
    "imageAlt": "눈이 덮인 겐로쿠엔 정원의 등롱과 소나무",
    "imageCredit": "사진: tab2_dawa / Wikimedia Commons, CC BY 2.0",
    "toolHub": null,
-   "tours": [],
+   "tours": [
+    "v74_nagoya_takayama",
+    "v78_nagoya_shirakawago_bus"
+   ],
    "essentials": [
     "jp-esim-usimsa-3d",
     "cp-carrier-botn-20",
@@ -12604,7 +12980,10 @@
    "imageAlt": "하코다테산에서 내려다본 하코다테 야경",
    "imageCredit": "사진: Satellizer / Wikimedia Commons, CC BY-SA 4.0",
    "toolHub": null,
-   "tours": [],
+   "tours": [
+    "sp_otaru_trip",
+    "sp_biei_trip"
+   ],
    "essentials": [
     "jp-esim-usimsa-3d",
     "cp-neckpillow-rango",
@@ -12661,7 +13040,10 @@
    "imageAlt": "두브로브니크 구시가와 성벽, 붉은 지붕",
    "imageCredit": "사진: donald judge / Wikimedia Commons, CC BY 2.0",
    "toolHub": null,
-   "tours": [],
+   "tours": [
+    "v78_venice_murano_burano",
+    "v78_venice_doges_palace"
+   ],
    "essentials": [
     "cp-passport-reindeer",
     "cp-carrier-botn-20",
@@ -12718,7 +13100,10 @@
    "imageAlt": "플롬 마을과 네뢰이피오르드의 물빛",
    "imageCredit": "사진: Harvey Barrison / Wikimedia Commons, CC BY-SA 2.0",
    "toolHub": null,
-   "tours": [],
+   "tours": [
+    "v73_reykjavik_aurora_en",
+    "v73_blue_lagoon_transfer"
+   ],
    "essentials": [
     "cp-umbrella-crocodile",
     "cp-carrier-botn-20",
@@ -12775,7 +13160,10 @@
    "imageAlt": "에버랜드 매직트리와 겨울 조명",
    "imageCredit": "사진: Wikiwater2020 / Wikimedia Commons, CC BY-SA 3.0",
    "toolHub": "seoul",
-   "tours": [],
+   "tours": [
+    "seoul_night_citybus",
+    "seoul_nami_garden"
+   ],
    "essentials": [
     "cp-powerbank-spidy",
     "cp-carrier-botn-20",
@@ -12832,7 +13220,10 @@
    "imageAlt": "일본 마쓰모토키요시 드럭스토어 매장",
    "imageCredit": "사진: Mr.ちゅらさん / Wikimedia Commons, CC BY-SA 4.0",
    "toolHub": "osaka",
-   "tours": [],
+   "tours": [
+    "os_g",
+    "tk_g"
+   ],
    "essentials": [
     "jp-esim-usimsa-3d",
     "cp-luggagescale-homeplanet",
@@ -12889,7 +13280,10 @@
    "imageAlt": "랑카위 섬과 바다, 케이블카 상부역",
    "imageCredit": "사진: Marufish / Wikimedia Commons, CC BY-SA 2.0",
    "toolHub": null,
-   "tours": [],
+   "tours": [
+    "sg_lion_city",
+    "singapore_halfday"
+   ],
    "essentials": [
     "cp-adapter-nemotab",
     "cp-carrier-botn-20",
@@ -12946,7 +13340,10 @@
    "imageAlt": "샌프란시스코 금문교 전경",
    "imageCredit": "사진: Daniel L. Lu / Wikimedia Commons, CC BY-SA 4.0",
    "toolHub": null,
-   "tours": [],
+   "tours": [
+    "usw9",
+    "use_ca10_ke"
+   ],
    "essentials": [
     "cp-carrier-natgeo-28",
     "cp-neckpillow-rango",
@@ -13003,7 +13400,10 @@
    "imageAlt": "도쿄 지하철 긴자선 열차와 개찰구",
    "imageCredit": "사진: Nesnad / Wikimedia Commons, CC BY 4.0",
    "toolHub": "tokyo",
-   "tours": [],
+   "tours": [
+    "tokyo_kamakura_enoshima",
+    "v73_kamakura_enoden"
+   ],
    "essentials": [
     "tokyo-metro-pass",
     "tokyo-skyliner",
@@ -13061,7 +13461,11 @@
    "imageAlt": "파리 루브르 박물관 유리 피라미드",
    "imageCredit": "사진: Benh LIEU SONG / Wikimedia Commons, CC BY 2.5",
    "toolHub": "paris",
-   "tours": [],
+   "tours": [
+    "fr_louvre",
+    "fr_seine_cruise",
+    "v73_msm_daytour"
+   ],
    "essentials": [
     "cp-passport-reindeer",
     "cp-adapter-nemotab",
@@ -13118,7 +13522,11 @@
    "imageAlt": "센토사 유니버설 스튜디오 입구와 지구본",
    "imageCredit": "사진: Cempaka Source / Wikimedia Commons, CC BY-SA 3.0",
    "toolHub": "singapore",
-   "tours": [],
+   "tours": [
+    "sg_uss",
+    "sg_gardens",
+    "sg_night_bus"
+   ],
    "essentials": [
     "sg-uss-ticket",
     "sg-esim-trip-46011732",
@@ -13175,7 +13583,10 @@
    "imageAlt": "오사카 우메다 한큐 전철 승강장",
    "imageCredit": "사진: MaedaAkihiko / Wikimedia Commons, CC BY-SA 4.0",
    "toolHub": "osaka",
-   "tours": [],
+   "tours": [
+    "osaka_kyoto_nara_small",
+    "os_g"
+   ],
    "essentials": [
     "osaka-amazing-pass",
     "jp-esim-usimsa-3d",
@@ -13232,7 +13643,10 @@
    "imageAlt": "괌 해안도로를 달리는 렌터카",
    "imageCredit": "사진: Daderot / Wikimedia Commons, CC0",
    "toolHub": "guam",
-   "tours": [],
+   "tours": [
+    "gu_p2",
+    "gu_p3"
+   ],
    "essentials": [
     "gu-esim-trip-101949204",
     "cp-passport-reindeer",
@@ -13289,7 +13703,10 @@
    "imageAlt": "바나힐 골든브릿지와 손 석상",
    "imageCredit": "사진: Vivu Vietnam / Wikimedia Commons, CC BY-SA 4.0",
    "toolHub": "danang",
-   "tours": [],
+   "tours": [
+    "danang_marble_hoian",
+    "dn_p2"
+   ],
    "essentials": [
     "danang-bana-hills",
     "vn-esim-usimsa-3d",
@@ -13346,7 +13763,11 @@
    "imageAlt": "런던 지하철 개찰구와 오이스터 리더기",
    "imageCredit": "사진: ell brown / Wikimedia Commons, CC BY-SA 2.0",
    "toolHub": "london",
-   "tours": [],
+   "tours": [
+    "v74_london_pass",
+    "uk_cotswolds",
+    "v74_london_windsor"
+   ],
    "essentials": [
     "cp-passport-reindeer",
     "cp-adapter-nemotab",
@@ -13403,7 +13824,11 @@
    "imageAlt": "홍콩 셩완 페리 터미널과 마카오행 페리",
    "imageCredit": "사진: Yaibote Hopait / Wikimedia Commons, CC BY-SA 4.0",
    "toolHub": "hongkong",
-   "tours": [],
+   "tours": [
+    "v74_hongkong_airport_express",
+    "v74_hongkong_peak428",
+    "hongkong_peak_night"
+   ],
    "essentials": [
     "hk-esim-trip-93409303",
     "mo-esim-trip-100451304",

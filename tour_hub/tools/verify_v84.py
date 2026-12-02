@@ -1,0 +1,140 @@
+#!/usr/bin/env python3
+"""v84 검증 — 가이드 258편 전수 제휴 세팅(투어 카드·준비물 카드·본문 인라인 7건 이상).
+
+    python3 build.py
+    python3 build_pages.py --out ../deploy_site --base https://trippick.pages.dev --check-links
+    python3 tools/verify_v84.py
+
+검사 항목
+ 1. 규모 — 가이드 258 · 사이트맵 306(변동 없음)
+ 2. 데이터 — 258편 전부 tours >= 2 · essentials >= 2, 없는 상품 ID 0, 한 글 안 중복 0
+ 3. 화면 — 258편 전부 사이드 '이 글에 나온 상품' 카드 존재, 투어 카드 2~3장
+ 4. 본문 인라인 제휴 링크 — 258편 전부 7건 이상
+ 5. 제휴 링크 속성 — 사이트 전체(trip.com·klook·coupang·naver.me) rel=sponsored + target=_blank 누락 0
+ 6. 홈 — index.html 993,280바이트(970KB) 이하 유지
+"""
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT.parent / "deploy_site"
+DATA = ROOT / "data"
+
+AFF = ("trip.com", "klook", "coupang", "naver.me")
+# 제휴 파라미터가 붙은 링크만 대상으로 한다(trip.com 블로그 안내 같은 비제휴 링크 제외)
+def is_aff(u: str) -> bool:
+    return any(k in u for k in ("Allianceid=", "aid=", "naver.me", "coupang.com", "klook.com"))
+fails: list[str] = []
+
+
+def check(ok: bool, msg: str):
+    if ok:
+        print("  ✓", msg)
+    else:
+        fails.append(msg)
+        print("  ✗", msg)
+
+
+def load(n):
+    return json.loads((DATA / n).read_text(encoding="utf-8"))
+
+
+def read(p: Path) -> str:
+    return p.read_text(encoding="utf-8") if p.exists() else ""
+
+
+def anchors(html: str) -> list[str]:
+    return re.findall(r"<a\b[^>]*>", html)
+
+
+def href(tag: str) -> str:
+    m = re.search(r'\bhref="([^"]+)"', tag)
+    return m.group(1) if m else ""
+
+
+guides = load("guides.json")["guides"]
+tours = {t["id"] for t in load("tours.json")["tours"]}
+ess = {e["id"] for e in load("essentials.json")["products"]}
+
+print("[1] 규모")
+check(len(guides) == 258, f"가이드 {len(guides)}편 (기대 258)")
+sm = read(OUT / "sitemap.xml")
+locs = re.findall(r"<loc>([^<]+)</loc>", sm)
+check(len(locs) == 306 and len(set(locs)) == 306, f"sitemap {len(locs)} URL (기대 306, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 259, "sitemap-guides 259")
+check(len(tours) == 179, f"제휴 상품 {len(tours)}건 유지 (기대 179)")
+check(len(ess) == 65, f"필수품 {len(ess)}건 유지 (기대 65)")
+
+print("[2] 데이터 — tours >= 2 · essentials >= 2")
+short_t = [(g["slug"], len(g.get("tours") or [])) for g in guides if len(g.get("tours") or []) < 2]
+short_e = [(g["slug"], len(g.get("essentials") or [])) for g in guides if len(g.get("essentials") or []) < 2]
+check(not short_t, f"tours 2건 미만 {len(short_t)}편 {short_t[:3]}")
+check(not short_e, f"essentials 2건 미만 {len(short_e)}편 {short_e[:3]}")
+unknown = [(g["slug"], i) for g in guides for i in (g.get("tours") or []) if i not in tours]
+unknown += [(g["slug"], i) for g in guides for i in (g.get("essentials") or []) if i not in ess]
+check(not unknown, f"없는 상품 ID {len(unknown)}건 {unknown[:3]}")
+dup = [(g["slug"], f) for g in guides for f in ("tours", "essentials")
+       if len(set(g.get(f) or [])) != len(g.get(f) or [])]
+check(not dup, f"한 글 안 상품 중복 {len(dup)}편 {dup[:3]}")
+tour_total = sum(len(g.get("tours") or []) for g in guides)
+ess_total = sum(len(g.get("essentials") or []) for g in guides)
+print(f"  · 가이드 연결 상품 — 투어 {tour_total}건 · 필수품 {ess_total}건")
+
+print("[3] 화면 — 사이드 상품 카드·투어 카드 수")
+no_card, bad_tour_card = [], []
+for g in guides:
+    h = read(OUT / "guides" / f"{g['slug']}.html")
+    if not h:
+        no_card.append(g["slug"])
+        continue
+    if '<div class="side-card">' not in h or "이 글에 나온 상품" not in h:
+        no_card.append(g["slug"])
+    n = len(re.findall(r'<a class="side-prod" href="[^"]+" target="_blank" rel="noopener sponsored">', h))
+    if n < 2:
+        bad_tour_card.append((g["slug"], n))
+check(not no_card, f"상품 카드 없는 가이드 {len(no_card)}편 {no_card[:3]}")
+check(not bad_tour_card, f"상품 카드 2장 미만 {len(bad_tour_card)}편 {bad_tour_card[:3]}")
+
+print("[4] 본문 인라인 제휴 링크 >= 7")
+low = []
+total_inline = 0
+for g in guides:
+    h = read(OUT / "guides" / f"{g['slug']}.html")
+    m = re.search(r'<article class="doc">(.*?)</article>', h, re.S)
+    body = m.group(1) if m else ""
+    n = len([1 for a in anchors(body) if any(k in href(a) for k in AFF)])
+    total_inline += n
+    if n < 7:
+        low.append((g["slug"], n))
+check(not low, f"본문 제휴 7건 미만 {len(low)}편 {low[:5]}")
+print(f"  · 본문 인라인 제휴 링크 합계 {total_inline}건 · 1편 최소 {min(len([1 for a in anchors(re.search(r'<article class=\"doc\">(.*?)</article>', read(OUT / 'guides' / f'{g['slug']}.html'), re.S).group(1)) if any(k in href(a) for k in AFF)]) for g in guides)}건")
+
+print("[5] 제휴 링크 속성 — rel=sponsored + target=_blank")
+bad_attr = []
+site_total = 0
+for p in sorted(OUT.rglob("*.html")):
+    h = read(p)
+    for a in anchors(h):
+        u = href(a)
+        if not is_aff(u):
+            continue
+        site_total += 1
+        if 'target="_blank"' not in a or "sponsored" not in a:
+            bad_attr.append((str(p.relative_to(OUT)), u[:70]))
+check(not bad_attr, f"속성 누락 {len(bad_attr)}건 {bad_attr[:3]}")
+print(f"  · 사이트 전체 제휴 링크 {site_total}건")
+
+print("[6] 홈 크기")
+size = (OUT / "index.html").stat().st_size
+check(size <= 993280, f"홈 index.html {size:,}B (기대 993,280B = 970KB 이하)")
+
+print()
+if fails:
+    print(f"[verify_v84] 실패 {len(fails)}건")
+    for f in fails:
+        print("  -", f)
+    raise SystemExit(1)
+print("[verify_v84] PASS — 가이드 258편 전수 tours 2+ · essentials 2+ · 본문 제휴 7+ · sponsored 누락 0")
