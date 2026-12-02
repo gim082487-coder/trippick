@@ -165,7 +165,7 @@
   "aff": 13,
   "per": 498,
   "h2": 10,
-  "indeg": 20
+  "indeg": 19
  },
  {
   "file": "barcelona-gaudi-montserrat-3n4d-guide.html",
@@ -309,7 +309,7 @@
   "aff": 10,
   "per": 545,
   "h2": 9,
-  "indeg": 14
+  "indeg": 13
  },
  {
   "file": "chiangmai-chiangrai-white-temple-tour.html",
@@ -333,7 +333,7 @@
   "aff": 7,
   "per": 597,
   "h2": 9,
-  "indeg": 3
+  "indeg": 4
  },
  {
   "file": "currency-payment-fees.html",
@@ -345,7 +345,7 @@
   "aff": 11,
   "per": 414,
   "h2": 6,
-  "indeg": 45
+  "indeg": 44
  },
  {
   "file": "daebudo-daytrip-1n2d-course.html",
@@ -369,7 +369,7 @@
   "aff": 7,
   "per": 582,
   "h2": 7,
-  "indeg": 2
+  "indeg": 4
  },
  {
   "file": "danang-food-route.html",
@@ -393,7 +393,7 @@
   "aff": 12,
   "per": 558,
   "h2": 9,
-  "indeg": 19
+  "indeg": 20
  },
  {
   "file": "danang-hoian-rainy.html",
@@ -405,7 +405,7 @@
   "aff": 7,
   "per": 423,
   "h2": 6,
-  "indeg": 44
+  "indeg": 46
  },
  {
   "file": "danang-vs-nhatrang-comparison.html",
@@ -417,7 +417,7 @@
   "aff": 19,
   "per": 295,
   "h2": 9,
-  "indeg": 13
+  "indeg": 14
  },
  {
   "file": "dubai-stopover-3n4d-guide.html",
@@ -489,7 +489,7 @@
   "aff": 7,
   "per": 693,
   "h2": 8,
-  "indeg": 20
+  "indeg": 19
  },
  {
   "file": "eu-west-4countries-10d.html",
@@ -525,7 +525,7 @@
   "aff": 7,
   "per": 526,
   "h2": 8,
-  "indeg": 53
+  "indeg": 52
  },
  {
   "file": "europe-night-train-ryanair-guide.html",
@@ -549,7 +549,7 @@
   "aff": 11,
   "per": 503,
   "h2": 8,
-  "indeg": 38
+  "indeg": 36
  },
  {
   "file": "europe-shopping-tax-refund.html",
@@ -561,7 +561,7 @@
   "aff": 7,
   "per": 503,
   "h2": 6,
-  "indeg": 28
+  "indeg": 25
  },
  {
   "file": "europe-switzerland-italy-rail-luggage-guide.html",
@@ -717,7 +717,7 @@
   "aff": 10,
   "per": 573,
   "h2": 8,
-  "indeg": 13
+  "indeg": 14
  },
  {
   "file": "guam-resorts.html",
@@ -729,7 +729,19 @@
   "aff": 7,
   "per": 364,
   "h2": 7,
-  "indeg": 20
+  "indeg": 21
+ },
+ {
+  "file": "guam-saipan-rental-car-license-guide.html",
+  "slug": "guam-saipan-rental-car-license-guide",
+  "title": "괌·사이판 렌터카 — 한국 면허 30일·45mph | 트립픽",
+  "h1": "한국 면허로 30일 , 최고 속도는 45mph",
+  "desc": "괌·사이판 렌터카를 법 조항과 실제 요금으로 정리했습니다. 한국 면허 30일, 국제면허 필요 여부, CDW·ZDW·NOC 보험, 스쿨버스·속도 규칙, 5일 예산까지.",
+  "chars": 4367,
+  "aff": 9,
+  "per": 485,
+  "h2": 8,
+  "indeg": 7
  },
  {
   "file": "guam-vs-saipan-comparison.html",
@@ -837,7 +849,7 @@
   "aff": 7,
   "per": 699,
   "h2": 7,
-  "indeg": 3
+  "indeg": 5
  },
  {
   "file": "hongkong-macau-3n4d-course.html",
@@ -852,6 +864,18 @@
   "indeg": 23
  },
  {
+  "file": "hongkong-macau-ferry-turbojet-cotai-guide.html",
+  "slug": "hongkong-macau-ferry-turbojet-cotai-guide",
+  "title": "홍콩-마카오 이동 — 터보젯 194·금바 65달러 | 트립픽",
+  "h1": "페리는 194달러 로 올랐고, 금바는 65달러",
+  "desc": "홍콩-마카오 이동 3수단을 2026년 요금으로 비교했습니다. 터보젯·코타이젯 요금과 시간표, HZMB 금바 65달러, 터미널·출입국·2인 비용까지.",
+  "chars": 4678,
+  "aff": 10,
+  "per": 468,
+  "h2": 10,
+  "indeg": 8
+ },
+ {
   "file": "hongkong-octopus-ael-guide.html",
   "slug": "hongkong-octopus-ael-guide",
   "title": "홍콩 교통 총정리 — 공항철도 요금·2~4인 그룹티켓·옥토퍼스·A21 버스 (2026) | 트립픽",
@@ -861,7 +885,7 @@
   "aff": 7,
   "per": 609,
   "h2": 6,
-  "indeg": 7
+  "indeg": 9
  },
  {
   "file": "hotel-booking-timing-refund-tips.html",
@@ -933,7 +957,7 @@
   "aff": 8,
   "per": 509,
   "h2": 10,
-  "indeg": 6
+  "indeg": 7
  },
  {
   "file": "italy-9d-packages.html",
@@ -1005,7 +1029,7 @@
   "aff": 7,
   "per": 359,
   "h2": 6,
-  "indeg": 46
+  "indeg": 45
  },
  {
   "file": "japan-ic-card.html",
@@ -1017,7 +1041,7 @@
   "aff": 11,
   "per": 438,
   "h2": 9,
-  "indeg": 37
+  "indeg": 36
  },
  {
   "file": "japan-mobile-suica-pasmo-icoca-guide.html",
@@ -1101,7 +1125,7 @@
   "aff": 7,
   "per": 589,
   "h2": 7,
-  "indeg": 24
+  "indeg": 25
  },
  {
   "file": "japan-shinkansen-smart-ex-luggage-guide.html",
@@ -1125,7 +1149,7 @@
   "aff": 7,
   "per": 819,
   "h2": 8,
-  "indeg": 10
+  "indeg": 9
  },
  {
   "file": "japan-ski-niseko-hakuba-gala-yuzawa-guide.html",
@@ -1353,7 +1377,7 @@
   "aff": 12,
   "per": 337,
   "h2": 7,
-  "indeg": 12
+  "indeg": 11
  },
  {
   "file": "kyoto-arashiyama-fushimi-inari-1day-course.html",
@@ -1365,7 +1389,7 @@
   "aff": 10,
   "per": 569,
   "h2": 10,
-  "indeg": 3
+  "indeg": 4
  },
  {
   "file": "kyoto-bustour-vs-diy.html",
@@ -1377,7 +1401,7 @@
   "aff": 7,
   "per": 485,
   "h2": 7,
-  "indeg": 9
+  "indeg": 8
  },
  {
   "file": "kyushu-rail-pass-yufuin-beppu.html",
@@ -1425,7 +1449,19 @@
   "aff": 7,
   "per": 527,
   "h2": 7,
-  "indeg": 5
+  "indeg": 7
+ },
+ {
+  "file": "london-oyster-vs-contactless-card-guide.html",
+  "slug": "london-oyster-vs-contactless-card-guide",
+  "title": "런던 오이스터 vs 컨택트리스 — 10.50파운드 | 트립픽",
+  "h1": "오이스터는 10.50파운드 , 그마저 환불 안 됩니다",
+  "desc": "런던 오이스터와 컨택트리스 카드를 2026년 요금으로 비교했습니다. 발급비 10.50파운드, 1~2존 상한 8.90, 히드로 엘리자베스선 15.50, 해외결제 수수료까지.",
+  "chars": 4481,
+  "aff": 10,
+  "per": 448,
+  "h2": 10,
+  "indeg": 9
  },
  {
   "file": "london-transport-heathrow-guide.html",
@@ -1437,7 +1473,7 @@
   "aff": 7,
   "per": 584,
   "h2": 7,
-  "indeg": 9
+  "indeg": 11
  },
  {
   "file": "luggage-size-weight-airline-guide.html",
@@ -1497,7 +1533,7 @@
   "aff": 11,
   "per": 439,
   "h2": 10,
-  "indeg": 6
+  "indeg": 7
  },
  {
   "file": "maldives-resort-transfer-budget.html",
@@ -1776,6 +1812,18 @@
   "indeg": 28
  },
  {
+  "file": "osaka-hankyu-hanshin-pass-vs-icoca-guide.html",
+  "slug": "osaka-hankyu-hanshin-pass-vs-icoca-guide",
+  "title": "한큐·한신 패스 vs 이코카 — 1,300엔 본전 계산 | 트립픽",
+  "h1": "700엔 한큐 패스는 없습니다 , 지금은 1,300엔",
+  "desc": "오사카 한큐·한신 패스와 이코카를 2026년 요금으로 비교했습니다. 700엔 패스 단종, 1,300·1,600엔 본전 계산, 교토·고베 구간 요금, 디지털 티켓 주의까지.",
+  "chars": 4641,
+  "aff": 10,
+  "per": 464,
+  "h2": 10,
+  "indeg": 10
+ },
+ {
   "file": "osaka-kobe-nara-daytrip-guide.html",
   "slug": "osaka-kobe-nara-daytrip-guide",
   "title": "오사카 근교 고베·나라 당일치기 — 한큐 330엔, 도다이지 800엔 (2026) | 트립픽",
@@ -1785,7 +1833,7 @@
   "aff": 7,
   "per": 520,
   "h2": 8,
-  "indeg": 12
+  "indeg": 13
  },
  {
   "file": "osaka-kyoto-3n4d.html",
@@ -1881,7 +1929,7 @@
   "aff": 7,
   "per": 481,
   "h2": 5,
-  "indeg": 57
+  "indeg": 56
  },
  {
   "file": "palawan-el-nido-coron-course.html",
@@ -1905,7 +1953,7 @@
   "aff": 7,
   "per": 599,
   "h2": 9,
-  "indeg": 15
+  "indeg": 17
  },
  {
   "file": "paris-disneyland-ticket-transfer-guide.html",
@@ -1917,7 +1965,7 @@
   "aff": 8,
   "per": 566,
   "h2": 9,
-  "indeg": 5
+  "indeg": 7
  },
  {
   "file": "paris-london-5n7d.html",
@@ -1929,7 +1977,7 @@
   "aff": 10,
   "per": 453,
   "h2": 6,
-  "indeg": 40
+  "indeg": 41
  },
  {
   "file": "paris-metro-navigo-guide.html",
@@ -1941,7 +1989,7 @@
   "aff": 7,
   "per": 559,
   "h2": 6,
-  "indeg": 16
+  "indeg": 18
  },
  {
   "file": "paris-mont-saint-michel-giverny.html",
@@ -1953,7 +2001,19 @@
   "aff": 7,
   "per": 580,
   "h2": 8,
-  "indeg": 4
+  "indeg": 5
+ },
+ {
+  "file": "paris-museum-pass-vs-individual-tickets-guide.html",
+  "slug": "paris-museum-pass-vs-individual-tickets-guide",
+  "title": "파리 뮤지엄패스 2026 — 2일 85유로 본전 계산 | 트립픽",
+  "h1": "뮤지엄패스는 85·105·125유로 , 62유로는 옛날 값",
+  "desc": "파리 뮤지엄패스 2026년 가격과 개별 입장권을 비교했습니다. 루브르 32유로·오르세 16유로·베르사유 35유로 기준 본전 계산, 시간대 예약, 무료 입장까지 정리.",
+  "chars": 4723,
+  "aff": 10,
+  "per": 472,
+  "h2": 10,
+  "indeg": 10
  },
  {
   "file": "passport-application-guide.html",
@@ -1965,7 +2025,7 @@
   "aff": 7,
   "per": 791,
   "h2": 8,
-  "indeg": 16
+  "indeg": 14
  },
  {
   "file": "passport-phone-lost-emergency.html",
@@ -1989,7 +2049,7 @@
   "aff": 7,
   "per": 757,
   "h2": 8,
-  "indeg": 9
+  "indeg": 8
  },
  {
   "file": "phuket-3n4d-budget.html",
@@ -2049,7 +2109,7 @@
   "aff": 7,
   "per": 542,
   "h2": 7,
-  "indeg": 6
+  "indeg": 7
  },
  {
   "file": "sapporo-biei-winter.html",
@@ -2193,7 +2253,19 @@
   "aff": 11,
   "per": 551,
   "h2": 9,
-  "indeg": 12
+  "indeg": 13
+ },
+ {
+  "file": "singapore-sentosa-universal-studios-guide.html",
+  "slug": "singapore-sentosa-universal-studios-guide",
+  "title": "싱가포르 센토사·USS — 입장 4달러·익스프레스 140 | 트립픽",
+  "h1": "센토사 입장은 4달러 , USS는 76~89달러",
+  "desc": "싱가포르 센토사와 유니버설 스튜디오를 2026년 요금으로 계산했습니다. 모노레일·케이블카·USS 날짜별 가격·익스프레스·루지·하루 동선과 2인 예산까지.",
+  "chars": 4417,
+  "aff": 10,
+  "per": 442,
+  "h2": 8,
+  "indeg": 5
  },
  {
   "file": "sokcho-yangyang-2d.html",
@@ -2217,7 +2289,7 @@
   "aff": 13,
   "per": 439,
   "h2": 8,
-  "indeg": 11
+  "indeg": 10
  },
  {
   "file": "southeast-asia-gift-list.html",
@@ -2277,7 +2349,7 @@
   "aff": 10,
   "per": 350,
   "h2": 6,
-  "indeg": 24
+  "indeg": 23
  },
  {
   "file": "spain-portugal-9-vs-11.html",
@@ -2493,7 +2565,7 @@
   "aff": 7,
   "per": 522,
   "h2": 7,
-  "indeg": 15
+  "indeg": 16
  },
  {
   "file": "thailand-souvenir-list.html",
@@ -2517,7 +2589,7 @@
   "aff": 7,
   "per": 647,
   "h2": 8,
-  "indeg": 25
+  "indeg": 27
  },
  {
   "file": "tokyo-disney-parks.html",
@@ -2529,7 +2601,7 @@
   "aff": 11,
   "per": 472,
   "h2": 9,
-  "indeg": 15
+  "indeg": 13
  },
  {
   "file": "tokyo-food-route.html",
@@ -2553,7 +2625,7 @@
   "aff": 7,
   "per": 424,
   "h2": 7,
-  "indeg": 20
+  "indeg": 17
  },
  {
   "file": "tokyo-kamakura-enoshima-daytrip.html",
@@ -2590,6 +2662,18 @@
   "per": 470,
   "h2": 7,
   "indeg": 19
+ },
+ {
+  "file": "tokyo-subway-pass-vs-suica-guide.html",
+  "slug": "tokyo-subway-pass-vs-suica-guide",
+  "title": "도쿄 스이카·PASMO vs 지하철 패스 — 본전 계산 | 트립픽",
+  "h1": "스이카로 탈까, 패스로 탈까 — 3월 14일 인상 후",
+  "desc": "도쿄 지하철 패스 2026년 인상 후 가격과 스이카를 비교했습니다. 13개 노선 범위, 본전 승차 횟수, 공항 교통, Welcome Suica와 QR 개찰까지 실제 요금으로 정리.",
+  "chars": 4901,
+  "aff": 10,
+  "per": 490,
+  "h2": 9,
+  "indeg": 14
  },
  {
   "file": "tokyo-subway-ticket.html",
@@ -2649,7 +2733,7 @@
   "aff": 7,
   "per": 833,
   "h2": 11,
-  "indeg": 38
+  "indeg": 37
  },
  {
   "file": "travel-card-packing-guide.html",
@@ -2685,7 +2769,7 @@
   "aff": 7,
   "per": 657,
   "h2": 8,
-  "indeg": 51
+  "indeg": 49
  },
  {
   "file": "travel-medication-rules-guide.html",
@@ -2769,7 +2853,7 @@
   "aff": 7,
   "per": 375,
   "h2": 5,
-  "indeg": 24
+  "indeg": 23
  },
  {
   "file": "usa-rental-car-insurance-guide.html",
@@ -2805,7 +2889,7 @@
   "aff": 11,
   "per": 447,
   "h2": 9,
-  "indeg": 7
+  "indeg": 6
  },
  {
   "file": "venice-dolomites-northern-italy-course.html",
@@ -2832,6 +2916,18 @@
   "indeg": 14
  },
  {
+  "file": "vietnam-danang-bana-hills-cablecar-guide.html",
+  "slug": "vietnam-danang-bana-hills-cablecar-guide",
+  "title": "다낭 바나힐 — 입장 100만 동·뷔페 130만 동 | 트립픽",
+  "h1": "바나힐은 100만 동 , 90만 동은 옛날 값",
+  "desc": "다낭 바나힐을 2026년 요금으로 정리했습니다. 입장권 5종, 뷔페 콤보, 포함·제외 항목, 케이블카 시간, 골든브릿지 시간대, 그랩·셔틀, 2인 예산까지.",
+  "chars": 4393,
+  "aff": 10,
+  "per": 439,
+  "h2": 9,
+  "indeg": 10
+ },
+ {
   "file": "vietnam-esim.html",
   "slug": "vietnam-esim",
   "title": "베트남 eSIM vs 로밍 — 2인 5일 2,000원 vs 99,000원 (2026) | 트립픽",
@@ -2841,7 +2937,7 @@
   "aff": 7,
   "per": 367,
   "h2": 7,
-  "indeg": 42
+  "indeg": 40
  },
  {
   "file": "vietnam-golf-54-vs-36.html",
@@ -2853,7 +2949,7 @@
   "aff": 7,
   "per": 392,
   "h2": 6,
-  "indeg": 15
+  "indeg": 13
  },
  {
   "file": "vietnam-grab-payment-card-scam-guide.html",
@@ -2865,7 +2961,7 @@
   "aff": 6,
   "per": 794,
   "h2": 7,
-  "indeg": 2
+  "indeg": 4
  },
  {
   "file": "vietnam-phu-quoc-hon-thom-safari-guide.html",
@@ -2901,7 +2997,7 @@
   "aff": 7,
   "per": 415,
   "h2": 5,
-  "indeg": 22
+  "indeg": 20
  },
  {
   "file": "visa-free-stay-duration-guide.html",
@@ -2913,7 +3009,7 @@
   "aff": 7,
   "per": 575,
   "h2": 7,
-  "indeg": 25
+  "indeg": 24
  },
  {
   "file": "visit-japan-web-guide.html",

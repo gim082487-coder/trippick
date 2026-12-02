@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 OUT = ROOT.parent / "deploy_site"
 SITE = "https://trippick.pages.dev"
-LASTMOD = "2026-12-01"
+LASTMOD = "2026-12-02"
 ACTION = ROOT.parent.parent / "scheduled-actions" / "🔍-구글-서치콘솔-색인-요청-재시도" / "action.md"
 
 NEW = ["phu-quoc-3n4d-4n5d-course", "cebu-3n4d-course", "hanoi-halong-3n4d-course"]
@@ -71,13 +71,13 @@ def main() -> None:
     gspec = load("guides.json")
     guides = gspec["guides"]
     by = {g["slug"]: g for g in guides}
-    check(len(guides) == 250, f"가이드 {len(guides)}편 (기대 250)")
+    check(len(guides) == 258, f"가이드 {len(guides)}편 (기대 258)")
 
     hubs = {c["slug"]: c for c in load("city_hubs.json")["cities"]}
     check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳 (기대 32)")
 
     stays = load("stays.json")
-    check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 250)")
+    check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 258)")
     check(len(stays["regions"]) == 53, f"숙소 지역 {len(stays['regions'])}곳 (기대 53)")
 
     extra = load("guide_extra.json")["guides"]
@@ -197,7 +197,7 @@ def main() -> None:
     sm = read(OUT / "sitemap.xml")
     locs = re.findall(r"<loc>([^<]+)</loc>", sm)
     lastmods = set(re.findall(r"<lastmod>([^<]+)</lastmod>", sm))
-    check(len(locs) == 298, f"sitemap {len(locs)} URL (기대 298)")
+    check(len(locs) == 306, f"sitemap {len(locs)} URL (기대 306)")
     check(lastmods == {LASTMOD}, f"lastmod {sorted(lastmods)}")
     for slug in NEW:
         check(f"{SITE}/guides/{slug}" in locs, f"sitemap 에 /guides/{slug} 없음")
