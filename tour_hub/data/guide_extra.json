@@ -6604,6 +6604,198 @@
      "3,000엔"
     ]
    ]
+  },
+  "taipei-ximending-raohe-nightmarket-food-guide": {
+   "hub": "taipei",
+   "regions": [],
+   "tags": [
+    "야시장",
+    "미식"
+   ],
+   "takeaway": "라오허 17:00~00:00·600m 직선, 스린 16:00~00:00·최대 규모, 닝샤 17:00~23:30·먹거리 밀도. 1인 300~500NT.",
+   "facts": [
+    [
+     "후추빵",
+     "65NT"
+    ],
+    [
+     "1인 예산",
+     "300~500NT"
+    ]
+   ]
+  },
+  "taiwan-taichung-sunmoonlake-2n3d-guide": {
+   "hub": null,
+   "regions": [
+    "taichung"
+   ],
+   "tags": [
+    "2박3일",
+    "호수"
+   ],
+   "takeaway": "6670번 193NT로 일월담 1시간 45분, 케이블카 420NT, 칭징 270NT. 2박 3일은 타이중 1일+일월담 1일+칭징 반나절.",
+   "facts": [
+    [
+     "6670번",
+     "193NT"
+    ],
+    [
+     "케이블카",
+     "420NT"
+    ]
+   ]
+  },
+  "hongkong-disneyland-ticket-premier-access-guide": {
+   "hub": "hongkong",
+   "regions": [],
+   "tags": [
+    "테마파크",
+    "티켓"
+   ],
+   "takeaway": "1일권 성인 669~939HKD, 수요일 535HKD, DPA3 199·DPA8 429HKD. 평일이면 입장권만으로 충분.",
+   "facts": [
+    [
+     "1일권",
+     "669HKD~"
+    ],
+    [
+     "DPA3",
+     "199HKD"
+    ]
+   ]
+  },
+  "macau-cotai-strip-free-shuttle-gondola-guide": {
+   "hub": "macau",
+   "regions": [],
+   "tags": [
+    "야경",
+    "리조트"
+   ],
+   "takeaway": "공항·페리에서 무료 셔틀, 곤돌라 165MOP, 에펠탑 98MOP, 골든릴 100MOP. 반나절이면 코타이 스트립을 돕니다.",
+   "facts": [
+    [
+     "곤돌라",
+     "165MOP"
+    ],
+    [
+     "에펠탑 37층",
+     "98MOP"
+    ]
+   ]
+  },
+  "bangkok-icon-siam-jodd-fairs-nightmarket-guide": {
+   "hub": "bangkok",
+   "regions": [],
+   "tags": [
+    "야시장",
+    "쇼핑"
+   ],
+   "takeaway": "사톤 보트 12바트로 아이콘시암 정문, 분수쇼 무료 18:30~21:00. 쩟페어는 MRT 프라람 9, 16:00~00:00.",
+   "facts": [
+    [
+     "사톤 보트",
+     "12바트"
+    ],
+    [
+     "분수쇼",
+     "무료"
+    ]
+   ]
+  },
+  "bangkok-pattaya-sanctuary-of-truth-2n3d-guide": {
+   "hub": "bangkok",
+   "regions": [],
+   "tags": [
+    "2박3일",
+    "해변"
+   ],
+   "takeaway": "에까마이 버스 144바트·2시간, 진리의 성전 500바트, 산호섬 페리 40바트. 2박 3일이면 해변과 성전을 모두 봅니다.",
+   "facts": [
+    [
+     "버스",
+     "144바트"
+    ],
+    [
+     "성전",
+     "500바트"
+    ]
+   ]
+  },
+  "chiangmai-nimman-sunday-market-cafe-guide": {
+   "hub": "chiangmai",
+   "regions": [],
+   "tags": [
+    "카페",
+    "야시장"
+   ],
+   "takeaway": "쏭태우 30~50바트, 선데이마켓 일요일 16:00~22:00, 카오소이 60~80바트, 님만 커피 70~120바트.",
+   "facts": [
+    [
+     "쏭태우",
+     "30바트"
+    ],
+    [
+     "카오소이",
+     "60바트"
+    ]
+   ]
+  },
+  "danang-hoi-an-basket-boat-han-market-guide": {
+   "hub": "danang",
+   "regions": [],
+   "tags": [
+    "올드타운",
+    "체험"
+   ],
+   "takeaway": "올드타운 유적당 20,000동(콤보 80,000/120,000동), 바구니배 90,000~150,000동, 다낭→호이안 그랩 350,000동.",
+   "facts": [
+    [
+     "올드타운",
+     "20,000동"
+    ],
+    [
+     "바구니배",
+     "90,000동"
+    ]
+   ]
+  },
+  "nha-trang-vinwonders-mud-spa-course-guide": {
+   "hub": "nhatrang",
+   "regions": [],
+   "tags": [
+    "테마파크",
+    "온천"
+   ],
+   "takeaway": "빈원더스 1,050,000동(16시 이후 700,000동), 머드스파 108,000동부터, 케이블카 8분. 하루에 둘 다는 무리.",
+   "facts": [
+    [
+     "빈원더스",
+     "1,050,000동"
+    ],
+    [
+     "머드스파",
+     "108,000동"
+    ]
+   ]
+  },
+  "phu-quoc-grand-world-kiss-of-the-sea-guide": {
+   "hub": "phuquoc",
+   "regions": [],
+   "tags": [
+    "야경",
+    "공연"
+   ],
+   "takeaway": "그랜드월드 무료, 키스오브더씨 3만 7천 원~, 심포니 2만 6천 원~. 12월 일몰 17:45, 공연 20:00.",
+   "facts": [
+    [
+     "그랜드월드",
+     "무료"
+    ],
+    [
+     "키스오브더씨",
+     "36,880원~"
+    ]
+   ]
   }
  }
 }
