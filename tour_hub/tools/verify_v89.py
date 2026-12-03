@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
-"""v89 검증 — 고검색량 가이드 4편(272→276편·사이트맵 324) + 목적지-상품 불일치 교정.
+"""v89 검증 — 고검색량 가이드 4편(272→306편·사이트맵 354) + 목적지-상품 불일치 교정.
 
     python3 build.py
     python3 build_pages.py --out ../deploy_site --base https://trippick.pages.dev --check-links
     python3 tools/verify_v89.py
 
 검사 항목
- 1. 규모 — 가이드 276 · 사이트맵 324(core 15·hubs 32·guides 277) · HTML 327 · 투어 179 · 필수품 65
+ 1. 규모 — 가이드 306 · 사이트맵 354(core 15·hubs 32·guides 307) · HTML 357 · 투어 179 · 필수품 65
  2. 신규 4편 — 본문 4,000자 이상 · 표 12개 이상 · h2 8개 이상 · FAQ 5문항 · 인라인 제휴 7건 이상
  3. 데이터 — tours 2+ · essentials 2+ · 없는 상품 ID 0 · related 6편 이상 양방향 · toolHub
  4. 화면 — 히어로 1200×800 + WebP 480/720/960 + OG 1200×630 · v85 CRO 레이어 · v88 퍼가기
- 5. 사이트맵·표기 — 4편 URL 포함, /guides/ 276편, 홈 276편
+ 5. 사이트맵·표기 — 4편 URL 포함, /guides/ 306편, 홈 306편
  6. 불일치 교정 — 몰디브·노르웨이·밴프·팔라완·푸꾸옥의 도시 다른 투어 0 · 미동부+캐나다 글 미서부 제거
- 7. 서치콘솔 action.md — 324개·277·신규 4편 목록
+ 7. 서치콘솔 action.md — 354개·307·신규 4편 목록
 """
 from __future__ import annotations
 
@@ -76,14 +76,14 @@ tours = {t["id"]: t for t in load("tours.json")["tours"]}
 ess = {e["id"] for e in load("essentials.json")["products"]}
 
 print("[1] 규모")
-check(len(guides) == 276, f"가이드 {len(guides)}편 (기대 276)")
+check(len(guides) == 306, f"가이드 {len(guides)}편 (기대 306)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 324 and len(set(locs)) == 324, f"sitemap {len(locs)} URL (기대 324, 중복 0)")
+check(len(locs) == 354 and len(set(locs)) == 354, f"sitemap {len(locs)} URL (기대 354, 중복 0)")
 check(len(tours) == 179, f"제휴 투어 {len(tours)}건 유지 (기대 179)")
 check(len(ess) == 65, f"필수품 {len(ess)}건 유지 (기대 65)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 277, "sitemap-guides 277")
-check(len(list(OUT.rglob("*.html"))) == 327, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 327)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 307, "sitemap-guides 307")
+check(len(list(OUT.rglob("*.html"))) == 357, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 357)")
 
 print("[2] 신규 4편 — 본문·표·FAQ·제휴")
 for slug in NEW:
@@ -155,8 +155,8 @@ missing = [s for s in NEW if f"{SITE}/guides/{s}" not in locs]
 check(not missing, f"사이트맵 누락 {len(missing)}편 {missing[:3]}")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
 home = read(OUT / "index.html")
-check("276편" in gi, "/guides/ 276편 표기")
-check("276편" in home, "홈 276편 표기")
+check("306편" in gi, "/guides/ 306편 표기")
+check("306편" in home, "홈 306편 표기")
 size = (OUT / "index.html").stat().st_size
 check(size <= 993280, f"홈 index.html {size:,}B (970KB 이하)")
 
@@ -189,7 +189,7 @@ check(not leaks, f"교정 후에도 다른 지역 상품 카드 노출 {len(leak
 
 print("[7] 서치콘솔 action.md")
 act = read(ACT)
-check("324개" in act and "277" in act, "action.md 324개·277 반영")
+check("354개" in act and "307" in act, "action.md 354개·307 반영")
 check(all(s in act for s in NEW), "action.md 신규 4편 목록")
 
 print()
@@ -198,4 +198,4 @@ if fails:
     for f in fails:
         print("  -", f)
     raise SystemExit(1)
-print("[verify_v89] PASS — 가이드 276 · 사이트맵 324 · 신규 4편(본문 4,000+·표 12+·FAQ 5·제휴 7+) · 불일치 5편 교정")
+print("[verify_v89] PASS — 가이드 306 · 사이트맵 354 · 신규 4편(본문 4,000+·표 12+·FAQ 5·제휴 7+) · 불일치 5편 교정")

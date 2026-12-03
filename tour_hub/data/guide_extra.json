@@ -6796,6 +6796,200 @@
      "36,880원~"
     ]
    ]
+  },
+  "singapore-changi-jewel-rain-vortex-guide": {
+   "hub": "singapore",
+   "regions": [],
+   "tags": [
+    "공항",
+    "환승"
+   ],
+   "takeaway": "레인보텍스 무료, 쇼 평일 20:00·주말 20:00/21:00, 짐 보관 S$6~19, 캐노피 파크 S$8.",
+   "facts": [
+    [
+     "레인보텍스",
+     "무료"
+    ],
+    [
+     "짐 보관",
+     "S$6~"
+    ]
+   ]
+  },
+  "bali-nusa-penida-east-west-tour-guide": {
+   "hub": "bali",
+   "regions": [],
+   "tags": [
+    "섬",
+    "절벽"
+   ],
+   "takeaway": "사누르 보트 200,000루피아·40분, 서부 투어 600,000루피아~, 동부 700,000루피아~. 하루에 둘 다는 무리.",
+   "facts": [
+    [
+     "보트",
+     "200,000루피아"
+    ],
+    [
+     "투어",
+     "600,000루피아~"
+    ]
+   ]
+  },
+  "paris-eiffel-tower-summit-reservation-guide": {
+   "hub": "paris",
+   "regions": [],
+   "tags": [
+    "전망대",
+    "예약"
+   ],
+   "takeaway": "정상 36.70유로·2층 23.50유로, 60일 전 08:30 오픈. 매진되면 계단권 14.50유로나 21시 이후 야간권.",
+   "facts": [
+    [
+     "정상",
+     "36.70유로"
+    ],
+    [
+     "2층",
+     "23.50유로"
+    ]
+   ]
+  },
+  "london-harry-potter-studio-booking-guide": {
+   "hub": "london",
+   "regions": [],
+   "tags": [
+    "테마",
+    "예약"
+   ],
+   "takeaway": "성인 £58.50, 유스턴 기차 20분+셔틀 £4, 관람 3~4시간. 주말은 2~3개월 전 오픈 즉시 매진.",
+   "facts": [
+    [
+     "성인",
+     "£58.50"
+    ],
+    [
+     "기차",
+     "20분"
+    ]
+   ]
+  },
+  "barcelona-sagrada-familia-park-guell-guide": {
+   "hub": "barcelona",
+   "regions": [],
+   "tags": [
+    "건축",
+    "예약"
+   ],
+   "takeaway": "사그라다 26유로, 구엘공원 18유로(시간 지정), 하루에 둘 다 가능. 메트로 L2·L5와 버스 24번.",
+   "facts": [
+    [
+     "사그라다",
+     "26유로"
+    ],
+    [
+     "구엘공원",
+     "18유로"
+    ]
+   ]
+  },
+  "italy-florence-uffizi-duomo-ticket-guide": {
+   "hub": null,
+   "regions": [
+    "italy"
+   ],
+   "tags": [
+    "미술관",
+    "예약"
+   ],
+   "takeaway": "우피치 25유로+예약 4유로(월 휴관), 브루넬레스키 패스 30유로·463계단. 하루에 둘 다 가능.",
+   "facts": [
+    [
+     "우피치",
+     "25유로"
+    ],
+    [
+     "돔 패스",
+     "30유로"
+    ]
+   ]
+  },
+  "swiss-interlaken-grindelwald-first-guide": {
+   "hub": null,
+   "regions": [
+    "switzerland"
+   ],
+   "tags": [
+    "알프스",
+    "액티비티"
+   ],
+   "takeaway": "피르스트 왕복 76프랑(하프페어 38), 퍼스트플라이어 35, 마운틴카트 39. 인터라켄→그린델발트 기차 34분.",
+   "facts": [
+    [
+     "왕복",
+     "76프랑"
+    ],
+    [
+     "퍼스트플라이어",
+     "35프랑"
+    ]
+   ]
+  },
+  "newyork-summit-edge-top-of-the-rock-guide": {
+   "hub": "newyork",
+   "regions": [],
+   "tags": [
+    "전망대",
+    "야경"
+   ],
+   "takeaway": "서밋 44·엣지 34~38·탑오브더락 42~46·엠파이어스테이트 44달러. 12월 일몰 16:30, 15:30 입장.",
+   "facts": [
+    [
+     "서밋",
+     "44달러"
+    ],
+    [
+     "엣지",
+     "34달러"
+    ]
+   ]
+  },
+  "jeju-winter-hallasan-oreum-3n4d-guide": {
+   "hub": "jeju",
+   "regions": [],
+   "tags": [
+    "국내",
+    "겨울"
+   ],
+   "takeaway": "렌터카 1일 22,650원부터, 성산일출봉 5,000원, 한라산 무료·겨울 입산 마감 12시. 동부·오름·서부 3박 4일.",
+   "facts": [
+    [
+     "렌터카",
+     "22,650원"
+    ],
+    [
+     "성산일출봉",
+     "5,000원"
+    ]
+   ]
+  },
+  "incheon-airport-terminal1-vs-terminal2-guide": {
+   "hub": "seoul",
+   "regions": [],
+   "tags": [
+    "공항",
+    "출국"
+   ],
+   "takeaway": "T1=아시아나·외항사·LCC, T2=대한항공·스카이팀 일부. 무료 셔틀 15분, 공항철도 43·51분, 스마트패스 무료.",
+   "facts": [
+    [
+     "T1→T2 셔틀",
+     "15분"
+    ],
+    [
+     "공항철도",
+     "43·51분"
+    ]
+   ]
   }
  }
 }

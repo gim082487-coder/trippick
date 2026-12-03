@@ -73,7 +73,7 @@ def flat_types(objs: list[dict]) -> Counter:
 def main():
     gspec = load("guides.json")
     guides = gspec["guides"]
-    check(len(guides) == 276, f"가이드 {len(guides)}편 (기대 276)")
+    check(len(guides) == 306, f"가이드 {len(guides)}편 (기대 306)")
 
     # 1. 신규 3편
     for slug in NEW:
@@ -148,7 +148,7 @@ def main():
     # 4. sitemap
     sm_out = read(OUT / "sitemap.xml")
     locs = re.findall(r"<loc>([^<]+)</loc>", sm_out)
-    check(len(locs) == 324, f"sitemap {len(locs)} URL (기대 324)")
+    check(len(locs) == 354, f"sitemap {len(locs)} URL (기대 354)")
     for slug in NEW:
         check(f"{SITE}/guides/{slug}" in locs, f"sitemap 에 /guides/{slug} 없음")
     for tool in ("exchange", "quiz", "baggage", "checklist", "sos", "stays", "passes", "calendar"):

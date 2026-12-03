@@ -48,7 +48,7 @@ extra = load("guide_extra.json")["guides"]
 print("[1] 규모")
 check(len(trows) >= 130, f"제휴 상품 {len(trows)}건 (기대 130+)")
 check(len(cities) == 47, f"상품 도시 {len(cities)}곳 (기대 47)")
-check(len(guides) == 276, f"가이드 {len(guides)}편")
+check(len(guides) == 306, f"가이드 {len(guides)}편")
 check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳")
 check(len(stays["hotels"]) >= 222, f"찐숙소 {len(stays['hotels'])}곳 (기대 222+)")
 check(len(stays["regions"]) >= 52, f"숙소 지역 {len(stays['regions'])}곳 (기대 52+)")
@@ -150,7 +150,7 @@ for hub, n in (("okinawa", 3), ("bali", 3), ("cebu", 3), ("sydney", 2), ("nagoya
 print("[6] 사이트맵")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 324, f"sitemap {len(locs)} URL (기대 324)")
+check(len(locs) == 354, f"sitemap {len(locs)} URL (기대 354)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 check(f"{SITE}/stays" in locs and f"{SITE}/guides/" in locs, "사이트맵 stays·guides 포함")
 
