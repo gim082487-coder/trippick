@@ -16,7 +16,9 @@
   X-Robots-Tag: index, follow
 
 # 1-1) v88: 사이트맵 XML 은 색인 대상이 아니라 ‘링크를 따라라’만 남긴다
+#      (위 /* 규칙에서 내려온 X-Robots-Tag 를 먼저 떼지 않으면 두 값이 함께 나간다)
 /sitemap*.xml
+  ! X-Robots-Tag
   X-Robots-Tag: noindex, follow
 
 # 2) CSS·JS — 1일
