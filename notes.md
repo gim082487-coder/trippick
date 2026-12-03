@@ -14,7 +14,7 @@
 
 ### 2. 표 직후 '결정 지점' 예약 CTA — 가이드 272편 1개씩
 - 본문 **두 번째 표 블록(.tb) 바로 뒤**에 한 줄 상자(`#tp-table-cta`): 상품 1건 + 정가 취소선·할인가·할인율 + [예약/최저가] + [할인코드] + 제휴 고지.
-- 상품은 사이드 카드(tours 앞 3·필수품 앞 2)와 겹치지 않게 그 뒤에서 고르고, 남는 상품이 없으면 두 번째 상품으로 돌아간다 → 사이드와 중복되는 편 228편(상품이 2~3개뿐인 글이 다수), 완전 중복 회피 44편.
+- 상품은 사이드 카드(tours 앞 3·필수품 앞 2)에 없는 것을 먼저 쓰고, 남는 상품이 없으면 두 번째 상품으로 돌아가되 **그때는 사이드에서 그 한 장을 뺀다**(상품 4개 이상일 때만, 사이드 2장 조건 유지) → 사이드와 겹치는 편 **5편**(보완 전 228편).
 - 클릭은 `data-tp-label="표 후 · …"` + id `tp-table-cta` 로 `tp_clicks_v1`/GA4 `affiliate_click` 섹션에 남는다(v88 이전·이후 CTA 위치별 클릭 비교용).
 
 ### 3. 사이트맵 lastmod = 실제 갱신일 (색인 신뢰)
@@ -37,12 +37,18 @@
 - `v50_content_audit` → 272편 1,800자 미만 0편(본문 2,719~7,925자)
 - 로컬·라이브 1280·390 6뷰(`tools/v88_shots.py`, `--live`) **가로 넘침 0·깨진 이미지 0·pageerror 0**, 퍼가기 버튼 클릭 → '복사됨 ✓', CTA가 두 번째 표 뒤에 있는지 DOM 위치까지 확인
 
+### 보완 커밋(같은 날)
+- `a86edde` 사이트맵 `_headers` 는 `! X-Robots-Tag` 로 상속분을 떼고 noindex 만 보낸다(합쳐져 두 줄로 나가던 것)
+- `4a05a41` 표 직후 CTA 상품을 사이드와 안 겹치게(228→5편) — `table_pick()` 분리, `product_cards(skip=)`
+- `718c943` 본문 `.doc a` 규칙(색 --blue-600·굵기 650·밑줄)이 CTA 버튼을 덮어써 글자가 어둡게 보이던 것 → `.doc .tcta a.tcta-go` 명시. site.css `?v=65`, 홈 `?v=64`. v62 검사는 버전 숫자 대신 `site.css?v=` 패턴으로(캐시 버전 올릴 때마다 깨지지 않게)
+
 ### 라이브
 - 홈·가이드·`/guides/` **200**, `assets/tp-v88.js` 200(2,933B)
 - 사이트맵 **320 URL 전부 200**(중복 0) · lastmod 14종
 - 가이드 HTML에 `tkit-a` 2개(상단·하단)·`tp-table-cta` 1개 확인, `/guides/fukuoka-travel-tips-local-guide` intent 링크에 "국제선은 무료 셔틀" 문구 확인
 - IndexNow **11 URL**(홈·`/guides/`·v87 6편·사이트맵 3) 제출 **HTTP 200**, 키 파일 200
-- `_headers` 라이브 헤더: HTML `index, follow` / 사이트맵 `noindex, follow`
+- `_headers` 라이브 헤더: HTML `x-robots-tag: index, follow` 1개 / `sitemap.xml`·`sitemap-guides.xml` `noindex, follow` 1개
+- 라이브 CTA 버튼 계산 스타일 `color:#fff · weight 850 · text-decoration:none`(보완 후), 표 직후 CTA 상품이 사이드와 겹치지 않는 것 확인(eSIM 16,830원 예시)
 
 ### 남긴 것(사용자·계정 작업)
 - 애드센스 콘솔 승인 확인 → `adsense.enabled: true` + 광고 단위 ID 3개(코드 수정 없이 config만)
@@ -77,6 +83,11 @@
 - `v50_content_audit` → 272편 **1,800자 미만 0편**, 제목 유사도 최대 **0.50**(방콕 공항 쌍, 기존)
 - 로컬·라이브 1280·390 16뷰(`tools/v87_shots.py`) **가로 넘침 0·깨진 이미지 0·pageerror 0**, 표 16·퀵딜 3장
 
+### 보완 커밋(같은 날)
+- `a86edde` 사이트맵 `_headers` 는 `! X-Robots-Tag` 로 상속분을 떼고 noindex 만 보낸다(합쳐져 두 줄로 나가던 것)
+- `4a05a41` 표 직후 CTA 상품을 사이드와 안 겹치게(228→5편) — `table_pick()` 분리, `product_cards(skip=)`
+- `718c943` 본문 `.doc a` 규칙(색 --blue-600·굵기 650·밑줄)이 CTA 버튼을 덮어써 글자가 어둡게 보이던 것 → `.doc .tcta a.tcta-go` 명시. site.css `?v=65`, 홈 `?v=64`. v62 검사는 버전 숫자 대신 `site.css?v=` 패턴으로(캐시 버전 올릴 때마다 깨지지 않게)
+
 ### 라이브
 - 신규 6편 **200**(73,283~82,252B) · `/guides/` "가이드 272편" · 홈 "272편" · 사이트맵 **320 URL 전부 HTTP 200**(중복 0)
 - **IndexNow 11 URL**(신규 6·`/guides/`·홈·사이트맵 3) 제출 HTTP 200, 키 파일 200
@@ -109,6 +120,11 @@
 - `verify_v34~v86` **40개 전부 통과**(기대값 266편·314 URL·guides 267 갱신, 신규 `tools/verify_v86.py`)
 - `v50_content_audit` → 266편 **1,800자 미만 0편**, 제목 유사도 최대 **0.50**(방콕 공항 쌍, 기존 오키나와 쌍과 동률). 유후인 편은 0.71로 겹쳐 seoTitle을 '유후인노모리 예약 — 승차일 1개월 전 10시·매진 대안'으로 교체
 - 로컬·라이브 1280·390 20뷰(`tools/v86_shots.py`) **가로 넘침 0·깨진 이미지 0·pageerror 0**, 표 15~16·퀵딜 3장·제휴 18~24
+
+### 보완 커밋(같은 날)
+- `a86edde` 사이트맵 `_headers` 는 `! X-Robots-Tag` 로 상속분을 떼고 noindex 만 보낸다(합쳐져 두 줄로 나가던 것)
+- `4a05a41` 표 직후 CTA 상품을 사이드와 안 겹치게(228→5편) — `table_pick()` 분리, `product_cards(skip=)`
+- `718c943` 본문 `.doc a` 규칙(색 --blue-600·굵기 650·밑줄)이 CTA 버튼을 덮어써 글자가 어둡게 보이던 것 → `.doc .tcta a.tcta-go` 명시. site.css `?v=65`, 홈 `?v=64`. v62 검사는 버전 숫자 대신 `site.css?v=` 패턴으로(캐시 버전 올릴 때마다 깨지지 않게)
 
 ### 라이브
 - 신규 8편 **200**(58,433~60,484B) · `/guides/` "266편" · 홈 "266편" · 사이트맵 **314 URL 전부 HTTP 200**(중복 0)
@@ -153,6 +169,11 @@
 - `verify_v34·36·41~83` **전부 PASS**(기대값 258편·306 URL·guides 259로 갱신, 신규 `tools/verify_v83.py`). v51의 양방향 관련 검사 때문에 신규 도쿄 편 related에 `tokyo-disney-parks` 추가
 - `v50_content_audit` → 258편 **1,800자 미만 0편**, 제목 유사도 최대 0.50(기존 오키나와 쌍). 신규 도쿄 편이 기존 `tokyo-subway-ticket`과 0.56으로 겹쳐 seoTitle을 '도쿄 스이카·PASMO vs 지하철 패스'로 바꿔 상위 8쌍에서 제외
 - `tools/v83_shots.py` 로컬 1280·390: 신규 8편+`/guides/`+홈 **가로 넘침 0·깨진 이미지 0·pageerror 0**, 표 14~16·FAQ 5·제휴 11~15
+
+### 보완 커밋(같은 날)
+- `a86edde` 사이트맵 `_headers` 는 `! X-Robots-Tag` 로 상속분을 떼고 noindex 만 보낸다(합쳐져 두 줄로 나가던 것)
+- `4a05a41` 표 직후 CTA 상품을 사이드와 안 겹치게(228→5편) — `table_pick()` 분리, `product_cards(skip=)`
+- `718c943` 본문 `.doc a` 규칙(색 --blue-600·굵기 650·밑줄)이 CTA 버튼을 덮어써 글자가 어둡게 보이던 것 → `.doc .tcta a.tcta-go` 명시. site.css `?v=65`, 홈 `?v=64`. v62 검사는 버전 숫자 대신 `site.css?v=` 패턴으로(캐시 버전 올릴 때마다 깨지지 않게)
 
 ### 라이브
 - 신규 8편 200(63,683~67,894B) · `/guides/` "가이드 258편" · 홈 "258편" · 사이트맵 **306 URL 전부 HTTP 200**(중복 0) · sitemap-guides 259 · core 15 · hubs 32 · robots.txt 200
@@ -200,6 +221,11 @@
 - `v50_content_audit` → 250편 **1,800자 미만 0편**, 제목 유사도 최대 0.50(기존 오키나와 쌍 — 신규 8편은 상위 8쌍에 없음)
 - `tools/v82_shots.py` 로컬 1280·390: 신규 8편+`/guides/`+홈 **가로 넘침 0·깨진 이미지 0·pageerror 0**, 표 15~16·FAQ 5·제휴 12~15
 
+### 보완 커밋(같은 날)
+- `a86edde` 사이트맵 `_headers` 는 `! X-Robots-Tag` 로 상속분을 떼고 noindex 만 보낸다(합쳐져 두 줄로 나가던 것)
+- `4a05a41` 표 직후 CTA 상품을 사이드와 안 겹치게(228→5편) — `table_pick()` 분리, `product_cards(skip=)`
+- `718c943` 본문 `.doc a` 규칙(색 --blue-600·굵기 650·밑줄)이 CTA 버튼을 덮어써 글자가 어둡게 보이던 것 → `.doc .tcta a.tcta-go` 명시. site.css `?v=65`, 홈 `?v=64`. v62 검사는 버전 숫자 대신 `site.css?v=` 패턴으로(캐시 버전 올릴 때마다 깨지지 않게)
+
 ### 라이브
 - 신규 8편 200 · `/guides/` "가이드 250편" · 홈 "250편" · 사이트맵 **298 URL 전부 HTTP 200**(중복 0, 병렬 검사) · sitemap-guides 251 · core 15 · hubs 32 · robots.txt 200
 - **IndexNow 21 URL**(신규 8·`/guides/`·홈·사이트맵 3·역링크 8) 제출 **HTTP 200**, 키 파일 200
@@ -245,6 +271,11 @@
 - `v50_content_audit` → 242편 **1,800자 미만 0편**, 제목 유사도 최대 0.50(기존 오키나와 쌍 — 신규 8편은 상위 8쌍에 없음)
 - `tools/v81_shots.py` 로컬 1280·390: 신규 8편+`/guides/`+홈 **가로 넘침 0·깨진 이미지 0·pageerror 0**, 표 14~15·FAQ 5·제휴 11~17
 
+### 보완 커밋(같은 날)
+- `a86edde` 사이트맵 `_headers` 는 `! X-Robots-Tag` 로 상속분을 떼고 noindex 만 보낸다(합쳐져 두 줄로 나가던 것)
+- `4a05a41` 표 직후 CTA 상품을 사이드와 안 겹치게(228→5편) — `table_pick()` 분리, `product_cards(skip=)`
+- `718c943` 본문 `.doc a` 규칙(색 --blue-600·굵기 650·밑줄)이 CTA 버튼을 덮어써 글자가 어둡게 보이던 것 → `.doc .tcta a.tcta-go` 명시. site.css `?v=65`, 홈 `?v=64`. v62 검사는 버전 숫자 대신 `site.css?v=` 패턴으로(캐시 버전 올릴 때마다 깨지지 않게)
+
 ### 라이브
 - 신규 8편 **200**(59KB~82KB대) · `/guides/` "가이드 242편" · 홈 "242편" · 사이트맵 **290 URL 전부 HTTP 200**(중복 0, 병렬 검사) · sitemap-guides 243 · core 15 · hubs 32 · robots.txt 200
 - **IndexNow 19 URL**(신규 8·`/guides/`·홈·사이트맵 3·역링크 6) 제출 **HTTP 200**, 키 파일 200
@@ -277,6 +308,11 @@
 - `verify_v34·36·41~80` **전부 PASS**(기대값 234편·282 URL·guides 235·지연 조각 100 으로 갱신, 신규 `tools/verify_v80.py` 추가)
 - `v50_content_audit` → 234편 **1,800자 미만 0편**, 제목 유사도 최대 0.50(기존 오키나와 쌍 — 신규 3편은 상위 8쌍에 없음)
 - `tools/v80_shots.py` 로컬·라이브 1280·390: 신규 3편+`/guides/`+홈+홈 `#essentials` **가로 넘침 0·깨진 이미지 0·pageerror 0**, 신규편 FAQ 5·표 15~16, 홈 `#essentials` 지연 조각 **a.ess 65장 로드**
+
+### 보완 커밋(같은 날)
+- `a86edde` 사이트맵 `_headers` 는 `! X-Robots-Tag` 로 상속분을 떼고 noindex 만 보낸다(합쳐져 두 줄로 나가던 것)
+- `4a05a41` 표 직후 CTA 상품을 사이드와 안 겹치게(228→5편) — `table_pick()` 분리, `product_cards(skip=)`
+- `718c943` 본문 `.doc a` 규칙(색 --blue-600·굵기 650·밑줄)이 CTA 버튼을 덮어써 글자가 어둡게 보이던 것 → `.doc .tcta a.tcta-go` 명시. site.css `?v=65`, 홈 `?v=64`. v62 검사는 버전 숫자 대신 `site.css?v=` 패턴으로(캐시 버전 올릴 때마다 깨지지 않게)
 
 ### 라이브
 - 신규 3편 **200**(74,912 / 73,196 / 69,842B) · `/guides/` "가이드 234편" · 홈 966,076B(`data-frag` 자리 유지)
@@ -1000,6 +1036,11 @@
 - `verify_v34·36·41~45·48·51~54·59~69` 기대값(177편·225 URL·guides 178) 갱신 후 전부 PASS + 신규 `tools/verify_v69.py` PASS
 - `v50_content_audit.py` → 177편 **1,800자 미만 0편**
 - 로컬·라이브 1280·390 렌더(`tools/v69_shots.py`): 신규 3편+`/guides/`+홈 **가로 넘침 0·깨진 이미지 0·pageerror 0**, 표 8~9·FAQ 5·제휴 8. 스크린샷 `v69_shots/`(로컬 `v69_*`, 라이브 `live_*`)
+
+### 보완 커밋(같은 날)
+- `a86edde` 사이트맵 `_headers` 는 `! X-Robots-Tag` 로 상속분을 떼고 noindex 만 보낸다(합쳐져 두 줄로 나가던 것)
+- `4a05a41` 표 직후 CTA 상품을 사이드와 안 겹치게(228→5편) — `table_pick()` 분리, `product_cards(skip=)`
+- `718c943` 본문 `.doc a` 규칙(색 --blue-600·굵기 650·밑줄)이 CTA 버튼을 덮어써 글자가 어둡게 보이던 것 → `.doc .tcta a.tcta-go` 명시. site.css `?v=65`, 홈 `?v=64`. v62 검사는 버전 숫자 대신 `site.css?v=` 패턴으로(캐시 버전 올릴 때마다 깨지지 않게)
 
 ### 라이브
 - 신규 3편 **200**(61,901 / 63,348 / 62,184B) · `/guides/` "가이드 177편" · `/sitemap.xml` **225 URL 전부 200**(중복 0) · `sitemap-index`·core·hubs·guides 200 · `robots.txt` 200
