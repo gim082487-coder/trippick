@@ -1,3 +1,55 @@
+## v88 — 2026-12-03 · 스레드 웹사이트·수익화 꿀팁 수집 + 가이드 272편 스레드 퍼가기·표 직후 예약 CTA·색인 헤더
+
+작업 지시: 사용자 "잘되고있나 이런 웹사이트 꿀팁들 스레드에서 좀 싹 긁어모아서 개선좀해줘 수익화까지". 스레드 공개 글을 수집·정리(`threads_web_monetization_tips.md`)하고 그중 트립픽에 없던 것 5가지를 v88로 반영했다.
+
+### 배포
+- 커밋 **`94fe536`** → `main` 푸시(`6525ed6..94fe536`), 보완 **`a86edde`**(사이트맵 헤더 detach)
+- 가이드 **272편**·사이트맵 **320 URL**·HTML 323개·내부 링크 **37,291개 실패 0** (v87과 동일 규모, 페이지 수 변화 없음)
+
+### 1. 스레드 퍼가기 — 가이드 272편 전부 (역유입 장치)
+- 공유 줄(상단·하단)에 **[스레드로 공유]** + **[문구 복사]** 두 버튼. 링크는 Meta 공식 Web Intent `https://www.threads.com/intent/post?text=…&url=…`(모바일은 앱이 열림).
+- 문구는 그 글의 3줄 요약(takeaway) 첫 문장 + 확인한 값 2개로 빌드 때 만들고, 500자 상한 안에서 자른다. 링크에는 `?utm_source=threads&utm_medium=social&utm_campaign=v88`.
+- 문구 길이 213~244자(표본 4편), 269편이 확인값 2개 포함. 복사는 `content/v88.js`(클립보드 실패 시 execCommand 폴백), 성공 시 라벨 '복사됨 ✓'. 서버 전송 없음(localStorage `tp_clicks_v1.threadOpens`만).
+- 제휴 링크·대가성 문구는 이 버튼에 넣지 않았다(쿠팡 파트너스는 문구를 게시글 첫 줄에 두어야 해서, 붙여넣는 사람이 자기 계정에 맞게 다는 자리로 남김).
+
+### 2. 표 직후 '결정 지점' 예약 CTA — 가이드 272편 1개씩
+- 본문 **두 번째 표 블록(.tb) 바로 뒤**에 한 줄 상자(`#tp-table-cta`): 상품 1건 + 정가 취소선·할인가·할인율 + [예약/최저가] + [할인코드] + 제휴 고지.
+- 상품은 사이드 카드(tours 앞 3·필수품 앞 2)와 겹치지 않게 그 뒤에서 고르고, 남는 상품이 없으면 두 번째 상품으로 돌아간다 → 사이드와 중복되는 편 228편(상품이 2~3개뿐인 글이 다수), 완전 중복 회피 44편.
+- 클릭은 `data-tp-label="표 후 · …"` + id `tp-table-cta` 로 `tp_clicks_v1`/GA4 `affiliate_click` 섹션에 남는다(v88 이전·이후 CTA 위치별 클릭 비교용).
+
+### 3. 사이트맵 lastmod = 실제 갱신일 (색인 신뢰)
+- 빌드일 일괄(320 URL 모두 오늘) → **가이드 `guides.json updated`, 도시 허브는 그 도시 가이드의 최신 updated**. 라이브 사이트맵 lastmod **14종**(11-20 56 · 11-21 18 · … · 12-03 19).
+- v51·52·53·54·59·60 verifier는 '모든 lastmod=고정일' 검사였고 날짜가 바뀌면 매일 실패하던 것을 **'가이드 updated 집합 안에 있고 미래·형식 오류 0'** 으로 바꿨다(6종 모두 PASS).
+
+### 4. `_headers` — 색인 헤더 명시
+- 전 페이지 `X-Robots-Tag: index, follow`, `/sitemap*.xml`은 `! X-Robots-Tag` 로 상속분을 뗀 뒤 `noindex, follow`.
+- 라이브 확인: 가이드 페이지 `x-robots-tag: index, follow` 1개, `sitemap.xml`·`sitemap-guides.xml` `noindex, follow` 1개(합쳐져 두 줄로 나가던 것을 보완 커밋에서 detach).
+- 근거: pages.dev 프로덕션에는 Cloudflare가 noindex를 붙이지 않는다는 실측(현재 트립픽도 헤더 없음) + 미리보기와 헷갈리지 않게 명시해 두는 편이 안전.
+
+### 5. 애드센스 슬롯 스위치 (승인 확인 전이라 광고는 꺼 둠)
+- `data/analytics.json` 에 `adsense {enabled, client, slots{guide-top·guide-mid·guide-bottom}}` 추가. `enabled:false`(현재)면 지금처럼 내부 추천 배너만, `true` + 광고 단위 ID를 넣으면 실제 `<ins class="adsbygoogle">` 가 들어간다(CSS `.adslot--live` 로 최소 높이 예약 → CLS 0).
+- 왜 껐나: 코드 주석은 '승인 전'인데 이번 작업에서 애드센스 콘솔 상태를 직접 확인하지 못했다(Gmail 연결 502/401). **켜는 데 필요한 것은 콘솔에서 승인 확인 + 광고 단위 3개 ID**뿐이다.
+
+### 검증
+- `build.py` → 상품 179·도시 47·코스 21·필수품 65, 홈 773KB
+- `build_pages.py --check-links` → HTML 323 · 내부 링크 37,291 실패 0
+- **verify_v34~v88 42개 전부 PASS** (신규 `tools/verify_v88.py`: 규모·퍼가기 272편·표 직후 CTA 위치·lastmod 정합·헤더·광고 스위치·자산)
+- `v50_content_audit` → 272편 1,800자 미만 0편(본문 2,719~7,925자)
+- 로컬·라이브 1280·390 6뷰(`tools/v88_shots.py`, `--live`) **가로 넘침 0·깨진 이미지 0·pageerror 0**, 퍼가기 버튼 클릭 → '복사됨 ✓', CTA가 두 번째 표 뒤에 있는지 DOM 위치까지 확인
+
+### 라이브
+- 홈·가이드·`/guides/` **200**, `assets/tp-v88.js` 200(2,933B)
+- 사이트맵 **320 URL 전부 200**(중복 0) · lastmod 14종
+- 가이드 HTML에 `tkit-a` 2개(상단·하단)·`tp-table-cta` 1개 확인, `/guides/fukuoka-travel-tips-local-guide` intent 링크에 "국제선은 무료 셔틀" 문구 확인
+- IndexNow **11 URL**(홈·`/guides/`·v87 6편·사이트맵 3) 제출 **HTTP 200**, 키 파일 200
+- `_headers` 라이브 헤더: HTML `index, follow` / 사이트맵 `noindex, follow`
+
+### 남긴 것(사용자·계정 작업)
+- 애드센스 콘솔 승인 확인 → `adsense.enabled: true` + 광고 단위 ID 3개(코드 수정 없이 config만)
+- GA4 속성 생성 후 `ga4.measurementId` 입력(그때부터 affiliate_click 이벤트가 실제로 전송됨)
+- 스레드 계정: 프로필 링크 5개에 가이드/도구/숙소/쿠폰 배치, 파트너스 '웹사이트 목록'에 스레드 주소 등록
+- `.com` 도메인 구매(이전 시 `--base` 한 곳만 변경)
+
 ## v87 — 2026-12-02 · 오사카·후쿠오카·일본꿀팁·선물리스트 6편(266→272편·사이트맵 320) + 역링크 27편
 
 ### 배포
