@@ -25,7 +25,7 @@ DATA = ROOT / "data"
 TEMPLATE = ROOT / "template.html"
 INDEX = ROOT / "index.html"
 # v62: 홈이 링크하는 사이트 공통 CSS 버전(build_pages.py 의 CSS_V 와 같아야 한다)
-CSS_V_HOME = "63"
+CSS_V_HOME = "64"
 _PROTECTED = re.compile(r"<(script|style|pre|textarea)\b[^>]*>.*?</\1>", re.S | re.I)
 
 COUNTRIES = [

@@ -4521,3 +4521,10 @@ a.gsb-go:hover{border-color:var(--blue);text-decoration:none}
 .adslot--live{min-height:100px}
 .adslot--live .adslot-tag{display:inline-block;margin-bottom:6px}
 .adslot ins.adsbygoogle{width:100%}
+
+/* v88 보완 — 본문 안(.doc a) 규칙이 버튼 색·굵기를 덮어쓰지 않게 명시 */
+.doc .tcta a.tcta-go,.doc .tcta a.tcta-cpn,.tcta a.tcta-go,.tcta a.tcta-cpn{text-decoration:none}
+.doc .tcta a.tcta-go{color:#fff;font-weight:850}
+.doc .tcta a.tcta-go:hover{color:#fff;background:var(--blue-700)}
+.doc .tcta a.tcta-cpn{color:var(--amber);font-weight:850}
+.doc .tcta a.tcta-cpn:hover{color:var(--amber);background:#FDF6E9}
