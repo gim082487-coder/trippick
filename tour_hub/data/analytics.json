@@ -5,5 +5,17 @@
   "howTo": "GA4(analytics.google.com)에서 속성을 만들고 웹 스트림(trippick.pages.dev)의 측정 ID(G-XXXXXXXXXX)를 아래 measurementId 에 넣은 뒤 `python3 build.py` 와 `python3 build_pages.py --out ../deploy_site --base https://trippick.pages.dev --check-links` 를 다시 실행하면 홈·가이드·도구·도시 페이지 전부의 <head> 에 gtag.js 로더와 config 가 들어갑니다.",
   "eventNote": "assets/tp-v35.js 는 window.gtag 이 있으면 제휴 클릭을 affiliate_click 이벤트(partner·page_path·section·link_label·city·link_url)로 보냅니다. 측정 ID가 비어 있으면 이벤트 코드는 조용히 건너뜁니다.",
   "checked": "2026-11-21"
+ },
+ "adsense": {
+  "enabled": false,
+  "client": "ca-pub-9563082990728787",
+  "note": "v88: 애드센스 콘솔에서 사이트가 '준비됨(승인)'으로 확인되면 enabled 를 true 로 바꾸고, 광고 단위를 만든 뒤 그 ID(10자리 숫자)를 slots 에 넣고 다시 빌드하세요. enabled 가 false 이면 지금처럼 내부 추천 배너만 보이고 <ins class=\"adsbygoogle\"> 는 HTML 에 들어가지 않습니다. ads.txt 는 이미 배포본 루트에 있습니다.",
+  "slots": {
+   "guide-top": "",
+   "guide-mid": "",
+   "guide-bottom": ""
+  },
+  "checked": "2026-12-03",
+  "why_off": "코드 주석은 '승인 전'으로 되어 있었고, 이번 작업에서는 애드센스 콘솔 상태를 직접 확인하지 못했습니다(메일 연결 일시 오류). 승인 여부를 확인한 뒤 한 값만 바꾸면 켜지도록 스위치만 준비했습니다."
  }
 }

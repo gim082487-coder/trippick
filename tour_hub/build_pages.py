@@ -34,6 +34,7 @@ import shutil
 import sys
 from datetime import date, datetime
 from pathlib import Path
+from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
 import build as B  # 상품 카드·비교표·추가금 계산을 홈과 똑같이 쓰기 위해
@@ -50,12 +51,14 @@ SITE_TAGLINE = "여행 코스 · 가이드투어 비교"
 CONTACT_MAIL = "gim082487@gmail.com"
 FORMSPREE = "https://formspree.io/f/xwlolrod"
 TODAY = datetime.now(ZoneInfo("Asia/Seoul")).date()   # v47: 하드코딩 제거 — 실행 시점 KST 날짜(사이트맵 lastmod·최종 검증일)
-CSS_V = "63"   # assets/site.css 캐시 버전 — CSS·디자인을 바꿀 때 함께 올린다 (v47: 폰트 대체 메트릭·D-Day 필)
+CSS_V = "64"   # assets/site.css 캐시 버전 — CSS·디자인을 바꿀 때 함께 올린다 (v47: 폰트 대체 메트릭·D-Day 필)
 JS_V = "26"    # assets/trip-save.js (v25 이어보기·공유) 캐시 버전
 JS_V35 = "37"  # assets/tp-v35.js (제휴 클릭 추적 tp_clicks_v1 · 묶음 CTA) 캐시 버전
 JS_V43 = "6"   # assets/tp-v43.js (통합 퀵서치 · 파인더 · 찜 견적서 · 내 여행 D-Day · ★ 참고 글 저장) 캐시 버전
 JS_V44 = "2"   # assets/tp-v44.js (/sos 국가 전환 · 현지어 큰 글씨 카드 · v45 ?country= 프리셋) 캐시 버전
 JS_V85 = "1"   # assets/tp-v85.js (가이드 모바일 하단 퀵 CTA 바의 스크롤·닫기 처리) 캐시 버전
+JS_V88 = "1"   # assets/tp-v88.js (v88 가이드 스레드 퍼가기 문구 복사) 캐시 버전
+ADS_CFG: dict = {}   # data/analytics.json 의 adsense 블록(v88: 승인 뒤 설정만 바꿔 켜는 스위치)
 
 
 def ga4_head() -> str:
@@ -75,6 +78,21 @@ def ga4_head() -> str:
             "<script>window.dataLayer=window.dataLayer||[];"
             "function gtag(){dataLayer.push(arguments);}"
             f"gtag('js',new Date());gtag('config','{mid}',{{anonymize_ip:true}});</script>")
+
+
+def load_adsense_cfg() -> dict:
+    """v88: data/analytics.json 의 `adsense` 블록.
+
+    애드센스 승인 전후를 코드 수정 없이 오가도록, 슬롯을 켜고 끄는 값과 광고 단위 ID만
+    한 파일에 둔다. enabled 가 false(기본값)면 지금처럼 내부 추천 배너만 보이고
+    <ins class="adsbygoogle"> 는 HTML 에 들어가지 않는다.
+    """
+    try:
+        cfg = json.loads((DATA / "analytics.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    ads = cfg.get("adsense") or {}
+    return ads if isinstance(ads, dict) else {}
 
 # index.html 에 실제로 있는 앵커만 쓴다(build.py --check-links 로 검증)
 # v18: 메뉴 9개 + '도구' 드롭다운 1개. 1280px에서 한 줄에 들어오도록 계산기·표 페이지는 드롭다운으로 묶는다.
@@ -565,6 +583,7 @@ def page(
 <script src="{up}assets/tp-v43.js?v={JS_V43}" defer></script>
 {f'<script src="{up}assets/tp-v44.js?v={JS_V44}" defer></script>' if 'id="sosPanels"' in body else ''}
 {f'<script src="{up}assets/tp-v85.js?v={JS_V85}" defer></script>' if 'data-gqbar' in body else ''}
+{f'<script src="{up}assets/tp-v88.js?v={JS_V88}" defer></script>' if 'data-tkit-copy' in body else ''}
 {scripts}
 </body>
 </html>
@@ -947,6 +966,122 @@ def guide_deal_box(g: dict) -> str:
 </div>"""
 
 
+def _attr_text(s: str) -> str:
+    """여러 줄 문구를 HTML 속성에 넣는다(줄바꿈은 &#10; — 브라우저가 읽을 때 원래대로 돌아온다)."""
+    return (str(s).replace("&", "&amp;").replace('"', "&quot;")
+            .replace("<", "&lt;").replace(">", "&gt;").replace("\n", "&#10;"))
+
+
+# v88 — 스레드 퍼가기(역유입)
+#   threads.com 공식 Web Intent(/intent/post?text=&url=, Meta 개발자 문서)로 글쓰기 화면을
+#   열거나 문구만 복사한다. 문구는 이 글의 3줄 요약(takeaway) 첫 문장 + 확인한 값 2개로 만들고,
+#   링크에는 threads 유입을 구분하는 UTM 을 붙인다. 유도 문구("클릭해 주세요")는 넣지 않는다.
+#   쿠팡 파트너스 대가성 문구 규칙과 겹치지 않도록 이 글에는 제휴 링크를 넣지 않는다
+#   (붙여넣는 사람이 자기 계정 사정에 맞게 덧붙이는 자리이며, 화면에도 그렇게 적는다).
+THREAD_UTM = "utm_source=threads&utm_medium=social&utm_campaign=v88"
+
+
+def thread_share_text(g: dict) -> str:
+    """스레드에 붙여넣을 3~4줄 초안 — 확인한 값만 쓴다(새 주장을 만들지 않는다)."""
+    ex = guide_extra(g["slug"])
+    take = strip_tags(ex.get("takeaway") or g.get("dek") or g["navTitle"]).strip()
+    first = re.split(r"(?<=[.!?。])\s+", take)[0].strip() if take else g["navTitle"]
+    if len(first) > 84:
+        first = first[:82].rstrip() + "…"
+    lines = [first]
+    for k, v in (ex.get("facts") or [])[:2]:
+        v = strip_tags(str(v)).replace("\n", " ").strip()
+        k = strip_tags(str(k)).replace("\n", " ").strip()
+        if len(v) > 46:
+            v = v[:44].rstrip() + "…"
+        if k and v:
+            lines.append(f"· {k} {v}")
+    return "\n".join(lines)
+
+
+def thread_kit(g: dict, base: str) -> str:
+    """v88: 가이드 상단 공유 줄 옆 — 스레드 글쓰기 화면 열기 + 문구 복사."""
+    b = base.rstrip("/")
+    url = f"{b}/guides/{g['slug']}?{THREAD_UTM}"
+    text = thread_share_text(g)
+    full = f"{text}\n\n{url}"
+    if len(full) > 500:   # 스레드 글자 수 상한(500자) 안으로
+        text = text[: 500 - len(url) - 4].rstrip() + "…"
+        full = f"{text}\n\n{url}"
+    intent = ("https://www.threads.com/intent/post?text=" + quote(text, safe="")
+              + "&url=" + quote(url, safe=""))
+    return (f'  <a class="tkit-a" href="{esc(intent)}" target="_blank" rel="noopener" '
+            f'data-tkit-go aria-label="이 글을 스레드 글쓰기 화면에서 열기(문구 미리 채움)">'
+            f'<svg aria-hidden="true"><use href="#i-globe"/></svg>스레드로 공유</a>\n'
+            f'  <button class="tkit-b" type="button" data-tkit-copy data-tkit-text="{_attr_text(full)}" aria-label="스레드에 붙여넣을 3줄 초안과 링크 복사">'
+            f'문구 복사</button>')
+
+
+# v88 — 표 직후 '결정 지점' CTA
+#   스레드·제휴 SEO 글의 공통 조언: 표에서 값을 비교해 결정이 막 끝난 지점에 다음 행동을 둔다.
+#   본문 두 번째 표가 끝난 바로 뒤에 한 번만 넣는다(표가 하나뿐이면 그 뒤).
+TABLE_CTA_RE = re.compile(r"</table>\s*</div>\s*</div>", re.I)
+
+
+def table_cta(g: dict) -> str:
+    """표 직후에 둘 상품 — 사이드 카드에 이미 뜨는 상품과 겹치지 않게 고른다.
+
+    사이드 ‘함께 예약하면 좋은 상품’은 tours 앞 3개·필수품 앞 2개를 쓰므로, 그 뒤에 있는
+    상품을 먼저 쓰고, 남는 상품이 없을 때만 두 번째 상품으로 돌아간다.
+    가격·할인율은 tours.json·essentials.json 의 정가/판매가 그대로다(수치를 만들지 않는다).
+    """
+    tours, ess = _deal_picks(g)
+    pick, kind = None, ""
+    rest_t = tours[3:]
+    rest_e = ess[2:]
+    if rest_t:
+        pick, kind = rest_t[0], "tour"
+    elif rest_e:
+        pick, kind = rest_e[0], "ess"
+    elif len(tours) > 1:
+        pick, kind = tours[1], "tour"
+    elif tours:
+        pick, kind = tours[0], "tour"
+    elif ess:
+        pick, kind = ess[0], "ess"
+    if not pick:
+        return ""
+    if kind == "tour":
+        title, price_html = pick["title"], _price_html(pick.get("price"), pick.get("sale"))
+        href, go, hook = pick["url"], _tour_cta(pick), _tour_hook(pick)
+        kick = pick.get("type") or "투어"
+        label = f"{go} · {title[:36]}"
+    else:
+        title, price_html = pick["name"], _price_html(pick.get("listPrice"), pick["price"], suffix="")
+        href, go, hook = _ess_link(pick), _ess_cta(pick), _ess_hook(pick)
+        kick = pick.get("categoryLabel") or "준비물"
+        label = f"{go} · {title[:36]}"
+    h = f'<span class="tcta-h">{esc(hook)}</span>' if hook else ""
+    return f"""<div class="tcta" id="tp-table-cta" aria-label="표에서 비교한 상품 예약">
+  <div class="tcta-in">
+    <span class="tcta-k">{esc(kick)} · 이 글에서 함께 비교한 상품</span>
+    <span class="tcta-t">{esc(title)}</span>
+    <span class="tcta-p">{price_html}{h}</span>
+  </div>
+  <div class="tcta-btn">
+    <a class="tcta-go" href="{href}" data-tp-label="표 후 · {esc(label)}" target="_blank" rel="noopener sponsored">{go} →</a>
+    <a class="tcta-cpn" href="../coupons.html">할인코드</a>
+  </div>
+  <p class="tcta-n">제휴 링크입니다. 결제 금액은 같고, 예약·구매가 이루어지면 트립픽이 수수료를 받습니다.</p>
+</div>"""
+
+
+def inject_table_cta(body_html: str, strip: str) -> str:
+    """본문 두 번째 표 블록(.tb) 뒤에 CTA 한 번 삽입. 표가 하나뿐이면 그 뒤."""
+    if not strip:
+        return body_html
+    spots = list(TABLE_CTA_RE.finditer(body_html))
+    if not spots:
+        return body_html
+    at = spots[1].end() if len(spots) > 1 else spots[0].end()
+    return body_html[:at] + "\n\n" + strip + "\n" + body_html[at:]
+
+
 def guide_sticky_bar(g: dict) -> str:
     """v85: 모바일 하단 1줄 퀵 CTA(닫기 가능). 데스크톱에서는 CSS 로 숨긴다."""
     tours, ess = _deal_picks(g)
@@ -1027,16 +1162,33 @@ def cta_band(up: str, title: str, text: str, tour=None, coupons: bool = False) -
 ADSENSE_CLIENT = "ca-pub-9563082990728787"
 
 
+def _ad_enabled() -> bool:
+    return bool(ADS_CFG.get("enabled"))
+
+
+def _ad_unit(slot: str) -> str:
+    units = ADS_CFG.get("slots") or {}
+    v = str(units.get(slot) or "").strip()
+    return v if re.fullmatch(r"[0-9]{6,}", v) else ""
+
+
 def ad_slot(slot: str, title: str, text: str, href: str, cta: str, kicker: str = "트립픽 추천") -> str:
     """가이드·목록 페이지용 광고 슬롯.
-    승인 전에는 내부 추천 배너만 보이고(빈 <ins> 없음) 레이아웃이 깨지지 않습니다.
-    승인 후에는 주석을 풀고 {client}·data-ad-slot 두 값만 바꾸면 바로 켜집니다."""
+
+    v88: data/analytics.json 의 adsense.enabled 가 true 이고 그 슬롯의 광고 단위 ID가
+    숫자로 채워져 있으면 실제 <ins class="adsbygoogle"> 를 넣고(높이를 CSS 로 예약해
+    CLS 0 유지), 아니면 지금처럼 내부 추천 배너만 보여준다(빈 <ins> 없음).
+    광고가 없을 때 자리를 비워 두면 레이아웃이 밀리므로, 켜진 경우에만 .adslot--live
+    클래스로 최소 높이를 준다.
+    """
+    unit = _ad_unit(slot) if _ad_enabled() else ""
+    if unit:
+        return f'''<aside class="adslot adslot--flat adslot--live" data-ad-slot="{slot}" aria-label="광고 영역">
+  <span class="adslot-tag">{kicker}</span>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="{ADSENSE_CLIENT}" data-ad-slot="{unit}" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(window.adsbygoogle=window.adsbygoogle||[]).push({{}});</script>
+</aside>'''
     return f'''<aside class="adslot adslot--flat" data-ad-slot="{slot}" aria-label="광고·추천 영역">
-  <!-- v22 광고 슬롯 — 승인 전이라 주석 상태입니다. 로더 스크립트는 <head> 에 이미 있고,
-       아래 주석을 풀고 data-ad-slot="0000000000" 만 애드센스 광고 단위 ID로 바꾸면 표시됩니다.
-  <ins class="adsbygoogle" style="display:block" data-ad-client="{ADSENSE_CLIENT}" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
-  <script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script>
-  -->
   <a class="adslot-in" href="{href}">
     <span class="adslot-tag">{kicker}</span>
     <span class="adslot-copy"><b>{title}</b><span>{text}</span></span>
@@ -1572,6 +1724,8 @@ def guide_page(out_root: Path, g: dict, base: str) -> Path:
         body_html = body_html.replace("<!-- @FAQ -->", deal_box + faq_html)
     elif deal_box:
         body_html += "\n" + deal_box
+    # v88: 표에서 값을 비교해 결정한 직후(두 번째 표 뒤)에 한 번만 예약 CTA 를 둔다.
+    body_html = inject_table_cta(body_html, table_cta(g))
     body_html = inject_mid_ad(
         body_html,
         ad_slot(
@@ -1656,7 +1810,7 @@ def guide_page(out_root: Path, g: dict, base: str) -> Path:
 
 <div class="pg-body">
   <div class="wrap">
-{share_row('guide')}
+{share_row('guide', extra=thread_kit(g, base))}
 {cont_bar('가이드', g['navTitle'], '/guides/' + slug, g.get('image') or '')}
     <div class="pg-grid">
       <article class="doc">
@@ -1673,7 +1827,7 @@ def guide_page(out_root: Path, g: dict, base: str) -> Path:
 {guide_stays_box(g)}
 {guide_next(g)}
 {guide_actions(g)}
-{share_row('guide')}
+{share_row('guide', extra=thread_kit(g, base))}
 {cta_band('../', g.get('ctaTitle', '이 글의 계산, 내 일정으로 해보기'), g.get('ctaText', '인원과 지역을 넣으면 항공·숙소·투어·eSIM까지 같은 기준으로 총액을 계산합니다.'), tour=_cta_tour(g), coupons=True)}
   </div>
 </div>
@@ -6391,14 +6545,26 @@ def coupons_page(out_root: Path, base: str) -> Path:
 
 
 def _urlset(rows, b: str) -> str:
-    items = "\n".join(
-        f"  <url><loc>{u}</loc><lastmod>{TODAY.isoformat()}</lastmod><changefreq>{c}</changefreq><priority>{p}</priority></url>"
-        for u, p, c in rows
-    )
+    """rows: (url, priority, changefreq) 또는 (url, priority, changefreq, lastmod).
+
+    v88: lastmod 는 그 페이지의 실제 갱신일을 넘긴다. 빌드한 날짜를 320 URL 에 일괄로
+    찍으면 구글이 lastmod 신호를 무시하므로, 가이드는 guides.json 의 updated,
+    도시 허브는 그 허브에 속한 가이드의 최신 updated 를 쓴다.
+    """
+    items = []
+    for row in rows:
+        if len(row) == 4:
+            u, p, c, lm = row
+        else:
+            u, p, c = row
+            lm = TODAY.isoformat()
+        items.append(
+            f"  <url><loc>{u}</loc><lastmod>{lm}</lastmod><changefreq>{c}</changefreq><priority>{p}</priority></url>"
+        )
     xml = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        f"{items}\n</urlset>\n"
+        f"{chr(10).join(items)}\n</urlset>\n"
     )
     return clean_site_urls(xml, b)
 
@@ -6414,9 +6580,24 @@ def write_sitemap(out_root: Path, base: str):
     b = base.rstrip("/")
     root_rows = [(f"{b}/", "1.0", "weekly")]
     cities_rows = [(f"{b}/cities/", "0.9", "weekly")]
-    hubs_rows = [(f"{b}/{h['slug']}.html", "0.9", "weekly") for h in hub_list()]
-    guides_head = [(f"{b}/guides/", "0.9", "weekly")]
-    guides_rows = [(f"{b}/guides/{g['slug']}.html", "0.8", "monthly") for g in GUIDES_LIST]
+    # v88: 허브 lastmod = 그 도시 가이드 중 가장 최건 updated
+    hub_lm: dict = {}
+    for _g in GUIDES_LIST:
+        _hub = guide_extra(_g["slug"]).get("hub")
+        _d = (_g.get("updated") or "").strip()
+        if _hub and _d and _d > hub_lm.get(_hub, ""):
+            hub_lm[_hub] = _d
+    hubs_rows = [
+        (f"{b}/{h['slug']}.html", "0.9", "weekly", hub_lm.get(h["slug"], TODAY.isoformat()))
+        for h in hub_list()
+    ]
+    guide_lm = max(((g.get("updated") or "") for g in GUIDES_LIST), default="") or TODAY.isoformat()
+    guides_head = [(f"{b}/guides/", "0.9", "weekly", guide_lm)]
+    guides_rows = [
+        (f"{b}/guides/{g['slug']}.html", "0.8", "monthly",
+         (g.get("updated") or "").strip() or TODAY.isoformat())
+        for g in GUIDES_LIST
+    ]
     tool_rows = [
         (f"{b}/exchange.html", "0.8", "monthly"),
         (f"{b}/quiz.html", "0.9", "monthly"),
@@ -6513,6 +6694,10 @@ def write_assets(style: str, out_root: Path):
     js85 = CONTENT / "v85.js"
     if js85.exists():
         shutil.copy2(js85, out_root / "assets" / "tp-v85.js")
+    # v88: 가이드 스레드 퍼가기 문구 복사
+    js88 = CONTENT / "v88.js"
+    if js88.exists():
+        shutil.copy2(js88, out_root / "assets" / "tp-v88.js")
     # v73: 홈 인라인 스크립트를 분리한 assets/tp-home.js (build.py 가 생성) 도 함께 배포
     for _n in ("tp-home.js", "tp-home-search.js", "tp-frag.js"):
         js73 = ROOT / "assets" / _n
@@ -6613,6 +6798,7 @@ def check_links(out_root: Path) -> int:
 def main():
     global SPRITE, TOTAL, TOURS, ESSENTIALS, GUIDES_LIST, CAT_NOTE
     global RESTAURANTS, GIFTS, TRIPCOM, EXTRA, KLOOK, PACKAGES, STAYS, SEASON_IDS
+    global ADS_CFG
 
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(ROOT), help="출력 디렉터리 (기본: tour_hub)")
@@ -6625,6 +6811,7 @@ def main():
     out_root.mkdir(parents=True, exist_ok=True)
 
     style, SPRITE = template_parts()
+    ADS_CFG = load_adsense_cfg()
     tours = load_json("tours.json")
     TOTAL = len(tours["tours"])
     TOURS = tours["tours"]

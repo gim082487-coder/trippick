@@ -4,7 +4,7 @@
     python3 tools/verify_v62.py
 
 검사
-1. 홈 HTML 에 인라인 <style> 이 없다(외부 assets/site.css?v=62 하나로 통일)
+1. 홈 HTML 에 인라인 <style> 이 없다(외부 assets/site.css?v=63 하나로 통일)
 2. 홈 HTML 이 1.4MB 미만이고, script/style/pre/textarea 밖에 들여쓰기·빈 줄이 없다(compact_html)
 3. 코스 칩 21개(.pick-idx .pidx) + aria-current 1개 + 각 칩이 실제 패널 id 를 가리킨다
 4. template.html 에 .panel-hero>picture>img 규칙이 있다(히어로 1000px 이미지 회귀 방지)
@@ -35,7 +35,7 @@ css = (OUT / "assets" / "site.css").read_text(encoding="utf-8")
 # 1. 인라인 스타일 없음(남은 <style> 은 <noscript> 안의 panel 폴백뿐)
 styles = re.findall(r"<style[^>]*>", index)
 check(len(styles) <= 1, f"홈 인라인 <style> {len(styles)}개(기대 1 이하: noscript 폴백)")
-check('href="assets/site.css?v=62"' in index, "홈이 assets/site.css?v=62 를 링크")
+check('href="assets/site.css?v=63"' in index, "홈이 assets/site.css?v=63 를 링크")
 
 # 2. 크기·들여쓰기
 size = len(index.encode())

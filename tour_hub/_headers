@@ -1,4 +1,4 @@
-# 트립픽 — Cloudflare Pages 정적 자원 캐시 정책 (v22)
+# 트립픽 — Cloudflare Pages 정적 자원 캐시 정책 (v22 → v88: X-Robots-Tag 명시)
 # ------------------------------------------------------------------
 # Cloudflare Pages 는 매칭되는 규칙의 헤더를 "합쳐서" 보냅니다(덮어쓰지 않음).
 # 그래서 넓은 규칙(/*)을 먼저 쓰고, 좁은 규칙에서 `! Cache-Control` 로 떼어낸 뒤
@@ -13,6 +13,11 @@
 /*
   Cache-Control: public, max-age=0, must-revalidate
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: index, follow
+
+# 1-1) v88: 사이트맵 XML 은 색인 대상이 아니라 ‘링크를 따라라’만 남긴다
+/sitemap*.xml
+  X-Robots-Tag: noindex, follow
 
 # 2) CSS·JS — 1일
 /assets/*

@@ -3,7 +3,7 @@
 
     python3 tools/verify_v54.py
 
-1. 가이드 200편 · sitemap 147 URL · lastmod 2026-11-25(KST)
+1. 가이드 200편 · sitemap 147 URL · lastmod 가이드별 갱신일(KST)
 2. 신규 3편 — 본문 2,200자 이상, Article·BreadcrumbList·FAQPage·Organization,
    히어로 1200×800·OG 1200×630·WebP 480/720/960, FAQ 4문항 이상, 도구 바, 제휴 카드 3개, 표 5개 이상
 3. 신규 ↔ 기존 양방향 related, guide_extra(지역·요약·확인값), photo_credits, seoTitle 60자 이하
@@ -27,7 +27,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 OUT = ROOT.parent / "deploy_site"
 SITE = "https://trippick.pages.dev"
-LASTMOD = "2026-12-02"
+# v88: lastmod 는 이제 가이드별 실제 갱신일이다(빌드일 일괄 아님) → 아래 검사로 대체
 ACTION = ROOT.parent.parent / "scheduled-actions" / "🔍-구글-서치콘솔-색인-요청-재시도" / "action.md"
 
 NEW = ["japan-mounjaro-injection-guide", "guam-4n5d-course", "hawaii-oahu-5n7d-course"]
@@ -210,7 +210,11 @@ def main():
     locs = re.findall(r"<loc>([^<]+)</loc>", sm_out)
     lastmods = set(re.findall(r"<lastmod>([^<]+)</lastmod>", sm_out))
     check(len(locs) == 320, f"sitemap {len(locs)} URL (기대 320)")
-    check(locs and lastmods == {LASTMOD}, f"lastmod {sorted(lastmods)} (기대 {LASTMOD})")
+    _today = __import__("datetime").datetime.now(__import__("zoneinfo").ZoneInfo("Asia/Seoul")).date().isoformat()
+    _bad = [d for d in lastmods if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) or d > _today]
+    _gdates = {g["updated"] for g in json.loads((DATA / "guides.json").read_text(encoding="utf-8"))["guides"]}
+    check(locs and not _bad and lastmods <= _gdates | {_today},
+          f"lastmod {len(lastmods)}종(가이드 갱신일 기준·미래/형식 오류 {len(_bad)})")
     for slug in NEW:
         check(f"{SITE}/guides/{slug}" in locs, f"sitemap 에 /guides/{slug} 없음")
     check(sorted(re.findall(r"<loc>([^<]+)</loc>", read(ROOT / "sitemap.xml"))) == sorted(re.findall(r"<loc>([^<]+)</loc>", sm_out)), "build.py 산출과 build_pages 산출 sitemap 불일치")
