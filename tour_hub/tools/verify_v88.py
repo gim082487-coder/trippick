@@ -6,9 +6,9 @@
     python3 tools/verify_v88.py
 
 검사 항목
- 1. 규모 — 가이드 272 · 사이트맵 320 · HTML 323 · 투어 179 · 필수품 65 (v87 과 동일)
- 2. 스레드 퍼가기 — 272편 전부 threads.com/intent/post 링크 · UTM · 500자 이하 · 요약 문구
- 3. 표 직후 CTA — 272편 전부 1개 · 두 번째 표 뒤 · 제휴 표기
+ 1. 규모 — 가이드 276 · 사이트맵 324 · HTML 327 · 투어 179 · 필수품 65 (v87 과 동일)
+ 2. 스레드 퍼가기 — 276편 전부 threads.com/intent/post 링크 · UTM · 500자 이하 · 요약 문구
+ 3. 표 직후 CTA — 276편 전부 1개 · 두 번째 표 뒤 · 제휴 표기
  4. 사이트맵 lastmod — 가이드는 guides.json updated, 허브는 그 도시 가이드 최신값
  5. _headers — X-Robots-Tag index, follow + 사이트맵 noindex, 배포본 일치
  6. 광고 스위치 — adsense.enabled=false 면 ins.adsbygoogle 없음(내부 추천 배너만), ads.txt 존재
@@ -51,12 +51,12 @@ gf = {g["slug"]: g for g in guides}
 by = {g["slug"]: read(OUT / "guides" / f"{g['slug']}.html") for g in guides}
 
 print("[1] 규모")
-check(len(guides) == 272, f"가이드 {len(guides)}편 (기대 272)")
+check(len(guides) == 276, f"가이드 {len(guides)}편 (기대 276)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 320 and len(set(locs)) == 320, f"sitemap {len(locs)} URL (기대 320, 중복 0)")
+check(len(locs) == 324 and len(set(locs)) == 324, f"sitemap {len(locs)} URL (기대 324, 중복 0)")
 htmls = list(OUT.rglob("*.html"))
-check(len(htmls) == 323, f"HTML {len(htmls)}개 (기대 323)")
+check(len(htmls) == 327, f"HTML {len(htmls)}개 (기대 327)")
 
 print("[2] 스레드 퍼가기")
 no_kit, bad_intent, too_long, no_text, no_utm = [], [], [], [], []

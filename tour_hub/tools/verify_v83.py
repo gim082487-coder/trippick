@@ -75,15 +75,15 @@ NEW = [
 ]
 
 print("[1] 규모")
-check(len(guides) == 272, f"가이드 {len(guides)}편 (기대 272)")
+check(len(guides) == 276, f"가이드 {len(guides)}편 (기대 276)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 320 and len(set(locs)) == 320, f"sitemap {len(locs)} URL 중복 0 (기대 320)")
+check(len(locs) == 324 and len(set(locs)) == 324, f"sitemap {len(locs)} URL 중복 0 (기대 324)")
 idx = ET.fromstring(read(OUT / "sitemap-index.xml"))
 parts = [e.text for e in idx.findall("sm:sitemap/sm:loc", NS)]
 tot = sum(len(re.findall(r"<loc>", read(OUT / p.rsplit("/", 1)[-1]))) for p in parts)
-check(len(parts) == 3 and tot == 320, f"sitemap-index {len(parts)}분할 합계 {tot}")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 273, "sitemap-guides 273")
+check(len(parts) == 3 and tot == 324, f"sitemap-index {len(parts)}분할 합계 {tot}")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 277, "sitemap-guides 277")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 32, "sitemap-hubs 32")
 
 print("[2] 신규 8편")
@@ -142,8 +142,8 @@ check(not missed, f"기존 {len(back_map)}편 → 신규 역링크 (없는 것 {
 front = [s for s, t in back_map.items() if t in (by_slug[s].get("related") or [])[:5]]
 check(len(front) == len(back_map), f"역링크가 related 앞 5개 안 ({len(front)}/{len(back_map)})")
 gi = read(OUT / "guides" / "index.html")
-check("가이드 272편" in gi, "/guides/ 272편 표기")
-check("272편" in home, "홈 가이드 수 표기 266편")
+check("가이드 276편" in gi, "/guides/ 276편 표기")
+check("276편" in home, "홈 가이드 수 표기 266편")
 
 print("[6] 서치콘솔 action.md")
 act = read(ACT)
