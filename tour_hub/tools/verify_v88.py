@@ -152,8 +152,8 @@ print("[5] _headers")
 hdrs = read(OUT / "_headers")
 src_hdrs = read(ROOT / "_headers")
 check("X-Robots-Tag: index, follow" in hdrs, "_headers 에 X-Robots-Tag: index, follow")
-check(re.search(r"/sitemap\*\.xml\s*\n\s*X-Robots-Tag: noindex, follow", hdrs) is not None,
-      "사이트맵 XML 은 noindex, follow")
+check(re.search(r"/sitemap\*\.xml[^\n]*\n(?:[ \t]+![^\n]*\n)?[ \t]+X-Robots-Tag: noindex, follow", hdrs) is not None,
+      "사이트맵 XML 은 상속 헤더를 떼고 noindex, follow")
 check(hdrs == src_hdrs, "배포본 _headers = tour_hub/_headers")
 
 print("[6] 광고 스위치")

@@ -804,12 +804,15 @@ def _deal_picks(g: dict):
     return ([], ess) if destless else (tours, ess)
 
 
-def product_cards(guide: dict) -> str:
+def product_cards(guide: dict, skip: str = "") -> str:
+    """v88: skip 은 표 직후 상자에 올린 상품 — 같은 상품이 바로 옆 사이드에 또 뜨지 않게 뺀다."""
     rows = []
     tours = {t["id"]: t for t in TOURS}
     ess = {e["id"]: e for e in ESSENTIALS}
 
     for pid in guide.get("tours", [])[:3]:
+        if pid == skip:
+            continue
         t = tours.get(pid)
         if not t:
             continue
@@ -825,6 +828,8 @@ def product_cards(guide: dict) -> str:
       </a>"""
         )
     for pid in guide.get("essentials", [])[:2]:
+        if pid == skip:
+            continue
         e = ess.get(pid)
         if not e:
             continue
@@ -1023,39 +1028,49 @@ def thread_kit(g: dict, base: str) -> str:
 TABLE_CTA_RE = re.compile(r"</table>\s*</div>\s*</div>", re.I)
 
 
-def table_cta(g: dict) -> str:
-    """표 직후에 둘 상품 — 사이드 카드에 이미 뜨는 상품과 겹치지 않게 고른다.
+def table_pick(g: dict):
+    """표 직후 상자에 올릴 상품 1건 → (pick, kind). 없으면 (None, "").
 
-    사이드 ‘함께 예약하면 좋은 상품’은 tours 앞 3개·필수품 앞 2개를 쓰므로, 그 뒤에 있는
-    상품을 먼저 쓰고, 남는 상품이 없을 때만 두 번째 상품으로 돌아간다.
-    가격·할인율은 tours.json·essentials.json 의 정가/판매가 그대로다(수치를 만들지 않는다).
+    사이드 ‘함께 예약하면 좋은 상품’(tours[:3] + essentials[:2])에 없는 상품을 먼저 쓴다.
+    그래도 남는 상품이 없는 글(투어 2 + 필수품 2 같은 구성)은 두 번째 상품을 쓰고,
+    guide_page 가 사이드에서 그 상품을 빼 겹쳐 보이지 않게 한다(product_cards(skip=...)).
     """
     tours, ess = _deal_picks(g)
-    pick, kind = None, ""
-    rest_t = tours[3:]
-    rest_e = ess[2:]
+    shown_t = set((g.get("tours") or [])[:3])
+    shown_e = set((g.get("essentials") or [])[:2])
+    rest_t = [t for t in tours if t["id"] not in shown_t]
+    rest_e = [e for e in ess if e["id"] not in shown_e]
     if rest_t:
-        pick, kind = rest_t[0], "tour"
-    elif rest_e:
-        pick, kind = rest_e[0], "ess"
-    elif len(tours) > 1:
-        pick, kind = tours[1], "tour"
-    elif tours:
-        pick, kind = tours[0], "tour"
-    elif ess:
-        pick, kind = ess[0], "ess"
+        return rest_t[0], "tour"
+    if rest_e:
+        return rest_e[0], "ess"
+    if len(tours) > 1:
+        return tours[1], "tour"
+    if tours:
+        return tours[0], "tour"
+    if ess:
+        return ess[0], "ess"
+    return None, ""
+
+
+def table_cta(g: dict) -> str:
+    pick, kind = table_pick(g)
+    return table_cta_html(pick, kind)
+
+
+def table_cta_html(pick, kind: str) -> str:
+    """pick 상품으로 표 직후 상자 HTML — 가격·할인율은 데이터의 정가/판매가 그대로."""
     if not pick:
         return ""
     if kind == "tour":
         title, price_html = pick["title"], _price_html(pick.get("price"), pick.get("sale"))
         href, go, hook = pick["url"], _tour_cta(pick), _tour_hook(pick)
         kick = pick.get("type") or "투어"
-        label = f"{go} · {title[:36]}"
     else:
         title, price_html = pick["name"], _price_html(pick.get("listPrice"), pick["price"], suffix="")
         href, go, hook = _ess_link(pick), _ess_cta(pick), _ess_hook(pick)
         kick = pick.get("categoryLabel") or "준비물"
-        label = f"{go} · {title[:36]}"
+    label = f"{go} · {title[:36]}"
     h = f'<span class="tcta-h">{esc(hook)}</span>' if hook else ""
     return f"""<div class="tcta" id="tp-table-cta" aria-label="표에서 비교한 상품 예약">
   <div class="tcta-in">
@@ -1695,6 +1710,10 @@ def guide_page(out_root: Path, g: dict, base: str) -> Path:
     body_html = read(GUIDES / f"{slug}.html")
     body_html, toc_html, _chars, read_min = auto_toc(body_html)
     g["read"] = read_min
+    _tcta_pick, _tcta_kind = table_pick(g)
+    _n_prod = len([x for x in (g.get("tours") or []) if x]) + len([x for x in (g.get("essentials") or []) if x])
+    # 상품이 4개 이상일 때만 사이드에서 한 장을 빼도 2장이 남는다(v84 검사: 사이드 2장 이상)
+    _skip = _tcta_pick["id"] if (_tcta_pick and _n_prod >= 4) else ""
 
     # v38: guides.json 의 faq 배열 한 곳에서 화면 FAQ 와 FAQPage JSON-LD 를 같이 만든다
     faq_json = ""
@@ -1725,7 +1744,7 @@ def guide_page(out_root: Path, g: dict, base: str) -> Path:
     elif deal_box:
         body_html += "\n" + deal_box
     # v88: 표에서 값을 비교해 결정한 직후(두 번째 표 뒤)에 한 번만 예약 CTA 를 둔다.
-    body_html = inject_table_cta(body_html, table_cta(g))
+    body_html = inject_table_cta(body_html, table_cta_html(_tcta_pick, _tcta_kind))
     body_html = inject_mid_ad(
         body_html,
         ad_slot(
@@ -1819,7 +1838,7 @@ def guide_page(out_root: Path, g: dict, base: str) -> Path:
 {body_html}
       </article>
       <aside class="pg-side">
-{product_cards(g)}
+{product_cards(g, skip=_skip)}
 {related_guides(g)}
 {side_common('../')}
       </aside>
