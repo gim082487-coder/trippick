@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""v91 검증 — 고검색량 가이드 6편(306→312편·사이트맵 360).
+"""v91 검증 — 고검색량 가이드 6편(306→320편·사이트맵 360).
 
     python3 build.py
     python3 build_pages.py --out ../deploy_site --base https://trippick.pages.dev --check-links
@@ -10,7 +10,7 @@
  2. 신규 6편 — 본문 4,000자 이상 · 표 14개 이상 · h2 9개 이상 · FAQ 5문항 · 인라인 제휴 7건 이상
  3. 데이터 — tours 2+ · essentials 2+ · 없는 상품 ID 0 · related 6편 이상 양방향 · toolHub
  4. 화면 — 히어로 1200×800 + WebP 480/720/960 + OG 1200×630 · v85 CRO 레이어 · v88 퍼가기
- 5. 사이트맵·표기 — 6편 URL 포함, /guides/ 312편, 홈 312편
+ 5. 사이트맵·표기 — 6편 URL 포함, /guides/ 320편, 홈 320편
  6. 확인값 — 각 편 핵심 숫자(요금·시각)가 본문에 있는지
 """
 from __future__ import annotations
@@ -77,14 +77,14 @@ tours = {t["id"]: t for t in load("tours.json")["tours"]}
 ess = {e["id"] for e in load("essentials.json")["products"]}
 
 print("[1] 규모")
-check(len(guides) == 312, f"가이드 {len(guides)}편 (기대 312)")
+check(len(guides) == 320, f"가이드 {len(guides)}편 (기대 312)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 360 and len(set(locs)) == 360, f"sitemap {len(locs)} URL (기대 360, 중복 0)")
+check(len(locs) == 368 and len(set(locs)) == 368, f"sitemap {len(locs)} URL (기대 360, 중복 0)")
 check(len(tours) == 179, f"제휴 투어 {len(tours)}건 유지 (기대 179)")
 check(len(ess) == 65, f"필수품 {len(ess)}건 유지 (기대 65)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 313, "sitemap-guides 313")
-check(len(list(OUT.rglob("*.html"))) == 363, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 363)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 321, "sitemap-guides 313")
+check(len(list(OUT.rglob("*.html"))) == 371, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 363)")
 
 print("[2] 신규 6편 — 본문·표·FAQ·제휴")
 for slug in NEW:
@@ -156,13 +156,13 @@ missing = [s for s in NEW if f"{SITE}/guides/{s}" not in locs]
 check(not missing, f"사이트맵 누락 {len(missing)}편 {missing[:3]}")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
 home = read(OUT / "index.html")
-check("312편" in gi, "/guides/ 312편 표기")
-check("312편" in home, "홈 312편 표기")
+check("320편" in gi, "/guides/ 320편 표기")
+check("320편" in home, "홈 320편 표기")
 size = (OUT / "index.html").stat().st_size
 check(size <= 993280, f"홈 index.html {size:,}B (970KB 이하)")
 idx = json.loads(read(OUT / "search_index.json") or "{}").get("items", [])
 cnt = sum(1 for x in idx if x.get("k") == "guide")
-check(cnt == 312, f"검색 색인 가이드 {cnt}건 (기대 312)")
+check(cnt == 320, f"검색 색인 가이드 {cnt}건 (기대 312)")
 
 print()
 if fails:
@@ -170,4 +170,4 @@ if fails:
     for f in fails:
         print("  -", f)
     raise SystemExit(1)
-print("[verify_v91] PASS — 가이드 312편 · 신규 6편 본문·표·FAQ·제휴·이미지·역링크 전수 통과")
+print("[verify_v91] PASS — 가이드 320편 · 신규 6편 본문·표·FAQ·제휴·이미지·역링크 전수 통과")

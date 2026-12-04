@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""v84 검증 — 가이드 312편 전수 제휴 세팅(투어 카드·준비물 카드·본문 인라인 7건 이상).
+"""v84 검증 — 가이드 320편 전수 제휴 세팅(투어 카드·준비물 카드·본문 인라인 7건 이상).
 
     python3 build.py
     python3 build_pages.py --out ../deploy_site --base https://trippick.pages.dev --check-links
@@ -61,11 +61,11 @@ tours = {t["id"] for t in load("tours.json")["tours"]}
 ess = {e["id"] for e in load("essentials.json")["products"]}
 
 print("[1] 규모")
-check(len(guides) == 312, f"가이드 {len(guides)}편 (기대 312)")
+check(len(guides) == 320, f"가이드 {len(guides)}편 (기대 312)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 360 and len(set(locs)) == 360, f"sitemap {len(locs)} URL (기대 360, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 313, "sitemap-guides 313")
+check(len(locs) == 368 and len(set(locs)) == 368, f"sitemap {len(locs)} URL (기대 360, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 321, "sitemap-guides 313")
 check(len(tours) == 179, f"제휴 상품 {len(tours)}건 유지 (기대 179)")
 check(len(ess) == 65, f"필수품 {len(ess)}건 유지 (기대 65)")
 
@@ -78,7 +78,9 @@ EXEMPT_TOURS = {"macau-cotai-strip-free-shuttle-gondola-guide",
                 "swiss-interlaken-grindelwald-first-guide", "incheon-airport-terminal1-vs-terminal2-guide",
                 "maldives-resort-transfer-budget", "norway-fjords-flam-bergen-oslo-course",
                 "canada-banff-rockies-course", "palawan-el-nido-coron-course",
-                "vietnam-phu-quoc-hon-thom-safari-guide"}
+                "vietnam-phu-quoc-hon-thom-safari-guide",
+                # v92: 암스테르담은 카탈로그에 도시 허브·투어 상품이 없어 본문·필수품으로만 구성한다(중립 처리).
+                "amsterdam-canal-cruise-anne-frank-vangogh-guide"}
 short_t = [(g["slug"], len(g.get("tours") or [])) for g in guides
            if len(g.get("tours") or []) < 2 and g["slug"] not in EXEMPT_TOURS]
 short_e = [(g["slug"], len(g.get("essentials") or [])) for g in guides if len(g.get("essentials") or []) < 2]
@@ -165,4 +167,4 @@ if fails:
     for f in fails:
         print("  -", f)
     raise SystemExit(1)
-print("[verify_v84] PASS — 가이드 312편 전수 tours 2+ · essentials 2+ · 본문 제휴 7+ · sponsored 누락 0")
+print("[verify_v84] PASS — 가이드 320편 전수 tours 2+ · essentials 2+ · 본문 제휴 7+ · sponsored 누락 0")

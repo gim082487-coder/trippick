@@ -33,7 +33,7 @@
   "aff": 10,
   "per": 478,
   "h2": 8,
-  "indeg": 33
+  "indeg": 32
  },
  {
   "file": "airport-lounge-card-guide.html",
@@ -48,6 +48,18 @@
   "indeg": 8
  },
  {
+  "file": "amsterdam-canal-cruise-anne-frank-vangogh-guide.html",
+  "slug": "amsterdam-canal-cruise-anne-frank-vangogh-guide",
+  "title": "암스테르담 반고흐 25유로·안네프랑크 16.50유로 예약·운하크루즈 2026 | 트립픽",
+  "h1": "암스테르담, 예약 두 개와 배 한 척",
+  "desc": "암스테르담 반고흐 미술관(25유로·온라인 시간지정·12월 09:00~17:00), 안네 프랑크의 집(16.50유로·화요일 10시 6주 전 오픈·당일 판매 없음), 운하 크루즈 13.50유로부터, GVB 1일권 10유로, 12월 일몰 16:29까지 2026-12-04 확인값.",
+  "chars": 5183,
+  "aff": 9,
+  "per": 576,
+  "h2": 10,
+  "indeg": 17
+ },
+ {
   "file": "aomori-hakodate-tohoku-winter-course.html",
   "slug": "aomori-hakodate-tohoku-winter-course",
   "title": "아오모리·하코다테 3박4일 — 신칸센 24,200엔·패스 40,000엔·로프웨이 1,800엔 | 트립픽",
@@ -57,7 +69,7 @@
   "aff": 14,
   "per": 384,
   "h2": 9,
-  "indeg": 7
+  "indeg": 6
  },
  {
   "file": "autumn-travel-destinations.html",
@@ -117,7 +129,7 @@
   "aff": 10,
   "per": 327,
   "h2": 7,
-  "indeg": 20
+  "indeg": 19
  },
  {
   "file": "bangkok-3n4d-budget.html",
@@ -153,7 +165,7 @@
   "aff": 10,
   "per": 475,
   "h2": 14,
-  "indeg": 10
+  "indeg": 9
  },
  {
   "file": "bangkok-airport.html",
@@ -165,7 +177,7 @@
   "aff": 10,
   "per": 305,
   "h2": 6,
-  "indeg": 20
+  "indeg": 18
  },
  {
   "file": "bangkok-ayutthaya-floating-market-guide.html",
@@ -180,6 +192,18 @@
   "indeg": 5
  },
  {
+  "file": "bangkok-chatuchak-weekend-market-shopping-guide.html",
+  "slug": "bangkok-chatuchak-weekend-market-shopping-guide",
+  "title": "방콕 짜뚜짝 주말시장 영업시간·MRT 깜팽펫 2번 출구·구역 지도 2026 | 트립픽",
+  "h1": "짜뚜짝, 토·일 09:00~18:00에 도는 법",
+  "desc": "방콕 짜뚜짝 주말시장 운영시간(토·일 09:00~18:00, 금 18:00~24:00 도매, 수·목 화훼), MRT 깜팽펫역 2번 출구·짜뚜짝공원역 1번, 27개 구역별 품목, 시계탑 약속 장소, 12월 일몰 17:48까지 2026-12-04 확인값.",
+  "chars": 4997,
+  "aff": 11,
+  "per": 454,
+  "h2": 10,
+  "indeg": 15
+ },
+ {
   "file": "bangkok-icon-siam-jodd-fairs-nightmarket-guide.html",
   "slug": "bangkok-icon-siam-jodd-fairs-nightmarket-guide",
   "title": "방콕 아이콘시암·쩟페어 야시장 2026 | 트립픽",
@@ -189,7 +213,7 @@
   "aff": 12,
   "per": 402,
   "h2": 13,
-  "indeg": 17
+  "indeg": 18
  },
  {
   "file": "bangkok-pattaya-3n5d-course-budget.html",
@@ -221,7 +245,7 @@
   "title": "방콕 왓아룬 야경·차오프라야 디너크루즈 가격 비교 2026 | 트립픽",
   "h1": "왓아룬 야경과 차오프라야 디너크루즈",
   "desc": "방콕 왓아룬(200바트·08:00~18:00·조명 18:30) 야경 포인트와 차오프라야 디너크루즈 5종을 비교했습니다. 프린세스 위층 1,400바트, 화이트오키드 21,041원부터 사프란 139,070원, 마하나콘 1,000~1,200바트까지 2026-12-04 확인값.",
-  "chars": 5414,
+  "chars": 5408,
   "aff": 12,
   "per": 451,
   "h2": 14,
@@ -321,7 +345,7 @@
   "aff": 10,
   "per": 304,
   "h2": 6,
-  "indeg": 15
+  "indeg": 14
  },
  {
   "file": "canada-banff-rockies-course.html",
@@ -429,7 +453,7 @@
   "aff": 13,
   "per": 369,
   "h2": 6,
-  "indeg": 38
+  "indeg": 39
  },
  {
   "file": "da-nang-hoian-grab-vs-charter-car-price-guide.html",
@@ -501,7 +525,7 @@
   "aff": 15,
   "per": 468,
   "h2": 9,
-  "indeg": 22
+  "indeg": 21
  },
  {
   "file": "danang-hoian-rainy.html",
@@ -549,7 +573,7 @@
   "aff": 14,
   "per": 385,
   "h2": 10,
-  "indeg": 8
+  "indeg": 6
  },
  {
   "file": "eastern-europe-prague-vienna-budapest.html",
@@ -561,7 +585,7 @@
   "aff": 15,
   "per": 299,
   "h2": 7,
-  "indeg": 12
+  "indeg": 11
  },
  {
   "file": "egypt-cairo-luxor-tour-guide.html",
@@ -585,7 +609,7 @@
   "aff": 9,
   "per": 738,
   "h2": 11,
-  "indeg": 82
+  "indeg": 81
  },
  {
   "file": "esim-roaming-insurance-guide.html",
@@ -597,7 +621,7 @@
   "aff": 9,
   "per": 564,
   "h2": 8,
-  "indeg": 18
+  "indeg": 19
  },
  {
   "file": "eu-west-4countries-10d.html",
@@ -609,7 +633,7 @@
   "aff": 14,
   "per": 214,
   "h2": 5,
-  "indeg": 17
+  "indeg": 15
  },
  {
   "file": "europe-christmas-market-winter-course.html",
@@ -633,7 +657,7 @@
   "aff": 9,
   "per": 432,
   "h2": 8,
-  "indeg": 55
+  "indeg": 56
  },
  {
   "file": "europe-night-train-ryanair-guide.html",
@@ -657,7 +681,7 @@
   "aff": 14,
   "per": 414,
   "h2": 8,
-  "indeg": 36
+  "indeg": 35
  },
  {
   "file": "europe-shopping-tax-refund.html",
@@ -669,7 +693,7 @@
   "aff": 9,
   "per": 414,
   "h2": 6,
-  "indeg": 22
+  "indeg": 21
  },
  {
   "file": "europe-switzerland-italy-rail-luggage-guide.html",
@@ -681,7 +705,7 @@
   "aff": 14,
   "per": 405,
   "h2": 8,
-  "indeg": 5
+  "indeg": 4
  },
  {
   "file": "europe-train-eurail-vs-point.html",
@@ -693,7 +717,7 @@
   "aff": 14,
   "per": 363,
   "h2": 7,
-  "indeg": 50
+  "indeg": 51
  },
  {
   "file": "flight-cheap-booking-baggage.html",
@@ -849,7 +873,7 @@
   "aff": 10,
   "per": 298,
   "h2": 6,
-  "indeg": 20
+  "indeg": 19
  },
  {
   "file": "goldcoast-brisbane-4n5d-course.html",
@@ -921,7 +945,7 @@
   "aff": 10,
   "per": 410,
   "h2": 7,
-  "indeg": 20
+  "indeg": 19
  },
  {
   "file": "hakone-kawaguchiko-fuji-onsen-course.html",
@@ -1005,7 +1029,7 @@
   "aff": 10,
   "per": 473,
   "h2": 14,
-  "indeg": 12
+  "indeg": 10
  },
  {
   "file": "hongkong-christmas-newyear-fireworks-guide.html",
@@ -1017,7 +1041,7 @@
   "aff": 10,
   "per": 519,
   "h2": 7,
-  "indeg": 5
+  "indeg": 8
  },
  {
   "file": "hongkong-disneyland-ticket-premier-access-guide.html",
@@ -1041,7 +1065,7 @@
   "aff": 14,
   "per": 457,
   "h2": 10,
-  "indeg": 24
+  "indeg": 25
  },
  {
   "file": "hongkong-macau-ferry-turbojet-cotai-guide.html",
@@ -1053,7 +1077,7 @@
   "aff": 13,
   "per": 380,
   "h2": 10,
-  "indeg": 11
+  "indeg": 7
  },
  {
   "file": "hongkong-octopus-ael-guide.html",
@@ -1065,7 +1089,19 @@
   "aff": 10,
   "per": 452,
   "h2": 6,
-  "indeg": 13
+  "indeg": 14
+ },
+ {
+  "file": "hongkong-victoria-peak-tram-nightview-guide.html",
+  "slug": "hongkong-victoria-peak-tram-nightview-guide",
+  "title": "홍콩 피크트램 요금 82홍콩달러·스카이테라스428 182·일몰 17:38 2026 | 트립픽",
+  "h1": "빅토리아 피크, 트램과 428에서 야경 보는 시간",
+  "desc": "홍콩 빅토리아 피크 트램(편도 HK$82·왕복 HK$116)과 스카이테라스 428(세트 왕복 HK$182), 운영시간 07:30~23:00·428 08:30~22:00, 12월 일몰 17:38, 버스 15번 HK$13, 스타페리 HK$5까지 2026-12-04 확인값.",
+  "chars": 5440,
+  "aff": 11,
+  "per": 495,
+  "h2": 12,
+  "indeg": 14
  },
  {
   "file": "hotel-booking-timing-refund-tips.html",
@@ -1125,7 +1161,7 @@
   "aff": 12,
   "per": 395,
   "h2": 15,
-  "indeg": 7
+  "indeg": 5
  },
  {
   "file": "incheon-yeongjongdo-2d.html",
@@ -1161,7 +1197,7 @@
   "aff": 10,
   "per": 277,
   "h2": 7,
-  "indeg": 21
+  "indeg": 20
  },
  {
   "file": "italy-florence-uffizi-duomo-ticket-guide.html",
@@ -1173,7 +1209,7 @@
   "aff": 12,
   "per": 394,
   "h2": 14,
-  "indeg": 1
+  "indeg": 2
  },
  {
   "file": "italy-rome-florence-venice.html",
@@ -1545,7 +1581,7 @@
   "aff": 10,
   "per": 468,
   "h2": 7,
-  "indeg": 11
+  "indeg": 12
  },
  {
   "file": "kaohsiung-tainan-3n4d-course.html",
@@ -1593,7 +1629,7 @@
   "aff": 10,
   "per": 411,
   "h2": 9,
-  "indeg": 5
+  "indeg": 6
  },
  {
   "file": "korea-tax-free-overseas-card-dcc-guide.html",
@@ -1605,7 +1641,7 @@
   "aff": 9,
   "per": 510,
   "h2": 6,
-  "indeg": 4
+  "indeg": 3
  },
  {
   "file": "kota-kinabalu-3n4d-course.html",
@@ -1641,7 +1677,7 @@
   "aff": 15,
   "per": 292,
   "h2": 7,
-  "indeg": 14
+  "indeg": 15
  },
  {
   "file": "kyoto-arashiyama-fushimi-inari-1day-course.html",
@@ -1653,7 +1689,7 @@
   "aff": 13,
   "per": 462,
   "h2": 10,
-  "indeg": 5
+  "indeg": 7
  },
  {
   "file": "kyoto-bustour-vs-diy.html",
@@ -1665,7 +1701,19 @@
   "aff": 10,
   "per": 374,
   "h2": 7,
-  "indeg": 8
+  "indeg": 7
+ },
+ {
+  "file": "kyoto-kinkakuji-ryoanji-nijo-course-guide.html",
+  "slug": "kyoto-kinkakuji-ryoanji-nijo-course-guide",
+  "title": "교토 금각사 500엔·료안지 600엔·니조성 1,300엔 반나절 코스 2026 | 트립픽",
+  "h1": "금각사와 료안지, 니조성까지 한나절에 묶는 순서",
+  "desc": "교토 금각사(500엔·9:00~17:00), 료안지(600엔·12월 8:30~16:30), 니조성(세트 1,300엔)을 반나절에 잇는 순서. 시내버스 230엔·205·59번 동선, 12월 화요일 니노마루 휴관, 일몰 16:45까지 2026-12-04 확인값.",
+  "chars": 5880,
+  "aff": 11,
+  "per": 535,
+  "h2": 10,
+  "indeg": 19
  },
  {
   "file": "kyoto-kiyomizudera-fushimi-inari-course-guide.html",
@@ -1677,7 +1725,7 @@
   "aff": 11,
   "per": 483,
   "h2": 13,
-  "indeg": 19
+  "indeg": 21
  },
  {
   "file": "kyoto-uji-byodoin-matcha-halfday-guide.html",
@@ -1689,7 +1737,7 @@
   "aff": 10,
   "per": 477,
   "h2": 12,
-  "indeg": 8
+  "indeg": 9
  },
  {
   "file": "kyushu-rail-pass-yufuin-beppu.html",
@@ -1737,7 +1785,7 @@
   "aff": 10,
   "per": 396,
   "h2": 7,
-  "indeg": 9
+  "indeg": 10
  },
  {
   "file": "london-harry-potter-studio-booking-guide.html",
@@ -1749,7 +1797,7 @@
   "aff": 12,
   "per": 396,
   "h2": 13,
-  "indeg": 4
+  "indeg": 3
  },
  {
   "file": "london-oyster-vs-contactless-card-guide.html",
@@ -1761,7 +1809,19 @@
   "aff": 13,
   "per": 366,
   "h2": 10,
-  "indeg": 10
+  "indeg": 12
+ },
+ {
+  "file": "london-tower-bridge-borough-market-guide.html",
+  "slug": "london-tower-bridge-borough-market-guide",
+  "title": "런던 타워브릿지 18파운드·버로우마켓 영업일·런던아이 29파운드 2026 | 트립픽",
+  "h1": "타워브릿지에서 런던아이까지, 템스강 하루 코스",
+  "desc": "런던 타워브릿지(18파운드·09:30~18:00·12/9 휴관), 버로우마켓(무료·월~금 10:00~17:00·토 9:00), 런던아이(온라인 29파운드·30분), TfL 버스 1.85파운드, 12월 일몰 15:53까지 2026-12-04 확인값.",
+  "chars": 5165,
+  "aff": 11,
+  "per": 470,
+  "h2": 10,
+  "indeg": 12
  },
  {
   "file": "london-transport-heathrow-guide.html",
@@ -1773,7 +1833,7 @@
   "aff": 10,
   "per": 436,
   "h2": 7,
-  "indeg": 13
+  "indeg": 16
  },
  {
   "file": "luggage-size-weight-airline-guide.html",
@@ -1797,7 +1857,7 @@
   "aff": 10,
   "per": 441,
   "h2": 6,
-  "indeg": 9
+  "indeg": 8
  },
  {
   "file": "macau-cotai-strip-free-shuttle-gondola-guide.html",
@@ -1809,7 +1869,7 @@
   "aff": 11,
   "per": 430,
   "h2": 13,
-  "indeg": 10
+  "indeg": 9
  },
  {
   "file": "madrid-toledo-segovia-3n4d-course.html",
@@ -1893,7 +1953,7 @@
   "aff": 14,
   "per": 349,
   "h2": 8,
-  "indeg": 10
+  "indeg": 9
  },
  {
   "file": "munich-neuschwanstein-salzburg-course.html",
@@ -2145,7 +2205,7 @@
   "aff": 10,
   "per": 306,
   "h2": 7,
-  "indeg": 6
+  "indeg": 5
  },
  {
   "file": "osaka-amazing-pass.html",
@@ -2169,7 +2229,7 @@
   "aff": 12,
   "per": 408,
   "h2": 13,
-  "indeg": 18
+  "indeg": 17
  },
  {
   "file": "osaka-food-route.html",
@@ -2205,7 +2265,7 @@
   "aff": 13,
   "per": 380,
   "h2": 10,
-  "indeg": 9
+  "indeg": 7
  },
  {
   "file": "osaka-kansai-airport-haruka-vs-rapit-guide.html",
@@ -2217,7 +2277,7 @@
   "aff": 11,
   "per": 466,
   "h2": 12,
-  "indeg": 8
+  "indeg": 7
  },
  {
   "file": "osaka-kobe-nara-daytrip-guide.html",
@@ -2253,7 +2313,7 @@
   "aff": 10,
   "per": 518,
   "h2": 8,
-  "indeg": 45
+  "indeg": 42
  },
  {
   "file": "osaka-namba-umeda-shopping-taxfree.html",
@@ -2277,7 +2337,7 @@
   "aff": 11,
   "per": 596,
   "h2": 11,
-  "indeg": 8
+  "indeg": 7
  },
  {
   "file": "osaka-umeda-sky-hepfive-nightview-guide.html",
@@ -2289,7 +2349,7 @@
   "aff": 12,
   "per": 408,
   "h2": 12,
-  "indeg": 15
+  "indeg": 14
  },
  {
   "file": "osaka-usj-transfer.html",
@@ -2313,7 +2373,7 @@
   "aff": 10,
   "per": 440,
   "h2": 7,
-  "indeg": 4
+  "indeg": 3
  },
  {
   "file": "osaka-vs-fukuoka-comparison.html",
@@ -2337,7 +2397,7 @@
   "aff": 11,
   "per": 477,
   "h2": 9,
-  "indeg": 25
+  "indeg": 24
  },
  {
   "file": "overseas-sick-hospital-insurance-claim.html",
@@ -2349,7 +2409,7 @@
   "aff": 9,
   "per": 853,
   "h2": 7,
-  "indeg": 16
+  "indeg": 15
  },
  {
   "file": "packing-powerbank-liquid.html",
@@ -2361,7 +2421,7 @@
   "aff": 9,
   "per": 399,
   "h2": 5,
-  "indeg": 47
+  "indeg": 46
  },
  {
   "file": "palawan-el-nido-coron-course.html",
@@ -2421,7 +2481,7 @@
   "aff": 13,
   "per": 369,
   "h2": 6,
-  "indeg": 41
+  "indeg": 38
  },
  {
   "file": "paris-louvre-orsay-museum-reservation-guide.html",
@@ -2433,7 +2493,7 @@
   "aff": 11,
   "per": 503,
   "h2": 14,
-  "indeg": 19
+  "indeg": 17
  },
  {
   "file": "paris-metro-navigo-guide.html",
@@ -2445,7 +2505,7 @@
   "aff": 10,
   "per": 417,
   "h2": 6,
-  "indeg": 22
+  "indeg": 19
  },
  {
   "file": "paris-mont-saint-michel-giverny.html",
@@ -2493,7 +2553,7 @@
   "aff": 9,
   "per": 740,
   "h2": 7,
-  "indeg": 11
+  "indeg": 9
  },
  {
   "file": "phu-quoc-3n4d-4n5d-course.html",
@@ -2553,7 +2613,19 @@
   "aff": 10,
   "per": 398,
   "h2": 7,
-  "indeg": 7
+  "indeg": 9
+ },
+ {
+  "file": "rome-trevi-pantheon-spanish-steps-guide.html",
+  "slug": "rome-trevi-pantheon-spanish-steps-guide",
+  "title": "로마 트레비 2유로·판테온 7유로 예약·스페인광장 도보코스 2026 | 트립픽",
+  "h1": "로마 중심가, 트레비에서 스페인 광장까지",
+  "desc": "로마 판테온(2026-07-01부터 7유로·18:30 마지막 입장), 트레비 분수(2유로·월금 11:30~22:00·그 외 9:00~22:00), 스페인 광장(무료·계단 착석 250유로), ATAC 1.50유로, 12월 일몰 16:39까지 2026-12-04 확인값.",
+  "chars": 5059,
+  "aff": 11,
+  "per": 460,
+  "h2": 10,
+  "indeg": 12
  },
  {
   "file": "rome-vatican-colosseum-booking-guide.html",
@@ -2565,7 +2637,7 @@
   "aff": 10,
   "per": 412,
   "h2": 6,
-  "indeg": 10
+  "indeg": 13
  },
  {
   "file": "saipan-3n4d-course-budget.html",
@@ -2676,6 +2748,18 @@
   "indeg": 5
  },
  {
+  "file": "seoul-gyeongbokgung-bukchon-hanbok-guide.html",
+  "slug": "seoul-gyeongbokgung-bukchon-hanbok-guide",
+  "title": "경복궁 한복 무료입장·화요일 휴궁·북촌 레드존 10~17시 코스 2026 | 트립픽",
+  "h1": "경복궁과 북촌, 한복 입고 하루에 도는 법",
+  "desc": "경복궁 입장료 3,000원(한복 무료)·화요일 휴궁·12월 09:00~17:00, 2026년 겨울 야간개장 없음, 북촌 레드존 10:00~17:00·과태료 10만 원, 한복 대여 2시간 1만~2만 원까지 2026-12-04 확인값.",
+  "chars": 5737,
+  "aff": 11,
+  "per": 522,
+  "h2": 12,
+  "indeg": 15
+ },
+ {
   "file": "seoul-lotteworld-everland-ticket-transfer-guide.html",
   "slug": "seoul-lotteworld-everland-ticket-transfer-guide",
   "title": "에버랜드·롯데월드 입장료 2026 — 55,000원·온라인 46,900원·Q-PASS | 트립픽",
@@ -2685,7 +2769,7 @@
   "aff": 13,
   "per": 440,
   "h2": 9,
-  "indeg": 9
+  "indeg": 11
  },
  {
   "file": "seoul-seongsu-bukchon-1d.html",
@@ -2697,7 +2781,7 @@
   "aff": 10,
   "per": 387,
   "h2": 6,
-  "indeg": 29
+  "indeg": 31
  },
  {
   "file": "seoul-yeouido-hannam-seongsu-2n3d-course.html",
@@ -2709,7 +2793,7 @@
   "aff": 11,
   "per": 434,
   "h2": 9,
-  "indeg": 7
+  "indeg": 9
  },
  {
   "file": "shanghai-2n3d-3n4d-course.html",
@@ -2865,7 +2949,7 @@
   "aff": 13,
   "per": 288,
   "h2": 6,
-  "indeg": 23
+  "indeg": 21
  },
  {
   "file": "spain-portugal-9-vs-11.html",
@@ -2952,6 +3036,18 @@
   "indeg": 14
  },
  {
+  "file": "taipei-101-observatory-xiangshan-nightview-guide.html",
+  "slug": "taipei-101-observatory-xiangshan-nightview-guide",
+  "title": "타이베이101 전망대 600대만달러·샹산 야경·딘타이펑 동선 2026 | 트립픽",
+  "h1": "타이베이 101과 샹산, 해 질 때 어디에 있을까",
+  "desc": "타이베이101 전망대(89F 600대만달러·10:00~21:00·마지막 입장 20:15·입구 1층 이전), 샹산 야경(무료·1.5km·2026-12-20까지 공사), 딘타이펑(10개 250~280대만달러), 12월 일몰 17:03까지 2026-12-04 확인값.",
+  "chars": 5346,
+  "aff": 11,
+  "per": 486,
+  "h2": 10,
+  "indeg": 15
+ },
+ {
   "file": "taipei-3n4d-course-budget.html",
   "slug": "taipei-3n4d-course-budget",
   "title": "타이베이 3박4일 코스·경비 — 공항 MRT 160대만달러·예스진지 | 트립픽",
@@ -2961,7 +3057,7 @@
   "aff": 15,
   "per": 433,
   "h2": 8,
-  "indeg": 19
+  "indeg": 20
  },
  {
   "file": "taipei-food-route.html",
@@ -2973,7 +3069,7 @@
   "aff": 10,
   "per": 352,
   "h2": 6,
-  "indeg": 20
+  "indeg": 21
  },
  {
   "file": "taipei-jiufen-shifen-pingxi-guide.html",
@@ -2985,7 +3081,7 @@
   "aff": 10,
   "per": 437,
   "h2": 11,
-  "indeg": 11
+  "indeg": 10
  },
  {
   "file": "taipei-ximending-raohe-nightmarket-food-guide.html",
@@ -2997,7 +3093,7 @@
   "aff": 12,
   "per": 406,
   "h2": 13,
-  "indeg": 14
+  "indeg": 17
  },
  {
   "file": "taipei-yehliu-shifen-jiufen-bus-vs-taxi-guide.html",
@@ -3009,7 +3105,7 @@
   "aff": 11,
   "per": 481,
   "h2": 11,
-  "indeg": 12
+  "indeg": 11
  },
  {
   "file": "taipei-yehliu.html",
@@ -3021,7 +3117,7 @@
   "aff": 10,
   "per": 304,
   "h2": 7,
-  "indeg": 23
+  "indeg": 21
  },
  {
   "file": "taiwan-hongkong-gift-list.html",
@@ -3081,7 +3177,7 @@
   "aff": 10,
   "per": 479,
   "h2": 14,
-  "indeg": 10
+  "indeg": 9
  },
  {
   "file": "taiwan-taipei-airport-mrt-vs-kuokuang-bus-guide.html",
@@ -3093,7 +3189,7 @@
   "aff": 10,
   "per": 471,
   "h2": 13,
-  "indeg": 13
+  "indeg": 9
  },
  {
   "file": "taiwan-transport-thsr-guide.html",
@@ -3141,7 +3237,7 @@
   "aff": 10,
   "per": 394,
   "h2": 7,
-  "indeg": 16
+  "indeg": 15
  },
  {
   "file": "thailand-souvenir-list.html",
@@ -3172,10 +3268,10 @@
   "slug": "tokyo-asakusa-skytree-course-ticket-guide",
   "title": "도쿄 아사쿠사 센소지·스카이트리 예약·야경 반나절 코스 2026 | 트립픽",
   "h1": "아사쿠사와 스카이트리, 한나절에 묶는 순서",
-  "desc": "도쿄 아사쿠사 센소지와 스카이트리를 하루에 묶는 순서입니다. 덴보데크 1,800엔·데크+회랑 3,000엔(현장 +500엔), 10:00~22:00, 12월 일몰 16:27, 도부선 160엔·도보 20분, 유람선 1,000~2,000엔, 2026-12-04 확인값.",
-  "chars": 6592,
+  "desc": "도쿄 아사쿠사 센소지와 스카이트리를 하루에 묶는 순서. 덴보데크 1,800엔·데크+회랑 3,000엔(현장 +500엔), 10:00~22:00, 12월 일몰 16:27, 도부선 160엔·도보 20분까지 2026-12-04 확인값.",
+  "chars": 6576,
   "aff": 12,
-  "per": 549,
+  "per": 548,
   "h2": 15,
   "indeg": 21
  },
@@ -3273,7 +3369,7 @@
   "aff": 10,
   "per": 362,
   "h2": 7,
-  "indeg": 16
+  "indeg": 15
  },
  {
   "file": "tokyo-shibuya-sky-reservation-sunset-guide.html",
@@ -3321,7 +3417,7 @@
   "aff": 10,
   "per": 325,
   "h2": 6,
-  "indeg": 24
+  "indeg": 23
  },
  {
   "file": "tokyo-teamlab-planets-vs-borderless-guide.html",
@@ -3381,7 +3477,7 @@
   "aff": 9,
   "per": 671,
   "h2": 11,
-  "indeg": 37
+  "indeg": 38
  },
  {
   "file": "travel-card-packing-guide.html",
@@ -3393,7 +3489,7 @@
   "aff": 9,
   "per": 539,
   "h2": 8,
-  "indeg": 26
+  "indeg": 25
  },
  {
   "file": "travel-hacks-hotel-flight-restaurant.html",
@@ -3525,7 +3621,7 @@
   "aff": 12,
   "per": 407,
   "h2": 9,
-  "indeg": 7
+  "indeg": 6
  },
  {
   "file": "usj-express-pass.html",

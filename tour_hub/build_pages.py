@@ -150,21 +150,27 @@ CUR_UNIT = {"JPY": (100, "엔"), "VND": (100, "동"), "THB": (1, "밧"), "TWD": 
             "HKD": (1, "홍콩달러"), "SGD": (1, "싱가포르달러"), "CNY": (1, "위안"),
             "AUD": (1, "호주달러"), "PHP": (1, "페소")}
 _FX_PER_UNIT: dict = {}
+_FX_CUR: dict = {}
 
 
 def fx_basis(code: str) -> str:
-    """fx.json staticBasis.perUnit 에서 ‘100엔 = 838원’ 같은 표기를 만든다(환율이 바뀌면 따라온다)."""
-    global _FX_PER_UNIT
+    """fx.json 최신 고시(krw)에서 ‘100엔 = 823원’ 같은 표기를 만든다.
+
+    v92: 도구 허브는 같은 페이지 본문 메타(‘100엔 = 823.45원(2026-12-04 고시)’)와
+    같은 값을 보여야 한다. staticBasis.perUnit 은 2026-11-20 고정 환산 기준이라
+    본문 고시값과 800원대에서 어긋나므로, currencies 의 최신 krw 를 먼저 읽는다.
+    """
+    global _FX_PER_UNIT, _FX_CUR
+    if not _FX_CUR:
+        _FX_CUR = {c.get("code"): c for c in load_json("fx.json")["currencies"]}
+    cur = _FX_CUR.get(code) or {}
+    if cur.get("krw"):
+        unit, name = CUR_UNIT.get(code, (1, code))
+        return f"{unit}{name} = {round(cur['krw'] * unit):,}원"
     if not _FX_PER_UNIT:
         _FX_PER_UNIT = load_json("fx.json")["staticBasis"]["perUnit"]
     raw = str(_FX_PER_UNIT.get(code) or "")
     if not raw:
-        # v75: staticBasis.perUnit 에 없는 통화(홍콩달러·싱가포르달러·위안·호주달러·페소)는
-        #      fx.json currencies 의 최신 krw 값으로 같은 표기를 만든다.
-        for c in load_json("fx.json")["currencies"]:
-            if c.get("code") == code and c.get("krw"):
-                unit, name = CUR_UNIT.get(code, (1, code))
-                return f"{unit}{name} = {round(c['krw'] * unit):,}원"
         return ""
     try:
         val = float(raw.split()[0])
@@ -1695,7 +1701,7 @@ def guide_tools(g: dict) -> str:
     links = tool_links(slug, country, up="../")
     if not hub:   # 도시를 특정할 수 없는 글은 국가 프리셋 없이 도구만 연결한다
         links["sos"] = "../sos.html"
-    fx_text = fx_basis(links["cur"]) if links["cur"] else "12개 통화 · 일본 면세"
+    fx_text = fx_basis(links["cur"]) if links["cur"] else "12개 통화 · 면세 환급"
     where = esc(hub["name"]) if hub else "여행지"
     return f"""      <nav class="gtools" aria-label="{where} 바로 쓰는 도구">
         <span class="gtools-k"><b>{where}</b> 바로 쓰는 도구</span>
