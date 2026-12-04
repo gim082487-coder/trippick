@@ -1,0 +1,173 @@
+#!/usr/bin/env python3
+"""v91 검증 — 고검색량 가이드 6편(306→312편·사이트맵 360).
+
+    python3 build.py
+    python3 build_pages.py --out ../deploy_site --base https://trippick.pages.dev --check-links
+    python3 tools/verify_v91.py
+
+검사 항목
+ 1. 규모 — 가이드 312 · 사이트맵 360(core 15·hubs 32·guides 313) · HTML 363 · 투어 179 · 필수품 65
+ 2. 신규 6편 — 본문 4,000자 이상 · 표 14개 이상 · h2 9개 이상 · FAQ 5문항 · 인라인 제휴 7건 이상
+ 3. 데이터 — tours 2+ · essentials 2+ · 없는 상품 ID 0 · related 6편 이상 양방향 · toolHub
+ 4. 화면 — 히어로 1200×800 + WebP 480/720/960 + OG 1200×630 · v85 CRO 레이어 · v88 퍼가기
+ 5. 사이트맵·표기 — 6편 URL 포함, /guides/ 312편, 홈 312편
+ 6. 확인값 — 각 편 핵심 숫자(요금·시각)가 본문에 있는지
+"""
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT.parent / "deploy_site"
+DATA = ROOT / "data"
+GUIDES = ROOT / "content" / "guides"
+SITE = "https://trippick.pages.dev"
+
+NEW = [
+    "tokyo-asakusa-skytree-course-ticket-guide",
+    "osaka-kuromon-market-namba-kaiyukan-guide",
+    "kyoto-kiyomizudera-fushimi-inari-course-guide",
+    "bangkok-wat-arun-chao-phraya-dinner-cruise-guide",
+    "singapore-gardens-by-the-bay-mbs-skypark-guide",
+    "paris-louvre-orsay-museum-reservation-guide",
+]
+HUB = {
+    "tokyo-asakusa-skytree-course-ticket-guide": "tokyo",
+    "osaka-kuromon-market-namba-kaiyukan-guide": "osaka",
+    "kyoto-kiyomizudera-fushimi-inari-course-guide": "osaka",
+    "bangkok-wat-arun-chao-phraya-dinner-cruise-guide": "bangkok",
+    "singapore-gardens-by-the-bay-mbs-skypark-guide": "singapore",
+    "paris-louvre-orsay-museum-reservation-guide": "paris",
+}
+FACTS = {
+    "tokyo-asakusa-skytree-course-ticket-guide": ["1,800", "3,000", "16:27", "160엔"],
+    "osaka-kuromon-market-namba-kaiyukan-guide": ["2,700", "3,500", "1,650", "1,000엔"],
+    "kyoto-kiyomizudera-fushimi-inari-course-guide": ["500엔", "220엔", "150엔", "30~45분"],
+    "bangkok-wat-arun-chao-phraya-dinner-cruise-guide": ["200바트", "1,400바트", "18:30", "1,200바트"],
+    "singapore-gardens-by-the-bay-mbs-skypark-guide": ["S$46", "S$35", "19:45", "17:30"],
+    "paris-louvre-orsay-museum-reservation-guide": ["32유로", "16유로", "화요일", "2.55유로"],
+}
+
+fails: list[str] = []
+
+
+def check(ok: bool, msg: str):
+    if ok:
+        print("  ✓", msg)
+    else:
+        fails.append(msg)
+        print("  ✗", msg)
+
+
+def load(n):
+    return json.loads((DATA / n).read_text(encoding="utf-8"))
+
+
+def read(p: Path) -> str:
+    return p.read_text(encoding="utf-8") if p.exists() else ""
+
+
+guides = load("guides.json")["guides"]
+by = {g["slug"]: g for g in guides}
+tours = {t["id"]: t for t in load("tours.json")["tours"]}
+ess = {e["id"] for e in load("essentials.json")["products"]}
+
+print("[1] 규모")
+check(len(guides) == 312, f"가이드 {len(guides)}편 (기대 312)")
+sm = read(OUT / "sitemap.xml")
+locs = re.findall(r"<loc>([^<]+)</loc>", sm)
+check(len(locs) == 360 and len(set(locs)) == 360, f"sitemap {len(locs)} URL (기대 360, 중복 0)")
+check(len(tours) == 179, f"제휴 투어 {len(tours)}건 유지 (기대 179)")
+check(len(ess) == 65, f"필수품 {len(ess)}건 유지 (기대 65)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 313, "sitemap-guides 313")
+check(len(list(OUT.rglob("*.html"))) == 363, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 363)")
+
+print("[2] 신규 6편 — 본문·표·FAQ·제휴")
+for slug in NEW:
+    src = read(GUIDES / f"{slug}.html")
+    text = re.sub(r"\s+", "", re.sub(r"<[^>]+>", "", src))
+    page = read(OUT / "guides" / f"{slug}.html")
+    check(len(text) >= 4000, f"{slug}: 본문 {len(text):,}자 (4,000+)")
+    check(14 <= src.count('class="tb"') <= 18, f"{slug}: 표 {src.count('class=\"tb\"')}개 (14~18)")
+    check(src.count("<h2") >= 9, f"{slug}: h2 {src.count('<h2')}개 (9+)")
+    check(src.count('rel="noopener sponsored"') >= 7,
+          f"{slug}: 인라인 제휴 {src.count('rel=\"noopener sponsored\"')}건 (7+)")
+    check(page.count('class="fq"') == 5, f"{slug}: FAQ {page.count('class=\"fq\"')}문항")
+    check("data-gqd" in page and "data-gdb" in page and "data-gqbar" in page, f"{slug}: v85 CRO 블록 3종")
+    check('threads.com/intent/post' in page, f"{slug}: v88 스레드 퍼가기")
+    check('id="tp-table-cta"' in page, f"{slug}: v88 표 직후 CTA")
+    check(f"/{by[slug]['ogImage']}" in page, f"{slug}: OG 메타")
+    miss = [v for v in FACTS[slug] if v not in text]
+    check(not miss, f"{slug}: 핵심 수치 {len(miss)}건 누락 {miss[:3]}")
+
+print("[3] 데이터 — 상품 ID·related 양방향·toolHub")
+bad_id = []
+for slug in NEW:
+    g = by[slug]
+    for i in (g.get("tours") or []):
+        if i not in tours:
+            bad_id.append((slug, i))
+    for i in (g.get("essentials") or []):
+        if i not in ess:
+            bad_id.append((slug, i))
+check(not bad_id, f"없는 상품 ID {len(bad_id)}건 {bad_id[:3]}")
+short = [(s, len(by[s].get("tours") or []), len(by[s].get("essentials") or [])) for s in NEW
+         if len(by[s].get("tours") or []) < 2 or len(by[s].get("essentials") or []) < 2]
+check(not short, f"tours/essentials 2건 미만 {len(short)}편 {short[:3]}")
+oneway = [(s, r) for s in NEW for r in (by[s].get("related") or [])
+          if r not in by or s not in (by[r].get("related") or [])]
+check(not oneway, f"related 단방향 {len(oneway)}건 {oneway[:3]}")
+shortrel = [(s, len(by[s].get("related") or [])) for s in NEW if len(by[s].get("related") or []) < 6]
+check(not shortrel, f"related 6편 미만 {len(shortrel)}편 {shortrel[:3]}")
+bad_hub = [(s, by[s].get("toolHub"), HUB[s]) for s in NEW if by[s].get("toolHub") != HUB[s]]
+check(not bad_hub, f"toolHub 불일치 {len(bad_hub)}편 {bad_hub[:3]}")
+wrong_city = [(s, tours[t]["city"]) for s in NEW for t in (by[s].get("tours") or [])
+              if t in tours and tours[t].get("city") != by[s].get("toolHub")]
+check(not wrong_city, f"다른 도시 투어 {len(wrong_city)}건 {wrong_city[:3]}")
+
+print("[4] 이미지·OG·크레딧")
+bad_img = []
+for slug in NEW:
+    g = by[slug]
+    hero = ROOT / g["image"]
+    og = ROOT / g["ogImage"]
+    if not hero.exists() or not og.exists():
+        bad_img.append((slug, "missing"))
+        continue
+    if Image.open(hero).size != (1200, 800):
+        bad_img.append((slug, Image.open(hero).size))
+    if Image.open(og).size != (1200, 630):
+        bad_img.append((slug, "og", Image.open(og).size))
+    for w in (480, 720, 960):
+        if not (ROOT / "images" / "v91" / f"{slug}-{w}.webp").exists():
+            bad_img.append((slug, f"webp{w}"))
+check(not bad_img, f"이미지 누락·크기 이상 {len(bad_img)}건 {bad_img[:3]}")
+cred = load("photo_credits.json")["photos"]
+check(all(f"v91/{s}" in cred for s in NEW), "photo_credits v91 6건")
+check(all("Wikimedia Commons" in (by[s].get("imageCredit") or "") for s in NEW),
+      "guides.json imageCredit 6편")
+
+print("[5] 사이트맵·표기·홈")
+missing = [s for s in NEW if f"{SITE}/guides/{s}" not in locs]
+check(not missing, f"사이트맵 누락 {len(missing)}편 {missing[:3]}")
+gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
+home = read(OUT / "index.html")
+check("312편" in gi, "/guides/ 312편 표기")
+check("312편" in home, "홈 312편 표기")
+size = (OUT / "index.html").stat().st_size
+check(size <= 993280, f"홈 index.html {size:,}B (970KB 이하)")
+idx = json.loads(read(OUT / "search_index.json") or "{}").get("items", [])
+cnt = sum(1 for x in idx if x.get("k") == "guide")
+check(cnt == 312, f"검색 색인 가이드 {cnt}건 (기대 312)")
+
+print()
+if fails:
+    print(f"[verify_v91] 실패 {len(fails)}건")
+    for f in fails:
+        print("  -", f)
+    raise SystemExit(1)
+print("[verify_v91] PASS — 가이드 312편 · 신규 6편 본문·표·FAQ·제휴·이미지·역링크 전수 통과")

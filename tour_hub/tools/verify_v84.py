@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""v84 검증 — 가이드 306편 전수 제휴 세팅(투어 카드·준비물 카드·본문 인라인 7건 이상).
+"""v84 검증 — 가이드 312편 전수 제휴 세팅(투어 카드·준비물 카드·본문 인라인 7건 이상).
 
     python3 build.py
     python3 build_pages.py --out ../deploy_site --base https://trippick.pages.dev --check-links
@@ -61,11 +61,11 @@ tours = {t["id"] for t in load("tours.json")["tours"]}
 ess = {e["id"] for e in load("essentials.json")["products"]}
 
 print("[1] 규모")
-check(len(guides) == 306, f"가이드 {len(guides)}편 (기대 306)")
+check(len(guides) == 312, f"가이드 {len(guides)}편 (기대 312)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 354 and len(set(locs)) == 354, f"sitemap {len(locs)} URL (기대 354, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 307, "sitemap-guides 307")
+check(len(locs) == 360 and len(set(locs)) == 360, f"sitemap {len(locs)} URL (기대 360, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 313, "sitemap-guides 313")
 check(len(tours) == 179, f"제휴 상품 {len(tours)}건 유지 (기대 179)")
 check(len(ess) == 65, f"필수품 {len(ess)}건 유지 (기대 65)")
 
@@ -165,4 +165,4 @@ if fails:
     for f in fails:
         print("  -", f)
     raise SystemExit(1)
-print("[verify_v84] PASS — 가이드 306편 전수 tours 2+ · essentials 2+ · 본문 제휴 7+ · sponsored 누락 0")
+print("[verify_v84] PASS — 가이드 312편 전수 tours 2+ · essentials 2+ · 본문 제휴 7+ · sponsored 누락 0")

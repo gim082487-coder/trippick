@@ -5,9 +5,9 @@
   "title": "항공권 좌석·마일리지·라운지 총정리 — 레그룸 30,000원·출발 48시간·PP vs 더라운지 | 트립픽",
   "h1": "레그룸은 3만 원과 15만 원 , 라운지는 실적이 조건입니다",
   "desc": "항공권 좌석과 마일리지, 공항 라운지를 2026년 공식 안내로 정리했습니다. 유료 좌석 3구간 요금과 무료 조건, 비상구 제한, 취소·환불 규칙, 아시아나 마일리지 공제표와 성수기 50% 추가, 대한항공-아시아나 통합 내용, 라운지 카드별 실적·횟수·동반 조건.",
-  "chars": 5134,
+  "chars": 5143,
   "aff": 12,
-  "per": 428,
+  "per": 429,
   "h2": 8,
   "indeg": 4
  },
@@ -33,7 +33,7 @@
   "aff": 10,
   "per": 478,
   "h2": 8,
-  "indeg": 34
+  "indeg": 33
  },
  {
   "file": "airport-lounge-card-guide.html",
@@ -45,7 +45,7 @@
   "aff": 10,
   "per": 450,
   "h2": 8,
-  "indeg": 9
+  "indeg": 8
  },
  {
   "file": "aomori-hakodate-tohoku-winter-course.html",
@@ -53,11 +53,11 @@
   "title": "아오모리·하코다테 3박4일 — 신칸센 24,200엔·패스 40,000엔·로프웨이 1,800엔 | 트립픽",
   "h1": "도쿄에서 하코다테까지 3시간 57분",
   "desc": "아오모리·하코다테 3박 4일을 2026년 공식 요금으로 계산했습니다. 하야부사 요금과 소요, 패스 2종 비교, 하코다테라이너 470엔, 로프웨이·고료카쿠타워·와랏세 요금, 겨울 산길 폐쇄, 오누마 반나절, 2인 예산까지.",
-  "chars": 5410,
+  "chars": 5383,
   "aff": 14,
-  "per": 386,
+  "per": 384,
   "h2": 9,
-  "indeg": 6
+  "indeg": 7
  },
  {
   "file": "autumn-travel-destinations.html",
@@ -81,7 +81,19 @@
   "aff": 10,
   "per": 390,
   "h2": 6,
-  "indeg": 4
+  "indeg": 5
+ },
+ {
+  "file": "bali-nusa-penida-east-west-tour-guide.html",
+  "slug": "bali-nusa-penida-east-west-tour-guide",
+  "title": "발리 누사페니다 동부·서부 투어 2026 | 트립픽",
+  "h1": "누사페니다, 보트 20만 루피아와 절벽 해변",
+  "desc": "발리 누사페니다 동부·서부 데이투어를 비교했습니다. 사누르 보트 200,000루피아, 켈링킹·브로큰비치·다이아몬드비치, 투어 600,000~900,000루피아, 입장료와 1박 코스까지 2026-12-03 확인값.",
+  "chars": 4868,
+  "aff": 12,
+  "per": 406,
+  "h2": 13,
+  "indeg": 2
  },
  {
   "file": "bali-ubud-seminyak-3n4d-course.html",
@@ -93,7 +105,7 @@
   "aff": 13,
   "per": 493,
   "h2": 10,
-  "indeg": 14
+  "indeg": 15
  },
  {
   "file": "bangkok-3-packages.html",
@@ -105,7 +117,7 @@
   "aff": 10,
   "per": 327,
   "h2": 7,
-  "indeg": 22
+  "indeg": 20
  },
  {
   "file": "bangkok-3n4d-budget.html",
@@ -137,11 +149,11 @@
   "title": "방콕 공항 이동 — 수완나품 45밧 vs 돈므앙 30밧 | 트립픽",
   "h1": "방콕 두 공항, 45밧과 30밧",
   "desc": "방콕 수완나품과 돈므앙 공항에서 시내로 가는 방법을 2026년 요금으로 비교했습니다. 공항철도·레드라인·버스·택시·그랩, 심야 막차와 숙소별 경로까지.",
-  "chars": 4764,
+  "chars": 4751,
   "aff": 10,
-  "per": 476,
+  "per": 475,
   "h2": 14,
-  "indeg": 14
+  "indeg": 10
  },
  {
   "file": "bangkok-airport.html",
@@ -153,7 +165,7 @@
   "aff": 10,
   "per": 305,
   "h2": 6,
-  "indeg": 24
+  "indeg": 20
  },
  {
   "file": "bangkok-ayutthaya-floating-market-guide.html",
@@ -168,6 +180,18 @@
   "indeg": 5
  },
  {
+  "file": "bangkok-icon-siam-jodd-fairs-nightmarket-guide.html",
+  "slug": "bangkok-icon-siam-jodd-fairs-nightmarket-guide",
+  "title": "방콕 아이콘시암·쩟페어 야시장 2026 | 트립픽",
+  "h1": "방콕, 보트 12바트와 쩟페어 야시장",
+  "desc": "방콕 아이콘시암과 쩟페어 야시장을 보트·BTS로 잇는 코스입니다. 사톤 보트 12바트, 골드라인 17바트, 분수쇼 무료, 쑥시암 먹거리, 12월 야시장 동선까지 2026-12-03 확인값.",
+  "chars": 4828,
+  "aff": 12,
+  "per": 402,
+  "h2": 13,
+  "indeg": 17
+ },
+ {
   "file": "bangkok-pattaya-3n5d-course-budget.html",
   "slug": "bangkok-pattaya-3n5d-course-budget",
   "title": "방콕·파타야 3박5일 코스 2인 경비 — 사원 입장료 1,000밧 | 트립픽",
@@ -177,7 +201,31 @@
   "aff": 16,
   "per": 425,
   "h2": 10,
-  "indeg": 17
+  "indeg": 12
+ },
+ {
+  "file": "bangkok-pattaya-sanctuary-of-truth-2n3d-guide.html",
+  "slug": "bangkok-pattaya-sanctuary-of-truth-2n3d-guide",
+  "title": "방콕 파타야 2박3일 2026 — 버스·진리의 성전 | 트립픽",
+  "h1": "방콕-파타야, 버스 144바트와 진리의 성전",
+  "desc": "방콕에서 파타야로 가는 버스 144바트와 진리의 성전 500바트, 산호섬 페리 40바트, 워킹스트리트까지 2박 3일 코스로 정리했습니다. 12월 날씨와 1인 예산까지 2026-12-03 확인값.",
+  "chars": 4793,
+  "aff": 12,
+  "per": 399,
+  "h2": 13,
+  "indeg": 15
+ },
+ {
+  "file": "bangkok-wat-arun-chao-phraya-dinner-cruise-guide.html",
+  "slug": "bangkok-wat-arun-chao-phraya-dinner-cruise-guide",
+  "title": "방콕 왓아룬 야경·차오프라야 디너크루즈 가격 비교 2026 | 트립픽",
+  "h1": "왓아룬 야경과 차오프라야 디너크루즈",
+  "desc": "방콕 왓아룬(200바트·08:00~18:00·조명 18:30) 야경 포인트와 차오프라야 디너크루즈 5종을 비교했습니다. 프린세스 위층 1,400바트, 화이트오키드 21,041원부터 사프란 139,070원, 마하나콘 1,000~1,200바트까지 2026-12-04 확인값.",
+  "chars": 5414,
+  "aff": 12,
+  "per": 451,
+  "h2": 14,
+  "indeg": 21
  },
  {
   "file": "barcelona-gaudi-montserrat-3n4d-guide.html",
@@ -190,6 +238,18 @@
   "per": 529,
   "h2": 8,
   "indeg": 2
+ },
+ {
+  "file": "barcelona-sagrada-familia-park-guell-guide.html",
+  "slug": "barcelona-sagrada-familia-park-guell-guide",
+  "title": "바르셀로나 사그라다·구엘공원 2026 | 트립픽",
+  "h1": "바르셀로나, 사그라다 26유로와 구엘공원",
+  "desc": "바르셀로나 사그라다 파밀리아와 구엘공원을 하루에 도는 코스입니다. 사그라다 26유로, 구엘 18유로, 시간 지정 예약, 메트로 L2·L5와 버스 24번, 12월 날씨까지 2026-12-03 확인값.",
+  "chars": 4741,
+  "aff": 12,
+  "per": 395,
+  "h2": 12,
+  "indeg": 1
  },
  {
   "file": "beijing-3n4d-course.html",
@@ -213,7 +273,7 @@
   "aff": 10,
   "per": 490,
   "h2": 7,
-  "indeg": 12
+  "indeg": 11
  },
  {
   "file": "bohol-3n4d-course.html",
@@ -269,9 +329,9 @@
   "title": "캐나다 밴프·로키 4박5일 — 공원패스·셔틀·곤돌라 | 트립픽",
   "h1": "밴프 4박5일, 모레인호수 셔틀부터 예약",
   "desc": "캐나다 밴프·로키 4박5일. 공원 1일 12.25CAD, 모레인 셔틀 12.75CAD+3.50, 곤돌라 70~95CAD, 공항 셔틀 88.90CAD, 2인 49만~75만 원.",
-  "chars": 4458,
-  "aff": 11,
-  "per": 405,
+  "chars": 4385,
+  "aff": 10,
+  "per": 438,
   "h2": 10,
   "indeg": 5
  },
@@ -333,7 +393,19 @@
   "aff": 14,
   "per": 363,
   "h2": 9,
-  "indeg": 2
+  "indeg": 3
+ },
+ {
+  "file": "chiangmai-nimman-sunday-market-cafe-guide.html",
+  "slug": "chiangmai-nimman-sunday-market-cafe-guide",
+  "title": "치앙마이 님만·선데이마켓 2026 — 카페·예산 | 트립픽",
+  "h1": "치앙마이, 쏭태우 30바트와 선데이마켓",
+  "desc": "치앙마이 님만해민과 선데이마켓을 쏭태우·그랩으로 도는 코스입니다. 쏭태우 30~50바트, 카오소이 60~80바트, 님만 카페 70~120바트, 12월 날씨와 예산까지 2026-12-03 확인값.",
+  "chars": 4779,
+  "aff": 12,
+  "per": 398,
+  "h2": 13,
+  "indeg": 6
  },
  {
   "file": "china-visa-free-alipay-wechat-pay-guide.html",
@@ -357,7 +429,7 @@
   "aff": 13,
   "per": 369,
   "h2": 6,
-  "indeg": 41
+  "indeg": 38
  },
  {
   "file": "da-nang-hoian-grab-vs-charter-car-price-guide.html",
@@ -365,9 +437,9 @@
   "title": "다낭 호이안 이동 — 그랩 30만동 vs 단독차 18달러 | 트립픽",
   "h1": "다낭에서 호이안, 2인은 그랩 4인은 차량",
   "desc": "다낭에서 호이안으로 가는 그랩·택시·단독차·합승 셔틀·버스를 2026년 요금으로 비교했습니다. 야간 귀환, 바가지 예방, 호이안 입장권까지.",
-  "chars": 4780,
+  "chars": 4793,
   "aff": 10,
-  "per": 478,
+  "per": 479,
   "h2": 14,
   "indeg": 12
  },
@@ -393,7 +465,7 @@
   "aff": 10,
   "per": 439,
   "h2": 7,
-  "indeg": 5
+  "indeg": 7
  },
  {
   "file": "danang-food-route.html",
@@ -405,7 +477,19 @@
   "aff": 10,
   "per": 378,
   "h2": 6,
-  "indeg": 18
+  "indeg": 20
+ },
+ {
+  "file": "danang-hoi-an-basket-boat-han-market-guide.html",
+  "slug": "danang-hoi-an-basket-boat-han-market-guide",
+  "title": "다낭 호이안 바구니배·올드타운 2026 | 트립픽",
+  "h1": "다낭·호이안, 바구니배 9만동과 올드타운",
+  "desc": "다낭 한시장과 호이안 올드타운·바구니배를 반나절에서 하루로 잇는 코스입니다. 유적당 20,000동, 콤보 80,000/120,000동, 바구니배 90,000동, 그랩 이동과 예산까지 2026-12-03 확인값.",
+  "chars": 4843,
+  "aff": 12,
+  "per": 404,
+  "h2": 13,
+  "indeg": 5
  },
  {
   "file": "danang-hoian-3n5d.html",
@@ -417,7 +501,7 @@
   "aff": 15,
   "per": 468,
   "h2": 9,
-  "indeg": 21
+  "indeg": 22
  },
  {
   "file": "danang-hoian-rainy.html",
@@ -429,7 +513,7 @@
   "aff": 10,
   "per": 327,
   "h2": 6,
-  "indeg": 47
+  "indeg": 46
  },
  {
   "file": "danang-vs-nhatrang-comparison.html",
@@ -441,7 +525,7 @@
   "aff": 22,
   "per": 270,
   "h2": 9,
-  "indeg": 15
+  "indeg": 17
  },
  {
   "file": "dubai-stopover-3n4d-guide.html",
@@ -461,9 +545,9 @@
   "title": "크로아티아 5박6일 — 두브로브니크 성벽 20유로(12월)·플리트비체 10유로·패스 40유로 | 트립픽",
   "h1": "성벽은 40유로에서 20유로 로 내려갔습니다",
   "desc": "크로아티아 두브로브니크·스플리트·플리트비체 5박 6일을 2026년 공식 요금으로 정리했습니다. 성벽·두브로브니크 패스 계절 요금, 플리트비체 1일·2일권, 공항 셔틀 10유로, 스플리트~두브로브니크 버스와 카타마란 시즌, 2인 예산까지.",
-  "chars": 5375,
+  "chars": 5388,
   "aff": 14,
-  "per": 384,
+  "per": 385,
   "h2": 10,
   "indeg": 8
  },
@@ -501,7 +585,7 @@
   "aff": 9,
   "per": 738,
   "h2": 11,
-  "indeg": 84
+  "indeg": 82
  },
  {
   "file": "esim-roaming-insurance-guide.html",
@@ -509,11 +593,11 @@
   "title": "eSIM·유심·로밍 비교 2026 — 4일 2,360원·여행자보험 3체크·영사안전콜센터 | 트립픽",
   "h1": "eSIM 4일 2,360원 , 보험은 3가지만 보세요",
   "desc": "eSIM 500MB/일 4일 2,360원·무제한 20,130원·유심 12,000~15,000원 vs 로밍 39,600원. 여행자보험은 휴대품 1개 20만원·지연 2시간 정액 vs 4시간 실손, 2026-11-21 확인.",
-  "chars": 5090,
+  "chars": 5078,
   "aff": 9,
-  "per": 566,
+  "per": 564,
   "h2": 8,
-  "indeg": 19
+  "indeg": 18
  },
  {
   "file": "eu-west-4countries-10d.html",
@@ -549,7 +633,7 @@
   "aff": 9,
   "per": 432,
   "h2": 8,
-  "indeg": 52
+  "indeg": 55
  },
  {
   "file": "europe-night-train-ryanair-guide.html",
@@ -585,7 +669,7 @@
   "aff": 9,
   "per": 414,
   "h2": 6,
-  "indeg": 23
+  "indeg": 22
  },
  {
   "file": "europe-switzerland-italy-rail-luggage-guide.html",
@@ -593,11 +677,11 @@
   "title": "스위스 SBB·이탈리아 기차 예약·수하물·역 짐 보관 가이드 | 트립픽",
   "h1": "유럽 기차, 예약 5프랑 과 짐 보관 6시간이 돈을 가릅니다",
   "desc": "스위스 SBB·이탈리아 기차의 예약·수하물·역 보관을 2026년 공식 안내로 정리했습니다. 좌석 CHF 5, 이탈로 75×53×30cm, 라커 6시간 CHF 5~6, 키포인트 하루 €6~10.",
-  "chars": 5665,
+  "chars": 5666,
   "aff": 14,
   "per": 405,
   "h2": 8,
-  "indeg": 3
+  "indeg": 5
  },
  {
   "file": "europe-train-eurail-vs-point.html",
@@ -605,7 +689,7 @@
   "title": "유레일패스 vs 구간권 2026 — 인터레일 통합·가격·좌석예약비·소매치기 | 트립픽",
   "h1": "유레일패스, 2026년 9월 부터 인터레일입니다",
   "desc": "유레일패스와 구간권 비교. 성인 2등석 4일 283유로·7일 381유로, TGV 예약비 10~20유로, 파리~바르셀로나 구간권 39유로(정가 259유로) 손익분기. 2026-11 확인.",
-  "chars": 5078,
+  "chars": 5086,
   "aff": 14,
   "per": 363,
   "h2": 7,
@@ -636,6 +720,18 @@
   "indeg": 16
  },
  {
+  "file": "fukuoka-2n3d-budget-course-guide.html",
+  "slug": "fukuoka-2n3d-budget-course-guide",
+  "title": "후쿠오카 2박3일 경비·코스 총정리 (2026) — 항공 제외 1인 337,637원 | 트립픽",
+  "h1": "후쿠오카 2박 3일, 항공 빼고 33만 7,637원",
+  "desc": "후쿠오카 2박 3일 실제 경비를 항목별로 계산했습니다. 하카타·텐진 숙소 4곳, 공항 260엔, 유후인 투어와 직접 이동 비교, 산큐패스 손익, 12월 식비와 료칸 추가 비용까지 2026-12-03 값으로.",
+  "chars": 5617,
+  "aff": 13,
+  "per": 432,
+  "h2": 13,
+  "indeg": 14
+ },
+ {
   "file": "fukuoka-hakata-tenjin-shopping-guide.html",
   "slug": "fukuoka-hakata-tenjin-shopping-guide",
   "title": "후쿠오카 쇼핑 총정리 — 하카타·텐진·캐널시티·라라포트·토스 아울렛, 코인락커·면세 (2026) | 트립픽",
@@ -645,7 +741,19 @@
   "aff": 10,
   "per": 402,
   "h2": 9,
-  "indeg": 9
+  "indeg": 11
+ },
+ {
+  "file": "fukuoka-hakata-tenjin-shopping-taxfree-guide.html",
+  "slug": "fukuoka-hakata-tenjin-shopping-taxfree-guide",
+  "title": "후쿠오카 하카타·텐진 쇼핑·면세 2026 | 트립픽",
+  "h1": "후쿠오카 쇼핑, 11월부터 바뀐 면세 리펀드",
+  "desc": "후쿠오카 하카타·텐진 쇼핑 동선과 2026년 11월 1일 바뀐 일본 면세 리펀드 절차를 정리했습니다. 캐널시티·아뮤플라자·텐진 지하가, 세관 키오스크 위치, 5,000엔 기준과 1인 예산까지 2026-12-03 확인값.",
+  "chars": 4804,
+  "aff": 12,
+  "per": 400,
+  "h2": 12,
+  "indeg": 12
  },
  {
   "file": "fukuoka-mojiko-shimonoseki-daytrip.html",
@@ -665,11 +773,11 @@
   "title": "후쿠오카 여행 꿀팁 2026 — 국제선 셔틀·하카타 락커·나카스 야타이 | 트립픽",
   "h1": "후쿠오카, 국제선 에 내리면 셔틀부터",
   "desc": "후쿠오카에서 실제로 걸리는 지점을 정리했습니다. 국제선·국내선 셔틀, 공항에서 하카타·텐진, 코인락커 요금, 나카스 야타이 규칙과 예산, 라멘 줄, 근교 배차까지 2026년 값으로.",
-  "chars": 5032,
+  "chars": 5004,
   "aff": 10,
-  "per": 503,
+  "per": 500,
   "h2": 10,
-  "indeg": 12
+  "indeg": 15
  },
  {
   "file": "fukuoka-yufuin-3n4d-course.html",
@@ -681,7 +789,7 @@
   "aff": 14,
   "per": 418,
   "h2": 9,
-  "indeg": 26
+  "indeg": 25
  },
  {
   "file": "fukuoka-yufuin-no-mori-vs-bus-reservation-guide.html",
@@ -689,11 +797,11 @@
   "title": "유후인노모리 예약 — 승차일 1개월 전 10시·매진 대안 | 트립픽",
   "h1": "유후인노모리, 한 달 전 10시 가 승부",
   "desc": "후쿠오카에서 유후인 가는 유후인노모리와 고속버스를 2026년 시간표로 비교했습니다. 예약 오픈 시각, 2인 왕복 총액, 매진 시 우회로, 규슈패스 손익까지.",
-  "chars": 4805,
+  "chars": 4777,
   "aff": 11,
-  "per": 437,
+  "per": 434,
   "h2": 13,
-  "indeg": 14
+  "indeg": 13
  },
  {
   "file": "fukuoka-yufuin.html",
@@ -705,7 +813,7 @@
   "aff": 10,
   "per": 342,
   "h2": 7,
-  "indeg": 30
+  "indeg": 28
  },
  {
   "file": "gangwon-bustour.html",
@@ -729,7 +837,7 @@
   "aff": 10,
   "per": 407,
   "h2": 7,
-  "indeg": 14
+  "indeg": 13
  },
  {
   "file": "gangwon-ski.html",
@@ -777,7 +885,7 @@
   "aff": 10,
   "per": 284,
   "h2": 7,
-  "indeg": 21
+  "indeg": 19
  },
  {
   "file": "guam-saipan-rental-car-license-guide.html",
@@ -785,7 +893,7 @@
   "title": "괌·사이판 렌터카 — 한국 면허 30일·45mph | 트립픽",
   "h1": "한국 면허로 30일 , 최고 속도는 45mph",
   "desc": "괌·사이판 렌터카를 법 조항과 실제 요금으로 정리했습니다. 한국 면허 30일, 국제면허 필요 여부, CDW·ZDW·NOC 보험, 스쿨버스·속도 규칙, 5일 예산까지.",
-  "chars": 4668,
+  "chars": 4670,
   "aff": 12,
   "per": 389,
   "h2": 8,
@@ -833,7 +941,7 @@
   "title": "하노이·하롱베이 3박4일 — 86번 버스 50,000동·관람료 25만동 | 트립픽",
   "h1": "하노이·하롱베이 3박4일, 1박 크루즈 를 넣으면 하노이가 하루 반",
   "desc": "하노이·하롱베이 3박4일. 86번 버스 50,000동, 하롱베이 관람료 250,000동·1박 550,000동, 숙소 1박 1만 6,328~10만 9,350원, 무비자 45일, 2인 18만~37만 원(크루즈 제외). 2026-11 확인.",
-  "chars": 4654,
+  "chars": 4650,
   "aff": 10,
   "per": 465,
   "h2": 7,
@@ -849,7 +957,7 @@
   "aff": 15,
   "per": 220,
   "h2": 6,
-  "indeg": 17
+  "indeg": 16
  },
  {
   "file": "hawaii-island-hopping-guide.html",
@@ -881,11 +989,11 @@
   "title": "홋카이도 아사히카와·노보리벹·도야 3박4일 겨울 코스 — JR 요금·펭귄 산책·입탕세 | 트립픽",
   "h1": "아사히야마 펭귄 산책은 11시와 14시 30분 뿐입니다",
   "desc": "삿포로 출발 아사히카와·노보리벹·도야 3박4일 겨울 코스를 2026년 공식 안내로 정리했습니다. 펭귄 산책 11:00·14:30, 특급 5,440엔, 입탕세 300엔, 홋카이도 숙박세와 2인 확정 지출까지.",
-  "chars": 7265,
+  "chars": 7239,
   "aff": 13,
-  "per": 559,
+  "per": 557,
   "h2": 9,
-  "indeg": 3
+  "indeg": 5
  },
  {
   "file": "hongkong-airport-express-ael-vs-bus-guide.html",
@@ -893,11 +1001,11 @@
   "title": "홍콩 공항 이동 — AEL HK$120 vs A21 HK$34.6 | 트립픽",
   "h1": "홍콩 AEL HK$120 , 버스는 34.6",
   "desc": "홍콩공항에서 시내로 가는 AEL·공항버스·심야버스·택시를 2026년 요금으로 비교했습니다. 그룹권, 무료 MTR 환승, 옥토퍼스 비용까지.",
-  "chars": 4743,
+  "chars": 4734,
   "aff": 10,
-  "per": 474,
+  "per": 473,
   "h2": 14,
-  "indeg": 11
+  "indeg": 12
  },
  {
   "file": "hongkong-christmas-newyear-fireworks-guide.html",
@@ -909,7 +1017,19 @@
   "aff": 10,
   "per": 519,
   "h2": 7,
-  "indeg": 7
+  "indeg": 5
+ },
+ {
+  "file": "hongkong-disneyland-ticket-premier-access-guide.html",
+  "slug": "hongkong-disneyland-ticket-premier-access-guide",
+  "title": "홍콩 디즈니랜드 티켓·프리미어 액세스 2026 | 트립픽",
+  "h1": "홍콩 디즈니, 티어 669~939홍콩달러",
+  "desc": "홍콩 디즈니랜드 2026 티켓을 티어별로 비교했습니다. 성인 669/759/849/939HKD, 아동 499/569/639/705, 수요일 535, 프리미어 액세스 199·429, 얼리 엔트리 199, MTR 동선까지 2026-12-03 확인값.",
+  "chars": 4867,
+  "aff": 12,
+  "per": 406,
+  "h2": 12,
+  "indeg": 12
  },
  {
   "file": "hongkong-macau-3n4d-course.html",
@@ -921,7 +1041,7 @@
   "aff": 14,
   "per": 457,
   "h2": 10,
-  "indeg": 23
+  "indeg": 24
  },
  {
   "file": "hongkong-macau-ferry-turbojet-cotai-guide.html",
@@ -929,11 +1049,11 @@
   "title": "홍콩-마카오 이동 — 터보젯 194·금바 65달러 | 트립픽",
   "h1": "페리는 194달러 로 올랐고, 금바는 65달러",
   "desc": "홍콩-마카오 이동 3수단을 2026년 요금으로 비교했습니다. 터보젯·코타이젯 요금과 시간표, HZMB 금바 65달러, 터미널·출입국·2인 비용까지.",
-  "chars": 4939,
+  "chars": 4940,
   "aff": 13,
   "per": 380,
   "h2": 10,
-  "indeg": 10
+  "indeg": 11
  },
  {
   "file": "hongkong-octopus-ael-guide.html",
@@ -945,7 +1065,7 @@
   "aff": 10,
   "per": 452,
   "h2": 6,
-  "indeg": 12
+  "indeg": 13
  },
  {
   "file": "hotel-booking-timing-refund-tips.html",
@@ -981,7 +1101,7 @@
   "aff": 10,
   "per": 545,
   "h2": 8,
-  "indeg": 7
+  "indeg": 8
  },
  {
   "file": "incheon-airport-smartpass-lounge.html",
@@ -989,11 +1109,23 @@
   "title": "인천공항 스마트패스 등록·주차요금·라운지·면세 한도 — 출국 30분 줄이는 법 | 트립픽",
   "h1": "인천공항 출국, 30분 은 단계마다 5분씩입니다",
   "desc": "인천공항 출국 준비. 스마트패스 등록(얼굴 5년)과 전용 출국장 T1 2·3번 사이·T2 1C, SES와의 차이, 주차 단기 24,000원·장기 9,000원, 마티나 45달러, 면세 800달러. 2026-11 확인.",
-  "chars": 5047,
+  "chars": 5054,
   "aff": 12,
   "per": 421,
   "h2": 7,
-  "indeg": 13
+  "indeg": 14
+ },
+ {
+  "file": "incheon-airport-terminal1-vs-terminal2-guide.html",
+  "slug": "incheon-airport-terminal1-vs-terminal2-guide",
+  "title": "인천공항 T1 vs T2 2026 — 항공사·라운지·주차 | 트립픽",
+  "h1": "인천공항, T1과 T2는 이렇게 다릅니다",
+  "desc": "인천공항 제1터미널과 제2터미널 차이를 항공사·공항철도·셔틀·스마트패스·라운지·주차로 정리했습니다. 43·51분 소요, 무료 셔틀 15분, 라운지 4만 원대까지 2026-12-03 확인값.",
+  "chars": 4744,
+  "aff": 12,
+  "per": 395,
+  "h2": 15,
+  "indeg": 7
  },
  {
   "file": "incheon-yeongjongdo-2d.html",
@@ -1005,7 +1137,7 @@
   "aff": 14,
   "per": 347,
   "h2": 8,
-  "indeg": 10
+  "indeg": 12
  },
  {
   "file": "international-driving-permit-guide.html",
@@ -1029,7 +1161,19 @@
   "aff": 10,
   "per": 277,
   "h2": 7,
-  "indeg": 22
+  "indeg": 21
+ },
+ {
+  "file": "italy-florence-uffizi-duomo-ticket-guide.html",
+  "slug": "italy-florence-uffizi-duomo-ticket-guide",
+  "title": "피렌체 우피치·두오모 예약 2026 — 요금·동선 | 트립픽",
+  "h1": "피렌체, 우피치 25유로와 돔 463계단",
+  "desc": "피렌체 우피치 미술관과 두오모 돔 예약을 요금·휴관·동선으로 정리했습니다. 우피치 25유로+예약 4유로, 브루넬레스키 패스 30유로, 463계단, 월요일 휴관까지 2026-12-03 확인값.",
+  "chars": 4732,
+  "aff": 12,
+  "per": 394,
+  "h2": 14,
+  "indeg": 1
  },
  {
   "file": "italy-rome-florence-venice.html",
@@ -1041,7 +1185,7 @@
   "aff": 13,
   "per": 306,
   "h2": 6,
-  "indeg": 21
+  "indeg": 25
  },
  {
   "file": "japan-budget-gift-list-coworker-parents-guide.html",
@@ -1053,7 +1197,7 @@
   "aff": 9,
   "per": 600,
   "h2": 11,
-  "indeg": 8
+  "indeg": 7
  },
  {
   "file": "japan-convenience-store-must-buy.html",
@@ -1065,7 +1209,7 @@
   "aff": 10,
   "per": 533,
   "h2": 8,
-  "indeg": 10
+  "indeg": 9
  },
  {
   "file": "japan-donki-tax-free-guide.html",
@@ -1077,7 +1221,7 @@
   "aff": 14,
   "per": 380,
   "h2": 9,
-  "indeg": 18
+  "indeg": 17
  },
  {
   "file": "japan-drugstore-matsukiyo-donki-shopping-guide.html",
@@ -1085,7 +1229,7 @@
   "title": "일본 드럭스토어 면세 2026 — 11월 1일 환급 방식·5,000엔·돈키 쿠폰 5~7% | 트립픽",
   "h1": "면세는 이제 출국 후 환급 입니다",
   "desc": "일본 드럭스토어 돈키호테·마츠키요·츠루하·선드럭을 2026년 11월 제도 개편 기준으로 비교했습니다. 환급 방식과 기한, 5,000엔 기준, 쿠폰 조건과 중복 규칙, 30,000엔 계산 예시, 봉투값, 한국 반입 제한 성분까지.",
-  "chars": 5653,
+  "chars": 5650,
   "aff": 13,
   "per": 435,
   "h2": 10,
@@ -1101,7 +1245,7 @@
   "aff": 10,
   "per": 286,
   "h2": 6,
-  "indeg": 41
+  "indeg": 38
  },
  {
   "file": "japan-ic-card.html",
@@ -1113,7 +1257,7 @@
   "aff": 14,
   "per": 368,
   "h2": 9,
-  "indeg": 36
+  "indeg": 28
  },
  {
   "file": "japan-mobile-suica-pasmo-icoca-guide.html",
@@ -1121,11 +1265,11 @@
   "title": "일본 모바일 스이카·파스모·이코카 발급·충전·환불 | 트립픽",
   "h1": "스이카·파스모·이코카, 폰으로 발급하고 충전하는 법",
   "desc": "일본 교통카드 2026-11. Apple Pay 스이카, Welcome Suica 28일·현금 충전, Welcome Suica Mobile 180일, TOURIST PASMO 28일, 보증금 500엔·환불 220엔, 해외 카드 원칙 불가와 현금 충전 대안.",
-  "chars": 5629,
+  "chars": 5611,
   "aff": 11,
-  "per": 512,
+  "per": 510,
   "h2": 9,
-  "indeg": 7
+  "indeg": 4
  },
  {
   "file": "japan-mounjaro-injection-guide.html",
@@ -1161,7 +1305,7 @@
   "aff": 14,
   "per": 442,
   "h2": 10,
-  "indeg": 29
+  "indeg": 30
  },
  {
   "file": "japan-restaurant-reservation-guide.html",
@@ -1173,7 +1317,7 @@
   "aff": 10,
   "per": 423,
   "h2": 7,
-  "indeg": 7
+  "indeg": 6
  },
  {
   "file": "japan-ryokan-onsen-etiquette-budget.html",
@@ -1197,7 +1341,7 @@
   "aff": 10,
   "per": 439,
   "h2": 7,
-  "indeg": 24
+  "indeg": 22
  },
  {
   "file": "japan-shinkansen-smart-ex-luggage-guide.html",
@@ -1205,9 +1349,9 @@
   "title": "신칸센 스마트EX 예약·특대 수하물·좌석 요금 | 트립픽",
   "h1": "신칸센 특대 수하물, 예약은 무료 인데 안 하면 1,000엔입니다",
   "desc": "신칸센 스마트EX 요금표와 특대 수하물 규정을 2026-11-30 확인값으로 정리했습니다. 구간별 자유석·지정석·그린차, 시즌 변동, EX 하야토쿠 21·7, 캐리어 크기별 판정, 예약 실수까지.",
-  "chars": 4672,
+  "chars": 4653,
   "aff": 10,
-  "per": 467,
+  "per": 465,
   "h2": 7,
   "indeg": 5
  },
@@ -1221,7 +1365,7 @@
   "aff": 10,
   "per": 605,
   "h2": 8,
-  "indeg": 10
+  "indeg": 11
  },
  {
   "file": "japan-ski-niseko-hakuba-gala-yuzawa-guide.html",
@@ -1229,9 +1373,9 @@
   "title": "일본 스키장 비교 2026-27 — 니세코·하쿠바·갈라·루스츠 리프트 값 | 트립픽",
   "h1": "리프트 1일권이 8,000엔과 16,700엔 으로 갈립니다",
   "desc": "2026-27 일본 스키장 4곳을 공식 요금표로 비교했습니다. 니세코 기간별 1일권과 H/H권, 하쿠바八方·밸리 공통권, 갈라유자와 리프트·렌탈·남쪽 에어리어 휴업, 루스츠 요금, 도쿄 당일치기 비용, 2인 2일 예산까지.",
-  "chars": 5307,
+  "chars": 5281,
   "aff": 12,
-  "per": 442,
+  "per": 440,
   "h2": 7,
   "indeg": 7
  },
@@ -1257,7 +1401,7 @@
   "aff": 10,
   "per": 409,
   "h2": 5,
-  "indeg": 31
+  "indeg": 27
  },
  {
   "file": "japan-travel-apps-qr-checklist-guide.html",
@@ -1265,11 +1409,11 @@
   "title": "일본 여행 앱 2026 — 비짓재팬웹 QR·모바일 스이카·GO·eSIM | 트립픽",
   "h1": "출발 전 앱 6개 만 세팅하면 끝",
   "desc": "일본 여행 전에 세팅할 앱을 순서대로 정리했습니다. 구글 지도 오프라인, 타베로그, 파파고, GO 택시, 비짓재팬웹, 모바일 스이카·이코카, eSIM까지 2026년 기준.",
-  "chars": 4947,
+  "chars": 4938,
   "aff": 9,
-  "per": 550,
+  "per": 549,
   "h2": 12,
-  "indeg": 8
+  "indeg": 7
  },
  {
   "file": "japan-travel-tips-2026-essentials-guide.html",
@@ -1277,11 +1421,11 @@
   "title": "일본 여행 주의사항 2026 — 면세 환급·출국세 3,000엔·오토시·쓰레기 | 트립픽",
   "h1": "2026년 일본, 세금 부터 달라졌습니다",
   "desc": "2026년 일본 여행의 제도 변화와 현지 매너를 정리했습니다. 면세 리펀드 4단계, 출국세 3,000엔, 오사카 숙박세, ATM 수수료, 오토시, 쓰레기·흡연 규칙, 긴급 연락처까지.",
-  "chars": 5137,
+  "chars": 5101,
   "aff": 9,
-  "per": 571,
+  "per": 567,
   "h2": 13,
-  "indeg": 6
+  "indeg": 5
  },
  {
   "file": "japan-visit-japan-web-qr-code-entry-guide.html",
@@ -1289,11 +1433,11 @@
   "title": "비짓재팬웹 2026 총정리 — QR·동반가족·면세 환급·출국세 | 트립픽",
   "h1": "비짓재팬웹 QR 하나, 면세는 출국 환급 으로",
   "desc": "비짓재팬웹 2026 등록 순서와 QR 쓰임새를 정리했습니다. 동반가족 10명, 면세 리펀드 전환, 7개 공항 환급 수속, 출국세 3,000엔까지 공식 자료로 확인.",
-  "chars": 5676,
+  "chars": 5640,
   "aff": 10,
-  "per": 568,
+  "per": 564,
   "h2": 14,
-  "indeg": 10
+  "indeg": 9
  },
  {
   "file": "japan-winter-clothing.html",
@@ -1305,7 +1449,7 @@
   "aff": 14,
   "per": 332,
   "h2": 8,
-  "indeg": 17
+  "indeg": 14
  },
  {
   "file": "jeju-3n4d-course-budget.html",
@@ -1317,7 +1461,7 @@
   "aff": 15,
   "per": 486,
   "h2": 10,
-  "indeg": 11
+  "indeg": 13
  },
  {
   "file": "jeju-3n4d.html",
@@ -1329,7 +1473,7 @@
   "aff": 10,
   "per": 331,
   "h2": 7,
-  "indeg": 23
+  "indeg": 25
  },
  {
   "file": "jeju-aircarotel-3-packages.html",
@@ -1353,7 +1497,19 @@
   "aff": 10,
   "per": 435,
   "h2": 11,
-  "indeg": 6
+  "indeg": 7
+ },
+ {
+  "file": "jeju-winter-hallasan-oreum-3n4d-guide.html",
+  "slug": "jeju-winter-hallasan-oreum-3n4d-guide",
+  "title": "제주 겨울 3박4일 코스 2026 — 렌터카·한라산 | 트립픽",
+  "h1": "제주 겨울, 렌터카 22,650원과 한라산",
+  "desc": "제주 겨울 3박 4일 렌터카 코스를 동부·서부·오름으로 짰습니다. 렌터카 1일 22,650원부터, 성산일출봉 5,000원, 한라산 무료, 12월 눈길 운전과 입산 마감까지 2026-12-03 확인값.",
+  "chars": 4854,
+  "aff": 12,
+  "per": 404,
+  "h2": 14,
+  "indeg": 5
  },
  {
   "file": "jeonju-hanok-food-2d.html",
@@ -1373,9 +1529,9 @@
   "title": "가나자와·시라카와고·다테야마 알펜루트 3박4일 — 시라카와고 버스 2,900엔·겐로쿠엔 320엔 | 트립픽",
   "h1": "알펜루트는 12월 1일 지금 닫혀 있습니다",
   "desc": "가나자와·시라카와고·다테야마 알펜루트 3박4일을 2026년 공식 요금으로 정리했습니다. 알펜루트 시즌, 구간 운임, 도야마·나가노 입구 비교, 호쿠리쿠 패스 3종, 겐로쿠엔 320엔, 12월 1일 인상된 시라카와고 버스 2,900엔, 2인 예산까지.",
-  "chars": 6485,
+  "chars": 6459,
   "aff": 14,
-  "per": 463,
+  "per": 461,
   "h2": 10,
   "indeg": 4
  },
@@ -1389,7 +1545,7 @@
   "aff": 10,
   "per": 468,
   "h2": 7,
-  "indeg": 14
+  "indeg": 11
  },
  {
   "file": "kaohsiung-tainan-3n4d-course.html",
@@ -1421,9 +1577,9 @@
   "title": "고베·히메지·기노사키 온천 2박3일 — 히메지성 2,500엔·유메파 1,500엔 | 트립픽",
   "h1": "히메지성은 2,500엔 , 기노사키 외탕은 6곳입니다",
   "desc": "고베·히메지성·기노사키 온천 2박 3일과 1박 2일 압축안을 2026년 공식 안내로 정리했습니다. 히메지성 인상 요금과 휴성일, 대천수 1시간 1,000명 제한, 외탕 6곳 특징과 유메파 손익, 기노사키 로프웨이 운임·시간, 고베 반나절 동선, 2인 확정 지출.",
-  "chars": 5196,
+  "chars": 5170,
   "aff": 13,
-  "per": 400,
+  "per": 398,
   "h2": 8,
   "indeg": 5
  },
@@ -1433,11 +1589,11 @@
   "title": "입국 면세한도 800달러 — 술 2L·담배 200개비·자진신고 | 트립픽",
   "h1": "입국 세관, 800달러 넘으면 얼마를 내나",
   "desc": "입국 면세한도 800달러(2026-11). 술 2L·$400, 담배 200개비, 향수 100ml, 초과분 간이세율 15·18%, 자진신고 30% 감면 20만원 한도, 미신고 40% 가산세.",
-  "chars": 4101,
+  "chars": 4109,
   "aff": 10,
-  "per": 410,
+  "per": 411,
   "h2": 9,
-  "indeg": 6
+  "indeg": 5
  },
  {
   "file": "korea-tax-free-overseas-card-dcc-guide.html",
@@ -1485,7 +1641,7 @@
   "aff": 15,
   "per": 292,
   "h2": 7,
-  "indeg": 11
+  "indeg": 14
  },
  {
   "file": "kyoto-arashiyama-fushimi-inari-1day-course.html",
@@ -1493,11 +1649,11 @@
   "title": "교토 아라시야마·후시미이나리·청수사 1일 동선 — 란덴·토롯코·교통권 비교 | 트립픽",
   "h1": "아라시야마는 JR 240엔 17분 , 순서만 바꾸면 세 곳을 봅니다",
   "desc": "교토 아라시야마·후시미이나리·청수사 1일 동선을 2026년 12월 공식 안내로 정리했습니다. JR 240엔·17분, 란덴 1일 700엔, 토롯코 880엔, 덴류지 500엔, 2인 예산표까지.",
-  "chars": 6022,
+  "chars": 6003,
   "aff": 13,
-  "per": 463,
+  "per": 462,
   "h2": 10,
-  "indeg": 3
+  "indeg": 5
  },
  {
   "file": "kyoto-bustour-vs-diy.html",
@@ -1512,16 +1668,40 @@
   "indeg": 8
  },
  {
+  "file": "kyoto-kiyomizudera-fushimi-inari-course-guide.html",
+  "slug": "kyoto-kiyomizudera-fushimi-inari-course-guide",
+  "title": "교토 기요미즈데라·후시미이나리 1일 코스·입장료 2026 | 트립픽",
+  "h1": "청수사와 후시미이나리, 아침에 먼저 갈 곳",
+  "desc": "교토 기요미즈데라(500엔·6:00~18:00)와 후시미이나리(무료·24시간)를 하루에 도는 순서를 정리했습니다. 게이한 후시미이나리→기요미즈고조 220엔, JR 이나리 150엔, 버스 230엔, 산넨자카·기온 동선과 12월 일몰까지 2026-12-04 확인값.",
+  "chars": 5309,
+  "aff": 11,
+  "per": 483,
+  "h2": 13,
+  "indeg": 19
+ },
+ {
+  "file": "kyoto-uji-byodoin-matcha-halfday-guide.html",
+  "slug": "kyoto-uji-byodoin-matcha-halfday-guide",
+  "title": "교토 우지 반나절 코스 2026 — 뵤도인 700엔·말차 | 트립픽",
+  "h1": "우지 반나절, 뵤도인 700엔과 말차 한 잔",
+  "desc": "교토 우지 반나절 코스를 뵤도인·말차 거리·우지가미 신사로 짰습니다. 입장료 700엔과 내부 300엔, JR 17분·게이한 360엔, 카페 영업시간, 1인 예산 3,000~5,000엔까지 2026-12-03 확인값.",
+  "chars": 4774,
+  "aff": 10,
+  "per": 477,
+  "h2": 12,
+  "indeg": 8
+ },
+ {
   "file": "kyushu-rail-pass-yufuin-beppu.html",
   "slug": "kyushu-rail-pass-yufuin-beppu",
   "title": "규슈 철도패스 손익 — 북큐슈 3일 15,000엔·단품 24,720엔 | 트립픽",
   "h1": "규슈 철도패스, 북큐슈 15,000엔 이 이기는 4일",
   "desc": "규슈 철도패스 2026. 북큐슈 3일 15,000엔·5일 17,000엔, 올큐슈 22,000엔. 하카타–유후인 6,130엔, 벳푸 6,910엔, 구마모토 5,840엔과 비교해 4일 손익 7,720엔.",
-  "chars": 5040,
+  "chars": 5014,
   "aff": 11,
-  "per": 458,
+  "per": 456,
   "h2": 11,
-  "indeg": 15
+  "indeg": 13
  },
  {
   "file": "la-las-vegas-grand-canyon-course.html",
@@ -1557,7 +1737,19 @@
   "aff": 10,
   "per": 396,
   "h2": 7,
-  "indeg": 7
+  "indeg": 9
+ },
+ {
+  "file": "london-harry-potter-studio-booking-guide.html",
+  "slug": "london-harry-potter-studio-booking-guide",
+  "title": "런던 해리포터 스튜디오 예약 2026 | 트립픽",
+  "h1": "해리포터 스튜디오, £58.50과 매진 대안",
+  "desc": "런던 해리포터 스튜디오 투어 예약 방법과 매진 대안을 정리했습니다. 성인 £58.50, 유스턴→왓퍼드 20분, 셔틀 왕복 £4, 관람 3~4시간, 버터비어 가격까지 2026-12-03 확인값.",
+  "chars": 4755,
+  "aff": 12,
+  "per": 396,
+  "h2": 13,
+  "indeg": 4
  },
  {
   "file": "london-oyster-vs-contactless-card-guide.html",
@@ -1565,11 +1757,11 @@
   "title": "런던 오이스터 vs 컨택트리스 — 10.50파운드 | 트립픽",
   "h1": "오이스터는 10.50파운드 , 그마저 환불 안 됩니다",
   "desc": "런던 오이스터와 컨택트리스 카드를 2026년 요금으로 비교했습니다. 발급비 10.50파운드, 1~2존 상한 8.90, 히드로 엘리자베스선 15.50, 해외결제 수수료까지.",
-  "chars": 4746,
+  "chars": 4758,
   "aff": 13,
-  "per": 365,
+  "per": 366,
   "h2": 10,
-  "indeg": 9
+  "indeg": 10
  },
  {
   "file": "london-transport-heathrow-guide.html",
@@ -1581,7 +1773,7 @@
   "aff": 10,
   "per": 436,
   "h2": 7,
-  "indeg": 11
+  "indeg": 13
  },
  {
   "file": "luggage-size-weight-airline-guide.html",
@@ -1593,7 +1785,7 @@
   "aff": 15,
   "per": 335,
   "h2": 7,
-  "indeg": 11
+  "indeg": 12
  },
  {
   "file": "macau-1n2d-ferry-bus-guide.html",
@@ -1605,7 +1797,19 @@
   "aff": 10,
   "per": 441,
   "h2": 6,
-  "indeg": 8
+  "indeg": 9
+ },
+ {
+  "file": "macau-cotai-strip-free-shuttle-gondola-guide.html",
+  "slug": "macau-cotai-strip-free-shuttle-gondola-guide",
+  "title": "마카오 코타이 무료 셔틀·곤돌라 2026 | 트립픽",
+  "h1": "마카오 코타이, 무료 셔틀과 곤돌라 165파타카",
+  "desc": "마카오 코타이 스트립을 무료 셔틀과 도보로 도는 코스입니다. 베네시안 곤돌라 165~195MOP, 파리지앵 37층 98MOP, 골든릴 100MOP, 경전철 6~12MOP, 야경 시간까지 2026-12-03 확인값.",
+  "chars": 4734,
+  "aff": 11,
+  "per": 430,
+  "h2": 13,
+  "indeg": 10
  },
  {
   "file": "madrid-toledo-segovia-3n4d-course.html",
@@ -1637,11 +1841,11 @@
   "title": "말레이시아 4박5일 — ETS 48링깃·페낭힐 40링깃·랑카위 스카이캡 55~87링깃 | 트립픽",
   "h1": "랑카위로 가는 배는 하루 세 편 뿐입니다",
   "desc": "말레이시아 페낭·이포·랑카위 4박 5일을 2026년 요금으로 정리했습니다. ETS 등급별 운임과 예약 규칙, 페낭 페리 2링깃, 페낭힐 요금·운행, 랑카위 페리 감편과 외국인 요금, 스카이캡 가격 편차와 정기점검, 2인 예산까지.",
-  "chars": 5037,
+  "chars": 5036,
   "aff": 13,
   "per": 387,
   "h2": 10,
-  "indeg": 8
+  "indeg": 7
  },
  {
   "file": "maldives-resort-transfer-budget.html",
@@ -1661,9 +1865,9 @@
   "title": "마쓰야마 도고온천 본관 요금·시마나미 자전거 2박3일 — 신노유 700엔·무료 셔틀 | 트립픽",
   "h1": "도고온천은 700엔과 2,000엔 이 다른 건물이 아닙니다",
   "desc": "도고온천 본관 1층 700엔·2층석 1,300엔·영노유 2층석 2,000엔, 시내전차 250엔. 시마나미 렌터사이클 1일 3,000엔(전동 4,000엔), 마쓰야마공항 국제선 무료 셔틀까지.",
-  "chars": 5904,
+  "chars": 5878,
   "aff": 12,
-  "per": 492,
+  "per": 490,
   "h2": 9,
   "indeg": 6
  },
@@ -1713,7 +1917,7 @@
   "aff": 10,
   "per": 486,
   "h2": 7,
-  "indeg": 5
+  "indeg": 7
  },
  {
   "file": "nagoya-ghibli-shirakawago-takayama-course.html",
@@ -1725,7 +1929,19 @@
   "aff": 14,
   "per": 566,
   "h2": 12,
-  "indeg": 3
+  "indeg": 5
+ },
+ {
+  "file": "nagoya-legoland-nabana-no-sato-guide.html",
+  "slug": "nagoya-legoland-nabana-no-sato-guide",
+  "title": "나고야 레고랜드·나바나노사토 2026 — 요금·동선 | 트립픽",
+  "h1": "나고야, 레고랜드 4,900엔·나바나 3,000엔",
+  "desc": "나고야 레고랜드와 나바나노사토 일루미네이션을 1박2일로 도는 코스를 정리했습니다. 레고랜드 4,900~8,000엔, 나바나 3,000엔·크리스마스 5,500엔, 교통과 예산까지 2026-12-03 확인값.",
+  "chars": 4835,
+  "aff": 12,
+  "per": 403,
+  "h2": 12,
+  "indeg": 12
  },
  {
   "file": "narita-haneda-transfer.html",
@@ -1737,7 +1953,7 @@
   "aff": 10,
   "per": 407,
   "h2": 7,
-  "indeg": 13
+  "indeg": 12
  },
  {
   "file": "new-york-4n5d-course-budget.html",
@@ -1750,6 +1966,18 @@
   "per": 472,
   "h2": 6,
   "indeg": 9
+ },
+ {
+  "file": "newyork-summit-edge-top-of-the-rock-guide.html",
+  "slug": "newyork-summit-edge-top-of-the-rock-guide",
+  "title": "뉴욕 전망대 비교 2026 — 서밋·엣지·탑오브더락 | 트립픽",
+  "h1": "뉴욕 전망대, 서밋 44·엣지 34달러",
+  "desc": "뉴욕 전망대 4곳을 가격·전망·예약으로 비교했습니다. 서밋 44달러, 엣지 34달러, 탑오브더락 42달러, 엠파이어스테이트 44달러, 12월 일몰 16:30과 동선까지 2026-12-03 확인값.",
+  "chars": 4731,
+  "aff": 12,
+  "per": 394,
+  "h2": 13,
+  "indeg": 1
  },
  {
   "file": "newzealand-south-island-queenstown-milford.html",
@@ -1769,10 +1997,22 @@
   "title": "나트랑·달랏 3박4일 코스 — 빈원더스·머드온천·예산 | 트립픽",
   "h1": "나트랑 3일, 달랏 하루 — 이동부터 예산까지",
   "desc": "나트랑·달랏 3박4일·4박5일(2026-11). 공항버스 50,000동, 나트랑–달랏 175,000동, 빈원더스 1,050,000동, 머드온천 400,000동, 코스터 250,000동, 2인 확정 406,727원.",
-  "chars": 6890,
+  "chars": 6879,
   "aff": 11,
-  "per": 626,
+  "per": 625,
   "h2": 11,
+  "indeg": 5
+ },
+ {
+  "file": "nha-trang-vinwonders-mud-spa-course-guide.html",
+  "slug": "nha-trang-vinwonders-mud-spa-course-guide",
+  "title": "나트랑 빈원더스·머드온천 2026 — 요금·코스 | 트립픽",
+  "h1": "나트랑, 빈원더스 105만동과 머드스파",
+  "desc": "나트랑 빈원더스와 머드스파를 하루에 잇는 코스입니다. 1일권 1,050,000동, 16시 이후 700,000동, 2일권 1,350,000동, 머드스파 108,000동, 케이블카와 시내 동선까지 2026-12-03 확인값.",
+  "chars": 4855,
+  "aff": 12,
+  "per": 405,
+  "h2": 12,
   "indeg": 5
  },
  {
@@ -1785,7 +2025,7 @@
   "aff": 10,
   "per": 463,
   "h2": 8,
-  "indeg": 18
+  "indeg": 19
  },
  {
   "file": "nhatrang-dalat-tour-vs-free.html",
@@ -1805,7 +2045,7 @@
   "title": "아이슬란드 오로라·링로드 5박7일 — 렌터카·보험·주차 | 트립픽",
   "h1": "아이슬란드 1,332km , 오로라와 링로드",
   "desc": "아이슬란드 오로라·링로드 5박7일. 블루라군 12,990ISK, 골든서클 주차 3,249ISK, 렌터카 8,000~35,000ISK/일, 2인 133만~173만 원.",
-  "chars": 4446,
+  "chars": 4441,
   "aff": 11,
   "per": 404,
   "h2": 10,
@@ -1817,9 +2057,9 @@
   "title": "노르웨이 피오르드 4박5일 — 베르겐선 359크로네·플롬산악열차 538·크루즈 550 | 트립픽",
   "h1": "같은 피오르드가 359크로네와 2,698크로네 로 갈립니다",
   "desc": "노르웨이 오슬로·플롬·베르겐 4박 5일을 2026년 요금으로 계산했습니다. 베르겐선 등급과 요금, 플롬산악열차, 네뢰이피오르드 크루즈, 노르웨이 인 어 너트셸 패키지와 직접 예약 비교, 플뢰이바넨·오슬로패스, 2인 예산까지.",
-  "chars": 5099,
+  "chars": 5107,
   "aff": 13,
-  "per": 392,
+  "per": 393,
   "h2": 10,
   "indeg": 6
  },
@@ -1845,7 +2085,7 @@
   "aff": 10,
   "per": 593,
   "h2": 7,
-  "indeg": 20
+  "indeg": 21
  },
  {
   "file": "okinawa-churaumi-northern-course.html",
@@ -1853,11 +2093,23 @@
   "title": "오키나와 츄라우미 북부 당일치기 — 버스투어 vs 렌터카 | 트립픽",
   "h1": "츄라우미 수족관, 북부 하루 를 고르는 법",
   "desc": "오키나와 츄라우미 북부 당일치기. 수족관 2,180엔, 노선버스 왕복 4,000엔, 버스투어 44,900원~, 렌터카 6,600엔, 2인 9만~15만 원.",
-  "chars": 4418,
+  "chars": 4392,
   "aff": 10,
-  "per": 442,
+  "per": 439,
   "h2": 11,
-  "indeg": 7
+  "indeg": 8
+ },
+ {
+  "file": "okinawa-kokusai-street-senagajima-guide.html",
+  "slug": "okinawa-kokusai-street-senagajima-guide",
+  "title": "오키나와 국제거리·세나가시마 2026 — 유이레일 | 트립픽",
+  "h1": "오키나와 시내, 모노레일 290엔과 바다 노을",
+  "desc": "오키나와 나하 국제거리와 세나가시마 우미카지테라스를 반나절 코스로 정리했습니다. 유이레일 290엔·1일권 1,000엔, 국제거리 먹거리 가격, 우미카지테라스 가는 법과 12월 일몰까지 2026-12-03 확인값.",
+  "chars": 4825,
+  "aff": 12,
+  "per": 402,
+  "h2": 13,
+  "indeg": 11
  },
  {
   "file": "okinawa-rental-car-bus-guide.html",
@@ -1869,7 +2121,7 @@
   "aff": 10,
   "per": 402,
   "h2": 7,
-  "indeg": 10
+  "indeg": 9
  },
  {
   "file": "okinawa-winter-whale-watching-course.html",
@@ -1877,11 +2129,11 @@
   "title": "오키나와 겨울 3박4일 — 혹등고래 투어 5,500엔·야에다케 벚꽃 1/16~31 | 트립픽",
   "h1": "오키나와 겨울은 바다가 아니라 고래와 벚꽃 입니다",
   "desc": "오키나와 겨울 3박 4일을 2026년 12월 공식 안내로 정리했습니다. 출항지별 고래 투어 요금과 환불 조건, 예약·픽업 규칙, 야에다케 벚꽃 축제와 무료 셔틀 시간표, 츄라우미 수족관 요금·부분개원, 렌터카 필요성, 2인 확정 지출.",
-  "chars": 5204,
+  "chars": 5186,
   "aff": 12,
-  "per": 434,
+  "per": 432,
   "h2": 8,
-  "indeg": 7
+  "indeg": 8
  },
  {
   "file": "osaka-3d-package.html",
@@ -1893,7 +2145,7 @@
   "aff": 10,
   "per": 306,
   "h2": 7,
-  "indeg": 5
+  "indeg": 6
  },
  {
   "file": "osaka-amazing-pass.html",
@@ -1905,7 +2157,19 @@
   "aff": 10,
   "per": 411,
   "h2": 7,
-  "indeg": 29
+  "indeg": 27
+ },
+ {
+  "file": "osaka-dotonbori-shinsekai-night-food-guide.html",
+  "slug": "osaka-dotonbori-shinsekai-night-food-guide",
+  "title": "도톤보리·신세카이 야식 코스 2026 — 예산·동선 | 트립픽",
+  "h1": "도톤보리·신세카이, 하루 4,000~7,500엔",
+  "desc": "오사카 도톤보리와 신세카이 야식 동선을 메뉴 가격과 함께 정리했습니다. 타코야키·오코노미야키·쿠시카츠·라멘 가격, 1인 4,000~7,500엔 예산, 12월 영업시간과 줄 피하는 시간까지 2026-12-03 확인값.",
+  "chars": 4899,
+  "aff": 12,
+  "per": 408,
+  "h2": 13,
+  "indeg": 18
  },
  {
   "file": "osaka-food-route.html",
@@ -1917,7 +2181,7 @@
   "aff": 10,
   "per": 424,
   "h2": 6,
-  "indeg": 25
+  "indeg": 20
  },
  {
   "file": "osaka-fukuoka-local-gift-list-guide.html",
@@ -1925,11 +2189,11 @@
   "title": "오사카·후쿠오카 한정 선물 2026 — 551·리쿠로·通りもん·공항 면세 | 트립픽",
   "h1": "오사카·후쿠오카, 그 지역에서만 사는 선물",
   "desc": "오사카·후쿠오카에서만 살 수 있는 선물을 공식 가격으로 정리했습니다. 간사이공항·후쿠오카공항 면세점 한정, 하카타 한큐 한정, 액체·육가공품 반입 규정까지.",
-  "chars": 5462,
+  "chars": 5493,
   "aff": 10,
-  "per": 546,
+  "per": 549,
   "h2": 9,
-  "indeg": 13
+  "indeg": 10
  },
  {
   "file": "osaka-hankyu-hanshin-pass-vs-icoca-guide.html",
@@ -1937,7 +2201,7 @@
   "title": "한큐·한신 패스 vs 이코카 — 1,300엔 본전 계산 | 트립픽",
   "h1": "700엔 한큐 패스는 없습니다 , 지금은 1,300엔",
   "desc": "오사카 한큐·한신 패스와 이코카를 2026년 요금으로 비교했습니다. 700엔 패스 단종, 1,300·1,600엔 본전 계산, 교토·고베 구간 요금, 디지털 티켓 주의까지.",
-  "chars": 4935,
+  "chars": 4945,
   "aff": 13,
   "per": 380,
   "h2": 10,
@@ -1949,11 +2213,11 @@
   "title": "간사이공항 이동 비교 — 하루카 2,700엔 vs 라피트 1,670엔 | 트립픽",
   "h1": "간사이공항, 난바 970엔 ·교토 2,700엔",
   "desc": "간사이공항에서 난바·우메다·교토로 가는 하루카·라피트·공항급행·리무진버스를 2026년 요금으로 비교했습니다. 2인 총액과 막차, 터미널별 동선까지.",
-  "chars": 5094,
+  "chars": 5125,
   "aff": 11,
-  "per": 463,
+  "per": 466,
   "h2": 12,
-  "indeg": 16
+  "indeg": 8
  },
  {
   "file": "osaka-kobe-nara-daytrip-guide.html",
@@ -1965,7 +2229,19 @@
   "aff": 10,
   "per": 396,
   "h2": 8,
-  "indeg": 12
+  "indeg": 11
+ },
+ {
+  "file": "osaka-kuromon-market-namba-kaiyukan-guide.html",
+  "slug": "osaka-kuromon-market-namba-kaiyukan-guide",
+  "title": "오사카 가이유칸 입장료·구로몬시장·난바 1일 코스 2026 | 트립픽",
+  "h1": "가이유칸과 구로몬, 난바와 묶는 하루",
+  "desc": "오사카 가이유칸(2,700~3,500엔 변동가)·덴포잔 대관람차(1,000엔)·구로몬시장·난바 도톤보리를 하루에 묶는 순서를 정리했습니다. 운영시간 10:00~20:00, 재입장 불가, 주유패스 3,500엔 본전 계산, 2026-12-04 확인값.",
+  "chars": 5996,
+  "aff": 12,
+  "per": 500,
+  "h2": 14,
+  "indeg": 21
  },
  {
   "file": "osaka-kyoto-3n4d.html",
@@ -1977,7 +2253,7 @@
   "aff": 10,
   "per": 518,
   "h2": 8,
-  "indeg": 49
+  "indeg": 45
  },
  {
   "file": "osaka-namba-umeda-shopping-taxfree.html",
@@ -1985,11 +2261,11 @@
   "title": "오사카 면세 리팬드 방식·난바 우메다 쇼핑 | 트립픽",
   "h1": "11월 1일부터 공항에서 돌려받습니다",
   "desc": "일본 면세 리팬드 방식 변경점과 환급 계산, 간사이공항 세관 확인 절차, 다이마루 우메다 면세카운터 10~20시·수수료 2.3%·5% 쿠폰, 난바·우메다 상권 비교와 쇼핑 예산.",
-  "chars": 5104,
+  "chars": 5115,
   "aff": 11,
-  "per": 464,
+  "per": 465,
   "h2": 9,
-  "indeg": 2
+  "indeg": 7
  },
  {
   "file": "osaka-travel-tips-mistake-prevention-guide.html",
@@ -1997,10 +2273,22 @@
   "title": "오사카 여행 꿀팁 2026 — 난바 vs 우메다·짐 배송·USJ·도톤보리 줄 | 트립픽",
   "h1": "오사카, 숙소 위치 가 절반입니다",
   "desc": "오사카 여행에서 실제로 틀리는 지점만 모았습니다. 난바·우메다 숙소 선택, 공항 이동, 코인락커와 당일 배송, USJ 12월 혼잡과 1일권 가격, 도톤보리 웨이팅, 교통패스 본전까지 2026년 값으로.",
-  "chars": 6526,
+  "chars": 6554,
   "aff": 11,
-  "per": 593,
+  "per": 596,
   "h2": 11,
+  "indeg": 8
+ },
+ {
+  "file": "osaka-umeda-sky-hepfive-nightview-guide.html",
+  "slug": "osaka-umeda-sky-hepfive-nightview-guide",
+  "title": "우메다 스카이빌딩·헵파이브 야경 2026 — 주유패스 | 트립픽",
+  "h1": "우메다 야경, 스카이빌딩 2,000엔·헵파이브 1,000엔",
+  "desc": "오사카 우메다 스카이빌딩 공중정원과 헵파이브 관람차를 요금·시간·동선으로 비교했습니다. 2,000엔·1,000엔, 주유패스 3,500엔 본전, 15시 무료 규칙, 12월 야경 시간까지 2026-12-03 확인값.",
+  "chars": 4895,
+  "aff": 12,
+  "per": 408,
+  "h2": 12,
   "indeg": 15
  },
  {
@@ -2013,7 +2301,7 @@
   "aff": 10,
   "per": 337,
   "h2": 7,
-  "indeg": 16
+  "indeg": 12
  },
  {
   "file": "osaka-usj-winter-super-nintendo-guide.html",
@@ -2025,7 +2313,7 @@
   "aff": 10,
   "per": 440,
   "h2": 7,
-  "indeg": 5
+  "indeg": 4
  },
  {
   "file": "osaka-vs-fukuoka-comparison.html",
@@ -2037,7 +2325,7 @@
   "aff": 24,
   "per": 290,
   "h2": 10,
-  "indeg": 9
+  "indeg": 7
  },
  {
   "file": "overseas-roaming-esim-install-troubleshooting.html",
@@ -2049,7 +2337,7 @@
   "aff": 11,
   "per": 477,
   "h2": 9,
-  "indeg": 26
+  "indeg": 25
  },
  {
   "file": "overseas-sick-hospital-insurance-claim.html",
@@ -2073,7 +2361,7 @@
   "aff": 9,
   "per": 399,
   "h2": 5,
-  "indeg": 52
+  "indeg": 47
  },
  {
   "file": "palawan-el-nido-coron-course.html",
@@ -2081,9 +2369,9 @@
   "title": "팔라완 엘니도·코론 3박4일·4박5일 — 투어·페리·환경세 | 트립픽",
   "h1": "엘니도 3일, 코론 이틀 — 배와 투어 값",
   "desc": "팔라완 엘니도·코론 3박4일·4박5일. 투어 A 1,500페소, 코론 페리 2,600~3,784페소, ETDF 400페소, 2인 현장 지출 17만 6천~41만 9천 원.",
-  "chars": 4457,
-  "aff": 11,
-  "per": 405,
+  "chars": 4407,
+  "aff": 10,
+  "per": 441,
   "h2": 10,
   "indeg": 4
  },
@@ -2097,7 +2385,7 @@
   "aff": 10,
   "per": 445,
   "h2": 9,
-  "indeg": 17
+  "indeg": 20
  },
  {
   "file": "paris-disneyland-ticket-transfer-guide.html",
@@ -2109,7 +2397,19 @@
   "aff": 11,
   "per": 436,
   "h2": 9,
-  "indeg": 7
+  "indeg": 6
+ },
+ {
+  "file": "paris-eiffel-tower-summit-reservation-guide.html",
+  "slug": "paris-eiffel-tower-summit-reservation-guide",
+  "title": "파리 에펠탑 정상 예약 2026 — 요금·매진 대안 | 트립픽",
+  "h1": "에펠탑 정상, 36.70유로와 60일 전 예약",
+  "desc": "파리 에펠탑 정상 예약을 요금·오픈 시간·매진 대안으로 정리했습니다. 정상 36.70유로, 2층 23.50유로, 계단 14.50유로, 60일 전 08:30 예약, 야간 조명과 보안검색까지 2026-12-03 확인값.",
+  "chars": 4755,
+  "aff": 12,
+  "per": 396,
+  "h2": 12,
+  "indeg": 4
  },
  {
   "file": "paris-london-5n7d.html",
@@ -2124,6 +2424,18 @@
   "indeg": 41
  },
  {
+  "file": "paris-louvre-orsay-museum-reservation-guide.html",
+  "slug": "paris-louvre-orsay-museum-reservation-guide",
+  "title": "파리 루브르 32유로·오르세 예약·휴관일 2026 | 트립픽",
+  "h1": "루브르와 오르세, 요일부터 정하세요",
+  "desc": "파리 루브르(비유럽 성인 32유로·화요일 휴관·수금 21시)와 오르세(16유로·월요일 휴관·목요일 21:45)를 하루에 보는 방법을 정리했습니다. 무료입장 조건, 첫 금요일 18시 이후, 교통 2.55유로, 2026-12-04 확인값.",
+  "chars": 5528,
+  "aff": 11,
+  "per": 503,
+  "h2": 14,
+  "indeg": 19
+ },
+ {
   "file": "paris-metro-navigo-guide.html",
   "slug": "paris-metro-navigo-guide",
   "title": "파리 교통권 총정리 — 나비고 이지·주간권·공항 RER B·2026 요금 (2026) | 트립픽",
@@ -2133,7 +2445,7 @@
   "aff": 10,
   "per": 417,
   "h2": 6,
-  "indeg": 18
+  "indeg": 22
  },
  {
   "file": "paris-mont-saint-michel-giverny.html",
@@ -2145,7 +2457,7 @@
   "aff": 10,
   "per": 433,
   "h2": 8,
-  "indeg": 5
+  "indeg": 7
  },
  {
   "file": "paris-museum-pass-vs-individual-tickets-guide.html",
@@ -2153,11 +2465,11 @@
   "title": "파리 뮤지엄패스 2026 — 2일 85유로 본전 계산 | 트립픽",
   "h1": "뮤지엄패스는 85·105·125유로 , 62유로는 옛날 값",
   "desc": "파리 뮤지엄패스 2026년 가격과 개별 입장권을 비교했습니다. 루브르 32유로·오르세 16유로·베르사유 35유로 기준 본전 계산, 시간대 예약, 무료 입장까지 정리.",
-  "chars": 4993,
+  "chars": 5005,
   "aff": 13,
-  "per": 384,
+  "per": 385,
   "h2": 10,
-  "indeg": 10
+  "indeg": 12
  },
  {
   "file": "passport-application-guide.html",
@@ -2189,11 +2501,23 @@
   "title": "푸꾸옥 3박4일·4박5일 — 케이블카 85만동·사파리 95만동 | 트립픽",
   "h1": "푸꾸옥 3박4일, 남부 케이블카 와 북부 사파리 중 하나",
   "desc": "푸꾸옥 3박4일·4박5일 코스. 혼똠 케이블카 850,000동(아쿠아토피아 포함), 사파리 950,000동, 빈원더스 1,050,000동, 공항 무료 빈버스, 숙소 1박 5만 1,978~45만 5,768원, 2인 42만~116만 원. 2026-11 확인.",
-  "chars": 5606,
+  "chars": 5600,
   "aff": 10,
-  "per": 561,
+  "per": 560,
   "h2": 8,
-  "indeg": 8
+  "indeg": 9
+ },
+ {
+  "file": "phu-quoc-grand-world-kiss-of-the-sea-guide.html",
+  "slug": "phu-quoc-grand-world-kiss-of-the-sea-guide",
+  "title": "푸꾸옥 그랜드월드·키스오브더씨 2026 | 트립픽",
+  "h1": "푸꾸옥, 그랜드월드 무료와 키스오브더씨",
+  "desc": "푸꾸옥 그랜드월드와 선셋타운, 키스오브더씨·심포니오브더씨 공연을 정리했습니다. 입장 무료, 공연 2만 6천~4만 5천 원, 테디베어 박물관, 12월 일몰과 예산까지 2026-12-03 확인값.",
+  "chars": 4741,
+  "aff": 10,
+  "per": 474,
+  "h2": 13,
+  "indeg": 5
  },
  {
   "file": "phuket-3n4d-budget.html",
@@ -2229,7 +2553,7 @@
   "aff": 10,
   "per": 398,
   "h2": 7,
-  "indeg": 6
+  "indeg": 7
  },
  {
   "file": "rome-vatican-colosseum-booking-guide.html",
@@ -2241,7 +2565,7 @@
   "aff": 10,
   "per": 412,
   "h2": 6,
-  "indeg": 8
+  "indeg": 10
  },
  {
   "file": "saipan-3n4d-course-budget.html",
@@ -2265,7 +2589,7 @@
   "aff": 10,
   "per": 406,
   "h2": 7,
-  "indeg": 14
+  "indeg": 13
  },
  {
   "file": "sapporo-hokkaido-3n4d-winter.html",
@@ -2277,7 +2601,19 @@
   "aff": 14,
   "per": 509,
   "h2": 12,
-  "indeg": 26
+  "indeg": 25
+ },
+ {
+  "file": "sapporo-otaru-biei-bus-tour-vs-jr-guide.html",
+  "slug": "sapporo-otaru-biei-bus-tour-vs-jr-guide",
+  "title": "삿포로 오타루·비에이 버스투어 vs JR 2026 | 트립픽",
+  "h1": "삿포로 근교, 버스투어 5만 원 vs JR 1만 엔",
+  "desc": "삿포로에서 오타루와 비에이·후라노를 가는 방법을 버스투어와 JR로 비교했습니다. 오타루 800엔, 후라노 패스 11,000엔, 12월 버스투어 5만~13만 원, 눈길 운행과 결항 대처까지 2026-12-03 확인값.",
+  "chars": 4835,
+  "aff": 12,
+  "per": 403,
+  "h2": 12,
+  "indeg": 15
  },
  {
   "file": "sapporo-otaru-biei-summer-course.html",
@@ -2289,7 +2625,7 @@
   "aff": 11,
   "per": 407,
   "h2": 9,
-  "indeg": 4
+  "indeg": 5
  },
  {
   "file": "sapporo-snow-festival-2027-guide.html",
@@ -2301,7 +2637,7 @@
   "aff": 11,
   "per": 442,
   "h2": 9,
-  "indeg": 4
+  "indeg": 5
  },
  {
   "file": "sapporo-winter.html",
@@ -2313,7 +2649,7 @@
   "aff": 10,
   "per": 296,
   "h2": 7,
-  "indeg": 25
+  "indeg": 22
  },
  {
   "file": "sea-grab-taxi-scam-guide.html",
@@ -2325,7 +2661,7 @@
   "aff": 14,
   "per": 416,
   "h2": 8,
-  "indeg": 47
+  "indeg": 45
  },
  {
   "file": "sendai-zao-snow-monster-ginzan-onsen-course.html",
@@ -2333,11 +2669,11 @@
   "title": "센다이·자오 수빙·긴잔 온천 3박4일 — 로프웨이 4,600엔·셔틀 예약·센잔선 1,230엔 | 트립픽",
   "h1": "센다이에서 야마가타로 가는 신칸센은 없습니다",
   "desc": "자오 로프웨이 정상역 왕복 4,600엔, 긴잔 온천은 12/19~3/7 셔틀 예약제(왕복 700~1,200엔). 센다이↔야마가타는 센잔선 1,230엔·1시간 21분입니다.",
-  "chars": 6748,
+  "chars": 6722,
   "aff": 12,
-  "per": 562,
+  "per": 560,
   "h2": 10,
-  "indeg": 6
+  "indeg": 5
  },
  {
   "file": "seoul-lotteworld-everland-ticket-transfer-guide.html",
@@ -2345,11 +2681,11 @@
   "title": "에버랜드·롯데월드 입장료 2026 — 55,000원·온라인 46,900원·Q-PASS | 트립픽",
   "h1": "에버랜드는 12월이 16,000원 쌉니다",
   "desc": "에버랜드·롯데월드·한국민속촌·서울스카이를 2026년 12월 기준 실제 지불 가격으로 비교했습니다. 월별 정가와 할인, Plan-it·매직패스·Q-PASS, 광역버스 3,200원과 셔틀 12,000원, 주차, 겨울 운휴까지.",
-  "chars": 5708,
+  "chars": 5721,
   "aff": 13,
-  "per": 439,
+  "per": 440,
   "h2": 9,
-  "indeg": 10
+  "indeg": 9
  },
  {
   "file": "seoul-seongsu-bukchon-1d.html",
@@ -2361,7 +2697,7 @@
   "aff": 10,
   "per": 387,
   "h2": 6,
-  "indeg": 28
+  "indeg": 29
  },
  {
   "file": "seoul-yeouido-hannam-seongsu-2n3d-course.html",
@@ -2373,7 +2709,7 @@
   "aff": 11,
   "per": 434,
   "h2": 9,
-  "indeg": 6
+  "indeg": 7
  },
  {
   "file": "shanghai-2n3d-3n4d-course.html",
@@ -2397,7 +2733,19 @@
   "aff": 14,
   "per": 454,
   "h2": 9,
-  "indeg": 14
+  "indeg": 16
+ },
+ {
+  "file": "singapore-changi-jewel-rain-vortex-guide.html",
+  "slug": "singapore-changi-jewel-rain-vortex-guide",
+  "title": "싱가포르 창이 주얼 레인보텍스 2026 | 트립픽",
+  "h1": "창이 주얼, 40m 폭포와 무료 쇼",
+  "desc": "싱가포르 창이공항 주얼에서 레인보텍스·캐노피 파크·짐 보관을 이용하는 방법입니다. 폭포 무료, 쇼 시간, 짐 보관 S$6~19, 셔틀과 얼리 체크인까지 2026-12-03 확인값.",
+  "chars": 4807,
+  "aff": 12,
+  "per": 401,
+  "h2": 14,
+  "indeg": 8
  },
  {
   "file": "singapore-ez-link-vs-tourist-pass-vs-contactless-guide.html",
@@ -2405,11 +2753,23 @@
   "title": "싱가포르 교통카드 — 이지링크 vs 투어리스트패스 vs 컨택트리스 | 트립픽",
   "h1": "싱가포르, 8일이 갈림길",
   "desc": "싱가포르 이지링크·투어리스트 패스·해외 컨택트리스 카드를 2026년 요금으로 비교했습니다. 12월 26일 인상, 본전 승차 횟수, 공항 이동까지.",
-  "chars": 4719,
+  "chars": 4737,
   "aff": 10,
-  "per": 472,
+  "per": 474,
   "h2": 15,
-  "indeg": 7
+  "indeg": 10
+ },
+ {
+  "file": "singapore-gardens-by-the-bay-mbs-skypark-guide.html",
+  "slug": "singapore-gardens-by-the-bay-mbs-skypark-guide",
+  "title": "싱가포르 가든스 바이 더 베이 입장권·MBS 스카이파크 2026 | 트립픽",
+  "h1": "가든스 바이 더 베이와 마리나베이 야경",
+  "desc": "싱가포르 가든스 바이 더 베이(꽃돔·클라우드포레스트 S$46, OCBC 스카이웨이 S$14)와 MBS 스카이파크(S$35/39)를 하루에 보는 순서를 정리했습니다. 12월 크리스마스 원더랜드 기간 슈퍼트리 폐쇄, 쇼 19:45·20:45, 2026-12-04 확인값.",
+  "chars": 5881,
+  "aff": 11,
+  "per": 535,
+  "h2": 15,
+  "indeg": 12
  },
  {
   "file": "singapore-sentosa-universal-studios-guide.html",
@@ -2417,11 +2777,11 @@
   "title": "싱가포르 센토사·USS — 입장 4달러·익스프레스 140 | 트립픽",
   "h1": "센토사 입장은 4달러 , USS는 76~89달러",
   "desc": "싱가포르 센토사와 유니버설 스튜디오를 2026년 요금으로 계산했습니다. 모노레일·케이블카·USS 날짜별 가격·익스프레스·루지·하루 동선과 2인 예산까지.",
-  "chars": 4712,
+  "chars": 4695,
   "aff": 13,
-  "per": 362,
+  "per": 361,
   "h2": 8,
-  "indeg": 7
+  "indeg": 11
  },
  {
   "file": "sokcho-yangyang-2d.html",
@@ -2457,7 +2817,7 @@
   "aff": 10,
   "per": 466,
   "h2": 7,
-  "indeg": 7
+  "indeg": 8
  },
  {
   "file": "southeast-asia-injection-guide.html",
@@ -2489,9 +2849,9 @@
   "title": "스페인 안달루시아 6박7일 — 알함브라·세비야·론다 | 트립픽",
   "h1": "세비야·그라나다·론다, 알함브라 시간 맞추기",
   "desc": "스페인 안달루시아 6박7일. 알함브라 22.27유로, 알카사르 15.50유로, 대성당 13유로, 메스키타 15유로, 세비야–그라나다 29유로, 2인 34만 4,860원.",
-  "chars": 4372,
+  "chars": 4384,
   "aff": 11,
-  "per": 397,
+  "per": 399,
   "h2": 12,
   "indeg": 6
  },
@@ -2544,6 +2904,18 @@
   "indeg": 3
  },
  {
+  "file": "swiss-interlaken-grindelwald-first-guide.html",
+  "slug": "swiss-interlaken-grindelwald-first-guide",
+  "title": "스위스 인터라켄·그린델발트 피르스트 2026 | 트립픽",
+  "h1": "그린델발트 피르스트, 76프랑과 클리프워크",
+  "desc": "스위스 인터라켄과 그린델발트 피르스트 액티비티를 요금·교통·12월 운영으로 정리했습니다. 왕복 76프랑, 하프페어 38, 퍼스트플라이어 35, 마운틴카트 39, 클리프워크 무료까지 2026-12-03 확인값.",
+  "chars": 4739,
+  "aff": 12,
+  "per": 395,
+  "h2": 13,
+  "indeg": 1
+ },
+ {
   "file": "swiss-travel-pass-vs-half-fare-guide.html",
   "slug": "swiss-travel-pass-vs-half-fare-guide",
   "title": "스위스 트래블 패스 vs 하프 페어 카드 | 2026 가격·손익 | 트립픽",
@@ -2553,7 +2925,7 @@
   "aff": 13,
   "per": 492,
   "h2": 10,
-  "indeg": 7
+  "indeg": 9
  },
  {
   "file": "switzerland-jungfrau-zermatt-pass.html",
@@ -2589,7 +2961,7 @@
   "aff": 15,
   "per": 433,
   "h2": 8,
-  "indeg": 17
+  "indeg": 19
  },
  {
   "file": "taipei-food-route.html",
@@ -2601,7 +2973,7 @@
   "aff": 10,
   "per": 352,
   "h2": 6,
-  "indeg": 24
+  "indeg": 20
  },
  {
   "file": "taipei-jiufen-shifen-pingxi-guide.html",
@@ -2609,11 +2981,35 @@
   "title": "타이베이 지우펀·스펀·예류·베이터우 — 버스·기차 요금 | 트립픽",
   "h1": "지우펀·스펀·예류, 버스와 기차 로 하루",
   "desc": "타이베이 근교 지우펀·스펀·예류·베이터우. 1062 94NT, 1815 99NT, 핑시선 1일권 80NT, 베이터우 MRT 35NT, 2인 하루 6만 7,855원.",
-  "chars": 4382,
+  "chars": 4372,
   "aff": 10,
-  "per": 438,
+  "per": 437,
   "h2": 11,
-  "indeg": 8
+  "indeg": 11
+ },
+ {
+  "file": "taipei-ximending-raohe-nightmarket-food-guide.html",
+  "slug": "taipei-ximending-raohe-nightmarket-food-guide",
+  "title": "타이베이 야시장 비교 2026 — 라오허·스린·닝샤 | 트립픽",
+  "h1": "타이베이 야시장, 1인 300~500대만달러",
+  "desc": "타이베이 라오허·스린·닝샤 야시장을 영업시간·역·대표 메뉴·예산으로 비교했습니다. 후추빵 65NT, 지파이 80NT, 1인 300~500NT, 시먼딩 동선과 12월 날씨까지 2026-12-03 확인값.",
+  "chars": 4874,
+  "aff": 12,
+  "per": 406,
+  "h2": 13,
+  "indeg": 14
+ },
+ {
+  "file": "taipei-yehliu-shifen-jiufen-bus-vs-taxi-guide.html",
+  "slug": "taipei-yehliu-shifen-jiufen-bus-vs-taxi-guide",
+  "title": "타이베이 예류·스펀·지우펀 교통 비교 2026 — 버스 47,322원 vs 택시·단독차량 | 트립픽",
+  "h1": "예스진지, 버스 47,322원 vs 차량 35만 원",
+  "desc": "예스진지를 버스·기차, 버스투어, 택시, 단독차량 네 방법으로 비교했습니다. 구간별 버스 요금과 택시 미터 계산, 현지 업체 8시간 요금, 실제 판매 상품 가격, 하루 동선과 주말 통제까지 2026-12-03 값.",
+  "chars": 5291,
+  "aff": 11,
+  "per": 481,
+  "h2": 11,
+  "indeg": 12
  },
  {
   "file": "taipei-yehliu.html",
@@ -2625,7 +3021,7 @@
   "aff": 10,
   "per": 304,
   "h2": 7,
-  "indeg": 26
+  "indeg": 23
  },
  {
   "file": "taiwan-hongkong-gift-list.html",
@@ -2637,7 +3033,7 @@
   "aff": 10,
   "per": 493,
   "h2": 7,
-  "indeg": 15
+  "indeg": 13
  },
  {
   "file": "taiwan-hualien-yilan-east-coast-guide.html",
@@ -2649,7 +3045,7 @@
   "aff": 14,
   "per": 369,
   "h2": 8,
-  "indeg": 1
+  "indeg": 2
  },
  {
   "file": "taiwan-lucky-land-5000-ntd-guide.html",
@@ -2673,7 +3069,19 @@
   "aff": 10,
   "per": 305,
   "h2": 5,
-  "indeg": 17
+  "indeg": 12
+ },
+ {
+  "file": "taiwan-taichung-sunmoonlake-2n3d-guide.html",
+  "slug": "taiwan-taichung-sunmoonlake-2n3d-guide",
+  "title": "타이중·일월담 2박3일 코스 2026 — 버스·케이블카 | 트립픽",
+  "h1": "타이중·일월담, 버스 193NT로 2박 3일",
+  "desc": "타이중과 일월담·칭징농장 2박 3일 코스를 버스·케이블카 요금으로 계산했습니다. 6670번 193NT, 케이블카 420NT, 구족문화촌 1,100NT, 패스 620/950/1,360NT까지 2026-12-03 확인값.",
+  "chars": 4791,
+  "aff": 10,
+  "per": 479,
+  "h2": 14,
+  "indeg": 10
  },
  {
   "file": "taiwan-taipei-airport-mrt-vs-kuokuang-bus-guide.html",
@@ -2685,7 +3093,7 @@
   "aff": 10,
   "per": 471,
   "h2": 13,
-  "indeg": 14
+  "indeg": 13
  },
  {
   "file": "taiwan-transport-thsr-guide.html",
@@ -2697,7 +3105,7 @@
   "aff": 10,
   "per": 427,
   "h2": 7,
-  "indeg": 13
+  "indeg": 15
  },
  {
   "file": "takamatsu-naoshima-art-island-course.html",
@@ -2717,11 +3125,11 @@
   "title": "태국 송끄란 2027 — 4월 13~15일 방콕·치앙마이 준비물·교통·주의사항 | 트립픽",
   "h1": "송끄란은 4월 13~15일 , 물놀이는 밤 10시에 끝납니다",
   "desc": "태국 송끄란 2027을 2026년 12월 공식 자료로 정리했습니다. 확정된 공휴일과 입국 규정(TDAC·무비자 90일), 방콕 실롬·카오산 운영 시간, 치앙마이 의식과 해자 물놀이, 금지 규칙과 성추행 처벌, 준비물 가격, 교통 요금, 숙소 위치 판단.",
-  "chars": 5007,
+  "chars": 4989,
   "aff": 12,
-  "per": 417,
+  "per": 416,
   "h2": 9,
-  "indeg": 6
+  "indeg": 4
  },
  {
   "file": "thailand-cities-comparison-guide.html",
@@ -2733,7 +3141,7 @@
   "aff": 10,
   "per": 394,
   "h2": 7,
-  "indeg": 15
+  "indeg": 16
  },
  {
   "file": "thailand-souvenir-list.html",
@@ -2745,7 +3153,7 @@
   "aff": 10,
   "per": 293,
   "h2": 5,
-  "indeg": 14
+  "indeg": 15
  },
  {
   "file": "tokyo-3n4d-course-budget.html",
@@ -2757,7 +3165,19 @@
   "aff": 10,
   "per": 482,
   "h2": 8,
-  "indeg": 27
+  "indeg": 30
+ },
+ {
+  "file": "tokyo-asakusa-skytree-course-ticket-guide.html",
+  "slug": "tokyo-asakusa-skytree-course-ticket-guide",
+  "title": "도쿄 아사쿠사 센소지·스카이트리 예약·야경 반나절 코스 2026 | 트립픽",
+  "h1": "아사쿠사와 스카이트리, 한나절에 묶는 순서",
+  "desc": "도쿄 아사쿠사 센소지와 스카이트리를 하루에 묶는 순서입니다. 덴보데크 1,800엔·데크+회랑 3,000엔(현장 +500엔), 10:00~22:00, 12월 일몰 16:27, 도부선 160엔·도보 20분, 유람선 1,000~2,000엔, 2026-12-04 확인값.",
+  "chars": 6592,
+  "aff": 12,
+  "per": 549,
+  "h2": 15,
+  "indeg": 21
  },
  {
   "file": "tokyo-disney-parks.html",
@@ -2765,11 +3185,23 @@
   "title": "도쿄 디즈니랜드 vs 디즈니씨 — 1일권 10,900~12,400엔 비교 (2026) | 트립픽",
   "h1": "도쿄 디즈니랜드 vs 디즈니씨, 값은 같고 답은 키와 목적",
   "desc": "도쿄 디즈니랜드와 디즈니씨를 같은 값(10,900~12,400엔)에서 비교했습니다. 102cm·117cm 키 제한, 2026년 8월 31일 종료된 무료 패스트패스, DPA 1,000~2,500엔, 2인 총액 24만원대까지 2026년 11월 기준.",
-  "chars": 5508,
+  "chars": 5534,
   "aff": 14,
-  "per": 393,
+  "per": 395,
   "h2": 9,
-  "indeg": 13
+  "indeg": 12
+ },
+ {
+  "file": "tokyo-disneysea-fantasy-springs-dpa-guide.html",
+  "slug": "tokyo-disneysea-fantasy-springs-dpa-guide",
+  "title": "판타지 스프링스 입장·DPA 총정리 2026 — 스탠바이패스 폐지 | 트립픽",
+  "h1": "판타지 스프링스, 스탠바이패스는 없습니다",
+  "desc": "판타지 스프링스 입장 방식이 세 번 바뀐 과정과 현재 규정을 정리했습니다. 어트랙션 4종의 DPA 가격·키 제한, 12월 날짜별 1일권, 2인 예산 3안, 당일 시간표와 먹거리·숙소까지 2026-12-03 확인값.",
+  "chars": 5179,
+  "aff": 11,
+  "per": 471,
+  "h2": 13,
+  "indeg": 6
  },
  {
   "file": "tokyo-food-route.html",
@@ -2781,7 +3213,7 @@
   "aff": 10,
   "per": 321,
   "h2": 6,
-  "indeg": 24
+  "indeg": 20
  },
  {
   "file": "tokyo-fuji-tour.html",
@@ -2793,7 +3225,7 @@
   "aff": 10,
   "per": 330,
   "h2": 7,
-  "indeg": 17
+  "indeg": 15
  },
  {
   "file": "tokyo-kamakura-enoshima-daytrip.html",
@@ -2805,7 +3237,19 @@
   "aff": 10,
   "per": 438,
   "h2": 9,
-  "indeg": 5
+  "indeg": 4
+ },
+ {
+  "file": "tokyo-narita-skyliner-nex-bus-guide.html",
+  "slug": "tokyo-narita-skyliner-nex-bus-guide",
+  "title": "나리타공항 도쿄 이동 — 스카이라이너·N&#x27;EX·리무진·저가버스 | 트립픽",
+  "h1": "나리타에서 도쿄, 2,580엔과 1,500엔 사이",
+  "desc": "나리타공항에서 도쿄 시내로 가는 네 가지 방법을 목적지별 총액으로 비교했습니다. 스카이라이너 온라인 판매 중단(11/12~18)과 11/19 재개, N&#x27;EX 외국인 왕복권 5,200엔, 리무진·저가버스 노선과 정액 택시까지 2026-12-03 확인값.",
+  "chars": 5685,
+  "aff": 12,
+  "per": 474,
+  "h2": 11,
+  "indeg": 9
  },
  {
   "file": "tokyo-newyear-yearend-hours-guide.html",
@@ -2813,11 +3257,11 @@
   "title": "도쿄 연말연시 영업시간·디즈니·초詣 총정리 | 트립픽",
   "h1": "1월 1일은 백화점이 닫고 , 신사는 밤을 새웁니다",
   "desc": "도쿄 12월 31일~1월 3일 백화점 영업시간과 초매 일정, 도쿄디즈니랜드 운영 시간·1일권 가격, 메이지신궁·나리타산 초詣 시간, 나리타공항 교통과 2인 예산.",
-  "chars": 5144,
+  "chars": 5153,
   "aff": 12,
   "per": 429,
   "h2": 10,
-  "indeg": 1
+  "indeg": 2
  },
  {
   "file": "tokyo-package-4d-vs-3d.html",
@@ -2829,7 +3273,31 @@
   "aff": 10,
   "per": 362,
   "h2": 7,
-  "indeg": 19
+  "indeg": 16
+ },
+ {
+  "file": "tokyo-shibuya-sky-reservation-sunset-guide.html",
+  "slug": "tokyo-shibuya-sky-reservation-sunset-guide",
+  "title": "시부야 스카이 예약·일몰·매진 대안 2026 | 트립픽",
+  "h1": "시부야 스카이, 3,400엔과 매진 뒤 대안",
+  "desc": "시부야 스카이 요금·예약 오픈·매진 규칙과 12월 일몰 시간을 정리했습니다. 2,700/3,400엔 구분, 2주 전 0시 예약, 11/19 여권 입장, 매진 시 대안 전망대 4곳과 2인 예산까지 2026-12-03 확인값.",
+  "chars": 5124,
+  "aff": 12,
+  "per": 427,
+  "h2": 13,
+  "indeg": 13
+ },
+ {
+  "file": "tokyo-shinjuku-haneda-airport-limousine-guide.html",
+  "slug": "tokyo-shinjuku-haneda-airport-limousine-guide",
+  "title": "하네다공항 신주쿠·시부야 이동 — 리무진 1,400엔 | 트립픽",
+  "h1": "하네다에서 신주쿠, 590엔과 1,400엔",
+  "desc": "하네다공항에서 신주쿠·시부야로 가는 세 방법을 요금·시간·환승으로 비교했습니다. 게이큐 590엔, 모노레일 780엔, 리무진 1,400엔, 막차와 심야 요금, 2인 왕복 총액까지 2026-12-03 확인값.",
+  "chars": 4894,
+  "aff": 12,
+  "per": 408,
+  "h2": 12,
+  "indeg": 15
  },
  {
   "file": "tokyo-subway-pass-vs-suica-guide.html",
@@ -2837,9 +3305,9 @@
   "title": "도쿄 스이카·PASMO vs 지하철 패스 — 본전 계산 | 트립픽",
   "h1": "스이카로 탈까, 패스로 탈까 — 3월 14일 인상 후",
   "desc": "도쿄 지하철 패스 2026년 인상 후 가격과 스이카를 비교했습니다. 13개 노선 범위, 본전 승차 횟수, 공항 교통, Welcome Suica와 QR 개찰까지 실제 요금으로 정리.",
-  "chars": 5206,
+  "chars": 5218,
   "aff": 13,
-  "per": 400,
+  "per": 401,
   "h2": 9,
   "indeg": 14
  },
@@ -2853,7 +3321,19 @@
   "aff": 10,
   "per": 325,
   "h2": 6,
-  "indeg": 38
+  "indeg": 24
+ },
+ {
+  "file": "tokyo-teamlab-planets-vs-borderless-guide.html",
+  "slug": "tokyo-teamlab-planets-vs-borderless-guide",
+  "title": "팀랩 플래닛 vs 보더리스 2026 — 가격·동선 비교 | 트립픽",
+  "h1": "팀랩, 플래닛 3,800엔 vs 보더리스 3,400엔",
+  "desc": "팀랩 플래닛과 보더리스 중 어디를 갈지 가격·위치·체험 방식·소요 시간으로 비교했습니다. 성인 3,800/3,400엔, 12월 다이내믹 요금, 현장 판매 여부, 아이 동반 주의와 2인 예산까지 2026-12-03 확인값.",
+  "chars": 5198,
+  "aff": 12,
+  "per": 433,
+  "h2": 15,
+  "indeg": 14
  },
  {
   "file": "tokyo-winter-illumination-yearend-guide.html",
@@ -2865,7 +3345,7 @@
   "aff": 10,
   "per": 578,
   "h2": 7,
-  "indeg": 6
+  "indeg": 8
  },
  {
   "file": "tongyeong-geoje-2d.html",
@@ -2937,7 +3417,7 @@
   "aff": 9,
   "per": 534,
   "h2": 8,
-  "indeg": 48
+  "indeg": 49
  },
  {
   "file": "travel-medication-rules-guide.html",
@@ -2993,9 +3473,9 @@
   "title": "미동부·캐나다 10일 실경비 (아시아나 vs 대한항공 58만원 차이) | 트립픽",
   "h1": "같은 일정, 항공사만 다른데 58만 2,000원 차이입니다",
   "desc": "미동부·캐나다 8박 10일 두 상품을 비교했습니다. 대한항공 5,549,430원, 아시아나 6,131,430원으로 58만 2,000원 차이. 기사·가이드 $180과 ESTA $40이 공통으로 붙고, 토론토 방문에 필요한 캐나다 eTA는 상품 안내에 없습니다.",
-  "chars": 2741,
-  "aff": 10,
-  "per": 274,
+  "chars": 2642,
+  "aff": 9,
+  "per": 294,
   "h2": 5,
   "indeg": 17
  },
@@ -3041,9 +3521,9 @@
   "title": "샌프란시스코·요세미티·몬터레이 4박5일 — 요세미티 비거주자 $100·알카트라즈 $47.95 | 트립픽",
   "h1": "요세미티는 예약 없이 들어가고, 대신 1인 $100",
   "desc": "미국 샌프란시스코·요세미티·몬터레이 4박 5일을 2026년 공식 요금으로 계산했습니다. 요세미티 예약 폐지와 비거주자 요금, 인원별 비교, 알카트라즈 투어, 뮤니·BART·클리퍼, 수족관 65달러와 17마일 드라이브, 2인 예산까지.",
-  "chars": 4875,
+  "chars": 4885,
   "aff": 12,
-  "per": 406,
+  "per": 407,
   "h2": 9,
   "indeg": 7
  },
@@ -3081,7 +3561,7 @@
   "aff": 10,
   "per": 419,
   "h2": 8,
-  "indeg": 13
+  "indeg": 15
  },
  {
   "file": "vietnam-danang-bana-hills-cablecar-guide.html",
@@ -3089,7 +3569,7 @@
   "title": "다낭 바나힐 — 입장 100만 동·뷔페 130만 동 | 트립픽",
   "h1": "바나힐은 100만 동 , 90만 동은 옛날 값",
   "desc": "다낭 바나힐을 2026년 요금으로 정리했습니다. 입장권 5종, 뷔페 콤보, 포함·제외 항목, 케이블카 시간, 골든브릿지 시간대, 그랩·셔틀, 2인 예산까지.",
-  "chars": 4712,
+  "chars": 4701,
   "aff": 13,
   "per": 362,
   "h2": 9,
@@ -3105,7 +3585,7 @@
   "aff": 10,
   "per": 289,
   "h2": 7,
-  "indeg": 38
+  "indeg": 36
  },
  {
   "file": "vietnam-golf-54-vs-36.html",
@@ -3137,11 +3617,11 @@
   "title": "푸꾸옥 혼똔섬·빈원더스·사파리 예산 | 트립픽",
   "h1": "혼똔 케이블카 850,000동 , 콤보가 50만 동 쌉니다",
   "desc": "푸꾸옥 혼똔섬 케이블카·빈원더스·사파리 공식 요금과 운영 시간, 케이블카 점심 운행 중단, 공항 이동 요금, 3박4일 일정과 2인 예산, 건기·우기 시기.",
-  "chars": 4816,
-  "aff": 12,
-  "per": 401,
+  "chars": 4781,
+  "aff": 11,
+  "per": 435,
   "h2": 9,
-  "indeg": 3
+  "indeg": 5
  },
  {
   "file": "vietnam-sapa-fansipan-sleeper-train-guide.html",
@@ -3149,9 +3629,9 @@
   "title": "사파 판시판 케이블카 850,000동·하노이 야간열차 SP15 2박3일 | 트립픽",
   "h1": "사파에 기차역은 없습니다 — 라오까이에서 1시간 더",
   "desc": "하노이에서 사파·판시판 2박 3일을 2026년 12월 공식 자료로 정리했습니다. 2026년 10월 개편된 야간열차 시간표와 등급별 요금, 민간 객차 비교, 라오까이~사파 교통, 판시판 케이블카·모노레일·푸니쿨라 요금과 콤보, 운행 시간과 점검, 2인 확정 지출.",
-  "chars": 5434,
+  "chars": 5418,
   "aff": 12,
-  "per": 453,
+  "per": 452,
   "h2": 7,
   "indeg": 3
  },
@@ -3177,7 +3657,7 @@
   "aff": 9,
   "per": 470,
   "h2": 7,
-  "indeg": 24
+  "indeg": 23
  },
  {
   "file": "visit-japan-web-guide.html",
@@ -3185,7 +3665,7 @@
   "title": "비짓재팬웹 2026 등록 방법 — QR코드·가족 등록·공항 순서 총정리 | 트립픽",
   "h1": "비짓재팬웹, QR 하나 로 입국과 세관을 끝냅니다",
   "desc": "비짓재팬웹 등록 방법. 공식 주소 services.digital.go.jp/visit-japan-web, 등록·제출 무료. 입국심사·세관 QR 통합 후 6단계, 세관 전자신고 7개 공항, 가족 1인 1QR. 2026-11 기준.",
-  "chars": 4250,
+  "chars": 4255,
   "aff": 14,
   "per": 304,
   "h2": 7,
@@ -3261,6 +3741,6 @@
   "aff": 10,
   "per": 278,
   "h2": 5,
-  "indeg": 7
+  "indeg": 6
  }
 ]
