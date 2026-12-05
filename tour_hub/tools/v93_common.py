@@ -90,6 +90,19 @@ _tours = {t["id"]: t for t in json.loads(
 _ess = {e["id"]: e for e in json.loads(
     (ROOT / "data" / "essentials.json").read_text(encoding="utf-8"))["products"]}
 
+# 본문에서 자주 쓰는 필수품을 coupang: 키로도 쓸 수 있게 연결한다.
+for _key, _id in {
+    "sleepmask": "cp-sleepmask-slipfit",
+    "earbuds": "cp-earbuds-airpods-pro3",
+    "luggagescale": "cp-luggagescale-homeplanet",
+    "compress": "cp-compress-urbantrip",
+    "washbag": "cp-washbag-bromi",
+}.items():
+    _e = _ess.get(_id)
+    if _e:
+        COUPANG[_key] = (_e["categoryLabel"], _e.get("naverMe") or COUPANG["adapter"][1],
+                         f"{_e['price']:,}원")
+
 
 def link_row(spec: str) -> tuple[str, str, str]:
     kind, _, val = spec.partition(":")

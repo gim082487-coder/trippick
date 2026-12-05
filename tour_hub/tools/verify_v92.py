@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""v92 검증 — 도구 허브 환율 통일 + 고검색량 가이드 8편(312→320편·사이트맵 368).
+"""v92 검증 — 도구 허브 환율 통일 + 고검색량 가이드 8편(312→320편, v93 후 350편·사이트맵 398 기준).
 
     python3 build.py
     python3 build_pages.py --out ../deploy_site --base https://trippick.pages.dev --check-links
     python3 tools/verify_v92.py
 
 검사 항목
- 1. 규모 — 가이드 320 · 사이트맵 368(core 15·hubs 32·guides 321) · HTML 371 · 투어 179 · 필수품 65
+ 1. 규모 — 가이드 350 · 사이트맵 398(core 15·hubs 32·guides 351) · HTML 401 · 투어 179 · 필수품 65
  2. 신규 8편 — 본문 4,000자 이상 · 표 14~18개 · h2 9개 이상 · FAQ 5문항 · 인라인 제휴 7건 이상
  3. 데이터 — tours 2+ (암스테르담은 중립 예외) · essentials 2+ · 없는 상품 ID 0 · related 6편 양방향 · toolHub
  4. 화면 — 히어로 1200×800 + WebP 480/720/960 + OG 1200×630 · v85 CRO 레이어 · v88 퍼가기
- 5. 사이트맵·표기 — 8편 URL 포함, /guides/ 320편, 홈 320편
+ 5. 사이트맵·표기 — 8편 URL 포함, /guides/ 350편, 홈 350편
  6. 환율 통일 — 도구 허브 환율이 fx.json 최신 고시와 일치(옛 838원 잔존 0)
  7. 확인값 — 각 편 핵심 숫자(요금·시각)가 본문에 있는지
 """
@@ -85,14 +85,14 @@ tours = {t["id"]: t for t in load("tours.json")["tours"]}
 ess = {e["id"] for e in load("essentials.json")["products"]}
 
 print("[1] 규모")
-check(len(guides) == 320, f"가이드 {len(guides)}편 (기대 320)")
+check(len(guides) == 350, f"가이드 {len(guides)}편 (기대 350)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 368 and len(set(locs)) == 368, f"sitemap {len(locs)} URL (기대 368, 중복 0)")
+check(len(locs) == 398 and len(set(locs)) == 398, f"sitemap {len(locs)} URL (기대 398, 중복 0)")
 check(len(tours) == 179, f"제휴 투어 {len(tours)}건 유지 (기대 179)")
 check(len(ess) == 65, f"필수품 {len(ess)}건 유지 (기대 65)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 321, "sitemap-guides 321")
-check(len(list(OUT.rglob("*.html"))) == 371, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 371)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 351, "sitemap-guides 351")
+check(len(list(OUT.rglob("*.html"))) == 401, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 401)")
 
 print("[2] 신규 8편 — 본문·표·FAQ·제휴")
 for slug in NEW:
@@ -167,13 +167,13 @@ missing = [s for s in NEW if f"{SITE}/guides/{s}" not in locs]
 check(not missing, f"사이트맵 누락 {len(missing)}편 {missing[:3]}")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
 home = read(OUT / "index.html")
-check("320편" in gi, "/guides/ 320편 표기")
-check("320편" in home, "홈 320편 표기")
+check("350편" in gi, "/guides/ 350편 표기")
+check("350편" in home, "홈 350편 표기")
 size = (OUT / "index.html").stat().st_size
 check(size <= 993280, f"홈 index.html {size:,}B (970KB 이하)")
 idx = json.loads(read(OUT / "search_index.json") or "{}").get("items", [])
 cnt = sum(1 for x in idx if x.get("k") == "guide")
-check(cnt == 320, f"검색 색인 가이드 {cnt}건 (기대 320)")
+check(cnt == 350, f"검색 색인 가이드 {cnt}건 (기대 350)")
 
 print("[6] 도구 허브 환율 통일")
 fx = load("fx.json")
@@ -212,4 +212,4 @@ if fails:
     for f in fails:
         print("  -", f)
     raise SystemExit(1)
-print("[verify_v92] PASS — 가이드 320편 · 신규 8편 + 도구 허브 환율 통일 전수 통과")
+print("[verify_v92] PASS — 가이드 350편 · v92 신규 8편 + 도구 허브 환율 통일 전수 통과")
