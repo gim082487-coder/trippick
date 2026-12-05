@@ -1,0 +1,76 @@
+{
+ "pc_fold": {
+  "fold": 900,
+  "cta": [
+   433,
+   487
+  ],
+  "search": [
+   509,
+   606
+  ],
+  "intent": [
+   914,
+   1101
+  ],
+  "hub": [
+   674,
+   914
+  ]
+ },
+ "pc_home": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "pc_kyoto": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "pc_guides": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "mo_fold": {
+  "fold": 844,
+  "cta": [
+   186,
+   226
+  ],
+  "search": [
+   235,
+   295
+  ],
+  "intent": [
+   375,
+   741
+  ],
+  "hub": [
+   309,
+   375
+  ]
+ },
+ "mo_home": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "mo_kyoto": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "mo_guides": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ }
+}
