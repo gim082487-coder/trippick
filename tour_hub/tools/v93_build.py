@@ -34,12 +34,16 @@ def main(mods: list[str]) -> int:
     known = have | {s["slug"] for s in specs}
 
     written = 0
+    cred_path = Path(__file__).resolve().parent / "v93_credits.json"
+    credits = json.loads(cred_path.read_text(encoding="utf-8")) if cred_path.exists() else {}
     for spec in specs:
         slug = spec["slug"]
         body = C.render_body(spec)
         (GUIDES / f"{slug}.html").write_text(body, encoding="utf-8")
         written += 1
         item = dict(spec["meta"])
+        if slug in credits:
+            item["imageCredit"] = credits[slug]
         item.setdefault("read", 11)
         item["published"] = item.get("published", DATE)
         item["updated"] = DATE

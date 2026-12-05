@@ -47,6 +47,9 @@ FLIGHTS = {
     "FLR": ("피렌체", "Florence", "FLR", "16시간"),
     "ZRH": ("취리히", "Zurich", "ZRH", "14시간"),
     "JFK": ("뉴욕", "New-York", "JFK", "14시간 20분"),
+    "SYD": ("시드니", "Sydney", "SYD", "10시간 30분"),
+    "GUM": ("괌", "Guam", "GUM", "4시간 30분"),
+    "HNL": ("호놀룰루", "Honolulu", "HNL", "9시간"),
     "CJU": ("제주", "Jeju", "CJU", "1시간 10분"),
 }
 
@@ -55,7 +58,8 @@ HOTELS = {
     "nagoya": 360, "taipei": 617, "hongkong": 58, "macau": 59, "bangkok": 359,
     "chiangmai": 623, "danang": 1356, "nhatrang": 1777, "singapore": 73, "bali": 723,
     "paris": 192, "london": 338, "barcelona": 40795, "newyork": 633, "jeju": 737,
-    "incheon": 410, "kyoto": 734,
+    "incheon": 410, "kyoto": 734, "rome": 343, "sydney": 501, "hawaii": 757,
+    "guam": 753, "seoul": 274, "busan": 253,
 }
 HOTEL_NAMES = {
     "tokyo": "도쿄 호텔", "osaka": "오사카 호텔", "fukuoka": "하카타·텐진 호텔",
@@ -65,7 +69,8 @@ HOTEL_NAMES = {
     "nhatrang": "나트랑 호텔", "singapore": "싱가포르 호텔", "bali": "발리 호텔",
     "paris": "파리 호텔", "london": "런던 호텔", "barcelona": "바르셀로나 호텔",
     "newyork": "뉴욕 호텔", "jeju": "제주 호텔", "incheon": "인천공항 호텔",
-    "kyoto": "교토 호텔",
+    "kyoto": "교토 호텔", "rome": "로마 호텔", "sydney": "시드니 호텔",
+    "hawaii": "와이키키 호텔", "guam": "괌 호텔", "seoul": "서울 호텔", "busan": "부산 호텔",
 }
 
 COUPANG = {
