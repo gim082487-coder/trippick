@@ -251,7 +251,7 @@
    ]
   },
   "sapporo-winter": {
-   "hub": null,
+   "hub": "sapporo",
    "regions": [
     "jp"
    ],
@@ -293,7 +293,7 @@
    ]
   },
   "busan-yacht": {
-   "hub": null,
+   "hub": "busan",
    "regions": [
     "kr"
    ],
@@ -313,7 +313,7 @@
    ]
   },
   "gangwon-ski": {
-   "hub": null,
+   "hub": "gangneung",
    "regions": [
     "kr"
    ],
@@ -418,7 +418,7 @@
    ]
   },
   "kyoto-bustour-vs-diy": {
-   "hub": "osaka",
+   "hub": "kyoto",
    "regions": [
     "jp"
    ],
@@ -439,7 +439,7 @@
    ]
   },
   "sapporo-biei-winter": {
-   "hub": null,
+   "hub": "sapporo",
    "regions": [
     "jp"
    ],
@@ -502,7 +502,7 @@
    ]
   },
   "ulleung-2n3d": {
-   "hub": null,
+   "hub": "gangneung",
    "regions": [
     "kr"
    ],
@@ -523,7 +523,7 @@
    ]
   },
   "gangwon-bustour": {
-   "hub": null,
+   "hub": "gangneung",
    "regions": [
     "kr"
    ],
@@ -607,7 +607,7 @@
    ]
   },
   "guam-resorts": {
-   "hub": null,
+   "hub": "guam",
    "regions": [
     "twgu"
    ],
@@ -628,7 +628,7 @@
    ]
   },
   "italy-9d-packages": {
-   "hub": null,
+   "hub": "rome",
    "regions": [
     "long"
    ],
@@ -649,7 +649,7 @@
    ]
   },
   "spain-portugal-9-vs-11": {
-   "hub": null,
+   "hub": "barcelona",
    "regions": [
     "long"
    ],
@@ -775,7 +775,7 @@
    ]
   },
   "nhatrang-dalat-tour-vs-free": {
-   "hub": null,
+   "hub": "nhatrang",
    "regions": [
     "vn"
    ],
@@ -1012,7 +1012,8 @@
      "최저 구간",
      "12월 1~10일"
     ]
-   ]
+   ],
+   "hub": null
   },
   "winter-warm-resorts5": {
    "regions": [
@@ -1038,7 +1039,8 @@
      "비 많은 곳",
      "나트랑 276mm·19.4일"
     ]
-   ]
+   ],
+   "hub": null
   },
   "seoul-seongsu-bukchon-1d": {
    "hub": "seoul",
@@ -1404,7 +1406,7 @@
    ]
   },
   "airport-checkin-customs-guide": {
-   "hub": null,
+   "hub": "seoul",
    "regions": [
     "etc"
    ],
@@ -1588,7 +1590,7 @@
    ]
   },
   "italy-rome-florence-venice": {
-   "hub": null,
+   "hub": "rome",
    "regions": [
     "long"
    ],
@@ -1613,7 +1615,7 @@
    ]
   },
   "spain-barcelona-madrid": {
-   "hub": null,
+   "hub": "barcelona",
    "regions": [
     "long"
    ],
@@ -1679,7 +1681,7 @@
    ]
   },
   "incheon-airport-smartpass-lounge": {
-   "hub": null,
+   "hub": "seoul",
    "regions": [
     "etc"
    ],
@@ -1828,7 +1830,7 @@
    ]
   },
   "singapore-3n4d-course-budget": {
-   "hub": null,
+   "hub": "singapore",
    "regions": [
     "sg"
    ],
@@ -1849,7 +1851,7 @@
    ]
   },
   "sapporo-hokkaido-3n4d-winter": {
-   "hub": null,
+   "hub": "sapporo",
    "regions": [
     "jp"
    ],
@@ -1991,7 +1993,7 @@
    ]
   },
   "luggage-size-weight-airline-guide": {
-   "hub": null,
+   "hub": "seoul",
    "regions": [
     "etc"
    ],
@@ -2011,7 +2013,7 @@
    ]
   },
   "airport-arrival-city-transfer-guide": {
-   "hub": null,
+   "hub": "seoul",
    "regions": [
     "jp",
     "th",
@@ -2144,7 +2146,7 @@
    ]
   },
   "guam-vs-saipan-comparison": {
-   "hub": null,
+   "hub": "guam",
    "regions": [
     "gu"
    ],
@@ -2262,7 +2264,7 @@
    ]
   },
   "incheon-airport-parking-bus": {
-   "hub": null,
+   "hub": "seoul",
    "regions": [
     "kr"
    ],
@@ -2330,7 +2332,7 @@
    ]
   },
   "airport-lounge-card-guide": {
-   "hub": null,
+   "hub": "seoul",
    "regions": [
     "etc"
    ],
@@ -2397,7 +2399,7 @@
    ]
   },
   "japan-ic-card": {
-   "hub": null,
+   "hub": "tokyo",
    "regions": [
     "jp"
    ],
@@ -2463,7 +2465,7 @@
    ]
   },
   "japan-rental-car-etc-guide": {
-   "hub": null,
+   "hub": "fukuoka",
    "regions": [
     "jp"
    ],
@@ -2530,7 +2532,7 @@
    ]
   },
   "bali-ubud-seminyak-3n4d-course": {
-   "hub": null,
+   "hub": "bali",
    "regions": [
     "id"
    ],
@@ -2551,7 +2553,7 @@
    ]
   },
   "shanghai-2n3d-3n4d-course": {
-   "hub": null,
+   "hub": "shanghai",
    "regions": [
     "cn"
    ],
@@ -2712,7 +2714,7 @@
    ]
   },
   "phu-quoc-3n4d-4n5d-course": {
-   "hub": null,
+   "hub": "phuquoc",
    "regions": [
     "vn"
    ],
@@ -2734,7 +2736,7 @@
    ]
   },
   "cebu-3n4d-course": {
-   "hub": null,
+   "hub": "cebu",
    "regions": [
     "ph",
     "etc"
@@ -2846,7 +2848,7 @@
    ]
   },
   "bohol-3n4d-course": {
-   "hub": null,
+   "hub": "cebu",
    "regions": [
     "ph",
     "etc"
@@ -2914,7 +2916,7 @@
    ]
   },
   "sydney-4n5d-course": {
-   "hub": null,
+   "hub": "sydney",
    "regions": [
     "long"
    ],
@@ -3141,7 +3143,7 @@
    ]
   },
   "new-york-4n5d-course-budget": {
-   "hub": null,
+   "hub": "newyork",
    "regions": [
     "long"
    ],
@@ -3162,7 +3164,7 @@
    ]
   },
   "nagoya-3n4d-course-budget": {
-   "hub": null,
+   "hub": "nagoya",
    "regions": [
     "jp"
    ],
@@ -3349,7 +3351,7 @@
    ]
   },
   "kyoto-2n3d-course-budget": {
-   "hub": "osaka",
+   "hub": "kyoto",
    "regions": [
     "jp"
    ],
@@ -3452,7 +3454,7 @@
    ]
   },
   "la-las-vegas-grand-canyon-course": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "long"
    ],
@@ -3497,7 +3499,7 @@
    ]
   },
   "dubai-stopover-3n4d-guide": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "long"
    ],
@@ -3545,7 +3547,7 @@
    ]
   },
   "japan-small-cities-comparison": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "jp"
    ],
@@ -3591,7 +3593,7 @@
    ]
   },
   "europe-night-train-ryanair-guide": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "long"
    ],
@@ -3613,7 +3615,7 @@
    ]
   },
   "travel-adapter-voltage-world-guide": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "etc"
    ],
@@ -3682,7 +3684,7 @@
    ]
   },
   "malaysia-kuala-lumpur-2n3d-guide": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "my"
    ],
@@ -3704,7 +3706,7 @@
    ]
   },
   "hawaii-island-hopping-guide": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "long"
    ],
@@ -3776,7 +3778,7 @@
    ]
   },
   "phuket-3n4d-budget": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "th"
    ],
@@ -3849,7 +3851,7 @@
    ]
   },
   "china-visa-free-alipay-wechat-pay-guide": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "cn"
    ],
@@ -3873,7 +3875,7 @@
    ]
   },
   "boracay-3n4d-course-budget": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "ph"
    ],
@@ -3895,7 +3897,7 @@
    ]
   },
   "saipan-3n4d-course-budget": {
-   "hub": "",
+   "hub": "saipan",
    "regions": [
     "gu",
     "etc"
@@ -3920,7 +3922,7 @@
    ]
   },
   "usa-rental-car-insurance-guide": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "long"
    ],
@@ -3942,7 +3944,7 @@
    ]
   },
   "barcelona-gaudi-montserrat-3n4d-guide": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "long"
    ],
@@ -3966,7 +3968,7 @@
    ]
   },
   "turkey-istanbul-cappadocia-guide": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "long"
    ],
@@ -3990,7 +3992,7 @@
    ]
   },
   "japan-mounjaro-travel-destinations": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "jp"
    ],
@@ -4012,7 +4014,7 @@
    ]
   },
   "daebudo-daytrip-1n2d-course": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "kr"
    ],
@@ -4037,7 +4039,7 @@
    ]
   },
   "nha-trang-dalat-3n4d-course": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "vn"
    ],
@@ -4062,7 +4064,7 @@
    ]
   },
   "japan-mobile-suica-pasmo-icoca-guide": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "jp"
    ],
@@ -4084,7 +4086,7 @@
    ]
   },
   "korea-customs-duty-free-limit-guide": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "etc"
    ],
@@ -4130,7 +4132,7 @@
    ]
   },
   "palawan-el-nido-coron-course": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "etc"
    ],
@@ -4152,7 +4154,7 @@
    ]
   },
   "egypt-cairo-luxor-tour-guide": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "etc"
    ],
@@ -4174,7 +4176,7 @@
    ]
   },
   "spain-andalusia-seville-granada": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "long"
    ],
@@ -4196,7 +4198,7 @@
    ]
   },
   "canada-banff-rockies-course": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "long"
    ],
@@ -4218,7 +4220,7 @@
    ]
   },
   "nordic-iceland-aurora-ringroad": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "long"
    ],
@@ -4312,7 +4314,7 @@
    ]
   },
   "maldives-resort-transfer-budget": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "etc"
    ],
@@ -4334,7 +4336,7 @@
    ]
   },
   "lisbon-porto-4n5d-course": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "long"
    ],
@@ -4362,7 +4364,7 @@
    ]
   },
   "munich-neuschwanstein-salzburg-course": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "long"
    ],
@@ -4390,7 +4392,7 @@
    ]
   },
   "sapporo-otaru-biei-summer-course": {
-   "hub": "",
+   "hub": "sapporo",
    "regions": [
     "jp"
    ],
@@ -4416,7 +4418,7 @@
    ]
   },
   "goldcoast-brisbane-4n5d-course": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "long"
    ],
@@ -4444,7 +4446,7 @@
    ]
   },
   "tokyo-kamakura-enoshima-daytrip": {
-   "hub": "",
+   "hub": "tokyo",
    "regions": [
     "jp"
    ],
@@ -4470,7 +4472,7 @@
    ]
   },
   "fukuoka-mojiko-shimonoseki-daytrip": {
-   "hub": "",
+   "hub": "fukuoka",
    "regions": [
     "jp"
    ],
@@ -4496,7 +4498,7 @@
    ]
   },
   "paris-mont-saint-michel-giverny": {
-   "hub": "",
+   "hub": "paris",
    "regions": [
     "long"
    ],
@@ -4522,7 +4524,7 @@
    ]
   },
   "international-driving-permit-guide": {
-   "hub": "",
+   "hub": null,
    "regions": [
     "etc"
    ],
@@ -4764,7 +4766,8 @@
      "사버 데이 패스",
      "52프랑부터"
     ]
-   ]
+   ],
+   "hub": null
   },
   "kobe-arima-onsen-rokkosan-course": {
    "regions": [
@@ -4835,7 +4838,8 @@
      "베로나 고속",
      "1시간 13분"
     ]
-   ]
+   ],
+   "hub": null
   },
   "bangkok-ayutthaya-floating-market-guide": {
    "regions": [
@@ -4980,7 +4984,8 @@
      "톨레도 아반트",
      "33분"
     ]
-   ]
+   ],
+   "hub": null
   },
   "venice-dolomites-northern-italy-course": {
    "regions": [
@@ -5014,7 +5019,8 @@
      "Tre Cime",
      "40유로"
     ]
-   ]
+   ],
+   "hub": null
   },
   "chiangmai-chiangrai-white-temple-tour": {
    "regions": [
@@ -5120,7 +5126,8 @@
      "렌터카",
      "50~90 NZD/일"
     ]
-   ]
+   ],
+   "hub": null
   },
   "taiwan-hualien-yilan-east-coast-guide": {
    "regions": [
@@ -5192,7 +5199,8 @@
      "TER 콜마르",
      "6유로~"
     ]
-   ]
+   ],
+   "hub": null
   },
   "sapporo-snow-festival-2027-guide": {
    "regions": [
@@ -5478,7 +5486,7 @@
    ]
   },
   "kumamoto-aso-mount-kurokawa-onsen-course": {
-   "hub": null,
+   "hub": "fukuoka",
    "regions": [
     "jp"
    ],
@@ -5560,7 +5568,7 @@
    ]
   },
   "kyoto-arashiyama-fushimi-inari-1day-course": {
-   "hub": "osaka",
+   "hub": "kyoto",
    "regions": [
     "jp"
    ],
@@ -5581,7 +5589,7 @@
    ]
   },
   "europe-switzerland-italy-rail-luggage-guide": {
-   "hub": null,
+   "hub": "rome",
    "regions": [
     "eu"
    ],
@@ -5602,7 +5610,7 @@
    ]
   },
   "sendai-zao-snow-monster-ginzan-onsen-course": {
-   "hub": null,
+   "hub": "tokyo",
    "regions": [
     "jp"
    ],
@@ -5623,7 +5631,7 @@
    ]
   },
   "matsuyama-dogo-onsen-shimanami-course": {
-   "hub": null,
+   "hub": "osaka",
    "regions": [
     "jp"
    ],
@@ -5707,7 +5715,7 @@
    ]
   },
   "vietnam-sapa-fansipan-sleeper-train-guide": {
-   "hub": null,
+   "hub": "danang",
    "regions": [
     "sea"
    ],
@@ -5728,7 +5736,7 @@
    ]
   },
   "japan-ski-niseko-hakuba-gala-yuzawa-guide": {
-   "hub": null,
+   "hub": "sapporo",
    "regions": [
     "jp"
    ],
@@ -5749,7 +5757,7 @@
    ]
   },
   "airplane-seat-upgrade-mileage-lounge-guide": {
-   "hub": null,
+   "hub": "fukuoka",
    "regions": [],
    "tags": [
     "항공",
@@ -5768,7 +5776,7 @@
    ]
   },
   "kanazawa-shirakawago-toyama-alpine-course": {
-   "hub": null,
+   "hub": "nagoya",
    "regions": [],
    "tags": [
     "교통패스",
@@ -5787,7 +5795,7 @@
    ]
   },
   "aomori-hakodate-tohoku-winter-course": {
-   "hub": null,
+   "hub": "sapporo",
    "regions": [],
    "tags": [
     "교통패스",
@@ -5806,7 +5814,7 @@
    ]
   },
   "dubrovnik-split-plitvice-croatia-course": {
-   "hub": null,
+   "hub": "rome",
    "regions": [],
    "tags": [
     "경비",
@@ -6072,7 +6080,7 @@
    ]
   },
   "japan-visit-japan-web-qr-code-entry-guide": {
-   "hub": "",
+   "hub": null,
    "regions": [],
    "tags": [
     "입국",
@@ -6262,7 +6270,7 @@
    ]
   },
   "japan-travel-tips-2026-essentials-guide": {
-   "hub": "",
+   "hub": null,
    "regions": [],
    "tags": [
     "제도",
@@ -6300,7 +6308,7 @@
    ]
   },
   "japan-budget-gift-list-coworker-parents-guide": {
-   "hub": "",
+   "hub": null,
    "regions": [],
    "tags": [
     "선물",
@@ -6319,7 +6327,7 @@
    ]
   },
   "japan-travel-apps-qr-checklist-guide": {
-   "hub": "",
+   "hub": null,
    "regions": [],
    "tags": [
     "앱",
@@ -6509,7 +6517,7 @@
    ]
   },
   "kyoto-uji-byodoin-matcha-halfday-guide": {
-   "hub": null,
+   "hub": "kyoto",
    "regions": [
     "kyoto"
    ],
@@ -6625,7 +6633,7 @@
    ]
   },
   "taiwan-taichung-sunmoonlake-2n3d-guide": {
-   "hub": null,
+   "hub": "taipei",
    "regions": [
     "taichung"
    ],
@@ -6893,7 +6901,7 @@
    ]
   },
   "italy-florence-uffizi-duomo-ticket-guide": {
-   "hub": null,
+   "hub": "rome",
    "regions": [
     "italy"
    ],
@@ -7048,7 +7056,7 @@
    ]
   },
   "kyoto-kiyomizudera-fushimi-inari-course-guide": {
-   "hub": "osaka",
+   "hub": "kyoto",
    "regions": [
     "kyoto"
    ],
@@ -7162,7 +7170,7 @@
    ]
   },
   "kyoto-kinkakuji-ryoanji-nijo-course-guide": {
-   "hub": "osaka",
+   "hub": "kyoto",
    "regions": [],
    "tags": [
     "사찰",
@@ -7302,7 +7310,7 @@
    ]
   },
   "amsterdam-canal-cruise-anne-frank-vangogh-guide": {
-   "hub": "",
+   "hub": null,
    "regions": [],
    "tags": [
     "미술관",
@@ -7414,7 +7422,7 @@
    ]
   },
   "kyoto-travel-tips-crowd-avoidance-guide": {
-   "hub": "osaka",
+   "hub": "kyoto",
    "regions": [],
    "tags": [
     "교통",

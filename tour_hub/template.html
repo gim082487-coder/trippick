@@ -92,7 +92,7 @@
     -webkit-backdrop-filter:saturate(180%) blur(14px);backdrop-filter:saturate(180%) blur(14px);
     border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
   .site-head.stuck{border-bottom-color:var(--line);box-shadow:0 4px 20px rgba(13,23,38,.05)}
-  .site-head .wrap{display:flex;align-items:center;gap:20px;min-height:var(--head-h)}
+  .site-head .wrap{display:flex;align-items:center;gap:20px;min-height:var(--head-h);max-width:1240px}
   .logo{display:flex;align-items:center;gap:10px;flex:0 0 auto}
   .logo .mark{width:32px;height:32px;border-radius:10px;background:linear-gradient(140deg,#0F5C97,#7FB6D9);
     display:grid;place-items:center;box-shadow:0 6px 14px rgba(27,92,240,.28)}
@@ -129,6 +129,13 @@
   .head-right .btn:hover{background:var(--blue);transform:translateY(-1px)}
   @media (max-width:1280px){ .nav a{padding:8px 10px;font-size:13.2px}
     .nav-drop > summary{padding:8px 10px;font-size:13.2px;gap:4px} }
+  /* v94: 1280~1500px 구간에서 헤더 CTA가 화면을 넘던 42px 넘침 수정 */
+  @media (max-width:1510px){ .hd-ico kbd{display:none} .head-right .btn{padding:10px 13px}
+    .nav a{padding:8px 10px;font-size:13.2px}
+    .nav-drop > summary{padding:8px 10px;font-size:13.2px;gap:4px} }
+  /* v94: 375px 폰에서 헤더가 7px 넘치던 것 */
+  @media (max-width:400px){ .site-head .wrap{gap:8px;padding-left:12px;padding-right:12px} .head-right{gap:4px}
+    .hd-ico{min-width:34px;padding:0 6px} .head-right .btn{padding:8px 9px;font-size:11.2px;gap:4px} }
   @media (max-width:1080px){ .nav a{padding:8px 9px;font-size:13px} .nav a[data-hide-sm]{display:none}
     .nav-drop > summary{padding:8px 9px;font-size:13px} .nav-drop-menu a span{display:none} }
   @media (max-width:900px){ .nav{display:none} }
@@ -2166,6 +2173,33 @@
     color:var(--blue-600);background:var(--blue-soft);border-radius:999px;padding:4px 10px;white-space:nowrap}
   .city-hub:hover{background:#DFEBF4}
   .city-hub .ic{width:11px;height:11px;stroke:currentColor;fill:none;stroke-width:2.2}
+
+  /* ============================== v94: 검색 의도별 빠른 진입 ============================== */
+  .intent{background:linear-gradient(180deg,#F4F8FB 0%,#fff 100%);border-bottom:1px solid var(--line);padding:14px 0 16px}
+  .intent-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .intent-head b{font-size:14.6px;font-weight:880;letter-spacing:-0.03em;color:var(--ink)}
+  .intent-head span{font-size:11.4px;color:var(--ink-3)}
+  .intent-head a{margin-left:auto;display:inline-flex;align-items:center;gap:4px;font-size:11.6px;font-weight:820;color:var(--blue-600);white-space:nowrap}
+  .intent-head a .ic{width:11px;height:11px;stroke:currentColor;fill:none;stroke-width:2}
+  .intent-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+  .intent-row{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 11px}
+  .intent-k{font-size:9.2px;font-weight:900;letter-spacing:.08em;color:var(--blue-600)}
+  .intent-t{font-size:12.6px;font-weight:840;letter-spacing:-0.02em;color:var(--ink);line-height:1.25}
+  .intent-links{display:flex;flex-wrap:wrap;gap:4px}
+  .intent-links a{display:inline-flex;align-items:center;padding:4px 8px;border-radius:999px;background:var(--soft);
+    border:1px solid var(--line);font-size:10.8px;font-weight:740;color:var(--ink-2);text-decoration:none;white-space:nowrap;transition:.15s}
+  .intent-links a:hover{background:var(--blue-soft);border-color:var(--blue-line);color:var(--blue-700)}
+  @media (max-width:980px){ .intent-grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  @media (max-width:620px){
+    .intent{padding:11px 0 13px}
+    .intent-head{gap:6px;margin-bottom:8px}
+    .intent-head b{font-size:13.4px}
+    .intent-head span{display:none}
+    .intent-grid{gap:6px}
+    .intent-row{padding:8px 9px;gap:5px;border-radius:12px}
+    .intent-t{font-size:11.8px}
+    .intent-links a{font-size:10.2px;padding:3px 7px}
+  }
   .regions-more{margin:16px 0 10px;border:1px solid var(--line);border-radius:20px;background:#fff;overflow:hidden}
   .regions-more>summary{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 18px;
     cursor:pointer;list-style:none;transition:.15s}
@@ -2997,6 +3031,8 @@
     <a class="hs-all" href="cities/">도시 페이지 전체 <b>{{HUB_COUNT}}곳</b> <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
   </div>
 </div>
+
+<!-- @INTENT -->
 
 <!-- @FINDER -->
 

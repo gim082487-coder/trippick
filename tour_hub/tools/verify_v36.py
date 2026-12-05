@@ -75,7 +75,8 @@ def main():
             continue
         doc = LH.fromstring(f.read_text(encoding="utf-8"))
         txt = re.sub(r"\s+", " ", doc.text_content())
-        n_tour = sum(1 for t in tours["tours"] if t["city"] in set(h["cityIds"]))
+        # v94: 허브가 tourIds 로 붙인 다른 도시 상품(교토 허브의 오사카 출발 버스투어) 포함
+        n_tour = sum(1 for t in tours["tours"] if t["city"] in set(h["cityIds"]) or t["id"] in set(h.get("tourIds") or []))
         n_stay = sum(1 for x in stays["hotels"] if x["region"] == slug)
         n_guide = len(h.get("guides") or [])
         n_rest = len((rest.get(h.get("restaurants")) or {}).get("items", []))

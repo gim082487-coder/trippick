@@ -983,7 +983,7 @@
    "listUrl": "https://kr.trip.com/hotels/list?city=734&display=%EA%B5%90%ED%86%A0&optionId=734&optionType=City&optionName=%EA%B5%90%ED%86%A0&Allianceid=11407530&SID=336341874&trip_sub1=hotel_kyoto&trip_sub3=D21372570",
    "cityId": "734",
    "scope": "intl",
-   "hub": null,
+   "hub": "kyoto",
    "guides": [
     {
      "slug": "kyoto-2n3d-course-budget",

@@ -51,7 +51,7 @@ SITE_TAGLINE = "여행 코스 · 가이드투어 비교"
 CONTACT_MAIL = "gim082487@gmail.com"
 FORMSPREE = "https://formspree.io/f/xwlolrod"
 TODAY = datetime.now(ZoneInfo("Asia/Seoul")).date()   # v47: 하드코딩 제거 — 실행 시점 KST 날짜(사이트맵 lastmod·최종 검증일)
-CSS_V = "65"   # assets/site.css 캐시 버전 — CSS·디자인을 바꿀 때 함께 올린다 (v47: 폰트 대체 메트릭·D-Day 필)
+CSS_V = "66"   # assets/site.css 캐시 버전 — CSS·디자인을 바꿀 때 함께 올린다 (v94: 홈 의도별 진입·가이드→허브 배너)
 JS_V = "26"    # assets/trip-save.js (v25 이어보기·공유) 캐시 버전
 JS_V35 = "37"  # assets/tp-v35.js (제휴 클릭 추적 tp_clicks_v1 · 묶음 CTA) 캐시 버전
 JS_V43 = "6"   # assets/tp-v43.js (통합 퀵서치 · 파인더 · 찜 견적서 · 내 여행 D-Day · ★ 참고 글 저장) 캐시 버전
@@ -1687,6 +1687,10 @@ def guide_tool_hub(g: dict):
         t = next((x for x in TOURS if x["id"] == tid), None)
         if t and t.get("city") in order:
             return order[t["city"]]
+    # v94: 두 값이 비어 있는 예전 글은 guide_extra 의 hub 로도 찾는다
+    _ex = guide_extra(g["slug"])
+    if _ex.get("hub"):
+        return hub_by_slug(_ex["hub"])
     return None
 
 
@@ -1800,21 +1804,46 @@ def guide_page(out_root: Path, g: dict, base: str) -> Path:
         },
         ensure_ascii=False,
     )
+    hub = guide_tool_hub(g)
+    # v94: 도시 허브가 있는 글은 브레드크럼 한 칸에 도시를 넣고, 허브로 돌아가는 배너를 둔다(고아 페이지 0건).
+    if hub:
+        crumb_html = (
+            '<a href="../index.html">홈</a><i></i><a href="index.html">여행 가이드</a><i></i>'
+            f'<a href="../{hub["slug"]}.html">{esc(hub["nav"])}</a><i></i><b>{esc(g["navTitle"])}</b>'
+        )
+        crumb_items = [
+            {"@type": "ListItem", "position": 1, "name": "트립픽", "item": f"{base.rstrip('/')}/"},
+            {"@type": "ListItem", "position": 2, "name": "여행 가이드", "item": f"{base.rstrip('/')}/guides/"},
+            {"@type": "ListItem", "position": 3, "name": hub["name"], "item": f"{base.rstrip('/')}/{hub['slug']}"},
+            {"@type": "ListItem", "position": 4, "name": g["navTitle"], "item": f"{base.rstrip('/')}/guides/{slug}"},
+        ]
+        _hn = len([x for x in (hub.get("guides") or []) if x])
+        city_banner = (
+            f'<a class="pg-city" href="../{hub["slug"]}.html">'
+            f'<span class="pg-city-k">CITY PAGE · {esc(hub["nav"])}</span>'
+            f'<b>{esc(hub["name"])} 여행 페이지</b>'
+            f'<span class="pg-city-n">투어·숙소·입장권·맛집·가이드 {_hn}편을 한 화면에</span>'
+            f'<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>'
+        )
+    else:
+        crumb_html = f'<a href="../index.html">홈</a><i></i><a href="index.html">여행 가이드</a><i></i><b>{esc(g["navTitle"])}</b>'
+        crumb_items = [
+            {"@type": "ListItem", "position": 1, "name": "트립픽", "item": f"{base.rstrip('/')}/"},
+            {"@type": "ListItem", "position": 2, "name": "여행 가이드", "item": f"{base.rstrip('/')}/guides/"},
+            {"@type": "ListItem", "position": 3, "name": g["navTitle"], "item": f"{base.rstrip('/')}/guides/{slug}"},
+        ]
+        city_banner = ""
     breadcrumb = json.dumps(
         {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
-            "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": "트립픽", "item": f"{base.rstrip('/')}/"},
-                {"@type": "ListItem", "position": 2, "name": "여행 가이드", "item": f"{base.rstrip('/')}/guides/"},
-                {"@type": "ListItem", "position": 3, "name": g["navTitle"], "item": f"{base.rstrip('/')}/guides/{slug}"},
-            ],
+            "itemListElement": crumb_items,
         },
         ensure_ascii=False,
     )
     body = f"""<div class="pg-hero">
   <div class="wrap">
-    <nav class="pg-crumb" aria-label="위치"><a href="../index.html">홈</a><i></i><a href="index.html">여행 가이드</a><i></i><b>{esc(g['navTitle'])}</b></nav>
+    <nav class="pg-crumb" aria-label="위치">{crumb_html}</nav>
     <span class="pg-kicker">{esc(g['category'])}</span>
     <div class="pg-head">
       <h1>{g['h1']}</h1>
@@ -1825,6 +1854,7 @@ def guide_page(out_root: Path, g: dict, base: str) -> Path:
         <span>읽는 시간 약 {g['read']}분</span><i></i>
         <span>{esc(g.get('fxNote') or '가격 확인 2026.11.20')}</span>
       </div>
+{city_banner}
 {guide_quick_deals(g)}
 {guide_bm(g)}
 {guide_tools(g)}
@@ -1995,6 +2025,7 @@ def guides_index(out_root: Path, base: str) -> Path:
 <div class="pg-body">
   <div class="wrap">
     <div class="gfind" role="search" aria-label="가이드 검색">
+      <div class="gfind-hot"><span>인기 검색</span><a href="?q=비짓재팬">비짓재팬</a><a href="?q=eSIM">eSIM</a><a href="?q=교통패스">교통패스</a><a href="?q=수하물">수하물</a><a href="?q=면세">면세</a><a href="?q=온천">온천</a><a href="?q=우기">우기</a><a href="?q=공항">공항</a></div>
       <div class="gfind-row">
         <label class="gfind-in">
           <svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>
@@ -2145,7 +2176,7 @@ _hub_cache = None
 _SEASON_CACHE = None
 # v25: 13곳 — 해외 7곳 뒤에 국내 6곳(제주 + 신규 서울·부산·강릉·여수·경주)
 HUB_ORDER = [
-    "osaka", "tokyo", "nagoya", "fukuoka", "sapporo", "okinawa",
+    "osaka", "kyoto", "tokyo", "nagoya", "fukuoka", "sapporo", "okinawa",
     "danang", "phuquoc", "cebu", "nhatrang", "bangkok", "taipei",
     "singapore", "hongkong", "macau", "guam", "saipan",
     "paris", "london", "rome", "barcelona", "newyork", "sydney",
@@ -2166,8 +2197,10 @@ def hub_list() -> list:
 
 
 def hub_tours(hub: dict) -> list:
+    """허브의 투어·패키지 — cityIds 로 자동 + `tourIds` 로 지정한 다른 도시 상품(v94 교토)."""
     ids = set(hub.get("cityIds") or [hub["slug"]])
-    return [t for t in TOURS if t["city"] in ids]
+    extra = set(hub.get("tourIds") or [])
+    return [t for t in TOURS if t["city"] in ids or t["id"] in extra]
 
 
 def hub_city_rest(hub: dict):
@@ -2979,7 +3012,7 @@ def hub_page(out_root: Path, hub: dict, base: str) -> Path:
       <div class="pg-meta">{''.join(meta)}</div>
     </div>
     <figure class="pg-hero-img">
-      <img src="{esc(hub['image'])}" alt="{esc(hub['imageAlt'])}" width="1600" height="1000" loading="eager" />
+      <img src="{esc(hub['image'])}" alt="{esc(hub['imageAlt'])}" width="{hub.get('imageW') or 1600}" height="{hub.get('imageH') or 1000}" loading="eager" />
       <figcaption>{esc(hub.get('imageCredit') or '사진: Pexels')}</figcaption>
     </figure>
   </div>
@@ -3106,12 +3139,12 @@ def cities_index(out_root: Path, base: str) -> Path:
 {chr(10).join(cards)}
     </div>
     <div class="hub-others hub-others--resorts" id="resorts">
-      <p>나트랑·푸꾸옥·싱가포르·홍콩·발리·세부·코타키나발루·치앙마이 8곳은 아직 도시 페이지가 없습니다. 그전까지는 이 카드에서 입장권·액티비티와 공항픽업을 바로 예약합니다. 방문일과 도착 공항을 넣어야 실제 요금이 나옵니다.</p>
+      <p>코타키나발루는 아직 도시 페이지가 없습니다. 나머지 나트랑·푸꾸옥·싱가포르·홍콩·발리·세부·치앙마이는 위 도시 페이지에서 투어·숙소·가이드까지 함께 볼 수 있고, 이 카드에서는 입장권·액티비티와 공항픽업을 바로 예약합니다. 방문일과 도착 공항을 넣어야 실제 요금이 나옵니다.</p>
 {B.render_resorts(TRIPCOM)}
     </div>
     <div class="hub-others">
       <b>아직 도시 페이지가 없는 지역</b>
-      <p>삿포로·나트랑·괌·이탈리아·미서부·장가계 등 나머지 지역 상품은 홈의 지역 섹션에서 같은 기준으로 비교할 수 있습니다.</p>
+      <p>하와이·스위스·베이징·코타키나발루·전주·통영 등 나머지 지역 상품은 홈의 지역 섹션에서 같은 기준으로 비교할 수 있습니다.</p>
       <a class="hub-more" href="../index.html#regions">홈에서 전체 상품 보기 <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
 {cta_band('../', '도시를 정했으면, 내 날짜로 총액 계산', '인원과 스타일을 넣으면 항공·숙소·투어·eSIM까지 같은 기준으로 계산합니다.')}

@@ -505,6 +505,54 @@ def promo_tile(city: dict, count: int, wide: bool = False) -> str:
       </button>"""
 
 
+def render_intent() -> str:
+    """v94: 홈 첫 화면(모바일 375px 기준 한 화면 안)에 붙는 검색 의도별 빠른 진입.
+
+    쇼츠·검색으로 들어온 사람이 첫 화면에서 바로 글·도구로 갈 수 있게 4가지 의도로 묶는다.
+    링크는 모두 실제 페이지(가이드 350편 안)나 도구 페이지다.
+    """
+    groups = [
+        ("일본 입국·교통·면세", "JP", [
+            ("비짓재팬 QR", "guides/japan-visit-japan-web-qr-code-entry-guide.html"),
+            ("모바일 스이카", "guides/japan-mobile-suica-pasmo-icoca-guide.html"),
+            ("돈키호테 면세", "guides/japan-drugstore-matsukiyo-donki-shopping-guide.html"),
+            ("교토 1일권", "kyoto.html"),
+        ]),
+        ("항공 수하물·자리·결제", "FLIGHT", [
+            ("LCC 수하물", "guides/lcc-baggage-fee-saving-tips-guide.html"),
+            ("좌석 고르기", "guides/airline-seat-selection-tips-guide.html"),
+            ("DCC·ATM 수수료", "guides/overseas-card-dcc-atm-tips-guide.html"),
+            ("수하물 규정", "baggage.html"),
+        ]),
+        ("동남아·유럽 꿀팁", "ASIA·EU", [
+            ("방콕 사기 예방", "guides/bangkok-thailand-travel-tips-scam-guide.html"),
+            ("다낭 필수 정보", "guides/danang-vietnam-travel-tips-essentials-guide.html"),
+            ("파리 꿀팁", "guides/paris-france-travel-tips-essentials-guide.html"),
+            ("런던 꿀팁", "guides/london-uk-travel-tips-essentials-guide.html"),
+        ]),
+        ("공항·환전·체크리스트", "BEFORE GO", [
+            ("인천공항 T1/T2", "guides/incheon-airport-terminal1-vs-terminal2-guide.html"),
+            ("출국 체크리스트", "checklist.html"),
+            ("환전·카드 수수료", "guides/currency-payment-fees.html"),
+            ("SOS 긴급번호", "sos.html"),
+        ]),
+    ]
+    rows = []
+    for title, kicker, links in groups:
+        chips = "".join(f'<a href="{u}">{esc(t)}</a>' for t, u in links)
+        rows.append(
+            f'<div class="intent-row"><span class="intent-k">{kicker}</span>'
+            f'<b class="intent-t">{esc(title)}</b><div class="intent-links">{chips}</div></div>'
+        )
+    return (
+        '<section class="intent" aria-label="지금 많이 찾는 여행 준비">\n  <div class="wrap">\n'
+        '    <div class="intent-head"><b>지금 많이 찾는 여행 준비</b>'
+        '<span>쇼츠·검색에서 가장 많이 들어오는 주제로 바로</span>'
+        '<a href="guides/">가이드 350편 전체 <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>\n'
+        '    <div class="intent-grid">\n      ' + "\n      ".join(rows) + '\n    </div>\n  </div>\n</section>'
+    )
+
+
 def render_hub_strip(data: dict) -> str:
     """첫 화면 CTA 아래에 붙는 도시 페이지 바로가기(홈 → 허브 내부 링크).
 
@@ -3050,11 +3098,13 @@ def main() -> int:
     global HUB_LIST, HUB_OF_CITY, HUB_CITY_IDS
     HUB_LIST = json.loads((DATA / "city_hubs.json").read_text(encoding="utf-8"))["cities"]
     # v55: 사이트맵·홈 칩 순서를 /cities(build_pages)와 같게 고정한다
+    # v94: 교토 추가 — build_pages.HUB_ORDER 와 같은 순서를 쓴다
     _order = {s: i for i, s in enumerate([
-        "osaka", "tokyo", "fukuoka", "danang", "nhatrang", "bangkok", "taipei",
+        "osaka", "kyoto", "tokyo", "nagoya", "fukuoka", "sapporo", "okinawa",
+        "danang", "phuquoc", "cebu", "nhatrang", "bangkok", "taipei",
         "singapore", "hongkong", "macau", "guam", "saipan",
-        "paris", "london", "rome", "barcelona",
-        "jeju", "seoul", "busan", "gangneung", "yeosu", "gyeongju"])}
+        "paris", "london", "rome", "barcelona", "newyork", "sydney",
+        "jeju", "seoul", "busan", "gangneung", "yeosu", "gyeongju", "chiangmai", "bali", "shanghai"])}
     HUB_LIST.sort(key=lambda h: _order.get(h["slug"], 99))
     HUB_CITY_IDS = {cid for h in HUB_LIST for cid in (h.get("cityIds") or [h["slug"]])}
     HUB_OF_CITY = {cid: h["slug"] for h in HUB_LIST for cid in (h.get("cityIds") or [h["slug"]])}
@@ -3120,6 +3170,7 @@ def main() -> int:
     html = replace_block(html, "<!-- @MONEYKIT -->", render_depart_kit(checklist))
     html = replace_block(html, "<!-- @TRIPCOM -->", render_tripcom(tripcom, klook))
     html = replace_block(html, "<!-- @PACKAGES -->", render_packages(packages))
+    html = replace_block(html, "<!-- @INTENT -->", render_intent())
     html = replace_block(html, "<!-- @HUB_STRIP -->", render_hub_strip(data))
     html = replace_block(html, "<!-- @FINDER -->", render_finder())
     html = replace_block(html, "<!-- @QUICKSTRIP -->", render_quickstrip(data, courses, essentials, tripcom))

@@ -1,8 +1,8 @@
 {
  "updated": "2026-11-27",
- "indexTitle": "도시별 여행 페이지 13곳 — 투어·맛집·선물·숙소 한 번에 | 트립픽",
- "indexDesc": "오사카·교토, 도쿄, 후쿠오카·규슈, 다낭·호이안, 나트랑·달랏, 방콕, 타이베이, 제주, 서울, 부산, 강릉·평창, 여수, 경주 13곳. 도시마다 실제 판매 중인 투어·패키지, 검증한 현지 맛집, 대표 선물 가격, 트립닷컴 숙소·항공권, 관련 가이드를 한 페이지에 모았습니다.",
- "indexIntro": "여행을 검색할 때 사람들이 실제로 치는 말은 도시 이름입니다. 그래서 도시마다 한 페이지에 <b>투어·패키지, 현지 맛집, 대표 선물, 숙소·항공권, 관련 가이드</b>를 같은 기준으로 모았습니다. 해외 7곳에 이어 국내 6곳(서울·부산·강릉·여수·경주·제주)까지 13곳이고, 가격·영업시간·취소 규정은 각 페이지에 확인 날짜를 적었고 링크는 모두 실제 판매·예약 페이지로 이어집니다.",
+ "indexTitle": "도시별 여행 페이지 33곳 — 투어·맛집·선물·숙소 한 번에 | 트립픽",
+ "indexDesc": "오사카·교토·도쿄·후쿠오카·삿포로·오키나와·나고야·다낭·푸꾸옥·방콕·타이베이·싱가포르·홍콩·괌·파리·런던·로마·뉴욕·시드니 33곳. 도시마다 판매 중인 투어·패키지, 검증한 맛집, 선물 가격, 숙소·항공권, 관련 가이드를 한 페이지에.",
+ "indexIntro": "여행을 검색할 때 사람들이 실제로 치는 말은 도시 이름입니다. 그래서 도시마다 한 페이지에 <b>투어·패키지, 현지 맛집, 대표 선물, 숙소·항공권, 관련 가이드</b>를 같은 기준으로 모았습니다. 해외 27곳과 국내 6곳(제주·서울·부산·강릉·여수·경주)까지 33곳이고, 가격·영업시간·취소 규정은 각 페이지에 확인 날짜를 적었고 링크는 모두 실제 판매·예약 페이지로 이어집니다.",
  "cities": [
   {
    "slug": "osaka",
@@ -15,7 +15,7 @@
    "flag": "jp",
    "kicker": "OSAKA · KYOTO",
    "seoTitle": "오사카·교토 여행 코스·맛집·선물·숙소 총정리 (2026년 11월) | 트립픽",
-   "metaDesc": "오사카·교토 가이드투어·패키지 4개(1인 5만 6,050원~), 도톤보리·난바·우메다 맛집 5곳(카레 990엔·쿠시카츠 143엔~), 일본 선물 6종 가격, 오사카·교토 숙소와 오사카 항공권, 관련 가이드 17편을 한 페이지에. 가격은 2026년 11월 확인 기준입니다.",
+   "metaDesc": "오사카·교토 가이드투어·패키지 4개(1인 5만 6,050원~), 도톤보리·난바·우메다 맛집 5곳(카레 990엔·쿠시카츠 143엔~), 일본 선물 6종 가격, 오사카·교토 숙소와 오사카 항공권, 관련 가이드 32편을 한 페이지에. 가격은 2026년 11월 확인 기준입니다.",
    "keywords": "오사카 여행, 오사카 교토 코스, 오사카 맛집, 도톤보리 맛집, 오사카 투어, 오사카 패키지, 교토 버스투어, 오사카 선물, 일본 기념품, 오사카 숙소, 오사카 항공권",
    "h1": "오사카·교토 여행, <em>투어·맛집·선물·숙소</em>를 한 페이지에",
    "intro": "오사카·교토는 하루면 후시미이나리·아라시야마·은각사·청수사를 도는 버스투어(1인 56,050원)로 오전을 채우고, 오후엔 도톤보리에서 카레 990엔이나 쿠시카츠 143엔짜리 한 끼로 끝낼 수 있는 도시입니다. 항공·숙소까지 묶으려면 2박 3일 패키지가 61만 6,550원(인천 출발)부터이고, 고베·교토·나라까지 넣은 상품은 77만 5,903원(대구 출발)입니다. 아래에서 투어, 맛집, 선물, 숙소 순서로 확인하고 필요한 것만 골라 예약하세요.",
@@ -45,8 +45,86 @@
     "japan-donki-tax-free-guide",
     "usj-express-pass",
     "japan-ic-card",
-    "japan-mounjaro-injection-guide"
+    "japan-mounjaro-injection-guide",
+    "osaka-kuromon-market-namba-kaiyukan-guide",
+    "osaka-umeda-sky-hepfive-nightview-guide",
+    "osaka-dotonbori-shinsekai-night-food-guide",
+    "osaka-hankyu-hanshin-pass-vs-icoca-guide",
+    "osaka-kansai-airport-haruka-vs-rapit-guide",
+    "osaka-travel-tips-mistake-prevention-guide",
+    "osaka-fukuoka-local-gift-list-guide",
+    "matsuyama-dogo-onsen-shimanami-course",
+    "kobe-himeji-kinosaki-onsen-course",
+    "japan-drugstore-matsukiyo-donki-shopping-guide",
+    "osaka-usj-winter-super-nintendo-guide",
+    "kobe-arima-onsen-rokkosan-course",
+    "osaka-namba-umeda-shopping-taxfree",
+    "japan-shopping-gift-list",
+    "japan-souvenir-list"
    ],
+   "imageCredit": "사진: Pexels"
+  },
+  {
+   "slug": "kyoto",
+   "name": "교토",
+   "nav": "교토",
+   "cityIds": [
+    "kyoto"
+   ],
+   "country": "jp",
+   "flag": "jp",
+   "kicker": "KYOTO",
+   "seoTitle": "교토 여행 코스·버스·맛집·숙소 총정리 (2026년 12월) | 트립픽",
+   "metaDesc": "교토 지하철·버스 1일권 1,100엔(버스 5회면 본전), 청수사·금각사 500엔, 료안지 600엔, 교토 버스투어 2인 160,900원 vs 자유일정 91,300원, 교토 숙소 4곳 158,982원부터, 관련 가이드 7편을 한 페이지에. 2026년 12월 확인 기준.",
+   "keywords": "교토 여행, 교토 2박3일, 교토 버스 1일권, 교토 시내버스 230엔, 청수사 입장료, 금각사 입장료, 료안지, 후시미이나리, 아라시야마, 교토 버스투어, 교토 숙소, 간사이공항 교토 이동",
+   "h1": "교토 여행, <em>버스·사찰 입장료·숙소</em>를 한 페이지에",
+   "intro": "교토는 버스 전용 1일권이 폐지돼 지하철·버스 1일권 1,100엔만 남았습니다. 시내버스 한 번 230엔이라 다섯 번 타면 본전이고, 하루 세 곳 이하로 도는 날은 그냥 IC카드가 쌉니다. 청수사·금각사는 각 500엔, 료안지는 600엔, 니조성 세트는 1,300엔이고, 간사이공항에서 교토역까지는 하루카 2,700엔입니다. 하루 네 곳을 도는 날은 버스투어 2인 160,900원, 세 곳 이하면 자유일정 91,300원으로 갈립니다. 숙소는 교토역 앞 231,957원부터 기온 158,982원까지 네 곳을 평점·리뷰로 골랐습니다.",
+   "restaurants": null,
+   "giftCountry": "jp",
+   "hotels": [
+    "kyoto"
+   ],
+   "flight": "오사카",
+   "image": "images/v92/kyoto-kinkakuji-ryoanji-nijo-course-guide.jpg",
+   "imageAlt": "연못에 비친 교토 금각사 금빛 누각",
+   "imageW": 1200,
+   "imageH": 800,
+   "tourIds": [
+    "os_g",
+    "osaka_kyoto_nara_small"
+   ],
+   "guides": [
+    "kyoto-travel-tips-crowd-avoidance-guide",
+    "kyoto-kiyomizudera-fushimi-inari-course-guide",
+    "kyoto-kinkakuji-ryoanji-nijo-course-guide",
+    "kyoto-uji-byodoin-matcha-halfday-guide",
+    "kyoto-arashiyama-fushimi-inari-1day-course",
+    "kyoto-2n3d-course-budget",
+    "kyoto-bustour-vs-diy"
+   ],
+   "tips": [
+    {
+     "k": "시내버스",
+     "v": "1회 230엔 · 1일권 1,100엔(5회부터 본전)"
+    },
+    {
+     "k": "지하철",
+     "v": "1회 220엔 · 1일권 800엔"
+    },
+    {
+     "k": "공항→교토역",
+     "v": "하루카 2,700엔 · JR 특급 약 75분"
+    },
+    {
+     "k": "사찰 입장",
+     "v": "청수사·금각사 500엔 · 료안지 600엔"
+    },
+    {
+     "k": "12월 일몰",
+     "v": "16:45 · 사찰 마감 17:00 전"
+    }
+   ],
+   "updated": "2026-12-05",
    "imageCredit": "사진: Pexels"
   },
   {
@@ -60,7 +138,7 @@
    "flag": "jp",
    "kicker": "TOKYO",
    "seoTitle": "도쿄 여행 코스·맛집·선물·숙소 총정리 (2026년 11월) | 트립픽",
-   "metaDesc": "도쿄 후지산 버스투어 6만 5,550원, 3박 4일 패키지 80만 6,550원, 츠키지·신주쿠·시부야 맛집 5곳(아침 8,500원부터), 일본 선물 6종, 도쿄 숙소·항공권, 관련 가이드 15편을 한 페이지에. 2026년 11월 확인 기준.",
+   "metaDesc": "도쿄 후지산 버스투어 6만 5,550원, 3박 4일 패키지 80만 6,550원, 츠키지·신주쿠·시부야 맛집 5곳(아침 8,500원부터), 일본 선물 6종, 도쿄 숙소·항공권, 관련 가이드 29편을 한 페이지에. 2026년 11월 확인 기준.",
    "keywords": "도쿄 여행, 도쿄 후지산 투어, 도쿄 맛집, 츠키지 맛집, 신주쿠 츠케멘, 도쿄 패키지, 도쿄 지하철 패스, 나리타 공항 이동, 일본 선물, 도쿄 숙소, 도쿄 항공권",
    "h1": "도쿄 여행, <em>투어·맛집·선물·숙소</em>를 한 페이지에",
    "intro": "도쿄는 후지산 당일 버스투어(1인 65,550원)를 하루 넣고 나머지 이틀을 시내에 쓰는 일정이 무난합니다. 시내호텔 3연박에 하루 자유일정을 붙인 3박 4일 패키지가 80만 6,550원, 디즈니를 넣은 2박 3일이 96만 9,030원(부산 출발)입니다. 아침은 츠키지에서 950엔 오야코동, 점심은 신주쿠 츠케멘 1,000엔, 저녁은 시부야 스시 3,800엔으로 묶으면 하루 세 끼가 5,750엔이고, 나리타에서 우에노까지는 1,060엔대 열차로 들어옵니다.",
@@ -87,7 +165,21 @@
     "japan-donki-tax-free-guide",
     "tokyo-disney-parks",
     "japan-ic-card",
-    "japan-mounjaro-injection-guide"
+    "japan-mounjaro-injection-guide",
+    "tokyo-travel-tips-mistake-prevention-guide",
+    "tokyo-asakusa-skytree-course-ticket-guide",
+    "tokyo-narita-skyliner-nex-bus-guide",
+    "tokyo-disneysea-fantasy-springs-dpa-guide",
+    "tokyo-shibuya-sky-reservation-sunset-guide",
+    "tokyo-teamlab-planets-vs-borderless-guide",
+    "tokyo-shinjuku-haneda-airport-limousine-guide",
+    "tokyo-subway-pass-vs-suica-guide",
+    "japan-shinkansen-smart-ex-luggage-guide",
+    "sendai-zao-snow-monster-ginzan-onsen-course",
+    "tokyo-winter-illumination-yearend-guide",
+    "hakone-kawaguchiko-fuji-onsen-course",
+    "tokyo-newyear-yearend-hours-guide",
+    "tokyo-kamakura-enoshima-daytrip"
    ],
    "imageCredit": "사진: Pexels"
   },
@@ -102,7 +194,7 @@
    "flag": "jp",
    "kicker": "FUKUOKA · KYUSHU",
    "seoTitle": "후쿠오카·규슈 여행 코스·맛집·선물·숙소 정리 (2026년 11월) | 트립픽",
-   "metaDesc": "후쿠오카 유후인 버스투어 5만 6,050원, 2박 3일 패키지 67만 8,030원, 하카타·텐진 맛집 5곳(라멘 1,080엔·모쓰나베 1,771엔), 일본 선물 6종, 후쿠오카 숙소, 관련 가이드 13편을 한 페이지에. 2026년 11월 확인 기준.",
+   "metaDesc": "후쿠오카 유후인 버스투어 5만 6,050원, 2박 3일 패키지 67만 8,030원, 하카타·텐진 맛집 5곳(라멘 1,080엔·모쓰나베 1,771엔), 일본 선물 6종, 후쿠오카 숙소, 관련 가이드 23편을 한 페이지에. 2026년 11월 확인 기준.",
    "keywords": "후쿠오카 여행, 유후인 투어, 후쿠오카 맛집, 하카타 라멘, 모쓰나베, 후쿠오카 패키지, 다자이후, 후쿠오카 숙소, 규슈 여행",
    "h1": "후쿠오카·규슈 여행, <em>투어·맛집·선물·숙소</em>를 한 페이지에",
    "intro": "후쿠오카는 공항에서 지하철로 하카타까지 5분이라 첫날부터 바로 움직일 수 있습니다. 유후인·히타·다자이후를 도는 버스투어가 56,050원이고, 온천호텔 1박에 힐튼 1박을 섞은 2박 3일 패키지가 67만 8,030원입니다. 하카타·텐진·나카스가 지하철 두 정거장 안에 모여 있어 라멘 1,080엔과 모쓰나베 1,771엔을 같은 날에 넣을 수 있습니다.",
@@ -127,7 +219,17 @@
     "fukuoka-yufuin-3n4d-course",
     "japan-rental-car-etc-guide",
     "japan-mounjaro-injection-guide",
-    "fukuoka-hakata-tenjin-shopping-guide"
+    "fukuoka-hakata-tenjin-shopping-guide",
+    "fukuoka-2n3d-budget-course-guide",
+    "fukuoka-hakata-tenjin-shopping-taxfree-guide",
+    "fukuoka-yufuin-no-mori-vs-bus-reservation-guide",
+    "fukuoka-travel-tips-local-guide",
+    "kumamoto-aso-mount-kurokawa-onsen-course",
+    "airplane-seat-upgrade-mileage-lounge-guide",
+    "yufuin-ryokan-beppu-hell-onsen-guide",
+    "kyushu-rail-pass-yufuin-beppu",
+    "fukuoka-mojiko-shimonoseki-daytrip",
+    "beppu-onsen-1n2d-course"
    ],
    "imageCredit": "이미지: 판매처"
   },
@@ -183,7 +285,11 @@
     "travel-card-fees-comparison",
     "travel-insurance-guide",
     "hotel-booking-timing-refund-tips",
-    "okinawa-rental-car-bus-guide"
+    "okinawa-rental-car-bus-guide",
+    "okinawa-travel-tips-weather-driving-guide",
+    "okinawa-kokusai-street-senagajima-guide",
+    "okinawa-winter-whale-watching-course",
+    "okinawa-churaumi-northern-course"
    ],
    "updated": "2026-11-26"
   },
@@ -198,7 +304,7 @@
    "flag": "vn",
    "kicker": "DA NANG · HOI AN",
    "seoTitle": "다낭·호이안 여행 코스·맛집·선물·숙소 총정리 (2026년 11월) | 트립픽",
-   "metaDesc": "다낭·호이안 3박 5일 패키지 32만 2,905원부터(바나힐·전신마사지), 한시장·미케비치·호이안 맛집 5곳(세 끼 2만원), 베트남 기념품 6종, 다낭 숙소·항공권, 관련 가이드 11편. 2026년 11월 확인 기준.",
+   "metaDesc": "다낭·호이안 3박 5일 패키지 32만 2,905원부터(바나힐·전신마사지), 한시장·미케비치·호이안 맛집 5곳(세 끼 2만원), 베트남 기념품 6종, 다낭 숙소·항공권, 관련 가이드 18편. 2026년 11월 확인 기준.",
    "keywords": "다낭 여행, 다낭 패키지, 호이안 맛집, 다낭 맛집, 반미, 반쎄오, 미꽝, 바나힐, 다낭 숙소, 다낭 항공권, 베트남 기념품",
    "h1": "다낭·호이안 여행, <em>투어·맛집·선물·숙소</em>를 한 페이지에",
    "intro": "다낭은 3박 5일 패키지가 32만 2,905원(인천 출발·바나힐·스윗룸·전신마사지)부터이고, 부산 출발 노팁·노옵션 5성급 상품이 54만 550원입니다. 한시장 반경 1km에 반미 1,400원·반쎄오 3,600원·미꽝이 몰려 있어 세 끼를 현지식으로 채워도 2만원이 안 되고, 호이안은 카오러우 35,000동(약 1,900원) 한 그릇이면 됩니다.",
@@ -221,7 +327,14 @@
     "vietnam-esim",
     "vietnam-souvenir-list",
     "vietnam-golf-54-vs-36",
-    "sea-grab-taxi-scam-guide"
+    "sea-grab-taxi-scam-guide",
+    "danang-vietnam-travel-tips-essentials-guide",
+    "danang-hoi-an-basket-boat-han-market-guide",
+    "vietnam-danang-bana-hills-cablecar-guide",
+    "da-nang-hoian-grab-vs-charter-car-price-guide",
+    "vietnam-grab-payment-card-scam-guide",
+    "vietnam-sapa-fansipan-sleeper-train-guide",
+    "danang-december-january-weather-guide"
    ],
    "imageCredit": "사진: Pexels"
   },
@@ -236,7 +349,7 @@
    "flag": "th",
    "kicker": "BANGKOK",
    "seoTitle": "방콕 여행 코스·맛집·선물·숙소 정리 (2026년 11월) | 트립픽",
-   "metaDesc": "방콕·파타야 3박 5일 59만 1,603원부터, 올드타운·야오와랏·에까마이 맛집 5곳(팟타이 90밧), 태국 기념품 6종, 방콕 숙소·항공권, 관련 가이드 11편을 한 페이지에. 가격은 2026년 11월 확인 기준입니다.",
+   "metaDesc": "방콕·파타야 3박 5일 59만 1,603원부터, 올드타운·야오와랏·에까마이 맛집 5곳(팟타이 90밧), 태국 기념품 6종, 방콕 숙소·항공권, 관련 가이드 20편을 한 페이지에. 가격은 2026년 11월 확인 기준입니다.",
    "keywords": "방콕 여행, 방콕 패키지, 파타야, 방콕 맛집, 팟타이, 야오와랏, 수완나품 공항, 태국 기념품, 방콕 숙소, 방콕 항공권",
    "h1": "방콕 여행, <em>투어·맛집·선물·숙소</em>를 한 페이지에",
    "intro": "방콕은 3박 5일 패키지가 59만 1,603원(부산 출발·5성 호텔·수상시장)부터이고, 노쇼핑에 코럴아일랜드 요트를 넣은 상품이 108만 5,430원입니다. 시내에서는 팟타이 90밧(약 3,600원)부터 란제이파이 게 오믈렛 1,500밧까지 값 차이가 커서, 하루 한 끼만 파인다이닝에 쓰고 나머지는 야시장과 로컬 식당으로 채우는 편이 합리적입니다.",
@@ -259,7 +372,16 @@
     "thailand-souvenir-list",
     "sea-grab-taxi-scam-guide",
     "bangkok-pattaya-3n5d-course-budget",
-    "chiang-mai-3n4d-course"
+    "chiang-mai-3n4d-course",
+    "bangkok-thailand-travel-tips-scam-guide",
+    "bangkok-wat-arun-chao-phraya-dinner-cruise-guide",
+    "bangkok-chatuchak-weekend-market-shopping-guide",
+    "bangkok-icon-siam-jodd-fairs-nightmarket-guide",
+    "bangkok-pattaya-sanctuary-of-truth-2n3d-guide",
+    "bangkok-airport-suvarnabhumi-vs-donmueang-transfer-guide",
+    "thai-songkran-chiangmai-bangkok-guide",
+    "bangkok-ayutthaya-floating-market-guide",
+    "bangkok-3n4d-course"
    ],
    "imageCredit": "이미지: 판매처"
   },
@@ -274,7 +396,7 @@
    "flag": "tw",
    "kicker": "TAIPEI",
    "seoTitle": "타이베이 여행 코스·맛집·선물·숙소 정리 (2026년 11월) | 트립픽",
-   "metaDesc": "타이베이 예스진지 버스투어 3만 5,000원, 2박 3일 패키지 75만 9,050원, 융캉제·시먼딩·야시장 맛집 5곳(아침 2,200원), 대만 기념품 6종, 타이베이 숙소, 관련 가이드 7편. 2026년 11월 확인 기준.",
+   "metaDesc": "타이베이 예스진지 버스투어 3만 5,000원, 2박 3일 패키지 75만 9,050원, 융캉제·시먼딩·야시장 맛집 5곳(아침 2,200원), 대만 기념품 6종, 타이베이 숙소, 관련 가이드 17편. 2026년 11월 확인 기준.",
    "keywords": "타이베이 여행, 예스진지 투어, 지우펀, 스펀 천등, 타이베이 맛집, 딘타이펑, 융캉제, 대만 기념품, 펑리수, 타이베이 숙소",
    "h1": "타이베이 여행, <em>투어·맛집·선물·숙소</em>를 한 페이지에",
    "intro": "타이베이는 예류·스펀·지우펀·시먼딩을 하루에 도는 버스투어가 35,000원이고, 예류 입장권 120NTD·천등 150NTD만 현장에서 더하면 됩니다. 김포 출발 2박 3일 패키지가 75만 9,050원, 인천 출발 4일이 87만 2,903원입니다. 융캉제·시먼딩·라오허제가 지하철 20분 안쪽이라 아침 화산시장(2,200원), 점심 융캉제, 저녁 야시장으로 시간대를 갈라 쓰면 하루에 다섯 곳을 소화할 수 있습니다.",
@@ -293,7 +415,17 @@
     "taipei-food-route",
     "taipei-3n4d-course-budget",
     "taipei-yehliu",
-    "taiwan-souvenir-list"
+    "taiwan-souvenir-list",
+    "taipei-taiwan-travel-tips-essentials-guide",
+    "taipei-101-observatory-xiangshan-nightview-guide",
+    "taipei-yehliu-shifen-jiufen-bus-vs-taxi-guide",
+    "taipei-ximending-raohe-nightmarket-food-guide",
+    "taiwan-taichung-sunmoonlake-2n3d-guide",
+    "taiwan-taipei-airport-mrt-vs-kuokuang-bus-guide",
+    "taiwan-lucky-land-5000-ntd-guide",
+    "taiwan-hualien-yilan-east-coast-guide",
+    "taipei-jiufen-shifen-pingxi-guide",
+    "taiwan-hongkong-gift-list"
    ],
    "imageCredit": "이미지: 판매처"
   },
@@ -323,7 +455,10 @@
    "guides": [
     "jeju-3n4d",
     "jeju-aircarotel-3-packages",
-    "jeju-3n4d-course-budget"
+    "jeju-3n4d-course-budget",
+    "jeju-travel-tips-local-saving-guide",
+    "jeju-winter-hallasan-oreum-3n4d-guide",
+    "jeju-east-west-rental-car-course"
    ],
    "imageCredit": "사진: Pexels"
   },
@@ -352,7 +487,19 @@
    "guides": [
     "seoul-seongsu-bukchon-1d",
     "gyeongju-hwangridangil-2d",
-    "busan-haeundae-gwangalli-2d"
+    "busan-haeundae-gwangalli-2d",
+    "seoul-korea-travel-tips-transit-apps-guide",
+    "seoul-gyeongbokgung-bukchon-hanbok-guide",
+    "incheon-airport-terminal1-vs-terminal2-guide",
+    "incheon-airport-fast-track-t1-t2-guide",
+    "seoul-yeouido-hannam-seongsu-2n3d-course",
+    "seoul-lotteworld-everland-ticket-transfer-guide",
+    "incheon-airport-parking-bus",
+    "airport-lounge-card-guide",
+    "incheon-airport-smartpass-lounge",
+    "luggage-size-weight-airline-guide",
+    "airport-arrival-city-transfer-guide",
+    "airport-checkin-customs-guide"
    ],
    "imageCredit": "사진: Pexels (거열 박)",
    "stayCards": true
@@ -493,7 +640,7 @@
    "flag": "vn",
    "kicker": "NHA TRANG · DALAT",
    "seoTitle": "나트랑·달랏 여행 — 반미·리조트·숙소 총정리 (2026년 11월) | 트립픽",
-   "metaDesc": "나트랑·달랏 상품 3개(달랏 1일 52,155원·인천 자유여행 732,350원), 반미 1,300원·분까 2,340원, 숙소 4곳(파나마 1박 55,113원부터), 3박4일 가이드 7편과 eSIM까지 2026년 11월 기준.",
+   "metaDesc": "나트랑·달랏 상품 3개(달랏 1일 52,155원·인천 자유여행 732,350원), 반미 1,300원·분까 2,340원, 숙소 4곳(파나마 1박 55,113원부터), 3박4일 관련 가이드 8편과 eSIM까지 2026년 11월 기준.",
    "keywords": "나트랑 여행, 나트랑 3박4일, 나트랑 맛집, 반미 판, 분까, 나트랑 숙소, 나트랑 리조트, 파나마 나트랑, 인터컨티넨탈 나트랑, 나트랑 달랏 투어, 깜라인공항",
    "h1": "나트랑·달랏 여행, <em>투어·맛집·숙소</em>를 한 페이지에",
    "intro": "나트랑은 반미 한 개 1,300원, 국수 한 그릇 2,300~3,100원인 도시라 식비가 거의 들지 않고, 그 돈을 숙소에 쓰는 쪽이 만족도가 높습니다. 파나마 나트랑 1박 55,113원, 인터컨티넨탈 217,367원, 아미아나 261,873원(2인·세금 포함) 중 어디를 잡느냐에 따라 3박 값이 16만원과 65만원으로 갈립니다. 달랏 1일 투어 52,155원, 인천 자유여행 5일 732,350원, 부산 출발 687,730원을 같은 표에 놓았고, 깜라인공항에서 시내까지는 차로 49분입니다.",
@@ -512,7 +659,8 @@
     "danang-vs-nhatrang-comparison",
     "vietnam-esim",
     "vietnam-souvenir-list",
-    "sea-grab-taxi-scam-guide"
+    "sea-grab-taxi-scam-guide",
+    "nha-trang-vinwonders-mud-spa-course-guide"
    ],
    "imageCredit": "사진: Pexels",
    "stayCards": true
@@ -568,7 +716,9 @@
     "airport-arrival-city-transfer-guide",
     "travel-card-fees-comparison",
     "travel-insurance-guide",
-    "incheon-airport-smartpass-lounge"
+    "incheon-airport-smartpass-lounge",
+    "hawaii-guam-travel-tips-resort-fee-guide",
+    "guam-saipan-rental-car-license-guide"
    ],
    "updated": "2026-11-26"
   },
@@ -621,7 +771,8 @@
     "airport-arrival-city-transfer-guide",
     "travel-card-fees-comparison",
     "travel-insurance-guide",
-    "hotel-booking-timing-refund-tips"
+    "hotel-booking-timing-refund-tips",
+    "saipan-3n4d-course-budget"
    ],
    "updated": "2026-11-26"
   },
@@ -676,7 +827,12 @@
     "overseas-roaming-esim-install-troubleshooting",
     "travel-card-fees-comparison",
     "travel-insurance-guide",
-    "hotel-booking-timing-refund-tips"
+    "hotel-booking-timing-refund-tips",
+    "singapore-travel-tips-etiquette-fine-guide",
+    "singapore-gardens-by-the-bay-mbs-skypark-guide",
+    "singapore-changi-jewel-rain-vortex-guide",
+    "singapore-sentosa-universal-studios-guide",
+    "singapore-ez-link-vs-tourist-pass-vs-contactless-guide"
    ],
    "updated": "2026-11-26"
   },
@@ -732,7 +888,13 @@
     "airport-arrival-city-transfer-guide",
     "currency-payment-fees",
     "travel-card-fees-comparison",
-    "hotel-booking-timing-refund-tips"
+    "hotel-booking-timing-refund-tips",
+    "hongkong-macau-travel-tips-essentials-guide",
+    "hongkong-victoria-peak-tram-nightview-guide",
+    "hongkong-disneyland-ticket-premier-access-guide",
+    "hongkong-macau-ferry-turbojet-cotai-guide",
+    "hongkong-airport-express-ael-vs-bus-guide",
+    "hongkong-christmas-newyear-fireworks-guide"
    ],
    "updated": "2026-11-26"
   },
@@ -789,7 +951,8 @@
     "currency-payment-fees",
     "travel-card-fees-comparison",
     "airport-arrival-city-transfer-guide",
-    "hotel-booking-timing-refund-tips"
+    "hotel-booking-timing-refund-tips",
+    "macau-cotai-strip-free-shuttle-gondola-guide"
    ],
    "updated": "2026-11-26"
   },
@@ -848,7 +1011,13 @@
     "europe-train-eurail-vs-point",
     "solo-vs-couple-travel-budget",
     "travel-card-fees-comparison",
-    "overseas-roaming-esim-install-troubleshooting"
+    "overseas-roaming-esim-install-troubleshooting",
+    "paris-france-travel-tips-essentials-guide",
+    "paris-louvre-orsay-museum-reservation-guide",
+    "paris-eiffel-tower-summit-reservation-guide",
+    "paris-museum-pass-vs-individual-tickets-guide",
+    "paris-disneyland-ticket-transfer-guide",
+    "paris-mont-saint-michel-giverny"
    ],
    "updated": "2026-11-26"
   },
@@ -905,7 +1074,11 @@
     "currency-payment-fees",
     "solo-vs-couple-travel-budget",
     "airport-arrival-city-transfer-guide",
-    "london-4n5d-course-budget"
+    "london-4n5d-course-budget",
+    "london-uk-travel-tips-essentials-guide",
+    "london-tower-bridge-borough-market-guide",
+    "london-harry-potter-studio-booking-guide",
+    "london-oyster-vs-contactless-card-guide"
    ],
    "updated": "2026-11-26"
   },
@@ -964,7 +1137,12 @@
     "europe-ees-etias-guide",
     "europe-train-eurail-vs-point",
     "travel-insurance-guide",
-    "solo-vs-couple-travel-budget"
+    "solo-vs-couple-travel-budget",
+    "italy-travel-tips-zlt-pickpocket-guide",
+    "rome-trevi-pantheon-spanish-steps-guide",
+    "italy-florence-uffizi-duomo-ticket-guide",
+    "europe-switzerland-italy-rail-luggage-guide",
+    "dubrovnik-split-plitvice-croatia-course"
    ],
    "updated": "2026-11-26"
   },
@@ -1021,7 +1199,9 @@
     "europe-ees-etias-guide",
     "solo-vs-couple-travel-budget",
     "currency-payment-fees",
-    "travel-insurance-guide"
+    "travel-insurance-guide",
+    "spain-travel-tips-siesta-dining-guide",
+    "barcelona-sagrada-familia-park-guell-guide"
    ],
    "updated": "2026-11-26"
   },
@@ -1073,7 +1253,9 @@
     "travel-card-fees-comparison",
     "travel-insurance-guide",
     "hotel-booking-timing-refund-tips",
-    "overseas-roaming-esim-install-troubleshooting"
+    "overseas-roaming-esim-install-troubleshooting",
+    "chiangmai-nimman-sunday-market-cafe-guide",
+    "chiangmai-chiangrai-white-temple-tour"
    ],
    "cityIds": [
     "chiangmai"
@@ -1128,7 +1310,10 @@
     "travel-insurance-guide",
     "travel-card-fees-comparison",
     "hotel-booking-timing-refund-tips",
-    "overseas-roaming-esim-install-troubleshooting"
+    "overseas-roaming-esim-install-troubleshooting",
+    "bali-indonesia-travel-tips-essentials-guide",
+    "bali-nusa-penida-east-west-tour-guide",
+    "bali-driver-nusa-penida-guide"
    ],
    "cityIds": [
     "bali"
@@ -1241,7 +1426,14 @@
     "japan-winter-clothing",
     "japan-ic-card",
     "japan-esim",
-    "japan-rental-car-etc-guide"
+    "japan-rental-car-etc-guide",
+    "sapporo-hokkaido-winter-tips-guide",
+    "sapporo-otaru-biei-bus-tour-vs-jr-guide",
+    "hokkaido-asahikawa-noboribetsu-winter-course",
+    "japan-ski-niseko-hakuba-gala-yuzawa-guide",
+    "aomori-hakodate-tohoku-winter-course",
+    "sapporo-snow-festival-2027-guide",
+    "sapporo-otaru-biei-summer-course"
    ],
    "updated": "2026-11-27"
   },
@@ -1293,7 +1485,10 @@
     "japan-restaurant-reservation-guide",
     "japan-esim",
     "japan-souvenir-list",
-    "japan-winter-clothing"
+    "japan-winter-clothing",
+    "nagoya-legoland-nabana-no-sato-guide",
+    "kanazawa-shirakawago-toyama-alpine-course",
+    "nagoya-ghibli-shirakawago-takayama-course"
    ],
    "updated": "2026-11-27"
   },
@@ -1346,7 +1541,9 @@
     "vietnam-souvenir-list",
     "visa-free-stay-duration-guide",
     "vietnam-esim",
-    "sea-grab-taxi-scam-guide"
+    "sea-grab-taxi-scam-guide",
+    "phu-quoc-grand-world-kiss-of-the-sea-guide",
+    "vietnam-phu-quoc-hon-thom-safari-guide"
    ],
    "updated": "2026-11-27"
   },
@@ -1398,7 +1595,8 @@
     "bohol-3n4d-course",
     "visa-free-stay-duration-guide",
     "southeast-asia-injection-guide",
-    "sea-grab-taxi-scam-guide"
+    "sea-grab-taxi-scam-guide",
+    "cebu-bohol-island-hopping-3n4d-budget"
    ],
    "updated": "2026-11-27"
   },
@@ -1450,7 +1648,9 @@
     "entry-immigration-guide",
     "flight-cheap-booking-baggage",
     "travel-card-fees-comparison",
-    "travel-insurance-guide"
+    "travel-insurance-guide",
+    "newyork-usa-travel-tips-tipping-guide",
+    "newyork-summit-edge-top-of-the-rock-guide"
    ],
    "updated": "2026-11-27"
   },
@@ -1503,7 +1703,8 @@
     "travel-card-fees-comparison",
     "travel-insurance-guide",
     "flight-cheap-booking-baggage",
-    "melbourne-sydney-6n7d-guide"
+    "melbourne-sydney-6n7d-guide",
+    "sydney-australia-travel-tips-essentials-guide"
    ],
    "updated": "2026-11-27"
   }

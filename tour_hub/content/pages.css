@@ -1706,3 +1706,25 @@ a.gsb-go:hover{border-color:var(--blue);text-decoration:none}
 .doc .tcta a.tcta-go:hover{color:#fff;background:var(--blue-700)}
 .doc .tcta a.tcta-cpn{color:var(--amber);font-weight:850}
 .doc .tcta a.tcta-cpn:hover{color:var(--amber);background:#FDF6E9}
+
+/* v94 — 가이드 → 도시 허브 배너 (브레드크럼에 도시가 들어간 글에만) */
+.pg-city{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0 2px;padding:9px 12px;
+  border:1px solid var(--blue-line);border-radius:12px;background:var(--blue-soft);text-decoration:none;transition:.15s}
+.pg-city:hover{background:#E4EFF7;text-decoration:none}
+.pg-city-k{font-size:9.4px;font-weight:900;letter-spacing:.08em;color:var(--blue-600)}
+.pg-city b{font-size:12.6px;font-weight:850;color:var(--navy);letter-spacing:-.02em}
+.pg-city-n{font-size:11.2px;color:var(--ink-3)}
+.pg-city .ic{width:12px;height:12px;stroke:var(--blue-600);fill:none;stroke-width:2.2;margin-left:auto}
+@media (max-width:620px){
+  .pg-city{gap:4px 7px;padding:8px 10px}
+  .pg-city-n{flex:1 1 100%;font-size:10.6px}
+  .pg-city .ic{margin-left:0}
+}
+
+/* v94 — /guides/ 인기 검색어 칩 */
+.gfind-hot{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 8px}
+.gfind-hot>span{font-size:10.6px;font-weight:850;color:var(--ink-3);letter-spacing:.02em}
+.gfind-hot a{display:inline-flex;align-items:center;padding:4px 9px;border-radius:999px;background:#fff;
+  border:1px solid var(--line);font-size:11px;font-weight:760;color:var(--ink-2);text-decoration:none}
+.gfind-hot a:hover{background:var(--blue-soft);border-color:var(--blue-line);color:var(--blue-700)}
+@media (max-width:620px){ .gfind-hot a{font-size:10.4px;padding:4px 8px} }

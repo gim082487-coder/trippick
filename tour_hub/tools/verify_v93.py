@@ -6,7 +6,7 @@
     python3 tools/verify_v93.py
 
 검사 항목
- 1. 규모 — 가이드 350 · 사이트맵 398(core 15·hubs 32·guides 351) · HTML 401 · 투어 179 · 필수품 65
+ 1. 규모 — 가이드 350 · 사이트맵 398(core 15·hubs 33·guides 351) · HTML 401 · 투어 179 · 필수품 65
  2. 신규 30편 — 본문 4,000자 이상 · 표 14~19개 · h2 9개 이상 · FAQ 5문항 · 인라인 제휴 7건 이상
  3. 데이터 — tours 2+ (중립 11편 예외) · essentials 2+ · 없는 상품 ID 0 · related 6편 양방향 · toolHub
  4. 화면 — 히어로 1200×800 + WebP 480/720/960 + OG 1200×630 · v85 CRO 레이어 · v88 퍼가기
@@ -30,7 +30,7 @@ SITE = "https://trippick.pages.dev"
 
 HUB = {
     "tokyo-travel-tips-mistake-prevention-guide": "tokyo",
-    "kyoto-travel-tips-crowd-avoidance-guide": "osaka",
+    "kyoto-travel-tips-crowd-avoidance-guide": "kyoto",
     "okinawa-travel-tips-weather-driving-guide": "okinawa",
     "sapporo-hokkaido-winter-tips-guide": "sapporo",
     "taipei-taiwan-travel-tips-essentials-guide": "taipei",
@@ -123,11 +123,11 @@ print("[1] 규모")
 check(len(guides) == 350, f"가이드 {len(guides)}편 (기대 350)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 398 and len(set(locs)) == 398, f"sitemap {len(locs)} URL (기대 398, 중복 0)")
+check(len(locs) == 399 and len(set(locs)) == 399, f"sitemap {len(locs)} URL (기대 399, 중복 0)")
 check(len(tours) == 179, f"제휴 투어 {len(tours)}건 유지 (기대 179)")
 check(len(ess) == 65, f"필수품 {len(ess)}건 유지 (기대 65)")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 351, "sitemap-guides 351")
-check(len(list(OUT.rglob("*.html"))) == 401, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 401)")
+check(len(list(OUT.rglob("*.html"))) == 402, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 402)")
 
 print("[2] 신규 30편 — 본문·표·FAQ·제휴")
 for slug in NEW:
@@ -171,8 +171,11 @@ shortrel = [(s, len(by[s].get("related") or [])) for s in NEW if len(by[s].get("
 check(not shortrel, f"related 6편 미만 {len(shortrel)}편 {shortrel[:3]}")
 bad_hub = [(s, by[s].get("toolHub"), HUB[s]) for s in NEW if by[s].get("toolHub") != HUB[s]]
 check(not bad_hub, f"toolHub 불일치 {len(bad_hub)}편 {bad_hub[:3]}")
+# v94: 허브가 tourIds 로 명시적으로 붙인 다른 도시 상품(교토 허브의 오사카 출발 버스투어)은 허용
+_hub_tour_ids = {h["slug"]: set(h.get("tourIds") or []) for h in load("city_hubs.json")["cities"]}
 wrong_city = [(s, tours[t]["city"]) for s in NEW for t in (by[s].get("tours") or [])
-              if t in tours and tours[t].get("city") != by[s].get("toolHub")]
+              if t in tours and tours[t].get("city") != by[s].get("toolHub")
+              and t not in _hub_tour_ids.get(by[s].get("toolHub"), set())]
 check(not wrong_city, f"다른 도시 투어 {len(wrong_city)}건 {wrong_city[:3]}")
 
 print("[4] 이미지·OG·크레딧")
