@@ -74,17 +74,17 @@ hby = {h["slug"]: h for h in hubs}
 rest = load("restaurants.json")
 
 print("[1] 규모")
-check(len(guides) == 364, f"가이드 {len(guides)}편 (기대 416)")
+check(len(guides) == 369, f"가이드 {len(guides)}편 (기대 369)")
 check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳 (기대 35)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 416 and len(set(locs)) == 416, f"sitemap {len(locs)} URL (기대 412, 중복 0)")
+check(len(locs) == 421 and len(set(locs)) == 421, f"sitemap {len(locs)} URL (기대 421, 중복 0)")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 35, "sitemap-hubs 35")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 365, "sitemap-guides 361")
-check(len(list(OUT.rglob("*.html"))) == 419, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 415)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 370, "sitemap-guides 370")
+check(len(list(OUT.rglob("*.html"))) == 424, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 424)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 from collections import Counter as _C
 _c = _C(x["k"] for x in idx)
-check(len(idx) == 578 and _c["가이드"] == 364 and _c["도시"] == 35,
+check(len(idx) == 583 and _c["가이드"] == 369 and _c["도시"] == 35,
       f"검색 색인 {len(idx)}건 (가이드 {_c['가이드']}·도시 {_c['도시']}·투어 {_c['투어']})")
 
 print("[2] 새 허브 — /switzerland · /amsterdam")
@@ -167,11 +167,11 @@ for slug in NEW_GUIDES:
         check(slug in (hby.get(hub, {}).get("guides") or []), f"{slug} → /{hub} 허브 목록")
 
 print("[6] UX 최신화")
-check("가이드 364편" in home, "홈 가이드 364편 표기")
+check("가이드 369편" in home, "홈 가이드 364편 표기")
 check("2026년 12월 기준" in home, "홈 2026년 12월 기준")
 check("2026년 11월 기준" not in home, "홈 11월 기준 잔존 0")
 gi = read(OUT / "guides" / "index.html")
-check("364편" in gi and "2026년 12월 기준" in gi, "/guides/ 364편·12월 기준")
+check("369편" in gi and "2026년 12월 기준" in gi, "/guides/ 364편·12월 기준")
 check('class="intent"' in home and home.count('class="intent-row"') == 4, "홈 의도별 진입 4줄")
 check("출발 전 준비 허브" in home, "홈 의도 칩에 준비 허브")
 check((OUT / "assets" / "tp-v43.js").is_file() and "견적 요약 복사" in read(OUT / "assets" / "tp-v43.js"),
