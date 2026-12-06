@@ -3125,6 +3125,7 @@ PREP_GROUPS = [
             "packing-powerbank-liquid", "travel-packing-minimalist-checklist-guide",
             "travel-adapter-voltage-world-guide", "travel-medication-rules-guide",
             "japan-winter-clothing", "lcc-baggage-fee-saving-tips-guide", "flight-cheap-booking-baggage",
+            "winter-cabin-hotpack-powerbank-guide",
         ],
     },
     {
