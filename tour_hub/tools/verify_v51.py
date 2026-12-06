@@ -90,7 +90,7 @@ def main():
     gspec = load("guides.json")
     guides = gspec["guides"]
     by = {g["slug"]: g for g in guides}
-    check(len(guides) == 374, f"가이드 {len(guides)}편 (기대 374)")
+    check(len(guides) == 379, f"가이드 {len(guides)}편 (기대 379)")
 
     # 1·2 신규 4편
     for slug in NEW:
@@ -137,14 +137,17 @@ def main():
     check("tokyo-disney-parks" in hubs["tokyo"]["guides"], "도쿄 허브에 tokyo-disney-parks 없음")
     check("japan-ic-card" in hubs["tokyo"]["guides"], "도쿄 허브에 japan-ic-card 없음")
     check("usj-express-pass" in hubs["osaka"]["guides"], "오사카 허브에 usj-express-pass 없음")
-    check("관련 가이드 15편" in hubs["tokyo"]["metaDesc"], "도쿄 허브 metaDesc 가이드 수 미갱신")
-    check("관련 가이드 17편" in hubs["osaka"]["metaDesc"], "오사카 허브 metaDesc 가이드 수 미갱신")
+    # v98: 허브 가이드 수는 계속 늘어나므로 고정값 대신 실제 목록 길이와 맞춘다
+    check(f"관련 가이드 {len(hubs['tokyo']['guides'])}편" in hubs["tokyo"]["metaDesc"],
+          "도쿄 허브 metaDesc 가이드 수 미갱신")
+    check(f"관련 가이드 {len(hubs['osaka']['guides'])}편" in hubs["osaka"]["metaDesc"],
+          "오사카 허브 metaDesc 가이드 수 미갱신")
 
     # 3 사이트맵
     sm_out = read(OUT / "sitemap.xml")
     locs = re.findall(r"<loc>([^<]+)</loc>", sm_out)
     lastmods = set(re.findall(r"<lastmod>([^<]+)</lastmod>", sm_out))
-    check(len(locs) == 426, f"sitemap {len(locs)} URL (기대 426, 중복 0)")
+    check(len(locs) == 431, f"sitemap {len(locs)} URL (기대 431, 중복 0)")
     _today = __import__("datetime").datetime.now(__import__("zoneinfo").ZoneInfo("Asia/Seoul")).date().isoformat()
     _bad = [d for d in lastmods if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) or d > _today]
     _gdates = {g["updated"] for g in json.loads((DATA / "guides.json").read_text(encoding="utf-8"))["guides"]}

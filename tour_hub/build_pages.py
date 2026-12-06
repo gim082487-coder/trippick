@@ -51,7 +51,7 @@ SITE_TAGLINE = "여행 코스 · 가이드투어 비교"
 CONTACT_MAIL = "gim082487@gmail.com"
 FORMSPREE = "https://formspree.io/f/xwlolrod"
 TODAY = datetime.now(ZoneInfo("Asia/Seoul")).date()   # v47: 하드코딩 제거 — 실행 시점 KST 날짜(사이트맵 lastmod·최종 검증일)
-CSS_V = "66"   # assets/site.css 캐시 버전 — CSS·디자인을 바꿀 때 함께 올린다 (v94: 홈 의도별 진입·가이드→허브 배너)
+CSS_V = "69"   # assets/site.css 캐시 버전 — CSS·디자인을 바꿀 때 함께 올린다 (v98: 애드센스 실송출·미충전 자리 접기)
 JS_V = "26"    # assets/trip-save.js (v25 이어보기·공유) 캐시 버전
 JS_V35 = "37"  # assets/tp-v35.js (제휴 클릭 추적 tp_clicks_v1 · 묶음 CTA) 캐시 버전
 JS_V43 = "6"   # assets/tp-v43.js (통합 퀵서치 · 파인더 · 찜 견적서 · 내 여행 D-Day · ★ 참고 글 저장) 캐시 버전
@@ -1206,10 +1206,13 @@ def ad_slot(slot: str, title: str, text: str, href: str, cta: str, kicker: str =
     """
     unit = _ad_unit(slot) if _ad_enabled() else ""
     if unit:
+        # v98: 송출이 안 된 광고(미충전)는 6초 뒤 자리를 접어 빈 상자만 남지 않게 한다.
+        #     채워진 광고(data-ad-status="filled")는 건드리지 않는다.
         return f'''<aside class="adslot adslot--flat adslot--live" data-ad-slot="{slot}" aria-label="광고 영역">
   <span class="adslot-tag">{kicker}</span>
   <ins class="adsbygoogle" style="display:block" data-ad-client="{ADSENSE_CLIENT}" data-ad-slot="{unit}" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(window.adsbygoogle=window.adsbygoogle||[]).push({{}});</script>
+  <script>(function(){{var a=document.querySelector('.adslot--live[data-ad-slot="{slot}"]');if(!a)return;setTimeout(function(){{var i=a.querySelector('ins.adsbygoogle');if(!i||!i.getAttribute('data-adsbygoogle-status'))return;if(i.getAttribute('data-ad-status')==='filled')return;a.classList.add('is-empty');a.style.minHeight='0';a.style.margin='10px 0';a.style.padding='0';i.style.display='none';}},6000);}})();</script>
 </aside>'''
     return f'''<aside class="adslot adslot--flat" data-ad-slot="{slot}" aria-label="광고·추천 영역">
   <a class="adslot-in" href="{href}">
@@ -3116,6 +3119,7 @@ PREP_GROUPS = [
             "overseas-card-dcc-atm-tips-guide", "korea-tax-free-overseas-card-dcc-guide",
             "europe-shopping-tax-refund", "china-visa-free-alipay-wechat-pay-guide",
             "japan-mobile-suica-pasmo-icoca-guide",
+            "roaming-plan-vs-esim-family-guide", "overseas-card-payment-exchange-rate-guide",
         ],
     },
     {
@@ -3137,6 +3141,8 @@ PREP_GROUPS = [
             "japan-mounjaro-injection-guide", "southeast-asia-injection-guide",
             "solo-travel-safety-photo-tips-guide", "sea-grab-taxi-scam-guide",
             "europe-pickpocket-tax-refund-guide",
+            "credit-card-travel-insurance-benefit-guide",
+            "long-stay-working-holiday-travel-insurance-guide",
         ],
     },
     {
@@ -3149,6 +3155,7 @@ PREP_GROUPS = [
             "japan-shinkansen-jr-pass-guide", "europe-train-eurail-vs-point",
             "europe-night-train-ryanair-guide", "usa-rental-car-insurance-guide",
             "international-driving-permit-guide", "southeast-asia-rental-car-license-guide",
+            "airline-ticket-cancellation-refund-fee-guide",
         ],
     },
     {

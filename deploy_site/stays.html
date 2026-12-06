@@ -4635,6 +4635,18 @@ a.gsb-go:hover{border-color:var(--blue);text-decoration:none}
 .gi-stays--prep{background:linear-gradient(180deg,#F4F9FE,#FFF)}
 @media (max-width:760px){ .prep-grid{grid-template-columns:1fr} .prep-item{padding:11px 13px} }
 
+/* v98 — 애드센스 실송출: 광고 높이 예약(CLS 0) + 미충전 시 자리 접기 */
+.adslot.adslot--live{min-height:250px;margin:26px 0;padding:4px 0;display:flex;align-items:center;
+  justify-content:center;flex-wrap:wrap;gap:6px}
+.adslot.adslot--live .adslot-tag{order:0;flex:0 0 auto}
+.adslot.adslot--live ins.adsbygoogle{order:1;flex:0 0 100%;width:100%}
+.adslot.adslot--live.is-empty{min-height:0;margin:10px 0;padding:0}
+.adslot.adslot--live.is-empty .adslot-tag{display:none}
+.adslot.adslot--live.is-empty ins.adsbygoogle{display:none}
+@media(max-width:620px){
+  .adslot.adslot--live{min-height:280px;padding:4px 0;margin:22px 0}
+}
+
 </style>
 <link rel="stylesheet" href="assets/fonts/pretendard.css" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231b5cf0'/%3E%3Cpath d='M9 17.5 23 12.8l-3.2 6.4-4.6.7-2 2.6-.7-3.2-3.5-1.8Z' fill='%23fff'/%3E%3C/svg%3E" />

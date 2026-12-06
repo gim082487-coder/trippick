@@ -7,15 +7,14 @@
   "checked": "2026-11-21"
  },
  "adsense": {
-  "enabled": false,
+  "enabled": true,
   "client": "ca-pub-9563082990728787",
-  "note": "v88: 애드센스 콘솔에서 사이트가 '준비됨(승인)'으로 확인되면 enabled 를 true 로 바꾸고, 광고 단위를 만든 뒤 그 ID(10자리 숫자)를 slots 에 넣고 다시 빌드하세요. enabled 가 false 이면 지금처럼 내부 추천 배너만 보이고 <ins class=\"adsbygoogle\"> 는 HTML 에 들어가지 않습니다. ads.txt 는 이미 배포본 루트에 있습니다.",
+  "note": "v98(2026-12-07): 애드센스 콘솔에서 광고 단위 3개를 만들어 슬롯 ID를 채우고 enabled 를 true 로 켰습니다. 가이드 상단·본문 중간·하단에 <ins class=\"adsbygoogle\"> 가 들어가고, .adslot--live 로 최소 높이를 예약해 CLS 0 을 유지합니다. ads.txt 는 배포본 루트에 있습니다.",
   "slots": {
-   "guide-top": "",
-   "guide-mid": "",
-   "guide-bottom": ""
+   "guide-top": "3576261731",
+   "guide-mid": "6036125309",
+   "guide-bottom": "8118141970"
   },
-  "checked": "2026-12-03",
-  "why_off": "코드 주석은 '승인 전'으로 되어 있었고, 이번 작업에서는 애드센스 콘솔 상태를 직접 확인하지 못했습니다(메일 연결 일시 오류). 승인 여부를 확인한 뒤 한 값만 바꾸면 켜지도록 스위치만 준비했습니다."
+  "checked": "2026-12-07"
  }
 }

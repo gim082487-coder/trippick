@@ -51,12 +51,12 @@ gf = {g["slug"]: g for g in guides}
 by = {g["slug"]: read(OUT / "guides" / f"{g['slug']}.html") for g in guides}
 
 print("[1] 규모")
-check(len(guides) == 374, f"가이드 {len(guides)}편 (기대 374)")
+check(len(guides) == 379, f"가이드 {len(guides)}편 (기대 379)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 426 and len(set(locs)) == 426, f"sitemap {len(locs)} URL (기대 426, 중복 0)")
+check(len(locs) == 431 and len(set(locs)) == 431, f"sitemap {len(locs)} URL (기대 431, 중복 0)")
 htmls = list(OUT.rglob("*.html"))
-check(len(htmls) == 429, f"HTML {len(htmls)}개 (기대 357)")
+check(len(htmls) == 434, f"HTML {len(htmls)}개 (기대 357)")
 
 print("[2] 스레드 퍼가기")
 no_kit, bad_intent, too_long, no_text, no_utm = [], [], [], [], []
@@ -159,13 +159,21 @@ check(hdrs == src_hdrs, "배포본 _headers = tour_hub/_headers")
 print("[6] 광고 스위치")
 cfg = json.loads((DATA / "analytics.json").read_text(encoding="utf-8"))
 ads = cfg.get("adsense") or {}
-check(ads.get("enabled") is False, "adsense.enabled=false (승인 확인 전 광고 미게재)")
-check(bool(ads.get("slots")) and ads.get("client") == "ca-pub-9563082990728787",
-      "슬롯 자리·게시자 ID 준비")
-with_ins = [g["slug"] for g in guides if 'class="adslot' in by[g["slug"]] and 'ins class="adsbygoogle"' in by[g["slug"]]]
-check(not with_ins, f"꺼진 상태인데 ins.adsbygoogle 들어간 가이드 {len(with_ins)}편 {with_ins[:3]}")
+slots = ads.get("slots") or {}
+WANT = {"guide-top": "3576261731", "guide-mid": "6036125309", "guide-bottom": "8118141970"}
+# v98: 애드센스 콘솔에서 광고 단위를 만들어 켰다(2026-12-07). 이전 회차의 '꺼짐' 검사를 뒤집는다.
+check(ads.get("enabled") is True, "adsense.enabled=true (v98 실송출)")
+check(ads.get("client") == "ca-pub-9563082990728787", "게시자 ID ca-pub-9563082990728787")
+check({k: str(slots.get(k) or "") for k in WANT} == WANT,
+      f"광고 단위 3개 {WANT} (실제 {slots})")
+lack = [g["slug"] for g in guides
+        if sum(by[g["slug"]].count(f'data-ad-slot="{u}"') for u in WANT.values()) != 3]
+check(not lack, f"가이드 3슬롯 렌더 누락 {len(lack)}편 {lack[:3]}")
+check(all('ins class="adsbygoogle"' in by[g["slug"]] for g in guides[:20]),
+      "가이드 ins.adsbygoogle 렌더")
 check(len([g for g in guides if 'class="adslot' in by[g["slug"]]]) == len(guides),
-      "모든 가이드에 광고 슬롯 자리(내부 추천 배너)")
+      "모든 가이드에 광고 슬롯 자리")
+check(".adslot--live" in read(OUT / "assets" / "site.css"), "site.css 에 광고 높이 예약(.adslot--live)")
 check("pub-9563082990728787" in read(OUT / "ads.txt"), "ads.txt 게시자 ID 확인")
 
 print("[7] 자산")

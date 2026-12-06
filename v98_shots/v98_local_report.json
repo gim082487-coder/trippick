@@ -1,0 +1,360 @@
+{
+ "pc_home": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "broken_src": [],
+  "href": "file:///workspace/trippick_repo/deploy_site/index.html",
+  "n_img": 229,
+  "errors": [
+   "Unexpected end of JSON input"
+  ],
+  "slots": [],
+  "boxes": [],
+  "hosts": []
+ },
+ "pc_guides": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "broken_src": [],
+  "href": "file:///workspace/trippick_repo/deploy_site/guides/index.html",
+  "n_img": 378,
+  "errors": [],
+  "slots": [],
+  "boxes": [],
+  "hosts": []
+ },
+ "pc_prep": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "broken_src": [],
+  "href": "file:///workspace/trippick_repo/deploy_site/prep.html",
+  "n_img": 0,
+  "errors": [],
+  "slots": [],
+  "boxes": [],
+  "hosts": []
+ },
+ "pc_refund": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "broken_src": [],
+  "href": "file:///workspace/trippick_repo/deploy_site/guides/airline-ticket-cancellation-refund-fee-guide.html",
+  "n_img": 1,
+  "errors": [],
+  "slots": [
+   "3576261731",
+   "6036125309",
+   "8118141970"
+  ],
+  "boxes": [
+   [
+    1080,
+    280
+   ],
+   [
+    730,
+    280
+   ],
+   [
+    1080,
+    280
+   ]
+  ],
+  "hosts": [
+   313,
+   315,
+   313
+  ]
+ },
+ "pc_cardins": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 1,
+  "broken_src": [
+   "file:///images/v98/airline-ticket-cancellation-refund-fee-guide.jpg"
+  ],
+  "href": "file:///workspace/trippick_repo/deploy_site/guides/credit-card-travel-insurance-benefit-guide.html",
+  "n_img": 2,
+  "errors": [],
+  "slots": [
+   "3576261731",
+   "6036125309",
+   "8118141970"
+  ],
+  "boxes": [
+   [
+    1080,
+    280
+   ],
+   [
+    730,
+    280
+   ],
+   [
+    1080,
+    280
+   ]
+  ],
+  "hosts": [
+   313,
+   315,
+   313
+  ]
+ },
+ "pc_roaming": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 2,
+  "broken_src": [
+   "file:///images/v98/credit-card-travel-insurance-benefit-guide.jpg",
+   "file:///images/v98/airline-ticket-cancellation-refund-fee-guide.jpg"
+  ],
+  "href": "file:///workspace/trippick_repo/deploy_site/guides/roaming-plan-vs-esim-family-guide.html",
+  "n_img": 3,
+  "errors": [],
+  "slots": [
+   "3576261731",
+   "6036125309",
+   "8118141970"
+  ],
+  "boxes": [
+   [
+    1080,
+    280
+   ],
+   [
+    730,
+    280
+   ],
+   [
+    1080,
+    280
+   ]
+  ],
+  "hosts": [
+   313,
+   315,
+   313
+  ]
+ },
+ "pc_longstay": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 3,
+  "broken_src": [
+   "file:///images/v98/roaming-plan-vs-esim-family-guide.jpg",
+   "file:///images/v98/credit-card-travel-insurance-benefit-guide.jpg",
+   "file:///images/v98/airline-ticket-cancellation-refund-fee-guide.jpg"
+  ],
+  "href": "file:///workspace/trippick_repo/deploy_site/guides/long-stay-working-holiday-travel-insurance-guide.html",
+  "n_img": 4,
+  "errors": [],
+  "slots": [
+   "3576261731",
+   "6036125309",
+   "8118141970"
+  ],
+  "boxes": [
+   [
+    1080,
+    280
+   ],
+   [
+    730,
+    280
+   ],
+   [
+    1080,
+    280
+   ]
+  ],
+  "hosts": [
+   313,
+   315,
+   313
+  ]
+ },
+ "pc_fx": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 3,
+  "broken_src": [
+   "file:///images/v98/long-stay-working-holiday-travel-insurance-guide.jpg",
+   "file:///images/v98/roaming-plan-vs-esim-family-guide.jpg",
+   "file:///images/v98/credit-card-travel-insurance-benefit-guide.jpg"
+  ],
+  "href": "file:///workspace/trippick_repo/deploy_site/guides/overseas-card-payment-exchange-rate-guide.html",
+  "n_img": 4,
+  "errors": [],
+  "slots": [
+   "3576261731",
+   "6036125309",
+   "8118141970"
+  ],
+  "boxes": [
+   [
+    1080,
+    280
+   ],
+   [
+    730,
+    280
+   ],
+   [
+    1080,
+    280
+   ]
+  ],
+  "hosts": [
+   313,
+   315,
+   313
+  ]
+ },
+ "mo_home": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "broken_src": [],
+  "href": "file:///workspace/trippick_repo/deploy_site/index.html",
+  "n_img": 229,
+  "errors": [
+   "Unexpected end of JSON input"
+  ],
+  "slots": [],
+  "boxes": [],
+  "hosts": []
+ },
+ "mo_guides": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "broken_src": [],
+  "href": "file:///workspace/trippick_repo/deploy_site/guides/index.html",
+  "n_img": 378,
+  "errors": [],
+  "slots": [],
+  "boxes": [],
+  "hosts": []
+ },
+ "mo_prep": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "broken_src": [],
+  "href": "file:///workspace/trippick_repo/deploy_site/prep.html",
+  "n_img": 0,
+  "errors": [],
+  "slots": [],
+  "boxes": [],
+  "hosts": []
+ },
+ "mo_refund": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "broken_src": [],
+  "href": "file:///workspace/trippick_repo/deploy_site/guides/airline-ticket-cancellation-refund-fee-guide.html",
+  "n_img": 1,
+  "errors": [],
+  "slots": [
+   "3576261731",
+   "6036125309",
+   "8118141970"
+  ],
+  "boxes": [
+   [
+    390,
+    390
+   ],
+   [
+    390,
+    390
+   ],
+   [
+    390,
+    390
+   ]
+  ],
+  "hosts": [
+   423,
+   425,
+   423
+  ]
+ },
+ "mo_roaming": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 1,
+  "broken_src": [
+   "file:///images/v98/airline-ticket-cancellation-refund-fee-guide.jpg"
+  ],
+  "href": "file:///workspace/trippick_repo/deploy_site/guides/roaming-plan-vs-esim-family-guide.html",
+  "n_img": 2,
+  "errors": [],
+  "slots": [
+   "3576261731",
+   "6036125309",
+   "8118141970"
+  ],
+  "boxes": [
+   [
+    390,
+    390
+   ],
+   [
+    390,
+    390
+   ],
+   [
+    390,
+    390
+   ]
+  ],
+  "hosts": [
+   423,
+   425,
+   423
+  ]
+ },
+ "mo_fx": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 2,
+  "broken_src": [
+   "file:///images/v98/roaming-plan-vs-esim-family-guide.jpg",
+   "file:///images/v98/airline-ticket-cancellation-refund-fee-guide.jpg"
+  ],
+  "href": "file:///workspace/trippick_repo/deploy_site/guides/overseas-card-payment-exchange-rate-guide.html",
+  "n_img": 3,
+  "errors": [],
+  "slots": [
+   "3576261731",
+   "6036125309",
+   "8118141970"
+  ],
+  "boxes": [
+   [
+    390,
+    390
+   ],
+   [
+    390,
+    390
+   ],
+   [
+    390,
+    390
+   ]
+  ],
+  "hosts": [
+   423,
+   425,
+   423
+  ]
+ }
+}
