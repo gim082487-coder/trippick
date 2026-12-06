@@ -113,6 +113,7 @@ NAV = [
 # 드롭다운에 들어가는 계산기·표 페이지 (v18에 /passes · /calendar 추가)
 TOOLS = [
     ("sos.html", "여행 중 위기상황 SOS", "sos", "10개국 경찰·구급·대사관"),
+    ("prep.html", "출발 전 준비 허브", "prep", "입국서류·eSIM·짐·보험 한 곳에"),
     ("exchange.html", "환율·일본 면세 계산기", "exchange", "12개 통화 · 면세 환급"),
     ("baggage.html", "항공사 수하물 규정", "baggage", "기내·위탁·배터리"),
     ("passes.html", "교통패스 본전 계산기", "passes", "오사카·도쿄·방콕·타이베이·싱가포르·홍콩"),
@@ -322,6 +323,7 @@ def footer_html(up: str) -> str:
           <a href="{up}index.html#gifts">선물·기념품</a>
           <a href="{up}index.html#planner">예산 계산기</a>
           <a href="{up}checklist.html">여행 준비 D-Day</a>
+          <a href="{up}prep.html">출발 전 준비 허브</a>
           <a href="{up}exchange.html">환율·일본 면세 계산기</a>
           <a href="{up}baggage.html">항공사 수하물 규정</a>
           <a href="{up}passes.html">교통패스 본전 계산기</a>
@@ -2053,6 +2055,15 @@ def guides_index(out_root: Path, base: str) -> Path:
         <a href="../stays.html?scope=kr">국내만 보기</a>
       </div>
     </div>
+    <div class="gi-stays gi-stays--prep">
+      <div><b>출발 전 준비만 모아 보려면 — 목적지 무관 가이드 {sum(len(g['items']) for g in prep_groups())}편</b>
+        <p>여권·입국서류, eSIM·환전·DCC, 보조배터리·기내 반입, 여행자보험·분실 대처, 좌석·숙소 예약, 예산·시즌 비교를 7개 묶음으로 모았습니다. 도시를 정하지 않아도 출발 전에 챙길 것은 따로 있습니다.</p></div>
+      <div class="gi-stays-links">
+        <a href="../prep.html">출발 전 준비 허브</a>
+        <a href="../checklist.html">출국 체크리스트</a>
+        <a href="../baggage.html">수하물 규정</a>
+      </div>
+    </div>
     <div class="gi-intro">
       <div><b>가격은 ‘실질 1인가’로</b><p>표시가에 현장 추가금(입장료·팁·가이드 경비)을 더한 금액으로 비교합니다. 싼 상품이 실제로 싼지 여기서 갈립니다.</p></div>
       <div><b>패스는 손익분기부터</b><p>주유패스·지하철패스는 “하루 몇 번 타면 본전”을 먼저 계산합니다. 일정이 3일이어도 매일 타지 않으면 손해입니다.</p></div>
@@ -2076,7 +2087,7 @@ def guides_index(out_root: Path, base: str) -> Path:
         title=f"여행 가이드 {len(GUIDES_LIST)}편 | 교통패스 본전·공항 이동·패키지 실지출 — 트립픽",
         desc=(
             f"공항에서 시내까지, 교통패스 본전 계산, 3박4일 실경비, 패키지 실지출, 우기·시즌, eSIM, "
-            f"기내 반입 규정, 기념품 리스트까지 — 예약 전에 숫자로 확인하는 여행 가이드 {len(GUIDES_LIST)}편. 2026년 11월 기준."
+            f"기내 반입 규정, 기념품 리스트까지 — 예약 전에 숫자로 확인하는 여행 가이드 {len(GUIDES_LIST)}편. 2026년 12월 기준."
         ),
         body=body,
         base=base,
@@ -2180,6 +2191,7 @@ HUB_ORDER = [
     "danang", "phuquoc", "cebu", "nhatrang", "bangkok", "taipei",
     "singapore", "hongkong", "macau", "guam", "saipan",
     "paris", "london", "rome", "barcelona", "newyork", "sydney",
+    "switzerland", "amsterdam",
     "jeju", "seoul", "busan", "gangneung", "yeosu", "gyeongju", "chiangmai", "bali", "shanghai",
 ]
 
@@ -2262,9 +2274,19 @@ def hub_compare(tours_count: int, rows: str, name: str) -> str:
       </details>"""
 
 
+def food_map_url(it: dict) -> str:
+    """맛집 지도 링크 — place_id 가 확인된 집은 그대로, 아니면 구글 지도 검색(mapQ).
+
+    v95: 교토 5곳은 place_id 를 확보하지 못해 이름+지역 검색 링크를 쓴다(지도에서 영업시간·임시휴무 확인).
+    """
+    if it.get("place"):
+        return f"https://www.google.com/maps/place/?q=place_id:{quote(it['place'])}"
+    return f"https://www.google.com/maps/search/?api=1&query={quote(it.get('mapQ') or (it.get('nameKo') or it.get('name', '')))}"
+
+
 def hub_food_card(it: dict, tour, guide, has_hotel: bool) -> str:
     links = [
-        f'<a href="https://www.google.com/maps/place/?q=place_id:{esc(it["place"])}" target="_blank" rel="noopener nofollow">'
+        f'<a href="{esc(food_map_url(it))}" target="_blank" rel="noopener nofollow">'
         f'<svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>지도</a>'
     ]
     if tour:
@@ -2284,8 +2306,16 @@ def hub_food_card(it: dict, tour, guide, has_hotel: bool) -> str:
             </ul>
             <p class="food-tip">{esc(it['tip'])}</p>
             <span class="food-cau">{esc(it['caution'])}</span>
-            <div class="food-foot">{''.join(links)}<span class="food-rate">구글 {esc(it['rating'])} · {esc(it['reviews'])}</span></div>
+            <div class="food-foot">{''.join(links)}{food_rate(it)}</div>
           </article>"""
+
+
+def food_rate(it: dict) -> str:
+    """구글 평점·리뷰 수 — 확인된 값만 표기하고, 없으면 지도 확인 안내로 대신한다."""
+    if it.get("rating"):
+        return f'<span class="food-rate">구글 {esc(it["rating"])}' + (
+            f' · {esc(it["reviews"])}' if it.get("reviews") else "") + "</span>"
+    return '<span class="food-rate">영업·메뉴는 지도에서 확인</span>'
 
 
 def hub_food_route(city: dict, tour, guide, hotel, hub_name: str) -> str:
@@ -2698,7 +2728,7 @@ def hub_tips(hub: dict) -> str:
         f'<div class="hub-tip"><b>{esc(t["k"])}</b><span>{esc(t["v"])}</span></div>' for t in tips
     )
     return (f'<div class="hub-tips" aria-label="{esc(hub["name"])} 현지 기본 정보">'
-            f'<span class="hub-tips-h">현지 기본 정보 · 2026.11 확인</span>{rows}</div>')
+            f'<span class="hub-tips-h">현지 기본 정보 · {esc((hub.get("updated") or "2026-11-20")[:7].replace("-", "."))} 확인</span>{rows}</div>')
 
 
 def hub_faq_section(hub: dict, tours: list) -> str:
@@ -2843,7 +2873,7 @@ def hub_page(out_root: Path, hub: dict, base: str) -> Path:
     <div><span class="hub-k">LOCAL FOOD</span>
       <h2>{esc(rest['name'])} 현지 맛집 <em>{len(rest['items'])}곳</em></h2>
       <p>{rest['intro']}</p></div>
-    <div class="hub-fx">2026.11.20 확인 · {esc(RESTAURANTS['fx'])}</div>
+    <div class="hub-fx">{esc((rest.get('checked') or RESTAURANTS.get('checked') or '2026-11-20').replace('-', '.'))} 확인 · {esc(rest.get('fx') or RESTAURANTS['fx'])}</div>
   </div>
   <ol class="food-route" aria-label="{esc(rest['name'])} 하루 동선">{route}</ol>
   <div class="food-grid hub-food-grid">
@@ -2967,7 +2997,7 @@ def hub_page(out_root: Path, hub: dict, base: str) -> Path:
   </div>"""
     extra_stay = ""
     _extra = next((h for h in TRIPCOM["hotels"] if h.get("cityId") == hub.get("tripcomCity")), None) if hub.get("tripcomCity") and hub.get("tripcomCity") != slug else None
-    if _extra:
+    if _extra and _extra.get("cityId") not in (hub.get("hotels") or []):
         extra_stay = f"""<div class="tc-group">
     <div class="ess-ghead"><h3>🏨 {esc(_extra['city'])} 숙소</h3><span class="n">1</span><span class="line" aria-hidden="true"></span><span class="ess-gnote">{esc(_extra.get('sub', ''))}</span></div>
     <div class="tc-grid hub-tc">{hub_hotel_cards([_extra])}</div>
@@ -3058,6 +3088,217 @@ def hub_page(out_root: Path, hub: dict, base: str) -> Path:
         og_image=f"{base.rstrip('/')}/{hub.get('ogImage') or hub['image']}",
         og_image_alt=hub.get("imageAlt", ""),
         jsonld=hub_jsonld(hub, tours, guides, base),
+    )
+
+
+# ----------------------------------------------------------------------
+# /prep — 목적지와 상관없는 가이드 허브 (v95)
+#   도시 허브에 붙지 않는 가이드를 "무슨 준비를 하는 글인가"로 묶는다.
+#   분류는 slug 명시 목록이다(데이터가 늘면 새 글만 추가하면 되고, 중복·누락은 build 가 검사한다).
+# ----------------------------------------------------------------------
+PREP_GROUPS = [
+    {
+        "id": "entry", "kicker": "ENTRY & DOCUMENTS", "title": "입국·서류·세관",
+        "desc": "여권 발급부터 비짓재팬·ESTA·ETA·EES 등록, 무비자 체류일수, 입국 면세한도까지 출국 전에 끝내야 하는 서류.",
+        "slugs": [
+            "passport-application-guide", "entry-immigration-guide", "visa-free-stay-duration-guide",
+            "us-esta-application-guide", "uk-eta-application-guide", "oceania-eta-nzeta",
+            "europe-ees-etias-guide", "visit-japan-web-guide",
+            "japan-visit-japan-web-qr-code-entry-guide", "korea-customs-duty-free-limit-guide",
+        ],
+    },
+    {
+        "id": "money", "kicker": "MONEY & NETWORK", "title": "돈·통신·면세",
+        "desc": "eSIM·로밍 설치, 트래블카드 수수료, DCC·ATM, 텍스리펀과 일본 면세 리펀드까지 — 현지에서 돈이 새는 지점을 먼저 막습니다.",
+        "slugs": [
+            "japan-esim", "esim-roaming-insurance-guide", "overseas-roaming-esim-install-troubleshooting",
+            "currency-payment-fees", "travel-card-fees-comparison", "travel-card-packing-guide",
+            "overseas-card-dcc-atm-tips-guide", "korea-tax-free-overseas-card-dcc-guide",
+            "europe-shopping-tax-refund", "china-visa-free-alipay-wechat-pay-guide",
+            "japan-mobile-suica-pasmo-icoca-guide",
+        ],
+    },
+    {
+        "id": "pack", "kicker": "PACK & CABIN", "title": "짐·기내 반입",
+        "desc": "보조배터리·액체 100ml, LCC 수하물 요금, 상비약·처방약, 어댑터·전압, 겨울 옷차림. 공항에서 걸리는 것만 모았습니다.",
+        "slugs": [
+            "packing-powerbank-liquid", "travel-packing-minimalist-checklist-guide",
+            "travel-adapter-voltage-world-guide", "travel-medication-rules-guide",
+            "japan-winter-clothing", "lcc-baggage-fee-saving-tips-guide", "flight-cheap-booking-baggage",
+        ],
+    },
+    {
+        "id": "safe", "kicker": "SAFETY & HEALTH", "title": "보험·건강·위기 대처",
+        "desc": "여행자보험 고르는 기준, 배탈·고열 진료와 청구, 여권·휴대폰 분실, 지연·결항, 소매치기·택시 바가지 예방.",
+        "slugs": [
+            "travel-insurance-guide", "overseas-sick-hospital-insurance-claim",
+            "passport-phone-lost-emergency", "flight-delay-card-lost-emergency",
+            "japan-mounjaro-injection-guide", "southeast-asia-injection-guide",
+            "solo-travel-safety-photo-tips-guide", "sea-grab-taxi-scam-guide",
+            "europe-pickpocket-tax-refund-guide",
+        ],
+    },
+    {
+        "id": "book", "kicker": "BOOK & MOVE", "title": "항공·숙소·교통 예약",
+        "desc": "좌석·경유 고르기, 호텔 예약 타이밍과 체크인, 에어비앤비 비교, 신칸센·유레일·야간열차, 렌터카 보험과 국제면허.",
+        "slugs": [
+            "airline-seat-selection-tips-guide", "flight-layover-transit-tips-guide",
+            "hotel-booking-timing-refund-tips", "hotel-checkin-upgrade-tips-guide",
+            "airbnb-vs-hotel-checklist-tips-guide", "japan-restaurant-reservation-guide",
+            "japan-shinkansen-jr-pass-guide", "europe-train-eurail-vs-point",
+            "europe-night-train-ryanair-guide", "usa-rental-car-insurance-guide",
+            "international-driving-permit-guide", "southeast-asia-rental-car-license-guide",
+        ],
+    },
+    {
+        "id": "plan", "kicker": "PLAN & COMPARE", "title": "예산·동행·시즌 비교",
+        "desc": "혼자 vs 2인 실비, 부모님·아이 동반, 도시·계절 비교, 기념품 리스트, 여행 앱 세팅 — 일정을 정하기 전에 보는 글.",
+        "slugs": [
+            "solo-vs-couple-travel-budget", "parents-family-travel-tips-guide",
+            "kids-family-travel-flight-tips-guide", "travel-hacks-hotel-flight-restaurant",
+            "japan-travel-tips-2026-essentials-guide", "japan-ryokan-onsen-etiquette-budget",
+            "japan-small-cities-comparison", "osaka-vs-fukuoka-comparison",
+            "danang-vs-nhatrang-comparison", "winter-december-best6", "winter-warm-resorts5",
+            "spring-travel-destinations", "summer-travel-destinations", "autumn-travel-destinations",
+            "winter-travel-destinations", "southeast-asia-gift-list",
+            "japan-budget-gift-list-coworker-parents-guide", "japan-convenience-store-must-buy",
+            "japan-mounjaro-travel-destinations", "japan-travel-apps-qr-checklist-guide",
+        ],
+    },
+    {
+        "id": "trip", "kicker": "CITY & COURSE", "title": "목적지별 일정·코스",
+        "desc": "아직 도시 전용 페이지가 없는 곳의 일정·경비 글입니다. 도시가 늘면 그 도시 페이지로 옮겨 붙입니다.",
+        "slugs": [],   # 나머지는 자동으로 여기로 모인다
+    },
+]
+
+
+def prep_groups() -> list[dict]:
+    """(그룹, [가이드]) — 도시 허브가 없는 가이드를 한 번씩만 담는다."""
+    prep = [g for g in GUIDES_LIST if guide_tool_hub(g) is None]
+    by = {g["slug"]: g for g in prep}
+    seen: set[str] = set()
+    out = []
+    for spec in PREP_GROUPS:
+        items = []
+        for s in spec["slugs"]:
+            if s in by and s not in seen:
+                items.append(by[s])
+                seen.add(s)
+        out.append({**spec, "items": items})
+    left = [g for g in prep if g["slug"] not in seen]
+    for s in out:
+        if s["id"] == "trip":
+            s["items"].extend(sorted(left, key=lambda x: x.get("category", "")))
+    return out
+
+
+def prep_page(out_root: Path, base: str) -> Path:
+    groups = prep_groups()
+    total = sum(len(g["items"]) for g in groups)
+    seen = [x["slug"] for g in groups for x in g["items"]]
+    assert len(seen) == len(set(seen)), "/prep 그룹 중복"
+    jump = "".join(
+        f'<a href="#prep-{g["id"]}">{esc(g["title"])} <b>{len(g["items"])}</b></a>'
+        for g in groups if g["items"]
+    )
+    tools = f"""<div class="hub-tools" aria-label="출발 전 준비 도구">
+  <a class="hub-tool" href="checklist.html"><span class="hub-tool-k">CHECKLIST</span><b>출국 준비 4단계</b><span class="hub-tool-n">입국서류·기내반입·환전·보험</span></a>
+  <a class="hub-tool" href="baggage.html"><span class="hub-tool-k">BAGGAGE</span><b>항공사 수하물 규정</b><span class="hub-tool-n">기내·위탁·배터리 8곳</span></a>
+  <a class="hub-tool" href="exchange.html"><span class="hub-tool-k">EXCHANGE</span><b>환율·일본 면세 계산</b><span class="hub-tool-n">12개 통화 · 10%·8% 리펀드</span></a>
+  <a class="hub-tool" href="sos.html"><span class="hub-tool-k">SOS</span><b>여행 중 위기상황</b><span class="hub-tool-n">10개국 경찰·구급·공관</span></a>
+</div>"""
+
+    def item_html(g: dict) -> str:
+        return (
+            f'<a class="prep-item" href="guides/{esc(g["slug"])}.html">'
+            f'<b>{esc(g["navTitle"])}</b>'
+            f'<span>{esc(g.get("category", ""))} · {g["read"]}분 · 최종 검증 {g["updated"].replace("-", ".")}</span>'
+            f'</a>'
+        )
+
+    sections = []
+    for g in groups:
+        if not g["items"]:
+            continue
+        items = "\n      ".join(item_html(x) for x in g["items"])
+        sections.append(f"""<section class="hub-sec" id="prep-{g['id']}">
+  <div class="hub-sec-head">
+    <div><span class="hub-k">{esc(g['kicker'])}</span>
+      <h2>{esc(g['title'])} <em>{len(g['items'])}편</em></h2>
+      <p>{esc(g['desc'])}</p></div>
+  </div>
+  <div class="prep-grid">
+      {items}
+  </div>
+</section>""")
+
+    listing = json.dumps(
+        {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": "출발 전 준비 가이드",
+            "description": "목적지와 상관없이 출발 전에 준비하는 여행 가이드 모음",
+            "url": f"{base.rstrip('/')}/prep",
+            "hasPart": [
+                {"@type": "Article", "headline": x["navTitle"],
+                 "url": f"{base.rstrip('/')}/guides/{x['slug']}.html",
+                 "datePublished": x["published"], "dateModified": x["updated"]}
+                for g in groups for x in g["items"]
+            ],
+        },
+        ensure_ascii=False,
+    )
+
+    body = f"""<div class="pg-hero">
+  <div class="wrap">
+    <nav class="pg-crumb" aria-label="위치"><a href="index.html">홈</a><i></i><a href="guides/index.html">여행 가이드</a><i></i><b>출발 전 준비</b></nav>
+    <span class="pg-kicker">TRIPPICK PREP · {total}편</span>
+    <div class="pg-head">
+      <h1>출발 전 준비, <em>목적지와 상관없이</em> 한 곳에서</h1>
+      <p class="dek">여권·입국서류, eSIM·환전·DCC, 보조배터리·액체 100ml, 여행자보험과 분실 대처는 어느 도시를 가든 똑같이 필요합니다. 도시 페이지에 묻히던 {total}편을 무슨 준비를 하는 글인가로 묶었습니다. 도시별 투어·맛집·숙소는 <a href="cities/index.html">도시별 여행 페이지</a>에서 보세요.</p>
+      <div class="pg-meta">
+        <span><b>트립픽 편집</b></span><i></i>
+        <span>전체 {total}편 · {len([g for g in groups if g['items']])}개 묶음</span><i></i>
+        <span>최종 검증 {TODAY.strftime('%Y.%m.%d')}</span><i></i>
+        <span>가이드 전체 {len(GUIDES_LIST)}편</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="pg-body">
+  <div class="wrap">
+{share_row('page')}
+    <nav class="hub-jump" aria-label="이 페이지 목차">{jump}</nav>
+{tools}
+{''.join(sections)}
+{ad_slot("prep-bottom", "내 날짜·예산으로 한 번에 계산", "지역·인원·스타일을 넣으면 항공·숙소·투어·eSIM 총액을 A/B/C안으로 보여줍니다.", "index.html#planner", "예산 계산기")}
+
+    <div class="hub-others">
+      <b>함께 보는 페이지</b>
+      <div class="hub-city-row"><a class="hub-city-chip" href="cities/index.html"><b>도시별 여행 {len(hub_list())}곳</b></a><a class="hub-city-chip" href="guides/index.html"><b>가이드 전체 {len(GUIDES_LIST)}편</b></a><a class="hub-city-chip" href="stays.html"><b>찬숙소 {len(STAYS.get('hotels', []))}곳</b></a></div>
+    </div>
+
+{cta_band('', '읽고 끝내지 말고, 내 날짜로 계산하기', '지역·인원·스타일을 넣으면 항공+숙소+투어+eSIM을 한 번에 계산해 A/B/C안으로 보여줍니다.')}
+  </div>
+</div>"""
+
+    return page(
+        out_root,
+        "prep.html",
+        title=f"출발 전 준비 가이드 {total}편 — 입국서류·eSIM·짐·보험 총정리 (2026년 12월) | 트립픽",
+        desc=(
+            f"여권·비짓재팬·ESTA부터 eSIM·환전·DCC, 보조배터리·액체 반입, 여행자보험·분실 대처까지 "
+            f"목적지와 상관없이 출발 전에 챙길 가이드 {total}편을 7개 묶음으로. 2026년 12월 기준."
+        ),
+        body=body,
+        base=base,
+        active="prep",
+        keywords="여행 준비, 출발 전 체크리스트, 여권 갱신, 비짓재팬, ESTA, eSIM, 트래블카드, DCC, 보조배터리 기내, 여행자보험, 상비약 반입",
+        jsonld=f'<script type="application/ld+json">{listing}</script>'
+        + graph_ld(org_ld(base), website_ld(base),
+                   breadcrumb_ld(base, [("트립픽", "/"), ("여행 가이드", "/guides/"), ("출발 전 준비", None)])),
     )
 
 
@@ -6511,7 +6752,7 @@ def coupons_page(out_root: Path, base: str) -> Path:
 
     cpn_ld = {
         "@type": "CollectionPage",
-        "name": f"여행 쿠폰·무료혜택 {TOTAL}건 — 예약 코드·일본 면세·공항·현지 혜택 (2026년 11월)",
+        "name": f"여행 쿠폰·무료혜택 {TOTAL}건 — 예약 코드·일본 면세·공항·현지 혜택 (2026년 12월)",
         "description": f"트립닷컴 할인코드, 일본 현지 면세 쿠폰(돈키호테·빅카메라·백화점), 인천공항 무료 혜택, 방콕·싱가포르·홍콩·파리 현지 혜택, 해외결제 카드까지 {CHK} 확인값 {TOTAL}건을 정리했습니다.",
         "url": f"{base.rstrip('/')}/coupons.html",
         "inLanguage": "ko-KR",
@@ -6661,6 +6902,7 @@ def write_sitemap(out_root: Path, base: str):
         (f"{b}/quiz.html", "0.9", "monthly"),
         (f"{b}/baggage.html", "0.8", "monthly"),
         (f"{b}/checklist.html", "0.9", "monthly"),
+        (f"{b}/prep.html", "0.9", "weekly"),
         (f"{b}/sos.html", "0.9", "monthly"),
         (f"{b}/stays.html", "0.9", "weekly"),
         (f"{b}/passes.html", "0.9", "monthly"),
@@ -6941,6 +7183,7 @@ def main():
         made.append(checklist_page(out_root, args.base))
         made.append(stays_page(out_root, args.base))
         made.append(coupons_page(out_root, args.base))
+        made.append(prep_page(out_root, args.base))
 
     if args.only == "":
         idx = build_search_index()

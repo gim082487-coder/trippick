@@ -18,6 +18,7 @@ import sys
 from datetime import datetime
 from html import escape
 from pathlib import Path
+from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).parent
@@ -45,7 +46,8 @@ COUNTRIES = [
 COUNTRY_NAME = {c: n for c, n, _ in COUNTRIES}
 FLAG_SYMBOL = {c: f for c, _, f in COUNTRIES}
 # v32: 유럽 4개국을 국가별 깃발로 표시(홈 국가 탭 목록에는 넣지 않는다)
-FLAG_SYMBOL.update({"fr": "f-fr", "gb": "f-gb", "it": "f-it", "es": "f-es"})
+FLAG_SYMBOL.update({"fr": "f-fr", "gb": "f-gb", "it": "f-it", "es": "f-es",
+                    "ch": "f-ch", "nl": "f-nl"})
 # v61: 신규 코스 국가 — 홈 국가 탭에는 넣지 않고 이름만 붙인다(깃발 심볼 없음)
 COUNTRY_NAME.update({"ph": "필리핀", "my": "말레이시아", "au": "호주",
                      "id": "인도네시아", "ae": "아랍에미리트", "tr": "튀르키예"})
@@ -533,6 +535,7 @@ def render_intent() -> str:
         ("공항·환전·체크리스트", "BEFORE GO", [
             ("인천공항 T1/T2", "guides/incheon-airport-terminal1-vs-terminal2-guide.html"),
             ("출국 체크리스트", "checklist.html"),
+            ("출발 전 준비 허브", "prep.html"),
             ("환전·카드 수수료", "guides/currency-payment-fees.html"),
             ("SOS 긴급번호", "sos.html"),
         ]),
@@ -548,7 +551,7 @@ def render_intent() -> str:
         '<section class="intent" aria-label="지금 많이 찾는 여행 준비">\n  <div class="wrap">\n'
         '    <div class="intent-head"><b>지금 많이 찾는 여행 준비</b>'
         '<span>쇼츠·검색에서 가장 많이 들어오는 주제로 바로</span>'
-        '<a href="guides/">가이드 350편 전체 <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>\n'
+        f'<a href="guides/">가이드 {GUIDES_COUNT}편 전체 <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>\n'
         '    <div class="intent-grid">\n      ' + "\n      ".join(rows) + '\n    </div>\n  </div>\n</section>'
     )
 
@@ -1285,8 +1288,10 @@ def render_restaurants(data: dict, rest: dict, guides: dict, tripcom: dict) -> s
 
         cards = []
         for it in c["items"]:
+            _map = (f'https://www.google.com/maps/place/?q=place_id:{quote(it["place"])}' if it.get("place")
+                    else f'https://www.google.com/maps/search/?api=1&query={quote(it.get("mapQ") or it.get("nameKo") or it.get("name", ""))}')
             links = [
-                f'<a href="https://www.google.com/maps/place/?q=place_id:{esc(it["place"])}" target="_blank" rel="noopener nofollow">'
+                f'<a href="{esc(_map)}" target="_blank" rel="noopener nofollow">'
                 f'<svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>지도</a>'
             ]
             if t:
@@ -1306,7 +1311,7 @@ def render_restaurants(data: dict, rest: dict, guides: dict, tripcom: dict) -> s
             </ul>
             <p class="food-tip">{esc(it['tip'])}</p>
             <span class="food-cau">{esc(it['caution'])}</span>
-            <div class="food-foot">{''.join(links)}<span class="food-rate">구글 {esc(it['rating'])} · {esc(it['reviews'])}</span></div>
+            <div class="food-foot">{''.join(links)}<span class="food-rate">{('구글 ' + esc(it['rating']) + (' · ' + esc(it['reviews']) if it.get('reviews') else '')) if it.get('rating') else '영업·메뉴는 지도에서 확인'}</span></div>
           </article>""")
 
         body = f"""

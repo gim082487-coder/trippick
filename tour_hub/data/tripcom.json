@@ -248,6 +248,29 @@
     "value",
     "airport"
    ]
+  },
+  {
+   "city": "취리히",
+   "flag": "ch",
+   "sub": "중앙역·구시가지 · 3~4성",
+   "note": "역 도보권 우선",
+   "url": "https://kr.trip.com/hotels/list?city=434&Allianceid=11407530&SID=336341874&trip_sub1=hotel_zurich&trip_sub3=D21372570",
+   "cityId": "zurich",
+   "tags": [
+    "value",
+    "station"
+   ]
+  },
+  {
+   "city": "암스테르담",
+   "flag": "nl",
+   "sub": "운하 링·박물관 지구 · 3~4성",
+   "note": "중앙역·박물관 지구",
+   "url": "https://kr.trip.com/hotels/list?city=176&Allianceid=11407530&SID=336341874&trip_sub1=hotel_amsterdam&trip_sub3=D21372570",
+   "cityId": "amsterdam",
+   "tags": [
+    "value"
+   ]
   }
  ],
  "flights": [
@@ -363,6 +386,22 @@
    "route": "서울 → 사이판",
    "sub": "프란시스코 C. 아다(SPN) · 직항",
    "url": "https://kr.trip.com/flights/Seoul-to-Saipan/tickets-SEL-SPN?flighttype=S&dcity=SEL&acity=SPN&Allianceid=11407530&SID=336341874&trip_sub1=flight_sel_spn&trip_sub3=D21275837",
+   "tags": [
+    "flight"
+   ]
+  },
+  {
+   "route": "서울 → 취리히",
+   "sub": "인천 출발 · 취리히(ZRH) · 1회 경유",
+   "url": "https://kr.trip.com/flights/Seoul-to-Zurich/tickets-SEL-ZRH?flighttype=S&dcity=SEL&acity=ZRH&Allianceid=11407530&SID=336341874&trip_sub1=flight_sel_zrh&trip_sub3=D21275837",
+   "tags": [
+    "flight"
+   ]
+  },
+  {
+   "route": "서울 → 암스테르담",
+   "sub": "인천 출발 · 스키폴(AMS) · 직항·경유",
+   "url": "https://kr.trip.com/flights/Seoul-to-Amsterdam/tickets-SEL-AMS?flighttype=S&dcity=SEL&acity=AMS&Allianceid=11407530&SID=336341874&trip_sub1=flight_sel_ams&trip_sub3=D21275837",
    "tags": [
     "flight"
    ]

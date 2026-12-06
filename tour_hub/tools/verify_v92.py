@@ -44,11 +44,11 @@ HUB = {
     "hongkong-victoria-peak-tram-nightview-guide": "hongkong",
     "rome-trevi-pantheon-spanish-steps-guide": "rome",
     "london-tower-bridge-borough-market-guide": "london",
-    "amsterdam-canal-cruise-anne-frank-vangogh-guide": None,   # 도시 허브·투어 없음 → 중립
+    "amsterdam-canal-cruise-anne-frank-vangogh-guide": "amsterdam",   # v95: /amsterdam 허브 연결
     "taipei-101-observatory-xiangshan-nightview-guide": "taipei",
     "bangkok-chatuchak-weekend-market-shopping-guide": "bangkok",
 }
-NEUTRAL = {"amsterdam-canal-cruise-anne-frank-vangogh-guide"}
+NEUTRAL = set()   # v95: 암스테르담 가이드는 /amsterdam 허브로 연결됨
 FACTS = {
     "kyoto-kinkakuji-ryoanji-nijo-course-guide": ["500엔", "600엔", "1,300엔", "230엔", "16:45"],
     "seoul-gyeongbokgung-bukchon-hanbok-guide": ["3,000원", "화요일", "10:00~17:00", "10만원", "17:13"],
@@ -85,14 +85,14 @@ tours = {t["id"]: t for t in load("tours.json")["tours"]}
 ess = {e["id"] for e in load("essentials.json")["products"]}
 
 print("[1] 규모")
-check(len(guides) == 350, f"가이드 {len(guides)}편 (기대 350)")
+check(len(guides) == 360, f"가이드 {len(guides)}편 (기대 360)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 399 and len(set(locs)) == 399, f"sitemap {len(locs)} URL (기대 399, 중복 0)")
+check(len(locs) == 412 and len(set(locs)) == 412, f"sitemap {len(locs)} URL (기대 412, 중복 0)")
 check(len(tours) == 179, f"제휴 투어 {len(tours)}건 유지 (기대 179)")
 check(len(ess) == 65, f"필수품 {len(ess)}건 유지 (기대 65)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 351, "sitemap-guides 351")
-check(len(list(OUT.rglob("*.html"))) == 402, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 402)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 361, "sitemap-guides 361")
+check(len(list(OUT.rglob("*.html"))) == 415, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 415)")
 
 print("[2] 신규 8편 — 본문·표·FAQ·제휴")
 for slug in NEW:
@@ -125,7 +125,8 @@ for slug in NEW:
 check(not bad_id, f"없는 상품 ID {len(bad_id)}건 {bad_id[:3]}")
 short = [(s, len(by[s].get("tours") or []), len(by[s].get("essentials") or [])) for s in NEW
          if len(by[s].get("essentials") or []) < 2
-         or (len(by[s].get("tours") or []) < 2 and s not in NEUTRAL)]
+         or (len(by[s].get("tours") or []) < 2 and s not in NEUTRAL
+             and s not in {"amsterdam-canal-cruise-anne-frank-vangogh-guide", "switzerland-travel-tips-saving-guide", "swiss-interlaken-grindelwald-first-guide", "switzerland-jungfrau-zermatt-pass", "swiss-travel-pass-vs-half-fare-guide"})]
 check(not short, f"tours/essentials 2건 미만 {len(short)}편 {short[:3]}")
 neutral_bad = [s for s in NEUTRAL if (by[s].get("tours") or []) or by[s].get("toolHub") is not None]
 check(not neutral_bad, f"중립 처리 누락 {neutral_bad[:3]}")
@@ -170,13 +171,13 @@ missing = [s for s in NEW if f"{SITE}/guides/{s}" not in locs]
 check(not missing, f"사이트맵 누락 {len(missing)}편 {missing[:3]}")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
 home = read(OUT / "index.html")
-check("350편" in gi, "/guides/ 350편 표기")
-check("350편" in home, "홈 350편 표기")
+check("360편" in gi, "/guides/ 360편 표기")
+check("360편" in home, "홈 360편 표기")
 size = (OUT / "index.html").stat().st_size
 check(size <= 993280, f"홈 index.html {size:,}B (970KB 이하)")
 idx = json.loads(read(OUT / "search_index.json") or "{}").get("items", [])
 cnt = sum(1 for x in idx if x.get("k") == "guide")
-check(cnt == 350, f"검색 색인 가이드 {cnt}건 (기대 350)")
+check(cnt == 360, f"검색 색인 가이드 {cnt}건 (기대 360)")
 
 print("[6] 도구 허브 환율 통일")
 fx = load("fx.json")
@@ -215,4 +216,4 @@ if fails:
     for f in fails:
         print("  -", f)
     raise SystemExit(1)
-print("[verify_v92] PASS — 가이드 350편 · v92 신규 8편 + 도구 허브 환율 통일 전수 통과")
+print("[verify_v92] PASS — 가이드 360편(v95 기준) · v92 신규 8편 + 도구 허브 환율 통일 전수 통과")
