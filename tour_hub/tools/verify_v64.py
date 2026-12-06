@@ -37,7 +37,7 @@ guides = json.loads((DATA / "guides.json").read_text(encoding="utf-8"))["guides"
 by_slug = {g["slug"]: g for g in guides}
 
 print("[1] 가이드 200편")
-check(len(guides) == 369, f"가이드 {len(guides)}편 (기대 369)")
+check(len(guides) == 374, f"가이드 {len(guides)}편 (기대 374)")
 
 NEW = {
     "us-esta-application-guide": ["$40.62", "2년", "90일", "72시간", "10.62"],
@@ -92,7 +92,7 @@ for slug in NEW:
 print("[3] 사이트맵")
 sm = ET.parse(OUT / "sitemap.xml").getroot()
 locs = [e.text for e in sm.findall("sm:url/sm:loc", NS)]
-check(len(locs) == 421, f"sitemap {len(locs)} URL (기대 421, 중복 0)")
+check(len(locs) == 426, f"sitemap {len(locs)} URL (기대 426, 중복 0)")
 check(len(set(locs)) == len(locs), "sitemap.xml 중복 0")
 for slug in NEW:
     check(f"https://trippick.pages.dev/guides/{slug}" in locs, f"sitemap 포함 {slug}")
@@ -121,7 +121,7 @@ check("Sitemap: https://trippick.pages.dev/sitemap-index.xml" in robots, "robots
 
 print("[4] 허브·기존 가이드 연결")
 gi = (OUT / "guides" / "index.html").read_text(encoding="utf-8")
-check("369편" in gi, "/guides/ 364편 표기")
+check("374편" in gi, "/guides/ 364편 표기")
 for hub, slug in (("macau", "macau-1n2d-ferry-bus-guide"),
                   ("paris", "paris-metro-navigo-guide"),
                   ("osaka", "kansai-airport-osaka-kyoto-transfer")):

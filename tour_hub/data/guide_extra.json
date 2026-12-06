@@ -8677,6 +8677,116 @@
      "17:00"
     ]
    ]
+  },
+  "cebu-oslob-whaleshark-kawasan-canyoneering-guide": {
+   "hub": "cebu",
+   "regions": [
+    "ph"
+   ],
+   "tags": [
+    "액티비티",
+    "해양",
+    "당일치기"
+   ],
+   "takeaway": "고래상어 스노클링 1,500페소·관람 1,000페소, 픽업 04:00~05:00. 물속 30분, 몸통 3m·선크림 금지. 투말로그 폭포는 2026-10-28부터 휴장.",
+   "facts": [
+    [
+     "스노클링",
+     "1,500페소"
+    ],
+    [
+     "픽업",
+     "04:00"
+    ]
+   ]
+  },
+  "guam-dolphin-watching-underwater-world-guide": {
+   "hub": "guam",
+   "regions": [
+    "gu"
+   ],
+   "tags": [
+    "해양",
+    "액티비티",
+    "가족"
+   ],
+   "takeaway": "언더워터월드는 2027년 봄 재개장. 그전에는 피시아이 수중전망대+돌핀크루즈 성인 $66, 사랑의 절벽 $3이 답입니다.",
+   "facts": [
+    [
+     "피시아이",
+     "$66"
+    ],
+    [
+     "사랑의 절벽",
+     "$3"
+    ]
+   ]
+  },
+  "okinawa-kerama-snorkeling-ferry-tokashiki-guide": {
+   "hub": "okinawa",
+   "regions": [
+    "jp"
+   ],
+   "tags": [
+    "섬",
+    "스노클링",
+    "교통"
+   ],
+   "takeaway": "토마리항에서 페리 4,180엔·70분, 고속선 6,270엔·40분. 12월 막배 15:30, 아하렌 버스 400엔, 감시 구역은 구명조끼 필수.",
+   "facts": [
+    [
+     "페리 왕복",
+     "4,180엔"
+    ],
+    [
+     "아하렌 버스",
+     "400엔"
+    ]
+   ]
+  },
+  "chiangmai-doi-inthanon-national-park-tour-guide": {
+   "hub": "chiangmai",
+   "regions": [
+    "th"
+   ],
+   "tags": [
+    "국립공원",
+    "트레킹",
+    "일출"
+   ],
+   "takeaway": "외국인 300바트+차 30바트+파고다 100바트. 12월 일출 06:44, 꺼우매빤은 11~5월만 열고 가이드 200바트.",
+   "facts": [
+    [
+     "입장",
+     "300바트"
+    ],
+    [
+     "일출",
+     "06:44"
+    ]
+   ]
+  },
+  "singapore-sentosa-skyline-luge-cable-car-guide": {
+   "hub": "singapore",
+   "regions": [
+    "sg"
+   ],
+   "tags": [
+    "테마파크",
+    "야경",
+    "티켓"
+   ],
+   "takeaway": "루지 3회 S$31~42, 스카이패스 S$32.90, 윙스 오브 타임 S$19.80. 2인 17만~19만 원, 쇼는 회차 예약 필수.",
+   "facts": [
+    [
+     "루지 3회",
+     "S$31"
+    ],
+    [
+     "윙스",
+     "S$19.80"
+    ]
+   ]
   }
  }
 }

@@ -2,7 +2,7 @@
 """v97: 가이드 대수 증가에 맞춰 (1) 허브 metaDesc 가이드 수를 실제 데이터와 맞추고
 (2) 이전 회차 검증 스크립트의 기대 규모(가이드·사이트맵·HTML·검색 색인)를 새 값으로 올린다.
 
-    python3 tools/bump_v97_counts.py 369 421 424 370 583
+    python3 tools/bump_v97_counts.py 374 426 429 375 588
 """
 from __future__ import annotations
 
@@ -17,9 +17,10 @@ TOOLS = ROOT / "tools"
 
 
 def main() -> int:
-    n_guides, n_sitemap, n_html, n_sm_guides, n_index = (int(x) for x in sys.argv[1:6]) if len(sys.argv) > 5 else (369, 421, 424, 370, 583)
-    _g = json.loads((DATA / "guides.json").read_text(encoding="utf-8"))["guides"]
-    n_mapped = len([g for g in _g if g.get("toolHub")])
+    args = [int(x) for x in sys.argv[1:6]] if len(sys.argv) > 5 else [374, 426, 429, 375, 588]
+    n_guides, n_sitemap, n_html, n_sm_guides, n_index = args
+    guides = json.loads((DATA / "guides.json").read_text(encoding="utf-8"))["guides"]
+    n_mapped = len([g for g in guides if g.get("toolHub")])
 
     # 1) 허브 metaDesc 의 "관련 가이드 N편" 을 실제 목록 길이로
     hp = DATA / "city_hubs.json"
@@ -36,35 +37,24 @@ def main() -> int:
     hp.write_text(json.dumps(h, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"허브 문구 갱신 {len(changed)}곳: {', '.join(changed[:8])}{' …' if len(changed) > 8 else ''}")
 
-    # 2) 검증 스크립트 기대값
-    edits: list[tuple[re.Pattern, str]] = [
-        (re.compile(r"len\(guides\) == \d+"), f"len(guides) == {n_guides}"),
-        (re.compile(r"bms == \d+"), f"bms == {n_guides}"),
-        (re.compile(r'f"가이드 \{len\(guides\)\}편 \(기대 \d+\)"'), f'f"가이드 {{len(guides)}}편 (기대 {n_guides})"'),
-        (re.compile(r'f"\S* \{bms\}편 \(기대 \d+\)"'), f'f"★ 참고 글 저장 버튼이 있는 가이드 {{bms}}편 (기대 {n_guides})"'),
-        (re.compile(r"len\(locs\) == \d+"), f"len(locs) == {n_sitemap}"),
-        (re.compile(r'sm\.count\("<loc>"\) == \d+'), f'sm.count("<loc>") == {n_sitemap}'),
-        (re.compile(r'f"sitemap[^"]*\{len\(locs\)\}[^"]*\(기대 \d+[^)]*\)"'), f'f"sitemap {{len(locs)}} URL (기대 {n_sitemap}, 중복 0)"'),
-        (re.compile(r"sitemap-guides \d+"), f"sitemap-guides {n_sm_guides}"),
-        (re.compile(r"== 365,\s*\"sitemap-guides"), f'== {n_sm_guides}, "sitemap-guides'),
-        (re.compile(r'"364편" in'), f'"{n_guides}편" in'),
-        (re.compile(r'== 578'), f"== {n_index}"),
-        (re.compile(r'c\["가이드"\] == \d+'), f'c["가이드"] == {n_guides}'),
-        (re.compile(r'tot == \d+'), f"tot == {n_sitemap}"),
-        (re.compile(r'== 419'), f"== {n_html}"),
-        (re.compile(r'len\(set\(locs\)\) == \d+'), f"len(set(locs)) == {n_sitemap}"),
-        (re.compile(r'counts\.get\("guide"\) == \d+'), f'counts.get("guide") == {n_guides}'),
-        (re.compile(r'bar_js == \d+'), f"bar_js == {n_guides}"),
-        (re.compile(r'"가이드 \d+편" in home'), f'"가이드 {n_guides}편" in home'),
-        (re.compile(r'"가이드 \d+편" in gi'), f'"가이드 {n_guides}편" in gi'),
-        (re.compile(r'cnt == \d+'), f"cnt == {n_guides}"),
-        (re.compile(r'len\(mapped\) == \d+'), f"len(mapped) == {n_mapped}"),
-        (re.compile(r"\(기대 419\)"), f"(기대 {n_html})"),
-        (re.compile(r"\(기대 415\)"), f"(기대 {n_html})"),
-        (re.compile(r"\(기대 363\)"), f"(기대 {n_html})"),
-    ]
-    touched = 0
-    total = 0
+    # 2) 검증 스크립트 기대값 — 과거 회차 값들을 현재 값으로
+    pairs = [(364, n_guides), (369, n_guides), (416, n_sitemap), (421, n_sitemap),
+             (419, n_html), (424, n_html), (415, n_html), (363, n_html),
+             (365, n_sm_guides), (370, n_sm_guides),
+             (578, n_index), (583, n_index), (246, n_mapped)]
+    edits: list[tuple[re.Pattern, str]] = []
+    for old, new in pairs:
+        if old == new:
+            continue
+        edits += [
+            (re.compile(rf"== {old}\b"), f"== {new}"),
+            (re.compile(rf"기대 {old}\b"), f"기대 {new}"),
+            (re.compile(rf'"{old}편"'), f'"{new}편"'),
+            (re.compile(rf"가이드 {old}편"), f"가이드 {new}편"),
+            (re.compile(rf"sitemap-guides {old}\b"), f"sitemap-guides {new}"),
+        ]
+
+    touched = total = 0
     for p in sorted(TOOLS.glob("verify_v*.py")):
         src = p.read_text(encoding="utf-8")
         out = src
@@ -76,7 +66,8 @@ def main() -> int:
             p.write_text(out, encoding="utf-8")
             touched += 1
             total += n
-    print(f"검증 스크립트 {touched}개 · 치환 {total}곳 → 기대 {n_guides}편/{n_sitemap} URL/{n_html} HTML/{n_sm_guides} 가이드사이트맵/{n_index} 색인")
+    print(f"검증 스크립트 {touched}개 · 치환 {total}곳 → 기대 {n_guides}편/{n_sitemap} URL/{n_html} HTML/"
+          f"{n_sm_guides} 가이드사이트맵/{n_index} 색인/{n_mapped} 매핑")
     return 0
 
 

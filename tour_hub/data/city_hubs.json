@@ -300,9 +300,10 @@
     "okinawa-travel-tips-weather-driving-guide",
     "okinawa-kokusai-street-senagajima-guide",
     "okinawa-winter-whale-watching-course",
-    "okinawa-churaumi-northern-course"
+    "okinawa-churaumi-northern-course",
+    "okinawa-kerama-snorkeling-ferry-tokashiki-guide"
    ],
-   "updated": "2026-11-26"
+   "updated": "2026-12-06"
   },
   {
    "slug": "danang",
@@ -739,9 +740,10 @@
     "travel-insurance-guide",
     "incheon-airport-smartpass-lounge",
     "hawaii-guam-travel-tips-resort-fee-guide",
-    "guam-saipan-rental-car-license-guide"
+    "guam-saipan-rental-car-license-guide",
+    "guam-dolphin-watching-underwater-world-guide"
    ],
-   "updated": "2026-11-26"
+   "updated": "2026-12-06"
   },
   {
    "slug": "saipan",
@@ -853,9 +855,10 @@
     "singapore-gardens-by-the-bay-mbs-skypark-guide",
     "singapore-changi-jewel-rain-vortex-guide",
     "singapore-sentosa-universal-studios-guide",
-    "singapore-ez-link-vs-tourist-pass-vs-contactless-guide"
+    "singapore-ez-link-vs-tourist-pass-vs-contactless-guide",
+    "singapore-sentosa-skyline-luge-cable-car-guide"
    ],
-   "updated": "2026-11-26"
+   "updated": "2026-12-06"
   },
   {
    "slug": "hongkong",
@@ -1279,7 +1282,8 @@
     "hotel-booking-timing-refund-tips",
     "overseas-roaming-esim-install-troubleshooting",
     "chiangmai-nimman-sunday-market-cafe-guide",
-    "chiangmai-chiangrai-white-temple-tour"
+    "chiangmai-chiangrai-white-temple-tour",
+    "chiangmai-doi-inthanon-national-park-tour-guide"
    ],
    "cityIds": [
     "chiangmai"
@@ -1621,9 +1625,10 @@
     "visa-free-stay-duration-guide",
     "southeast-asia-injection-guide",
     "sea-grab-taxi-scam-guide",
-    "cebu-bohol-island-hopping-3n4d-budget"
+    "cebu-bohol-island-hopping-3n4d-budget",
+    "cebu-oslob-whaleshark-kawasan-canyoneering-guide"
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-12-06"
   },
   {
    "slug": "newyork",

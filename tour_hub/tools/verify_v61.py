@@ -140,7 +140,7 @@ def main() -> None:
     # sitemap 은 이번에 URL 을 늘리지 않는다
     sm = (OUT / "sitemap.xml").read_text(encoding="utf-8")
     locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-    check(len(locs) == 421, f"sitemap {len(locs)} URL (기대 421, 중복 0)")
+    check(len(locs) == 426, f"sitemap {len(locs)} URL (기대 426, 중복 0)")
     check(sorted(re.findall(r"<loc>([^<]+)</loc>", (ROOT / "sitemap.xml").read_text(encoding="utf-8"))) == sorted(locs), "build.py·build_pages sitemap 불일치")
 
     # notes.md
