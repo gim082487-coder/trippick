@@ -49,7 +49,7 @@ def check(ok, msg):
 
 guides = load("guides.json")["guides"]
 by = {g["slug"]: g for g in guides}
-check(len(guides) == 320, f"가이드 {len(guides)}편 (기대 312)")
+check(len(guides) == 364, f"가이드 {len(guides)}편 (기대 364)")
 
 # ---------------------------------------------------------------- 1. 신규 3편
 for slug, hubword in NEW.items():
@@ -100,7 +100,7 @@ for f in guide_files:
     html = read(f)
     if 'class="bm-btn"' in html and f'data-bm="/guides/{f.name}"' in html and "data-bm-item=" in html:
         bms += 1
-check(bms == 320, f"★ 참고 글 저장 버튼이 있는 가이드 {bms}편 (기대 312)")
+check(bms == 364, f"★ 참고 글 저장 버튼이 있는 가이드 {bms}편 (기대 364)")
 
 # ---------------------------------------------------------------- 3. D-Day 위젯
 home = read(OUT / "index.html")
@@ -116,7 +116,7 @@ for name, html in (("홈", home), ("/checklist", checklist)):
         _raw = _f.read_text(encoding="utf-8") if _f.exists() else ""
     if _raw:
         payload = json.loads(_raw.replace("<\\/", "</"))
-        check(len(payload.get("cities") or []) == 32, f"{name}: 도시 {len(payload.get('cities') or [])}곳 (기대 32)")
+        check(len(payload.get("cities") or []) == 35, f"{name}: 도시 {len(payload.get('cities') or [])}곳 (기대 35)")
         stages = [s["d"] for s in payload.get("stages") or []]
         check(stages == ["D-14", "D-7", "D-3", "D-1", "현지"], f"{name}: 단계 {stages}")
         for c in payload["cities"]:
@@ -155,7 +155,7 @@ if js.exists():
 # ---------------------------------------------------------------- 5. sitemap·action
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 368, f"sitemap {len(locs)} URL (기대 360)")
+check(len(locs) == 416, f"sitemap {len(locs)} URL (기대 416)")
 for slug in NEW:
     check(f"/guides/{slug}" in sm, f"sitemap 에 /guides/{slug} 없음")
 if ACTION.exists():

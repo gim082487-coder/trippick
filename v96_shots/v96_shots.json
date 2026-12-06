@@ -1,0 +1,74 @@
+{
+ "local_pc_home": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "local_pc_guides": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "local_pc_sunrise": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "local_pc_puroland": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "local_pc_ferry": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "local_pc_fujiq": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "local_mo_home": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "local_mo_guides": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "local_mo_sunrise": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "local_mo_puroland": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "local_mo_ferry": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "local_mo_fujiq": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ }
+}

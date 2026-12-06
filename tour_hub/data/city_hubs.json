@@ -141,7 +141,7 @@
    "flag": "jp",
    "kicker": "TOKYO",
    "seoTitle": "도쿄 여행 코스·맛집·선물·숙소 총정리 (2026년 11월) | 트립픽",
-   "metaDesc": "도쿄 후지산 버스투어 6만 5,550원, 3박 4일 패키지 80만 6,550원, 츠키지·신주쿠·시부야 맛집 5곳(아침 8,500원부터), 일본 선물 6종, 도쿄 숙소·항공권, 관련 가이드 30편을 한 페이지에. 2026년 11월 확인 기준.",
+   "metaDesc": "도쿄 후지산 버스투어 6만 5,550원, 3박 4일 패키지 80만 6,550원, 츠키지·신주쿠·시부야 맛집 5곳(아침 8,500원부터), 일본 선물 6종, 도쿄 숙소·항공권, 관련 가이드 32편을 한 페이지에. 2026년 11월 확인 기준.",
    "keywords": "도쿄 여행, 도쿄 후지산 투어, 도쿄 맛집, 츠키지 맛집, 신주쿠 츠케멘, 도쿄 패키지, 도쿄 지하철 패스, 나리타 공항 이동, 일본 선물, 도쿄 숙소, 도쿄 항공권",
    "h1": "도쿄 여행, <em>투어·맛집·선물·숙소</em>를 한 페이지에",
    "intro": "도쿄는 후지산 당일 버스투어(1인 65,550원)를 하루 넣고 나머지 이틀을 시내에 쓰는 일정이 무난합니다. 시내호텔 3연박에 하루 자유일정을 붙인 3박 4일 패키지가 80만 6,550원, 디즈니를 넣은 2박 3일이 96만 9,030원(부산 출발)입니다. 아침은 츠키지에서 950엔 오야코동, 점심은 신주쿠 츠케멘 1,000엔, 저녁은 시부야 스시 3,800엔으로 묶으면 하루 세 끼가 5,750엔이고, 나리타에서 우에노까지는 1,060엔대 열차로 들어옵니다.",
@@ -183,7 +183,9 @@
     "tokyo-winter-illumination-yearend-guide",
     "hakone-kawaguchiko-fuji-onsen-course",
     "tokyo-newyear-yearend-hours-guide",
-    "tokyo-kamakura-enoshima-daytrip"
+    "tokyo-kamakura-enoshima-daytrip",
+    "tokyo-sanrio-puroland-ticket-guide",
+    "yamanashi-fujiq-highland-ticket-guide"
    ],
    "imageCredit": "사진: Pexels",
    "updated": "2026-12-06"
@@ -199,7 +201,7 @@
    "flag": "jp",
    "kicker": "FUKUOKA · KYUSHU",
    "seoTitle": "후쿠오카·규슈 여행 코스·맛집·선물·숙소 정리 (2026년 11월) | 트립픽",
-   "metaDesc": "후쿠오카 유후인 버스투어 5만 6,050원, 2박 3일 패키지 67만 8,030원, 하카타·텐진 맛집 5곳(라멘 1,080엔·모쓰나베 1,771엔), 일본 선물 6종, 후쿠오카 숙소, 관련 가이드 24편을 한 페이지에. 2026년 11월 확인 기준.",
+   "metaDesc": "후쿠오카 유후인 버스투어 5만 6,050원, 2박 3일 패키지 67만 8,030원, 하카타·텐진 맛집 5곳(라멘 1,080엔·모쓰나베 1,771엔), 일본 선물 6종, 후쿠오카 숙소, 관련 가이드 25편을 한 페이지에. 2026년 11월 확인 기준.",
    "keywords": "후쿠오카 여행, 유후인 투어, 후쿠오카 맛집, 하카타 라멘, 모쓰나베, 후쿠오카 패키지, 다자이후, 후쿠오카 숙소, 규슈 여행",
    "h1": "후쿠오카·규슈 여행, <em>투어·맛집·선물·숙소</em>를 한 페이지에",
    "intro": "후쿠오카는 공항에서 지하철로 하카타까지 5분이라 첫날부터 바로 움직일 수 있습니다. 유후인·히타·다자이후를 도는 버스투어가 56,050원이고, 온천호텔 1박에 힐튼 1박을 섞은 2박 3일 패키지가 67만 8,030원입니다. 하카타·텐진·나카스가 지하철 두 정거장 안에 모여 있어 라멘 1,080엔과 모쓰나베 1,771엔을 같은 날에 넣을 수 있습니다.",
@@ -235,7 +237,8 @@
     "yufuin-ryokan-beppu-hell-onsen-guide",
     "kyushu-rail-pass-yufuin-beppu",
     "fukuoka-mojiko-shimonoseki-daytrip",
-    "beppu-onsen-1n2d-course"
+    "beppu-onsen-1n2d-course",
+    "busan-fukuoka-ferry-new-camellia-guide"
    ],
    "imageCredit": "이미지: 판매처",
    "updated": "2026-12-06"
@@ -574,7 +577,8 @@
     "gangwon-gangneung-winter-sea-2d",
     "gangwon-ski",
     "gangwon-bustour",
-    "ulleung-2n3d"
+    "ulleung-2n3d",
+    "korea-newyear-sunrise-spots-guide"
    ],
    "imageCredit": "사진: Pexels (정규송 Nui MALAMA)",
    "stayCards": true

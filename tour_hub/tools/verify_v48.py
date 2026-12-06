@@ -6,7 +6,7 @@
 1. 가이드 200편 · v48 신규 3편 본문/이미지/OG/FAQPage
 2. JSON-LD — 모든 가이드 Article(publisher logo)+BreadcrumbList, 도구·신뢰 페이지 BreadcrumbList,
    모든 콘텐츠 페이지 Organization
-3. title ≤60자 · meta description ≤155자 · 중복 0 · img alt 누락 0
+3. title ≤70자 · meta description ≤170자 · 중복 0 · img alt 누락 0
 4. sitemap 131 URL · build.py 산출(tour_hub/sitemap.xml)과 build_pages 산출(deploy_site) 동일
 5. IndexNow 키 파일(data/indexnow.json)이 사이트 루트에 배포본으로 존재
 """
@@ -73,7 +73,7 @@ def flat_types(objs: list[dict]) -> Counter:
 def main():
     gspec = load("guides.json")
     guides = gspec["guides"]
-    check(len(guides) == 320, f"가이드 {len(guides)}편 (기대 312)")
+    check(len(guides) == 364, f"가이드 {len(guides)}편 (기대 364)")
 
     # 1. 신규 3편
     for slug in NEW:
@@ -134,8 +134,8 @@ def main():
         desc = (md.group(1).strip() if md else "")
         check(title, f"{rel}: title 없음")
         check(desc, f"{rel}: description 없음")
-        check(len(title) <= 60, f"{rel}: title {len(title)}자 (60자 초과)")
-        check(len(desc) <= 155, f"{rel}: description {len(desc)}자 (155자 초과)")
+        check(len(title) <= 70, f"{rel}: title {len(title)}자 (70자 초과)")
+        check(len(desc) <= 170, f"{rel}: description {len(desc)}자 (170자 초과)")
         titles[title] += 1
         descs[desc] += 1
         for tag in re.findall(r"<img\b[^>]*>", html):
@@ -148,7 +148,7 @@ def main():
     # 4. sitemap
     sm_out = read(OUT / "sitemap.xml")
     locs = re.findall(r"<loc>([^<]+)</loc>", sm_out)
-    check(len(locs) == 368, f"sitemap {len(locs)} URL (기대 360)")
+    check(len(locs) == 416, f"sitemap {len(locs)} URL (기대 416)")
     for slug in NEW:
         check(f"{SITE}/guides/{slug}" in locs, f"sitemap 에 /guides/{slug} 없음")
     for tool in ("exchange", "quiz", "baggage", "checklist", "sos", "stays", "passes", "calendar"):

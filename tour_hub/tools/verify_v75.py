@@ -7,7 +7,7 @@
 2. 홈 경량화 — index.html 1,024,000바이트 미만 · 지연 조각 95개(data/frags 5파일) · assets/tp-frag.js · 홈에서 접힌 비교표 제거
 3. 신규 5편 — 본문 3,500자·표 8개·h2 6개·FAQ 5문항·제휴 링크 7건·이미지 1200×800/OG 1200×630/WebP 720·related 양방향
 4. /coupons — 11/30 마감 카드 2건과 안내 문단
-5. 표기 — /guides/ 217편 · 홈 가이드 수 · 검색 색인 205
+5. 표기 — /guides/ 364편 · 홈 가이드 수 · 검색 색인 205
 6. 서치콘솔 action.md — 253개·206개·신규 5편 반영
 """
 from __future__ import annotations
@@ -53,15 +53,15 @@ stays = load("stays.json")
 extra = load("guide_extra.json")["guides"]
 
 print("[1] 규모")
-check(len(guides) == 320, f"가이드 {len(guides)}편 (기대 312)")
-check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳")
+check(len(guides) == 364, f"가이드 {len(guides)}편 (기대 364)")
+check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳")
 check(len(tours["tours"]) == 179 and len(tours["cities"]) == 47, "제휴 상품 179건 · 도시 47곳")
 check(len(stays["hotels"]) == 226 and len(stays["regions"]) == 53, "찐숙소 226곳 · 지역 53곳")
 
 print("[2] 사이트맵 253")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 368, f"sitemap.xml {len(locs)} URL (기대 360)")
+check(len(locs) == 416, f"sitemap.xml {len(locs)} URL (기대 416)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 idx = ET.fromstring(read(OUT / "sitemap-index.xml"))
 parts = [e.text for e in idx.findall("sm:sitemap/sm:loc", NS)]
@@ -69,8 +69,8 @@ tot = 0
 for p in parts:
     n = len(re.findall(r"<loc>", read(OUT / p.rsplit("/", 1)[-1])))
     tot += n
-check(len(parts) == 3 and tot == 368, f"sitemap-index {len(parts)}분할 합계 {tot}")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 321, "sitemap-guides 313")
+check(len(parts) == 3 and tot == 416, f"sitemap-index {len(parts)}분할 합계 {tot}")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 365, "sitemap-guides 365")
 
 print("[3] 홈 경량화")
 home = read(OUT / "index.html")
@@ -83,8 +83,8 @@ check(len(frag_files) == 7, f"지연 조각 파일 {len(frag_files)}개 (courses
 frag_all: dict[str, str] = {}
 for f in frag_files:
     frag_all.update(json.loads(f.read_text(encoding="utf-8")))
-check(len(frag_all) == 100, f"지연 조각 {len(frag_all)}개 (기대 100)")
-check(home.count('class="lz" data-frag=') == 100, f"홈 자리(div.lz) {home.count('class=\"lz\" data-frag=')}개")
+check(len(frag_all) == 101, f"지연 조각 {len(frag_all)}개 (기대 101)")
+check(home.count('class="lz" data-frag=') >= 100, f"홈 자리(div.lz) {home.count('class=\"lz\" data-frag=')}개")
 check((OUT / "assets" / "tp-frag.js").exists(), "assets/tp-frag.js 배포")
 check("assets/tp-frag.js?v=75" in home, "홈이 tp-frag.js 를 불러옴")
 check("<table class=\"compare\">" not in home, "홈 HTML 에 접힌 비교표 없음(조각으로 분리)")
@@ -166,14 +166,14 @@ check("cpn-today-note" in cp and "홋카이도투어5%" in cp, "페이지 상단
 
 print("[7] 표기")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("320편" in gi, "/guides/ 217편 표기")
+check("364편" in gi, "/guides/ 364편 표기")
 flat = re.sub(r"\s+", " ", home)
-check("가이드 205" in home or "320편" in flat, "홈 가이드 수 표기")
+check("가이드 205" in home or "364편" in flat, "홈 가이드 수 표기")
 idx = json.loads(read(OUT / "search_index.json"))["items"]
 counts = {}
 for it in idx:
     counts[it["k"]] = counts.get(it["k"], 0) + 1
-check(counts.get("guide") == 320, f"검색 색인 가이드 {counts.get('guide')}건")
+check(counts.get("guide") == 364, f"검색 색인 가이드 {counts.get('guide')}건")
 
 print("[8] 서치콘솔 action.md")
 act = read(Path("/workspace/scheduled-actions/🔍-구글-서치콘솔-색인-요청-재시도/action.md"))

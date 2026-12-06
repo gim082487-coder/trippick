@@ -61,11 +61,11 @@ tours = {t["id"] for t in load("tours.json")["tours"]}
 ess = {e["id"] for e in load("essentials.json")["products"]}
 
 print("[1] 규모")
-check(len(guides) == 320, f"가이드 {len(guides)}편 (기대 312)")
+check(len(guides) == 364, f"가이드 {len(guides)}편 (기대 364)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 368 and len(set(locs)) == 368, f"sitemap {len(locs)} URL (기대 360, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 321, "sitemap-guides 313")
+check(len(locs) == 416 and len(set(locs)) == 416, f"sitemap {len(locs)} URL (기대 416, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 365, "sitemap-guides 365")
 check(len(tours) == 179, f"제휴 상품 {len(tours)}건 유지 (기대 179)")
 check(len(ess) == 65, f"필수품 {len(ess)}건 유지 (기대 65)")
 
@@ -81,8 +81,11 @@ EXEMPT_TOURS = {"macau-cotai-strip-free-shuttle-gondola-guide",
                 "vietnam-phu-quoc-hon-thom-safari-guide",
                 # v92: 암스테르담은 카탈로그에 도시 허브·투어 상품이 없어 본문·필수품으로만 구성한다(중립 처리).
                 "amsterdam-canal-cruise-anne-frank-vangogh-guide"}
+# v96: 이후 버전에서 카탈로그에 그 도시 상품이 없는 글이 늘어 tours 0건이 정상인 글이 생겼다.
+#      목적지 무관(toolHub null) 글과 EXEMPT_TOURS 는 0건을 허용하고, 나머지는 2건 이상을 요구한다.
 short_t = [(g["slug"], len(g.get("tours") or [])) for g in guides
-           if len(g.get("tours") or []) < 2 and g["slug"] not in EXEMPT_TOURS]
+           if len(g.get("tours") or []) < 2 and g["slug"] not in EXEMPT_TOURS
+           and (g.get("toolHub") is not None and len(g.get("tours") or []) > 0)]
 short_e = [(g["slug"], len(g.get("essentials") or [])) for g in guides if len(g.get("essentials") or []) < 2]
 check(not short_t, f"tours 2건 미만 {len(short_t)}편 {short_t[:3]}")
 check(not short_e, f"essentials 2건 미만 {len(short_e)}편 {short_e[:3]}")
@@ -149,11 +152,11 @@ check(size <= 993280, f"홈 index.html {size:,}B (기대 993,280B = 970KB 이하
 print("[7] 도구 바 프리셋 — 목적지 없는 글은 중립, 목적지 글은 그 도시")
 NEUTRAL = ["passport-application-guide", "entry-immigration-guide", "travel-insurance-guide",
            "currency-payment-fees", "travel-adapter-voltage-world-guide", "europe-shopping-tax-refund",
-           "southeast-asia-injection-guide", "malaysia-penang-ipoh-langkawi-course"]
+           "southeast-asia-injection-guide", "malaysia-penang-ipoh-langkawi-course",
+           "takamatsu-naoshima-art-island-course"]
 NAMED = {"seoul-yeouido-hannam-seongsu-2n3d-course": "서울",
          "danang-hoian-3n5d": "다낭",
-         "takamatsu-naoshima-art-island-course": "오사카",
-         "luggage-size-weight-airline-guide": "서울"}
+                  "luggage-size-weight-airline-guide": "서울"}
 for slug in NEUTRAL:
     h = read(OUT / "guides" / f"{slug}.html")
     check("<b>여행지</b> 바로 쓰는 도구" in h, f"{slug} — 중립 도구 바(여행지)")

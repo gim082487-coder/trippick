@@ -1494,6 +1494,10 @@ def trip_widget_payload(hubs: list, guides: list, ess_by_id: dict) -> dict:
         "cebu": ["cebu-3n4d-course", "cebu-bohol-ferry-transfer-guide"],
         "newyork": ["new-york-4n5d-course-budget", "us-esta-application-guide"],
         "sydney": ["sydney-4n5d-course", "oceania-eta-nzeta"],
+        # v96: v94·v95에서 생긴 교토·스위스·암스테르담 허브
+        "kyoto": ["kyoto-2n3d-course-budget", "kyoto-kiyomizudera-fushimi-inari-course-guide"],
+        "switzerland": ["switzerland-jungfrau-zermatt-pass", "swiss-travel-pass-vs-half-fare-guide"],
+        "amsterdam": ["amsterdam-canal-cruise-anne-frank-vangogh-guide", "europe-shopping-tax-refund"],
     }
     country_ess = {"jp": "jp-esim-usimsa-3d", "vn": "vn-esim-usimsa-3d",
                    "th": "th-esim-usimsa-3d", "tw": "tw-esim-usimsa-3d",
@@ -1507,7 +1511,8 @@ def trip_widget_payload(hubs: list, guides: list, ess_by_id: dict) -> dict:
              "paris": "파리", "london": "런던", "rome": "로마", "barcelona": "바르셀로나",
              "chiangmai": "치앙마이", "bali": "발리", "shanghai": "상하이",
              "sapporo": "삿포로", "nagoya": "나고야", "phuquoc": "푸꾸옥", "cebu": "세부",
-             "newyork": "뉴욕", "sydney": "시드니"}
+             "newyork": "뉴욕", "sydney": "시드니",
+             "kyoto": "교토", "switzerland": "스위스", "amsterdam": "암스테르담"}
     cities = []
     for h in hubs:
         slug = h["slug"]
@@ -2683,6 +2688,7 @@ TOOL_PAGES = [
     ("passes", "0.9", "monthly"),
     ("calendar", "0.9", "monthly"),
     ("coupons", "0.9", "weekly"),
+    ("prep", "0.9", "weekly"),
 ]
 
 

@@ -50,7 +50,7 @@
    ],
    "ctaTitle": "내 날짜로 12월 경비를 다시 계산하면?",
    "ctaText": "출발일과 인원을 넣으면 항공·숙소·투어·eSIM을 같은 기준으로 계산해 3안으로 보여줍니다. 12월 초와 연말은 같은 상품도 값이 다릅니다.",
-   "fxNote": "100엔 = 838원 · 2026-11-18 고시",
+   "fxNote": "100엔 = 838원 · 고정 환산(2026-11-18 고시)",
    "toolHub": null
   },
   {
@@ -429,6 +429,7 @@
    ],
    "related": [
     "tokyo-food-route",
+    "yamanashi-fujiq-highland-ticket-guide",
     "tokyo-package-4d-vs-3d",
     "tokyo-subway-ticket",
     "osaka-kyoto-3n4d",
@@ -470,6 +471,7 @@
    ],
    "related": [
     "fukuoka-newyear-sansha-mairi-guide",
+    "busan-fukuoka-ferry-new-camellia-guide",
     "airport-arrival-city-transfer-guide",
     "fukuoka-travel-tips-local-guide",
     "fukuoka-yufuin-no-mori-vs-bus-reservation-guide",
@@ -1053,6 +1055,7 @@
    ],
    "related": [
     "gangwon-ski",
+    "korea-newyear-sunrise-spots-guide",
     "jeju-aircarotel-3-packages",
     "ulleung-2n3d",
     "jeju-3n4d"
@@ -2030,6 +2033,8 @@
    ],
    "related": [
     "busan-yacht",
+    "busan-fukuoka-ferry-new-camellia-guide",
+    "korea-newyear-sunrise-spots-guide",
     "seoul-lotteworld-everland-ticket-transfer-guide",
     "yeosu-night-sea-2d",
     "gyeongju-hwangridangil-2d",
@@ -2066,6 +2071,7 @@
    ],
    "related": [
     "gangwon-ski",
+    "korea-newyear-sunrise-spots-guide",
     "gangwon-bustour",
     "ulleung-2n3d",
     "seoul-seongsu-bukchon-1d"
@@ -2706,7 +2712,7 @@
    ],
    "ctaTitle": "내 날짜로 봄 경비를 다시 계산하면?",
    "ctaText": "출발일과 인원을 넣으면 항공·숙소·투어·eSIM을 같은 기준으로 계산해 3안으로 보여줍니다. 4월 첫째 주와 4월 넷째 주는 같은 상품도 값이 다릅니다.",
-   "fxNote": "100엔 = 838원 · 2026-11-18 고시",
+   "fxNote": "100엔 = 838원 · 고정 환산(2026-11-18 고시)",
    "toolHub": null
   },
   {
@@ -2789,7 +2795,7 @@
    ],
    "ctaTitle": "내 날짜로 가을 경비를 다시 계산하면?",
    "ctaText": "10월 셋째 주와 11월 첫째 주는 단풍·숙소 값이 갈립니다. 출발일과 인원으로 항공·숙소·투어를 같은 기준으로 계산합니다.",
-   "fxNote": "100엔 = 838원 · 1유로 = 1,472.04원 · 2026-11-20 ECB",
+   "fxNote": "100엔 = 838원 · 1유로 = 1,472.04원 · 고정 환산 2026-11-20 ECB",
    "toolHub": null
   },
   {
@@ -2820,6 +2826,7 @@
    ],
    "related": [
     "winter-december-best6",
+    "korea-newyear-sunrise-spots-guide",
     "sendai-zao-snow-monster-ginzan-onsen-course",
     "winter-warm-resorts5",
     "nhatrang-3n4d-food-resort",
@@ -3180,7 +3187,7 @@
    ],
    "ctaTitle": "내 쇼핑 금액으로 환급액 계산하기",
    "ctaText": "구매 금액과 환율을 넣으면 일본 소비세 환급액을 같은 기준으로 계산합니다.",
-   "fxNote": "100엔 = 838원 · 2026-11-18 고시",
+   "fxNote": "100엔 = 838원 · 고정 환산(2026-11-18 고시)",
    "faq": [
     [
      "10월에 사고 11월에 출국하면 공항에서 확인받아야 하나요?",
@@ -3457,7 +3464,7 @@
    ],
    "ctaTitle": "내 날짜·노선으로 총액 계산하기",
    "ctaText": "인원과 도시를 넣으면 항공·숙소·투어·수하물까지 같은 기준으로 계산합니다.",
-   "fxNote": "100엔 = 838원 · 100동 = 5.19원",
+   "fxNote": "100엔 = 838원 · 100동 = 5.19원 · 고정 환산(2026-11-20)",
    "faq": [
     [
      "기내 가방과 위탁 수하물 무게는 합산되나요?",
@@ -3597,7 +3604,7 @@
    ],
    "ctaTitle": "내 날짜로 숙소·투어 비교하기",
    "ctaText": "눈축제 기간과 1월 중순의 숙소·투어 가격을 같은 조건으로 비교합니다.",
-   "fxNote": "100엔 = 838원 · 실시간 848.91원(2026-11-22)",
+   "fxNote": "100엔 = 838원 · 고정 환산(2026-11-20, 당시 실시간 848.91원)",
    "faq": [
     [
      "2월 눈축제 기간 숙소는 얼마인가요?",
@@ -3657,7 +3664,7 @@
    ],
    "ctaTitle": "내 날짜·인원으로 1인당 총액 계산하기",
    "ctaText": "인원을 1명과 2명으로 바꿔 숙소·항공·투어를 같은 기준으로 비교합니다.",
-   "fxNote": "100엔 = 838원 · 1유로 = 1,472원 · 100동 = 5.19원 (사이트 공통)",
+   "fxNote": "100엔 = 838원 · 1유로 = 1,472원 · 100동 = 5.19원 (사이트 고정 환산, 2026-11-20)",
    "faq": [
     [
      "혼자 여행하면 1인당 경비가 얼마나 더 드나요?",
@@ -3719,7 +3726,7 @@
    ],
    "ctaTitle": "내 날짜로 호텔 최저가 다시 조회하기",
    "ctaText": "도시와 날짜를 넣으면 세금 포함 1박 요금과 무료 취소 조건을 같은 화면에서 비교합니다.",
-   "fxNote": "1싱가포르달러 = 1,043.25원 · 100엔 = 838원 (사이트 공통)",
+   "fxNote": "1싱가포르달러 = 1,043.25원 · 100엔 = 838원 (사이트 고정 환산, 2026-11-20)",
    "faq": [
     [
      "호텔은 며칠 전에 예약하는 게 가장 싼가요?",
@@ -3788,7 +3795,7 @@
    ],
    "ctaTitle": "내 날짜로 료칸·온천 숙소 비교하기",
    "ctaText": "유후인·하코네·조잔케이 료칸을 같은 날짜·2인 기준으로 조회합니다.",
-   "fxNote": "100엔 = 838원 (사이트 공통)",
+   "fxNote": "100엔 = 838원 (사이트 고정 환산, 2026-11-20)",
    "faq": [
     [
      "료칸 1박2식은 보통 얼마인가요?",
@@ -4032,6 +4039,7 @@
    ],
    "related": [
     "parents-family-travel-tips-guide",
+    "busan-fukuoka-ferry-new-camellia-guide",
     "flight-layover-transit-tips-guide",
     "lcc-baggage-fee-saving-tips-guide",
     "tokyo-shinjuku-haneda-airport-limousine-guide",
@@ -4058,7 +4066,7 @@
    ],
    "ctaTitle": "내 도착 시각으로 공항→숙소 동선 계산하기",
    "ctaText": "출발일과 인원을 넣으면 항공·숙소·공항 이동까지 같은 기준으로 총액을 계산합니다.",
-   "fxNote": "100엔=838원 · 1밧=39.5원 · 1대만달러=40.49원 (사이트 공통)",
+   "fxNote": "100엔=838원 · 1밧=39.5원 · 1대만달러=40.49원 (사이트 고정 환산, 2026-11-20)",
    "faq": [
     [
      "오사카 간사이공항에서 난바까지 가장 싼 방법은 무엇인가요?",
@@ -4120,7 +4128,7 @@
    ],
    "ctaTitle": "내 일본 일정 식비, 편의점으로 계산해 보기",
    "ctaText": "인원과 일수를 넣으면 항공·숙소·식비·eSIM까지 같은 기준으로 총액을 계산합니다.",
-   "fxNote": "100엔=838원 (사이트 공통)",
+   "fxNote": "100엔=838원 (사이트 고정 환산, 2026-11-20)",
    "faq": [
     [
      "일본 편의점에서 600엔으로 한 끼가 되나요?",
@@ -4241,7 +4249,7 @@
    ],
    "ctaTitle": "내 여행 보험·준비물 한 번에 점검하기",
    "ctaText": "출발일과 인원을 넣으면 항공·숙소·eSIM·여행자보험까지 같은 기준으로 총액을 계산합니다.",
-   "fxNote": "100엔=838원 · 1달러=1,335원 · 1유로=1,472원 · 2026-11-22 확인",
+   "fxNote": "100엔=838원 · 1달러=1,335원 · 1유로=1,472원 · 고정 환산(2026-11-20)",
    "faq": [
     [
      "여권을 잃으면 경찰 신고부터 해야 하나요?",
@@ -4368,7 +4376,7 @@
    ],
    "ctaTitle": "내 일정으로 항공·숙소·환전 총액 계산하기",
    "ctaText": "출발일과 인원을 넣으면 항공·숙소·eSIM·환전까지 같은 기준으로 총액을 계산합니다.",
-   "fxNote": "100엔=838원 · 1달러=1,335원 · 1유로=1,472원 · 2026-11-22 확인",
+   "fxNote": "100엔=838원 · 1달러=1,335원 · 1유로=1,472원 · 고정 환산(2026-11-20)",
    "faq": [
     [
      "얼리체크인은 얼마 전에 요청해야 하나요?",
@@ -4698,6 +4706,7 @@
    ],
    "related": [
     "osaka-dotonbori-shinsekai-night-food-guide",
+    "busan-fukuoka-ferry-new-camellia-guide",
     "osaka-kyoto-3n4d",
     "fukuoka-2n3d-budget-course-guide",
     "fukuoka-travel-tips-local-guide",
@@ -4712,7 +4721,7 @@
    ],
    "ctaTitle": "내 날짜로 오사카·후쿠오카 2박3일 다시 계산하면?",
    "ctaText": "출발일과 인원을 넣으면 항공·숙소·투어·eSIM을 같은 기준으로 계산합니다. 같은 2박3일도 요일에 따라 20만 원이 움직입니다.",
-   "fxNote": "100엔 = 838원 · 2026-11-20 고시",
+   "fxNote": "100엔 = 838원 · 고정 환산(2026-11-20 고시)",
    "faq": [
     [
      "2박3일이면 오사카와 후쿠오카 중 어디가 더 싼가요?",
@@ -5250,7 +5259,7 @@
    ],
    "ctaTitle": "내 출발일 날씨로 옷 겹 수 확인",
    "ctaText": "출발일과 도시를 넣으면 그 날 예보와 겨울 옷차림 기준을 함께 보여줍니다. 삿포로와 도쿄를 같이 도는 일정이라면 도시별로 따로 확인하세요.",
-   "fxNote": "100엔 = 838원 · 2026-11-18 고시",
+   "fxNote": "100엔 = 838원 · 고정 환산(2026-11-18 고시)",
    "read": 12,
    "faq": [
     [
@@ -5301,6 +5310,7 @@
    ],
    "related": [
     "kids-family-travel-flight-tips-guide",
+    "tokyo-sanrio-puroland-ticket-guide",
     "tokyo-teamlab-planets-vs-borderless-guide",
     "tokyo-package-4d-vs-3d",
     "tokyo-disneysea-fantasy-springs-dpa-guide",
@@ -5317,7 +5327,7 @@
    ],
    "ctaTitle": "디즈니 포함 도쿄 일정 경비 계산",
    "ctaText": "출발일과 인원을 넣으면 항공·숙소·입장권을 같은 기준으로 계산해 3안으로 보여줍니다. 디즈니를 하루 넣을지 이틀 넣을지에 따라 총액이 달라집니다.",
-   "fxNote": "100엔 = 838원 · 2026-11-18 고시",
+   "fxNote": "100엔 = 838원 · 고정 환산(2026-11-18 고시)",
    "read": 12,
    "faq": [
     [
@@ -5364,6 +5374,8 @@
    ],
    "related": [
     "okinawa-travel-tips-weather-driving-guide",
+    "yamanashi-fujiq-highland-ticket-guide",
+    "tokyo-sanrio-puroland-ticket-guide",
     "kyoto-travel-tips-crowd-avoidance-guide",
     "tokyo-travel-tips-mistake-prevention-guide",
     "kyoto-kinkakuji-ryoanji-nijo-course-guide",
@@ -5391,7 +5403,7 @@
    ],
    "ctaTitle": "내 이동 횟수로 패스 본전 계산",
    "ctaText": "하루에 지하철을 몇 번 타는지 넣으면 IC카드와 24·48·72시간 패스 중 어느 쪽이 싼지 계산해 줍니다.",
-   "fxNote": "100엔 = 838원 · 2026-11-18 고시",
+   "fxNote": "100엔 = 838원 · 고정 환산(2026-11-18 고시)",
    "read": 12,
    "faq": [
     [
@@ -5448,7 +5460,7 @@
    ],
    "ctaTitle": "오사카 3일 경비에 USJ 넣어 계산",
    "ctaText": "출발일과 인원을 넣으면 항공·숙소·입장권·익스프레스를 같은 기준으로 계산합니다. 익스프레스를 넣을지, 2일권으로 바꿀지 비교해 보세요.",
-   "fxNote": "100엔 = 838원 · 2026-11-18 고시",
+   "fxNote": "100엔 = 838원 · 고정 환산(2026-11-18 고시)",
    "read": 12,
    "faq": [
     [
@@ -5511,7 +5523,7 @@
    ],
    "ctaTitle": "내 날짜로 후쿠오카·유후인 경비 계산",
    "ctaText": "출발일과 인원을 넣으면 항공·숙소·투어·eSIM을 같은 기준으로 계산해 3안으로 보여줍니다. 유후인 료칸은 날짜에 따라 값이 크게 달라집니다.",
-   "fxNote": "100엔 = 838원 · 2026-11-18 고시",
+   "fxNote": "100엔 = 838원 · 고정 환산(2026-11-18 고시)",
    "faq": [
     [
      "후쿠오카 3박4일이면 유후인은 며칠이 좋나요?",
@@ -5573,7 +5585,7 @@
    ],
    "ctaTitle": "내 날짜·공항으로 렌터카 요금 비교",
    "ctaText": "인수 공항과 날짜를 넣으면 컴팩트·SUV·미니밴 요금을 같은 기준으로 비교합니다. 성수기와 주말은 같은 차도 값이 크게 다릅니다.",
-   "fxNote": "100엔 = 838원 · 2026-11-18 고시",
+   "fxNote": "100엔 = 838원 · 고정 환산(2026-11-18 고시)",
    "faq": [
     [
      "한국 면허증만으로 일본에서 운전할 수 있나요?",
@@ -7038,6 +7050,8 @@
    ],
    "related": [
     "tokyo-fukubukuro-hatsuuri-2027-guide",
+    "yamanashi-fujiq-highland-ticket-guide",
+    "tokyo-sanrio-puroland-ticket-guide",
     "airbnb-vs-hotel-checklist-tips-guide",
     "tokyo-travel-tips-mistake-prevention-guide",
     "tokyo-asakusa-skytree-course-ticket-guide",
@@ -11718,6 +11732,7 @@
    ],
    "related": [
     "tokyo-fuji-tour",
+    "yamanashi-fujiq-highland-ticket-guide",
     "japan-ski-niseko-hakuba-gala-yuzawa-guide",
     "tokyo-3n4d-course-budget",
     "japan-ryokan-onsen-etiquette-budget",
@@ -14630,6 +14645,7 @@
    ],
    "related": [
     "hongkong-macau-travel-tips-essentials-guide",
+    "busan-fukuoka-ferry-new-camellia-guide",
     "hongkong-victoria-peak-tram-nightview-guide",
     "macau-cotai-strip-free-shuttle-gondola-guide",
     "hongkong-disneyland-ticket-premier-access-guide",
@@ -15275,6 +15291,7 @@
    ],
    "related": [
     "fukuoka-newyear-sansha-mairi-guide",
+    "busan-fukuoka-ferry-new-camellia-guide",
     "fukuoka-hakata-tenjin-shopping-taxfree-guide",
     "fukuoka-hakata-tenjin-shopping-guide",
     "fukuoka-2n3d-budget-course-guide",
@@ -15592,6 +15609,7 @@
    ],
    "related": [
     "fukuoka-newyear-sansha-mairi-guide",
+    "busan-fukuoka-ferry-new-camellia-guide",
     "fukuoka-hakata-tenjin-shopping-taxfree-guide",
     "fukuoka-yufuin-3n4d-course",
     "fukuoka-travel-tips-local-guide",
@@ -15847,6 +15865,8 @@
    ],
    "related": [
     "tokyo-asakusa-skytree-course-ticket-guide",
+    "yamanashi-fujiq-highland-ticket-guide",
+    "tokyo-sanrio-puroland-ticket-guide",
     "tokyo-shinjuku-haneda-airport-limousine-guide",
     "tokyo-teamlab-planets-vs-borderless-guide",
     "tokyo-3n4d-course-budget",
@@ -15911,6 +15931,7 @@
    ],
    "related": [
     "tokyo-asakusa-skytree-course-ticket-guide",
+    "tokyo-sanrio-puroland-ticket-guide",
     "tokyo-3n4d-course-budget",
     "tokyo-disney-parks",
     "tokyo-winter-illumination-yearend-guide",
@@ -17568,6 +17589,7 @@
    ],
    "related": [
     "jeju-winter-camellia-tangerine-guide",
+    "korea-newyear-sunrise-spots-guide",
     "jeju-travel-tips-local-saving-guide",
     "jeju-3n4d",
     "jeju-3n4d-course-budget",
@@ -18580,6 +18602,8 @@
    ],
    "related": [
     "tokyo-fukubukuro-hatsuuri-2027-guide",
+    "yamanashi-fujiq-highland-ticket-guide",
+    "tokyo-sanrio-puroland-ticket-guide",
     "tokyo-narita-skyliner-nex-bus-guide",
     "tokyo-subway-pass-vs-suica-guide",
     "japan-ic-card",
@@ -20465,7 +20489,8 @@
     "osaka_kyoto_nara_small"
    ],
    "essentials": [
-    "jp-esim-usimsa-3d"
+    "jp-esim-usimsa-3d",
+    "cp-powerbank-spidy"
    ],
    "related": [
     "osaka-newyear-hatsumode-hours-guide",
@@ -20524,7 +20549,8 @@
     "v78_fukuoka_dazaifu_yufuin"
    ],
    "essentials": [
-    "jp-esim-usimsa-3d"
+    "jp-esim-usimsa-3d",
+    "cp-powerbank-spidy"
    ],
    "related": [
     "fukuoka-yufuin",
@@ -20642,7 +20668,8 @@
     "v78_taipei_101_palace"
    ],
    "essentials": [
-    "tw-esim-usimsa-3d"
+    "tw-esim-usimsa-3d",
+    "cp-powerbank-spidy"
    ],
    "related": [
     "taipei-101-observatory-xiangshan-nightview-guide",
@@ -20701,7 +20728,8 @@
     "bangkok_floating_market"
    ],
    "essentials": [
-    "th-esim-usimsa-3d"
+    "th-esim-usimsa-3d",
+    "cp-neckpillow-rango"
    ],
    "related": [
     "chiang-mai-3n4d-course",
@@ -20820,7 +20848,8 @@
     "v78_nagoya_shirakawago_bus"
    ],
    "essentials": [
-    "jp-esim-usimsa-3d"
+    "jp-esim-usimsa-3d",
+    "cp-powerbank-spidy"
    ],
    "related": [
     "nagoya-ghibli-shirakawago-takayama-course",
@@ -20943,6 +20972,7 @@
    ],
    "related": [
     "jeju-winter-hallasan-oreum-3n4d-guide",
+    "korea-newyear-sunrise-spots-guide",
     "jeju-3n4d-course-budget",
     "jeju-east-west-rental-car-course",
     "jeju-travel-tips-local-saving-guide",
@@ -20975,6 +21005,251 @@
     ]
    ],
    "read": 11,
+   "published": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "slug": "korea-newyear-sunrise-spots-guide",
+   "category": "국내",
+   "navTitle": "2027 새해 해돋이 — 일출 시각·주차",
+   "h1": "2027년 1월 1일, <em>해는 07:31부터</em>",
+   "seoTitle": "2027 새해 해돋이 — 간절곶 07:31·호미곶 07:32·정동진 07:39 일출 시각과 주차 | 트립픽",
+   "dek": "독도 07:26, 간절곶 07:31, 해운대·호미곶 07:32, 성산 07:36, 정동진 07:39입니다. 간절곶 통제·셔틀, 정동진 기차, KTX 요금까지 정리했습니다.",
+   "desc": "2027년 1월 1일 새해 해돋이 명소 5곳. 간절곶 07:31·호미곶 07:32·정동진 07:39·해운대·성산일출봉 일출 시각, 간절곶 임시주차·셔틀, KTX 요금 48,400원, 성산 입장료 5,000원.",
+   "keywords": "2027 해돋이, 새해 일출 시각, 간절곶 해맞이, 호미곶 해돋이, 정동진 일출, 해운대 일출, 성산일출봉 일출, 간절곶 주차, 해맞이 KTX",
+   "image": "images/v96/korea-newyear-sunrise-spots-guide.jpg",
+   "ogImage": "images/og/v96-sunrise-og.jpg",
+   "imageAlt": "울산 진하해수욕장의 겨울 일출",
+   "imageCredit": "사진: Jh Jung / Wikimedia Commons, CC BY 3.0",
+   "toolHub": "gangneung",
+   "tours": [
+    "gangwon_bustour",
+    "busan_rivercruise",
+    "jeju_east_unesco"
+   ],
+   "essentials": [
+    "cp-powerbank-spidy",
+    "cp-neckpillow-rango",
+    "cp-carrier-botn-20"
+   ],
+   "related": [
+    "gangwon-bustour",
+    "gangwon-gangneung-winter-sea-2d",
+    "busan-haeundae-gwangalli-2d",
+    "jeju-winter-hallasan-oreum-3n4d-guide",
+    "jeju-winter-camellia-tangerine-guide",
+    "winter-travel-destinations"
+   ],
+   "ctaTitle": "새해 숙소·투어 비교",
+   "ctaText": "부산·제주 숙소와 동해안 투어를 같은 기준으로 비교합니다.",
+   "fxNote": "2026-12-06 확인 · 2027-01-01 일출",
+   "faq": [
+    [
+     "2027년 1월 1일 일출 시각은 몇 시인가요?",
+     "해발 0m·수평선 기준으로 독도 07:26, 울산 간절곶 07:31, 부산 해운대와 포항 호미곶 07:32, 제주 성산일출봉 07:36, 강릉 정동진 07:39, 서울 07:46입니다. 한국천문연구원 공식 발표는 12월 하순에 나오므로 출발 전에 다시 확인하세요."
+    ],
+    [
+     "차 없이 가기 가장 쉬운 곳은 어디인가요?",
+     "강릉 정동진입니다. KTX-이음이 정동진역에 서고, 역에서 해변까지 도보 10분입니다. 서울역 출발 27,600원, 2시간 안팎입니다."
+    ],
+    [
+     "간절곶 새해 주차는 어떻게 하나요?",
+     "지난해에는 12월 31일 18시부터 행사장 진입이 통제됐고, 임시주차장 5곳에 세운 뒤 새벽 4~7시 셔틀을 이용했습니다. 2027년 통제 구역과 셔틀 계획은 12월 중순 이후 울산시·울주군 공지로 확정됩니다."
+    ],
+    [
+     "성산일출봉은 1월 1일에 문을 여나요?",
+     "겨울철 관람시간은 06:00~18:00이고 매표는 17:00까지입니다. 정기 휴무는 매월 첫째 월요일인데 2027년 1월 1일은 금요일이라 해당하지 않습니다. 다만 새해 해맞이 행사로 입장 방식이 달라질 수 있어 064-783-0959로 확인하세요."
+    ],
+    [
+     "KTX 요금은 얼마인가요?",
+     "2026년 9월 1일 통합 이후 일반실 기준 서울–울산 42,100~48,400원, 서울–포항 48,500~48,800원, 서울–부산 54,400원, 서울–강릉(KTX-이음) 27,600원입니다."
+    ]
+   ],
+   "read": 11,
+   "published": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "slug": "tokyo-sanrio-puroland-ticket-guide",
+   "category": "일본",
+   "navTitle": "산리오 퓨로랜드 — 티켓·예약",
+   "h1": "산리오 퓨로랜드, <em>예약과 티켓 둘 다</em>",
+   "seoTitle": "산리오 퓨로랜드 티켓 — 3,900~6,900엔·방문예약·다마센터 30분 | 트립픽",
+   "dek": "2026년 8월부터 성인 데이 패스포트가 3,900~6,900엔입니다. 예약만으로는 입장할 수 없고, e패스포트가 예약까지 한 번에 됩니다.",
+   "desc": "산리오 퓨로랜드 티켓 총정리. 날짜별 데이·애프터눈 패스포트 요금, 방문 예약 필수 규정, 구매처 6곳 비교, 신주쿠 30분·타마센터 도보 5분, 주차 1,800엔까지.",
+   "keywords": "산리오 퓨로랜드, 산리오 퓨로랜드 티켓, 퓨로랜드 가격, 애프터눈 패스포트, 퓨로랜드 예약, 다마센터, 도쿄 산리오, 퓨로랜드 주차",
+   "image": "images/v96/tokyo-sanrio-puroland-ticket-guide.jpg",
+   "ogImage": "images/og/v96-puroland-og.jpg",
+   "imageAlt": "산리오 퓨로랜드 입구",
+   "imageCredit": "사진: Kakidai / Wikimedia Commons, CC BY-SA 4.0",
+   "toolHub": "tokyo",
+   "tours": [
+    "tk_g",
+    "tokyo_kamakura_enoshima",
+    "v78_tokyo_fuji_hakone_owakudani"
+   ],
+   "essentials": [
+    "jp-esim-trip-37658069",
+    "cp-powerbank-spidy",
+    "cp-carrier-botn-20"
+   ],
+   "related": [
+    "tokyo-disney-parks",
+    "tokyo-travel-tips-mistake-prevention-guide",
+    "tokyo-teamlab-planets-vs-borderless-guide",
+    "tokyo-shibuya-sky-reservation-sunset-guide",
+    "japan-ic-card",
+    "tokyo-3n4d-course-budget"
+   ],
+   "ctaTitle": "도쿄 날짜로 항공·숙소 비교",
+   "ctaText": "출발일과 인원을 넣으면 도쿄 항공과 다마·신주쿠 숙소를 같은 기준으로 계산합니다.",
+   "fxNote": "엔 기준 · 100엔 = 821원(2026-12-06 고시)",
+   "faq": [
+    [
+     "입장권 가격은 얼마인가요?",
+     "날짜별 변동 가격입니다. 2026년 8월 1일 이후 성인 데이 패스포트 3,900~6,900엔, 소인·시니어 2,800~5,800엔이고, 14시 입장 애프터눈은 성인 2,800~4,600엔, 소인·시니어 2,500~4,300엔입니다. 방문일 요금은 공식 캘린더에서 확인하세요."
+    ],
+    [
+     "방문 예약만 하면 입장할 수 있나요?",
+     "아닙니다. 패스포트 티켓과 방문 예약이 모두 필요합니다. 예약 없이 오면 입장을 거절하고, 티켓을 이미 산 경우에도 환불되지 않습니다."
+    ],
+    [
+     "애프터눈 패스포트는 몇 시부터인가요?",
+     "14시부터 입장입니다. 폐장이 17시인 날에는 3시간만 이용할 수 있어, 첫 방문이라면 데이 패스포트가 안전합니다."
+    ],
+    [
+     "신주쿠에서 어떻게 가나요?",
+     "게이오선 특급으로 약 30분, 게이오 타마센터역에서 도보 5분입니다. 입구는 건물 3층이고, 오다큐선은 신유리가오카에서 12분, 다마 모노레일은 다치카와에서 23분입니다."
+    ],
+    [
+     "차로 가면 주차는 어디에 하나요?",
+     "지하 주차장은 1일 1,800엔·약 80대인데 낮 12시에 입고가 끝납니다. 오후에는 제휴 주차장(동1·중앙1·중앙3)을 쓰고, 1시간 300엔이며 5시간을 넘기면 3층에서 15시간권 1,500엔을 사는 게 쌉니다."
+    ]
+   ],
+   "read": 12,
+   "published": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "slug": "busan-fukuoka-ferry-new-camellia-guide",
+   "category": "일본",
+   "navTitle": "부산–후쿠오카 배 — 뉴카멜리아",
+   "h1": "부산–하카타, <em>밤배 한 척</em>",
+   "seoTitle": "부산 후쿠오카 페리 — 뉴카멜리아 2등 15만원·22:30 출항 | 트립픽",
+   "dek": "퀸비틀은 없어졌고 지금은 뉴카멜리아만 다닙니다. 2등 일반 150,000원, 부산 세금 21,000원, 하카타 4,900엔. 왕복 총액과 연말 임시편까지.",
+   "desc": "부산–후쿠오카 뉴카멜리아 페리 총정리. 22:30 출항·07:30 하선 시간표, 선실별 요금, 부산 21,000원·하카타 4,900엔 세금, 왕복 36만 원 계산, 연말 임시편과 수하물.",
+   "keywords": "부산 후쿠오카 페리, 뉴카멜리아 요금, 부산 하카타 배, 카멜리아라인, 고려훼리 예약, 부산항 국제여객터미널, 하카타항 버스 88번, 퀸비틀 종료",
+   "image": "images/v96/busan-fukuoka-ferry-new-camellia-guide.jpg",
+   "ogImage": "images/og/v96-ferry-og.jpg",
+   "imageAlt": "하카타항에 정박한 뉴카멜리아호",
+   "imageCredit": "사진: ぱちょぴ（pacyopi） / Wikimedia Commons, CC BY-SA 3.0",
+   "toolHub": "fukuoka",
+   "tours": [
+    "fk_g",
+    "v73_fuk_airport_bus",
+    "v73_jr_kyushu_pass"
+   ],
+   "essentials": [
+    "cp-sleepmask-slipfit",
+    "cp-neckpillow-rango",
+    "jp-esim-trip-37658069"
+   ],
+   "related": [
+    "fukuoka-2n3d-budget-course-guide",
+    "fukuoka-travel-tips-local-guide",
+    "fukuoka-yufuin",
+    "osaka-vs-fukuoka-comparison",
+    "hongkong-macau-ferry-turbojet-cotai-guide",
+    "airport-arrival-city-transfer-guide",
+    "busan-haeundae-gwangalli-2d"
+   ],
+   "ctaTitle": "부산·후쿠오카 날짜로 비교",
+   "ctaText": "가는 날 배, 오는 날 항공처럼 섞어 예약할 때 같은 기준으로 값을 봅니다.",
+   "fxNote": "엔 기준 · 100엔 = 821원(2026-12-06 고시)",
+   "faq": [
+    [
+     "부산–후쿠오카 배는 지금도 있나요?",
+     "있습니다. 다만 고속선 퀸비틀은 2024년 8월 운항을 멈추고 그해 12월 사업 철수했으며, 2026년 현재는 뉴카멜리아(카페리)만 부산–하카타를 오갑니다."
+    ],
+    [
+     "요금은 얼마인가요?",
+     "2026년 10월 1일 예약분부터 2등 일반 성인 편도 150,000원입니다. 여기에 부산 출발 세금 21,000원(유류 14,000·출국납부금 1,000·터미널 6,000)이 붙습니다. 일본에서 살 때는 15,000엔에 4,900엔이 붙습니다."
+    ],
+    [
+     "체크인은 몇 시까지인가요?",
+     "부산 출발은 16:30~18:30(승선 마감 20:00), 하카타 출발은 10:30~11:30(승선 마감 12:10)입니다. 출항 시각이 아니라 체크인 마감을 기준으로 움직이세요."
+    ],
+    [
+     "연말에도 다니나요?",
+     "2026년 정기편은 12월 28일 하카타 출발편으로 끝나고, 12월 29일~2027년 1월 3일은 임시편만 다닙니다. 이 가운데 1월 3일을 뺀 임시편은 위탁 수하물을 받지 않습니다."
+    ],
+    [
+     "예약은 언제부터 할 수 있나요?",
+     "승선일 6개월 전 같은 날부터입니다. 여권 영문명·생년월일·성별·국적·여권번호가 필요하고, 2027년 4월 10~30일 승선분은 선박 정기 검사 일정 때문에 접수가 보류돼 있습니다."
+    ]
+   ],
+   "read": 12,
+   "published": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "slug": "yamanashi-fujiq-highland-ticket-guide",
+   "category": "일본",
+   "navTitle": "후지큐 하이랜드 — 입장 무료·패스",
+   "h1": "후지큐 하이랜드, <em>입장료 0원</em>",
+   "seoTitle": "후지큐 하이랜드 티켓 — 입장 무료·원데이 6,000~7,900엔 | 트립픽",
+   "dek": "입장은 무료이고 대형 코스터가 1회 2,000엔입니다. 코스터 3개면 원데이패스가 본전, 신주쿠에서 세트권 7,500엔이면 2,600엔 아낍니다.",
+   "desc": "후지큐 하이랜드 티켓 총정리. 입장 무료·원데이패스 6,000~7,900엔·애프터눈·선셋나이트, 4대 코스터 개별 2,000엔, 신주쿠 편도 2,508엔, 세트권 7,500엔 계산까지.",
+   "keywords": "후지큐 하이랜드, 후지큐 입장료, 후지큐 원데이패스, 후지야마 코스터, 타카비샤, 후지큐 세트권, 후지큐 교통, 신주쿠 후지큐",
+   "image": "images/v96/yamanashi-fujiq-highland-ticket-guide.jpg",
+   "ogImage": "images/og/v96-fujiq-og.jpg",
+   "imageAlt": "후지산을 배경으로 한 후지큐 하이랜드 코스터",
+   "imageCredit": "사진: Cesar I. Martins / Wikimedia Commons, CC BY 2.0",
+   "toolHub": "tokyo",
+   "tours": [
+    "tk_g",
+    "v78_tokyo_fuji_hakone_owakudani",
+    "tokyo_kamakura_enoshima"
+   ],
+   "essentials": [
+    "jp-esim-trip-37658069",
+    "cp-powerbank-spidy",
+    "cp-neckpillow-rango"
+   ],
+   "related": [
+    "tokyo-fuji-tour",
+    "hakone-kawaguchiko-fuji-onsen-course",
+    "tokyo-3n4d-course-budget",
+    "tokyo-travel-tips-mistake-prevention-guide",
+    "japan-ic-card",
+    "tokyo-shibuya-sky-reservation-sunset-guide"
+   ],
+   "ctaTitle": "도쿄 날짜로 항공·숙소 비교",
+   "ctaText": "출발일과 인원을 넣으면 도쿄 항공과 후지산 기슭 숙소를 같은 기준으로 계산합니다.",
+   "fxNote": "엔 기준 · 100엔 = 821원(2026-12-06 고시)",
+   "faq": [
+    [
+     "입장료가 정말 무료인가요?",
+     "네. 무료 입장권을 창구나 온라인에서 받으면 되고, 어트랙션을 탈 때 승차권을 삽니다. 대형 코스터는 1회 2,000엔입니다."
+    ],
+    [
+     "원데이패스는 얼마인가요?",
+     "날짜별로 성인 6,000~7,900엔, 중·고생 5,500~7,400엔, 초등 4,400~5,100엔입니다. 13시부터인 애프터눈은 4,100~6,000엔입니다."
+    ],
+    [
+     "코스터만 몇 개 탈 건데 개별이 나을까요?",
+     "대형 코스터 4개는 개별로 8,000엔입니다. 원데이패스 최저가가 6,000엔이라 3개만 타도 원데이가 이득이고, 7,900엔인 날에는 4개를 타야 본전입니다."
+    ],
+    [
+     "신주쿠에서 어떻게 가나요?",
+     "JR 주오선으로 오츠키까지 간 뒤 후지큐코선으로 갈아타고, 후지큐 하이랜드역에서 내리면 바로입니다. 편도 IC 2,508엔, 약 2시간입니다."
+    ],
+    [
+     "밤에만 갈 수 있나요?",
+     "19시 이후까지 영업하는 날에 한해 16시부터 선셋★나이트 패스를 현장에서 팝니다. 성인 3,700/4,000엔이고, 당일 판매만 합니다."
+    ]
+   ],
+   "read": 12,
    "published": "2026-12-06",
    "updated": "2026-12-06"
   }

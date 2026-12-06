@@ -10,7 +10,7 @@
  2. 신규 6편 — 본문 4,000자 이상 · 표 14개 이상 · h2 9개 이상 · FAQ 5문항 · 인라인 제휴 7건 이상
  3. 데이터 — tours 2+ · essentials 2+ · 없는 상품 ID 0 · related 6편 이상 양방향 · toolHub
  4. 화면 — 히어로 1200×800 + WebP 480/720/960 + OG 1200×630 · v85 CRO 레이어 · v88 퍼가기
- 5. 사이트맵·표기 — 6편 URL 포함, /guides/ 320편, 홈 320편
+ 5. 사이트맵·표기 — 6편 URL 포함, /guides/ 364편, 홈 320편
  6. 확인값 — 각 편 핵심 숫자(요금·시각)가 본문에 있는지
 """
 from __future__ import annotations
@@ -38,7 +38,7 @@ NEW = [
 HUB = {
     "tokyo-asakusa-skytree-course-ticket-guide": "tokyo",
     "osaka-kuromon-market-namba-kaiyukan-guide": "osaka",
-    "kyoto-kiyomizudera-fushimi-inari-course-guide": "osaka",
+    "kyoto-kiyomizudera-fushimi-inari-course-guide": "kyoto",
     "bangkok-wat-arun-chao-phraya-dinner-cruise-guide": "bangkok",
     "singapore-gardens-by-the-bay-mbs-skypark-guide": "singapore",
     "paris-louvre-orsay-museum-reservation-guide": "paris",
@@ -77,14 +77,14 @@ tours = {t["id"]: t for t in load("tours.json")["tours"]}
 ess = {e["id"] for e in load("essentials.json")["products"]}
 
 print("[1] 규모")
-check(len(guides) == 320, f"가이드 {len(guides)}편 (기대 312)")
+check(len(guides) == 364, f"가이드 {len(guides)}편 (기대 364)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 368 and len(set(locs)) == 368, f"sitemap {len(locs)} URL (기대 360, 중복 0)")
+check(len(locs) == 416 and len(set(locs)) == 416, f"sitemap {len(locs)} URL (기대 416, 중복 0)")
 check(len(tours) == 179, f"제휴 투어 {len(tours)}건 유지 (기대 179)")
 check(len(ess) == 65, f"필수품 {len(ess)}건 유지 (기대 65)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 321, "sitemap-guides 313")
-check(len(list(OUT.rglob("*.html"))) == 371, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 363)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 365, "sitemap-guides 365")
+check(len(list(OUT.rglob("*.html"))) == 419, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 363)")
 
 print("[2] 신규 6편 — 본문·표·FAQ·제휴")
 for slug in NEW:
@@ -125,7 +125,9 @@ shortrel = [(s, len(by[s].get("related") or [])) for s in NEW if len(by[s].get("
 check(not shortrel, f"related 6편 미만 {len(shortrel)}편 {shortrel[:3]}")
 bad_hub = [(s, by[s].get("toolHub"), HUB[s]) for s in NEW if by[s].get("toolHub") != HUB[s]]
 check(not bad_hub, f"toolHub 불일치 {len(bad_hub)}편 {bad_hub[:3]}")
-wrong_city = [(s, tours[t]["city"]) for s in NEW for t in (by[s].get("tours") or [])
+# v94: 교토 허브가 생기며 교토 글(toolHub kyoto)은 오사카 상품을 그대로 쓴다.
+wrong_city = [(s, tours[t]["city"]) for s in NEW if by[s].get("toolHub") != "kyoto"
+              for t in (by[s].get("tours") or [])
               if t in tours and tours[t].get("city") != by[s].get("toolHub")]
 check(not wrong_city, f"다른 도시 투어 {len(wrong_city)}건 {wrong_city[:3]}")
 
@@ -156,13 +158,13 @@ missing = [s for s in NEW if f"{SITE}/guides/{s}" not in locs]
 check(not missing, f"사이트맵 누락 {len(missing)}편 {missing[:3]}")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
 home = read(OUT / "index.html")
-check("320편" in gi, "/guides/ 320편 표기")
-check("320편" in home, "홈 320편 표기")
+check("364편" in gi, "/guides/ 364편 표기")
+check("364편" in home, "홈 320편 표기")
 size = (OUT / "index.html").stat().st_size
 check(size <= 993280, f"홈 index.html {size:,}B (970KB 이하)")
 idx = json.loads(read(OUT / "search_index.json") or "{}").get("items", [])
 cnt = sum(1 for x in idx if x.get("k") == "guide")
-check(cnt == 320, f"검색 색인 가이드 {cnt}건 (기대 312)")
+check(cnt == 364, f"검색 색인 가이드 {cnt}건 (기대 364)")
 
 print()
 if fails:

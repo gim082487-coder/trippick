@@ -67,10 +67,10 @@ tours = {t["id"]: t for t in load("tours.json")["tours"]}
 ess = {e["id"]: e for e in load("essentials.json")["products"]}
 
 print("[1] 규모")
-check(len(guides) == 320, f"가이드 {len(guides)}편 (기대 312)")
+check(len(guides) == 364, f"가이드 {len(guides)}편 (기대 364)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 368 and len(set(locs)) == 368, f"sitemap {len(locs)} URL (기대 360, 중복 0)")
+check(len(locs) == 416 and len(set(locs)) == 416, f"sitemap {len(locs)} URL (기대 416, 중복 0)")
 check(len(tours) == 179, f"제휴 투어 {len(tours)}건 유지 (기대 179)")
 check(len(ess) == 65, f"필수품 {len(ess)}건 유지 (기대 65)")
 
@@ -164,7 +164,7 @@ for g in guides:
     has_cpn = 'class="cpn"' in seg
     has_aff = any(is_aff(href(a)) for a in anchors(seg))
     destless = (("toolHub" in g and g["toolHub"] is None) or g["slug"] in DESTLESS)
-    need_aff = not destless
+    need_aff = (not destless) and bool(g.get("tours"))
     if not has_cpn or (need_aff and not has_aff):
         bad_band.append(g["slug"])
 check(not bad_band, f"Cta 밴드에 쿠폰/제휴 버튼 누락 {len(bad_band)}편 {bad_band[:3]}")
@@ -196,7 +196,7 @@ check(not leak, f"가이드 외 페이지에 CRO 블록 {len(leak)}건 {leak[:3]
 dupe = [g["slug"] for g in guides if read(OUT / "guides" / f"{g['slug']}.html").count('id="gqbar"') != 1]
 check(not dupe, f"gqbar id 개수 이상 {len(dupe)}편 {dupe[:3]}")
 bar_js = sum(1 for g in guides if 'assets/tp-v85.js' in read(OUT / "guides" / f"{g['slug']}.html"))
-check(bar_js == 320, f"tp-v85.js 로드 {bar_js}편 (기대 312)")
+check(bar_js == 364, f"tp-v85.js 로드 {bar_js}편 (기대 364)")
 
 print("[10] 내부 메모 누출 0 · 홈 크기")
 INTERNAL = ("쇼핑 커넥트 최고 요율", "노출 위치 조정", "리스크를 감안", "검색 카드 표기")

@@ -10,7 +10,7 @@
  2. 신규 30편 — 본문 4,000자 이상 · 표 14~19개 · h2 9개 이상 · FAQ 5문항 · 인라인 제휴 7건 이상
  3. 데이터 — tours 2+ (중립 11편 예외) · essentials 2+ · 없는 상품 ID 0 · related 6편 양방향 · toolHub
  4. 화면 — 히어로 1200×800 + WebP 480/720/960 + OG 1200×630 · v85 CRO 레이어 · v88 퍼가기
- 5. 사이트맵·표기 — 30편 URL 포함, /guides/ 350편, 홈 350편
+ 5. 사이트맵·표기 — 30편 URL 포함, /guides/ 364편, 홈 350편
  6. 환율 통일 — 옛 838원 잔존 0
  7. 확인값 — 각 편 핵심 숫자(요금·시각)가 본문에 있는지
 """
@@ -120,14 +120,14 @@ tours = {t["id"]: t for t in load("tours.json")["tours"]}
 ess = {e["id"] for e in load("essentials.json")["products"]}
 
 print("[1] 규모")
-check(len(guides) == 360, f"가이드 {len(guides)}편 (기대 360)")
+check(len(guides) == 364, f"가이드 {len(guides)}편 (기대 416)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 412 and len(set(locs)) == 412, f"sitemap {len(locs)} URL (기대 412, 중복 0)")
+check(len(locs) == 416 and len(set(locs)) == 416, f"sitemap {len(locs)} URL (기대 412, 중복 0)")
 check(len(tours) == 179, f"제휴 투어 {len(tours)}건 유지 (기대 179)")
 check(len(ess) == 65, f"필수품 {len(ess)}건 유지 (기대 65)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 361, "sitemap-guides 361")
-check(len(list(OUT.rglob("*.html"))) == 415, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 415)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 365, "sitemap-guides 361")
+check(len(list(OUT.rglob("*.html"))) == 419, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 415)")
 
 print("[2] 신규 30편 — 본문·표·FAQ·제휴")
 for slug in NEW:
@@ -206,13 +206,13 @@ missing = [s for s in NEW if f"{SITE}/guides/{s}" not in locs]
 check(not missing, f"사이트맵 누락 {len(missing)}편 {missing[:3]}")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
 home = read(OUT / "index.html")
-check("360편" in gi, "/guides/ 360편 표기")
-check("360편" in home, "홈 360편 표기")
+check("364편" in gi, "/guides/ 364편 표기")
+check("364편" in home, "홈 360편 표기")
 size = (OUT / "index.html").stat().st_size
 check(size <= 1018880, f"홈 index.html {size:,}B (995KB 이하)")
 idx = json.loads(read(OUT / "search_index.json") or "{}").get("items", [])
 cnt = sum(1 for x in idx if x.get("k") == "guide")
-check(cnt == 360, f"검색 색인 가이드 {cnt}건 (기대 360)")
+check(cnt == 364, f"검색 색인 가이드 {cnt}건 (기대 416)")
 
 print("[6] 환율 표기")
 

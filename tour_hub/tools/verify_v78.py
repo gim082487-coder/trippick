@@ -9,7 +9,7 @@
 3. 확인값 — 각 편의 핵심 숫자(요금·시각·날짜)가 본문에 있는지
 4. 신규 상품 36건 — 필수 필드·productId 중복 0·가격>0·이미지 파일·확인일
 5. related 양방향 · guide_extra takeaway·facts
-6. 표기 — /guides/ 223편 · 검색 색인 223 · 홈 상품 174
+6. 표기 — /guides/ 364편 · 검색 색인 223 · 홈 상품 174
 7. 서치콘솔 action.md — 271개·224개·신규 6편 반영
 """
 from __future__ import annotations
@@ -53,21 +53,21 @@ tours = load("tours.json")
 extra = load("guide_extra.json")["guides"]
 
 print("[1] 규모")
-check(len(guides) == 320, f"가이드 {len(guides)}편 (기대 312)")
-check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳")
+check(len(guides) == 364, f"가이드 {len(guides)}편 (기대 364)")
+check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳")
 check(len(tours["tours"]) == 179 and len(tours["cities"]) == 47,
       f"제휴 상품 {len(tours['tours'])}건 · 도시 {len(tours['cities'])}곳 (기대 179·47)")
 
 print("[2] 사이트맵 271")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 368, f"sitemap.xml {len(locs)} URL (기대 360)")
+check(len(locs) == 416, f"sitemap.xml {len(locs)} URL (기대 416)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 idx = ET.fromstring(read(OUT / "sitemap-index.xml"))
 parts = [e.text for e in idx.findall("sm:sitemap/sm:loc", NS)]
 tot = sum(len(re.findall(r"<loc>", read(OUT / p.rsplit("/", 1)[-1]))) for p in parts)
-check(len(parts) == 3 and tot == 368, f"sitemap-index {len(parts)}분할 합계 {tot}")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 321, "sitemap-guides 313")
+check(len(parts) == 3 and tot == 416, f"sitemap-index {len(parts)}분할 합계 {tot}")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 365, "sitemap-guides 365")
 
 print("[3] 신규 6편")
 NEW = {
@@ -167,12 +167,12 @@ for slug in NEW:
 
 print("[6] 표기")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("320편" in gi, "/guides/ 223편 표기")
+check("364편" in gi, "/guides/ 364편 표기")
 idx_items = json.loads(read(OUT / "search_index.json"))["items"]
 counts: dict = {}
 for it in idx_items:
     counts[it["k"]] = counts.get(it["k"], 0) + 1
-check(counts.get("guide") == 320, f"검색 색인 가이드 {counts.get('guide')}건")
+check(counts.get("guide") == 364, f"검색 색인 가이드 {counts.get('guide')}건")
 home = read(OUT / "index.html")
 check(len(re.findall(r'<article class="pcard', home)) == 179, f"홈 상품 카드 {len(re.findall(r'<article class=\"pcard', home))}장 (기대 179)")
 check(all(x["id"] in home for x in new), "신규 상품 41건 홈 카드 노출")

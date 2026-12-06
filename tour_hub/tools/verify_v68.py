@@ -48,9 +48,9 @@ hubs = load("city_hubs.json")["cities"]
 stays = load("stays.json")
 
 print("[1] 데이터 규모")
-check(len(guides) == 320, f"가이드 {len(guides)}편 (기대 312)")
-check(len(hubs) == 32, f"도시 허브 {len(hubs)}곳 (기대 32)")
-check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 312)")
+check(len(guides) == 364, f"가이드 {len(guides)}편 (기대 364)")
+check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳 (기대 32)")
+check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 364)")
 check(len(stays["regions"]) == 53, f"숙소 지역 {len(stays['regions'])}곳 (기대 53)")
 
 print("[2] 신규 3편")
@@ -115,7 +115,7 @@ check(st.count('id="phuket"') >= 1 and st.count('id="kobe"') >= 1, "/stays 앵�
 print("[4] 사이트맵 225 URL")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 368, f"sitemap.xml {len(locs)} URL (기대 360)")
+check(len(locs) == 416, f"sitemap.xml {len(locs)} URL (기대 416)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 for slug in NEW:
     check(f"{SITE}/guides{''}/{slug}" in locs, f"sitemap 에 /guides/{slug}")
@@ -129,8 +129,8 @@ for p in parts:
     tot += n
     print(f"    · {name}: {n}")
 check(tot == len(locs), f"sitemap-index 합계 {tot} = sitemap {len(locs)}")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 32, "sitemap-hubs 32")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 321, "sitemap-guides 313")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 35, "sitemap-hubs 35")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 365, "sitemap-guides 365")
 
 print("[5] 역링크·표기")
 BACK = {
@@ -148,7 +148,7 @@ check("stays#phuket" in ph, "푸껫 가이드 → /stays#phuket 숙소 박스")
 kb = read(OUT / "guides" / "osaka-kobe-nara-daytrip-guide.html")
 check("stays#kobe" in kb, "고베 가이드 → /stays#kobe 숙소 박스")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("320편" in gi, "/guides/ 177편 표기")
+check("364편" in gi, "/guides/ 364편 표기")
 for slug in NEW:
     check(f'href="{slug}"' in gi, f"/guides/ 목록에 {slug}")
 
