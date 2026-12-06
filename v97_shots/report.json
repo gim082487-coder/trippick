@@ -1,0 +1,104 @@
+{
+ "pc_home": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "pc_guides": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "pc_dazaifu": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "pc_marble": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "pc_versailles": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "pc_vinwonders": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "pc_udo": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "pc_oslob": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "pc_guam": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "pc_tokashiki": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "pc_inthanon": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "pc_sentosa": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "mo_home": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "mo_guides": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "mo_dazaifu": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "mo_oslob": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ },
+ "mo_sentosa": {
+  "status": 200,
+  "overflow": 0,
+  "broken": 0,
+  "errors": []
+ }
+}
