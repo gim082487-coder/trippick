@@ -135,6 +135,9 @@ sample = read(OUT / "guides" / f"{NEW[0]}.html")
 order = [sample.find(f'data-ad-slot="{u}"') for u in (SLOTS["guide-top"], SLOTS["guide-mid"], SLOTS["guide-bottom"])]
 check(order[0] < order[1] < order[2] and -1 not in order, "슬롯 순서 상단→중단→하단")
 check(".adslot--live" in read(OUT / "assets" / "site.css"), "site.css .adslot--live(높이 예약)")
+check(sample.count('<span class="adslot-tag">광고</span>') == 3,
+      "실제 광고 슬롯 라벨 '광고'(내부 추천 배너와 구분)")
+check("is-empty" in read(OUT / "assets" / "site.css"), "site.css .adslot--live.is-empty(미충전 자리 접기)")
 check("pub-9563082990728787" in read(OUT / "ads.txt"), "ads.txt 게시자 ID")
 
 print("[5] 이미지 크기")

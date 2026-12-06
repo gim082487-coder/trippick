@@ -1209,7 +1209,7 @@ def ad_slot(slot: str, title: str, text: str, href: str, cta: str, kicker: str =
         # v98: 송출이 안 된 광고(미충전)는 6초 뒤 자리를 접어 빈 상자만 남지 않게 한다.
         #     채워진 광고(data-ad-status="filled")는 건드리지 않는다.
         return f'''<aside class="adslot adslot--flat adslot--live" data-ad-slot="{slot}" aria-label="광고 영역">
-  <span class="adslot-tag">{kicker}</span>
+  <span class="adslot-tag">광고</span>
   <ins class="adsbygoogle" style="display:block" data-ad-client="{ADSENSE_CLIENT}" data-ad-slot="{unit}" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(window.adsbygoogle=window.adsbygoogle||[]).push({{}});</script>
   <script>(function(){{var a=document.querySelector('.adslot--live[data-ad-slot="{slot}"]');if(!a)return;setTimeout(function(){{var i=a.querySelector('ins.adsbygoogle');if(!i||!i.getAttribute('data-adsbygoogle-status'))return;if(i.getAttribute('data-ad-status')==='filled')return;a.classList.add('is-empty');a.style.minHeight='0';a.style.margin='10px 0';a.style.padding='0';i.style.display='none';}},6000);}})();</script>
