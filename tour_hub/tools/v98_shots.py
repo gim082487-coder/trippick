@@ -66,6 +66,8 @@ def run() -> dict:
                 pg.wait_for_timeout(1200)
                 pg.evaluate("window.scrollTo(0, 0)")
                 pg.wait_for_timeout(400)
+                # 미충전 광고 자리 접기(4초)까지 반영된 최종 화면을 찍는다
+                pg.wait_for_timeout(3200)
                 ov = pg.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
                 href = pg.evaluate("location.href")
                 n_img = pg.evaluate("document.images.length")
