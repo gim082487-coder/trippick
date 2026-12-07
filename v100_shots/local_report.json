@@ -1,0 +1,290 @@
+{
+ "pc/home": {
+  "overflow": 0,
+  "broken": [],
+  "ads": {
+   "n": 1,
+   "h": [
+    0
+   ]
+  },
+  "errors": [],
+  "shot": "v100_shots/local_pc_home.png"
+ },
+ "pc/sitemap": {
+  "overflow": 0,
+  "broken": [],
+  "ads": {
+   "n": 1,
+   "h": [
+    0
+   ]
+  },
+  "errors": [],
+  "shot": "v100_shots/local_pc_sitemap.png"
+ },
+ "pc/guides": {
+  "overflow": 0,
+  "broken": [],
+  "ads": {
+   "n": 1,
+   "h": [
+    0
+   ]
+  },
+  "errors": [],
+  "shot": "v100_shots/local_pc_guides.png"
+ },
+ "pc/hiroshima/copy": {
+  "mode": "clicked",
+  "toast": {
+   "on": true,
+   "text": "복사됐어요! 카톡·카페에 바로 붙여넣으세요"
+  },
+  "clip_head": "히로시마·미야지마 2박3일 — 페리 200엔\n· 인천 직항으로 2박 3일. 공항 리무진 1,500엔, JR 420엔, 페리 200엔+방문세 10"
+ },
+ "pc/hiroshima": {
+  "overflow": 0,
+  "broken": [],
+  "ads": {
+   "n": 4,
+   "h": [
+    280,
+    280,
+    280,
+    0
+   ]
+  },
+  "errors": [],
+  "shot": "v100_shots/local_pc_hiroshima.png"
+ },
+ "pc/chengdu/copy": {
+  "mode": "clicked",
+  "toast": {
+   "on": true,
+   "text": "복사됐어요! 카톡·카페에 바로 붙여넣으세요"
+  },
+  "clip_head": "청두 3박4일 — 판다기지 55위안\n· 무비자는 2026년 12월 31일까지 30일. 판다기지 55위안은 14일 전부터 실명 예약이고, 톈푸공항"
+ },
+ "pc/chengdu": {
+  "overflow": 0,
+  "broken": [
+   "file:///images/v100/hiroshima-miyajima-2n3d-guide.jpg"
+  ],
+  "ads": {
+   "n": 4,
+   "h": [
+    280,
+    280,
+    280,
+    0
+   ]
+  },
+  "errors": [],
+  "shot": "v100_shots/local_pc_chengdu.png"
+ },
+ "pc/luangprabang/copy": {
+  "mode": "clicked",
+  "toast": {
+   "on": true,
+   "text": "복사됐어요! 카톡·카페에 바로 붙여넣으세요"
+  },
+  "clip_head": "루앙프라방 4박5일 — 꽝시 10만킵\n· 인천→비엔티안 5시간 15분, 열차 2시간이면 루앙프라방입니다. 11월 15일부터 왕궁 20만·꽝시 1"
+ },
+ "pc/luangprabang": {
+  "overflow": 0,
+  "broken": [
+   "file:///images/v100/chengdu-3n4d-course-guide.jpg",
+   "file:///images/v100/hiroshima-miyajima-2n3d-guide.jpg"
+  ],
+  "ads": {
+   "n": 4,
+   "h": [
+    280,
+    280,
+    280,
+    0
+   ]
+  },
+  "errors": [],
+  "shot": "v100_shots/local_pc_luangprabang.png"
+ },
+ "pc/weekend/copy": {
+  "mode": "clicked",
+  "toast": {
+   "on": true,
+   "text": "복사됐어요! 카톡·카페에 바로 붙여넣으세요"
+  },
+  "clip_head": "주말 해외여행 — 금요일 밤 출발\n· 금요일 20:55 오사카, 22:55 타이베이, 21:50 홍콩, 23:55 다낭. 1박 2일은 후쿠오카가"
+ },
+ "pc/weekend": {
+  "overflow": 0,
+  "broken": [
+   "file:///images/v100/luang-prabang-4n5d-guide.jpg",
+   "file:///images/v100/chengdu-3n4d-course-guide.jpg",
+   "file:///images/v100/hiroshima-miyajima-2n3d-guide.jpg"
+  ],
+  "ads": {
+   "n": 4,
+   "h": [
+    280,
+    280,
+    280,
+    0
+   ]
+  },
+  "errors": [],
+  "shot": "v100_shots/local_pc_weekend.png"
+ },
+ "pc/jetlag/copy": {
+  "mode": "clicked",
+  "toast": {
+   "on": true,
+   "text": "복사됐어요! 카톡·카페에 바로 붙여넣으세요"
+  },
+  "clip_head": "시차 적응 3일 플랜 — 유럽 8시간\n· 파리 8시간·뉴욕 14시간·하와이 19시간. 출발 3일 전부터 30분씩 당기고, 도착 후 아침 햇빛 3"
+ },
+ "pc/jetlag": {
+  "overflow": 0,
+  "broken": [
+   "file:///images/v100/weekend-overseas-trip-guide.jpg",
+   "file:///images/v100/luang-prabang-4n5d-guide.jpg",
+   "file:///images/v100/chengdu-3n4d-course-guide.jpg"
+  ],
+  "ads": {
+   "n": 4,
+   "h": [
+    280,
+    280,
+    280,
+    0
+   ]
+  },
+  "errors": [],
+  "shot": "v100_shots/local_pc_jetlag.png"
+ },
+ "mo/home": {
+  "overflow": 0,
+  "broken": [],
+  "ads": {
+   "n": 1,
+   "h": [
+    0
+   ]
+  },
+  "errors": [],
+  "shot": "v100_shots/local_mo_home.png"
+ },
+ "mo/sitemap": {
+  "overflow": 0,
+  "broken": [],
+  "ads": {
+   "n": 1,
+   "h": [
+    0
+   ]
+  },
+  "errors": [],
+  "shot": "v100_shots/local_mo_sitemap.png"
+ },
+ "mo/guides": {
+  "overflow": 0,
+  "broken": [],
+  "ads": {
+   "n": 1,
+   "h": [
+    0
+   ]
+  },
+  "errors": [],
+  "shot": "v100_shots/local_mo_guides.png"
+ },
+ "mo/hiroshima": {
+  "overflow": 0,
+  "broken": [],
+  "ads": {
+   "n": 4,
+   "h": [
+    390,
+    390,
+    390,
+    0
+   ]
+  },
+  "errors": [],
+  "shot": "v100_shots/local_mo_hiroshima.png"
+ },
+ "mo/chengdu": {
+  "overflow": 0,
+  "broken": [
+   "file:///images/v100/hiroshima-miyajima-2n3d-guide.jpg"
+  ],
+  "ads": {
+   "n": 4,
+   "h": [
+    390,
+    390,
+    390,
+    0
+   ]
+  },
+  "errors": [],
+  "shot": "v100_shots/local_mo_chengdu.png"
+ },
+ "mo/luangprabang": {
+  "overflow": 0,
+  "broken": [
+   "file:///images/v100/chengdu-3n4d-course-guide.jpg",
+   "file:///images/v100/hiroshima-miyajima-2n3d-guide.jpg"
+  ],
+  "ads": {
+   "n": 4,
+   "h": [
+    390,
+    390,
+    390,
+    0
+   ]
+  },
+  "errors": [],
+  "shot": "v100_shots/local_mo_luangprabang.png"
+ },
+ "mo/weekend": {
+  "overflow": 0,
+  "broken": [
+   "file:///images/v100/luang-prabang-4n5d-guide.jpg",
+   "file:///images/v100/chengdu-3n4d-course-guide.jpg",
+   "file:///images/v100/hiroshima-miyajima-2n3d-guide.jpg"
+  ],
+  "ads": {
+   "n": 4,
+   "h": [
+    390,
+    390,
+    390,
+    0
+   ]
+  },
+  "errors": [],
+  "shot": "v100_shots/local_mo_weekend.png"
+ },
+ "mo/jetlag": {
+  "overflow": 0,
+  "broken": [
+   "file:///images/v100/weekend-overseas-trip-guide.jpg",
+   "file:///images/v100/luang-prabang-4n5d-guide.jpg",
+   "file:///images/v100/chengdu-3n4d-course-guide.jpg"
+  ],
+  "ads": {
+   "n": 4,
+   "h": [
+    390,
+    390,
+    390,
+    0
+   ]
+  },
+  "errors": [],
+  "shot": "v100_shots/local_mo_jetlag.png"
+ }
+}

@@ -53,7 +53,7 @@ stays = load("stays.json")
 extra = load("guide_extra.json")["guides"]
 
 print("[1] 규모")
-check(len(guides) == 384, f"가이드 {len(guides)}편 (기대 384)")
+check(len(guides) == 389, f"가이드 {len(guides)}편 (기대 389)")
 check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳")
 check(len(tours["tours"]) == 179 and len(tours["cities"]) == 47, "제휴 상품 179건 · 도시 47곳")
 check(len(stays["hotels"]) == 226 and len(stays["regions"]) == 53, "찐숙소 226곳 · 지역 53곳")
@@ -61,7 +61,7 @@ check(len(stays["hotels"]) == 226 and len(stays["regions"]) == 53, "찐숙소 22
 print("[2] 사이트맵 253")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 436, f"sitemap {len(locs)} URL (기대 436, 중복 0)")
+check(len(locs) == 442, f"sitemap {len(locs)} URL (기대 442, 중복 0)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 idx = ET.fromstring(read(OUT / "sitemap-index.xml"))
 parts = [e.text for e in idx.findall("sm:sitemap/sm:loc", NS)]
@@ -69,8 +69,8 @@ tot = 0
 for p in parts:
     n = len(re.findall(r"<loc>", read(OUT / p.rsplit("/", 1)[-1])))
     tot += n
-check(len(parts) == 3 and tot == 436, f"sitemap-index {len(parts)}분할 합계 {tot}")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 385, "sitemap-guides 385")
+check(len(parts) == 3 and tot == 442, f"sitemap-index {len(parts)}분할 합계 {tot}")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 390, "sitemap-guides 390")
 
 print("[3] 홈 경량화")
 home = read(OUT / "index.html")
@@ -166,14 +166,14 @@ check("cpn-today-note" in cp and "홋카이도투어5%" in cp, "페이지 상단
 
 print("[7] 표기")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("384편" in gi, "/guides/ 364편 표기")
+check("389편" in gi, "/guides/ 364편 표기")
 flat = re.sub(r"\s+", " ", home)
-check("가이드 205" in home or "384편" in flat, "홈 가이드 수 표기")
+check("가이드 205" in home or "389편" in flat, "홈 가이드 수 표기")
 idx = json.loads(read(OUT / "search_index.json"))["items"]
 counts = {}
 for it in idx:
     counts[it["k"]] = counts.get(it["k"], 0) + 1
-check(counts.get("guide") == 384, f"검색 색인 가이드 {counts.get('guide')}건")
+check(counts.get("guide") == 389, f"검색 색인 가이드 {counts.get('guide')}건")
 
 print("[8] 서치콘솔 action.md")
 act = read(Path("/workspace/scheduled-actions/🔍-구글-서치콘솔-색인-요청-재시도/action.md"))

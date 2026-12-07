@@ -2720,6 +2720,7 @@ def render_sitemap(data: dict, courses: dict) -> str:
         # 두 빌드가 어느 순서로 돌아도 sitemap 이 같습니다(이전에는 build.py 가 도구 URL 없이
         # 120개로 덮어써서 /exchange·/quiz·/stays·/sos 등이 사이트맵에서 빠졌습니다).
         urls += [(f"{SITE}/{slug}.html", pr, cf) for slug, pr, cf in TOOL_PAGES]
+        urls.append((SITE + "/sitemap/", "0.7", "weekly"))
         urls += [(f"{SITE}/{p['slug']}.html", "0.6" if p["slug"] in ("about", "contact") else "0.4",
                   "monthly" if p["slug"] in ("about", "contact") else "yearly") for p in gspec.get("pages", [])]
     body = "".join(
@@ -3160,6 +3161,7 @@ def main() -> int:
         "COURSE_COUNT": str(len(courses["courses"])),
         "ESS_COUNT": str(len(essentials["products"])),
         "HUB_COUNT": str(len(HUB_LIST)),
+        "GUIDE_COUNT": str(len(guides.get("guides", []))),
     }
     for k, v in tokens.items():
         html = html.replace("{{" + k + "}}", v)

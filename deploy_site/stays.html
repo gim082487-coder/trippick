@@ -17,6 +17,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9563082990728787" crossorigin="anonymous"></script>
 <meta name="author" content="트립픽" />
 <link rel="canonical" href="https://trippick.pages.dev/stays" />
+<link rel="alternate" type="application/rss+xml" title="트립픽 여행 가이드" href="https://trippick.pages.dev/feed.xml" />
 <meta name="theme-color" content="#F4F6F8" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="트립픽" />
@@ -4645,6 +4646,46 @@ a.gsb-go:hover{border-color:var(--blue);text-decoration:none}
 .adslot.adslot--live.is-empty ins.adsbygoogle{display:none}
 @media(max-width:620px){
   .adslot.adslot--live{min-height:280px;padding:4px 0;margin:22px 0}
+}
+
+/* v100 — 가이드 '요약·링크 복사' 버튼 + 토스트 */
+.bm-btn--copy .bm-star{font-size:13px;letter-spacing:-1px}
+.bm-btn--copy.done{border-color:#BFD7FF;background:#F2F7FF;color:#1B5CF0}
+.tp-toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,18px);
+  max-width:min(92vw,520px);padding:12px 18px;border-radius:12px;background:#0B1B2E;
+  color:#fff;font-size:13.5px;font-weight:750;line-height:1.45;text-align:center;
+  box-shadow:0 10px 30px rgba(7,18,33,.28);opacity:0;pointer-events:none;
+  transition:opacity .18s ease,transform .18s ease;z-index:120}
+.tp-toast.on{opacity:1;transform:translate(-50%,0)}
+.tp-toast--bad{background:#7A1F1F}
+@media(max-width:620px){.tp-toast{bottom:86px;font-size:12.8px;padding:11px 14px}}
+
+/* v100 — /sitemap/ 전체 목차 */
+.pg-hero--slim{padding-bottom:22px}
+.smp{padding-bottom:40px}
+.smp-jump{display:flex;flex-wrap:wrap;gap:7px;margin:18px 0 6px}
+.smp-jump a{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 11px;
+  border:1px solid var(--line);border-radius:999px;background:#fff;font-size:12px;
+  font-weight:800;color:var(--ink-2);text-decoration:none}
+.smp-jump a:hover{border-color:#BFD7FF;color:#1B5CF0}
+.smp-jump a b{color:#1B5CF0;font-size:11px}
+.smp-sec{margin:26px 0 0;padding-top:18px;border-top:1px solid var(--line)}
+.smp-sec h2{display:flex;align-items:baseline;gap:8px;margin:0 0 12px;font-size:19px;letter-spacing:-.02em}
+.smp-sec h2 span{font-size:12px;font-weight:800;color:var(--ink-3)}
+.smp-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 22px;
+  margin:0;padding:0;list-style:none}
+.smp-list li{display:flex;align-items:baseline;justify-content:flex-start;gap:8px;
+  padding:7px 2px;border-bottom:1px dashed #EEF1F4;min-width:0}
+.smp-list li a{font-size:13.6px;font-weight:700;color:var(--ink);text-decoration:none;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.smp-list li a:hover{color:#1B5CF0;text-decoration:underline}
+.smp-list li span{flex:0 1 auto;font-size:11px;color:var(--ink-3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.smp-list--tools li a{white-space:normal}
+.smp-foot{margin:30px 0 0;font-size:13px;color:var(--ink-3)}
+@media(max-width:760px){
+  .smp-list{grid-template-columns:1fr}
+  .smp-list li a{white-space:normal}
+  .smp-sec h2{font-size:17px}
 }
 
 </style>
@@ -11034,6 +11075,7 @@ a.gsb-go:hover{border-color:var(--blue);text-decoration:none}
         </div>
         <div class="fl-col">
           <span class="fl-group">사이트 안내</span>
+          <a href="sitemap/"><b>전체 목차</b> — 가이드 389편</a>
           <a href="about">서비스 소개</a>
           <a href="contact">문의</a>
           <a href="privacy">개인정보처리방침</a>
@@ -11092,6 +11134,7 @@ a.gsb-go:hover{border-color:var(--blue);text-decoration:none}
 
 <script src="assets/tp-v35.js?v=37" defer></script>
 <script src="assets/tp-v43.js?v=6" defer></script>
+
 
 
 

@@ -51,13 +51,14 @@ SITE_TAGLINE = "여행 코스 · 가이드투어 비교"
 CONTACT_MAIL = "gim082487@gmail.com"
 FORMSPREE = "https://formspree.io/f/xwlolrod"
 TODAY = datetime.now(ZoneInfo("Asia/Seoul")).date()   # v47: 하드코딩 제거 — 실행 시점 KST 날짜(사이트맵 lastmod·최종 검증일)
-CSS_V = "69"   # assets/site.css 캐시 버전 — CSS·디자인을 바꿀 때 함께 올린다 (v98: 애드센스 실송출·미충전 자리 접기)
+CSS_V = "70"   # assets/site.css 캐시 버전 — CSS·디자인을 바꿀 때 함께 올린다 (v98: 애드센스 실송출·미충전 자리 접기)
 JS_V = "26"    # assets/trip-save.js (v25 이어보기·공유) 캐시 버전
 JS_V35 = "37"  # assets/tp-v35.js (제휴 클릭 추적 tp_clicks_v1 · 묶음 CTA) 캐시 버전
 JS_V43 = "6"   # assets/tp-v43.js (통합 퀵서치 · 파인더 · 찜 견적서 · 내 여행 D-Day · ★ 참고 글 저장) 캐시 버전
 JS_V44 = "2"   # assets/tp-v44.js (/sos 국가 전환 · 현지어 큰 글씨 카드 · v45 ?country= 프리셋) 캐시 버전
 JS_V85 = "1"   # assets/tp-v85.js (가이드 모바일 하단 퀵 CTA 바의 스크롤·닫기 처리) 캐시 버전
 JS_V88 = "1"   # assets/tp-v88.js (v88 가이드 스레드 퍼가기 문구 복사) 캐시 버전
+JS_V100 = "1"  # assets/tp-v100.js (v100 가이드 요약·링크 복사 + 토스트) 캐시 버전
 ADS_CFG: dict = {}   # data/analytics.json 의 adsense 블록(v88: 승인 뒤 설정만 바꿔 켜는 스위치)
 
 
@@ -226,6 +227,12 @@ def esc(s: str) -> str:
     return html.escape(str(s), quote=True)
 
 
+def xml_esc(s: str) -> str:
+    """XML text/attribute 용 — & < > " ' 를 모두 엔티티로."""
+    return (str(s or "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+            .replace('"', "&quot;").replace("'", "&apos;"))
+
+
 def strip_tags(s: str) -> str:
     return re.sub(r"<[^>]+>", "", s).strip()
 
@@ -337,6 +344,7 @@ def footer_html(up: str) -> str:
         </div>
         <div class="fl-col">
           <span class="fl-group">사이트 안내</span>
+          <a href="{up}sitemap/index.html"><b>전체 목차</b> — 가이드 {len(GUIDES_LIST)}편</a>
           <a href="{up}about.html">서비스 소개</a>
           <a href="{up}contact.html">문의</a>
           <a href="{up}privacy.html">개인정보처리방침</a>
@@ -553,6 +561,7 @@ def page(
 {ADSENSE}
 <meta name="author" content="{SITE_NAME}" />
 <link rel="canonical" href="{canonical}" />
+<link rel="alternate" type="application/rss+xml" title="트립픽 여행 가이드" href="{base.rstrip('/')}/feed.xml" />
 <meta name="theme-color" content="#F4F6F8" />
 <meta property="og:type" content="{og_type}" />
 <meta property="og:site_name" content="{SITE_NAME}" />
@@ -592,6 +601,7 @@ def page(
 {f'<script src="{up}assets/tp-v44.js?v={JS_V44}" defer></script>' if 'id="sosPanels"' in body else ''}
 {f'<script src="{up}assets/tp-v85.js?v={JS_V85}" defer></script>' if 'data-gqbar' in body else ''}
 {f'<script src="{up}assets/tp-v88.js?v={JS_V88}" defer></script>' if 'data-tkit-copy' in body else ''}
+{f'<script src="{up}assets/tp-v100.js?v={JS_V100}" defer></script>' if 'data-kkc-copy' in body else ''}
 {scripts}
 </body>
 </html>
@@ -992,6 +1002,7 @@ def _attr_text(s: str) -> str:
 #   쿠팡 파트너스 대가성 문구 규칙과 겹치지 않도록 이 글에는 제휴 링크를 넣지 않는다
 #   (붙여넣는 사람이 자기 계정 사정에 맞게 덧붙이는 자리이며, 화면에도 그렇게 적는다).
 THREAD_UTM = "utm_source=threads&utm_medium=social&utm_campaign=v88"
+SHARE_UTM = "utm_source=share&utm_medium=copy&utm_campaign=v100"
 
 
 def thread_share_text(g: dict) -> str:
@@ -1028,6 +1039,26 @@ def thread_kit(g: dict, base: str) -> str:
             f'<svg aria-hidden="true"><use href="#i-globe"/></svg>스레드로 공유</a>\n'
             f'  <button class="tkit-b" type="button" data-tkit-copy data-tkit-text="{_attr_text(full)}" aria-label="스레드에 붙여넣을 3줄 초안과 링크 복사">'
             f'문구 복사</button>')
+
+
+def share_copy_text(g: dict, base: str) -> str:
+    """v100: 카톡·카페 공유용 한 덩어리 — 제목 + 3줄 요약 + 링크.
+
+    클립보드에 넣기만 하고 어디에도 보내지 않는다. 링크에는 유입 경로를 남기는
+    UTM(share/copy)을 붙이되 canonical 주소는 그대로 살아 있다.
+    """
+    ex = guide_extra(g["slug"])
+    lead = (ex.get("takeaway") or "").strip()
+    if not lead:
+        lead = (g.get("dek") or g.get("desc") or "").strip()
+    facts = ex.get("facts") or []
+    lines = [g.get("navTitle") or strip_tags(g["h1"])]
+    if lead:
+        lines.append("· " + lead)
+    if facts:
+        lines.append("· " + " · ".join(f"{k} {v}" for k, v in facts[:2]))
+    url = f"{base.rstrip('/')}/guides/{g['slug']}?{SHARE_UTM}"
+    return "\n".join(lines + ["", url])
 
 
 # v88 — 표 직후 '결정 지점' CTA
@@ -1660,18 +1691,22 @@ def auto_toc(body_html: str) -> tuple[str, str, int, int]:
 # ----------------------------------------------------------------------
 # 가이드 페이지
 # ----------------------------------------------------------------------
-def guide_bm(g: dict) -> str:
+def guide_bm(g: dict, base: str = "https://trippick.pages.dev") -> str:
     """v43: 가이드 91편 공통 ★ 참고 글 저장 버튼(상단 메타 아래).
 
     저장은 브라우저(localStorage)에만 되고, 헤더 찜/견적 모달의 ‘저장한 참고 글’에서 다시 연다.
     """
     item = json.dumps({"t": g["navTitle"], "c": g["category"], "r": g["read"]},
                       ensure_ascii=False, separators=(",", ":"))
+    copy_text = share_copy_text(g, base)
     return f"""      <div class="pg-bm">
         <button class="bm-btn" type="button" data-bm="/guides/{g['slug']}.html" data-bm-item="{esc(item)}" aria-pressed="false">
           <span class="bm-star" aria-hidden="true">★</span><span class="bm-t">참고 글 저장</span>
         </button>
-        <span class="bm-note">이 브라우저에 저장 · 헤더 ♥ 안 ‘저장한 참고 글’에서 다시 열기</span>
+        <button class="bm-btn bm-btn--copy" type="button" data-kkc-copy data-kkc-text="{_attr_text(copy_text)}" aria-label="제목·3줄 요약·링크를 복사해 카톡·카페에 붙여넣기">
+          <span class="bm-star" aria-hidden="true">≡</span><span class="bm-t">요약·링크 복사</span>
+        </button>
+        <span class="bm-note">이 브라우저에 저장 · <b>요약·링크 복사</b>는 카톡·카페에 바로 붙여넣기</span>
       </div>"""
 
 
@@ -1861,7 +1896,7 @@ def guide_page(out_root: Path, g: dict, base: str) -> Path:
       </div>
 {city_banner}
 {guide_quick_deals(g)}
-{guide_bm(g)}
+{guide_bm(g, base)}
 {guide_tools(g)}
     </div>
 {hero_img}
@@ -6877,6 +6912,173 @@ def _urlset(rows, b: str) -> str:
     return clean_site_urls(xml, b)
 
 
+# ----------------------------------------------------------------------
+# v100 — HTML 전체 목차(/sitemap/) · RSS 2.0(/feed.xml)
+#   검색엔진이 XML 사이트맵을 읽기 전에, 사람과 크롤러 모두 홈에서 두 번 클릭으로
+#   모든 글에 닿게 하는 목차 페이지를 만든다. 피드는 최신 50편을 제목·요약·링크로 낸다.
+# ----------------------------------------------------------------------
+SMP_TOOLS = [
+    ("index.html", "홈 — 투어·숙소·예산 계산기", "지역·테마별 상품과 도시 바로가기"),
+    ("guides/index.html", "여행 가이드 전체", "검색·카테고리·저장한 글로 찾기"),
+    ("cities/index.html", "도시별 여행 페이지", "투어·맛집·선물·숙소를 한 화면에"),
+    ("exchange.html", "환율·일본 면세 계산기", "환율·면세·카드 수수료 계산"),
+    ("prep.html", "출발 전 준비 허브", "여권·비자·eSIM·수하물·보험 한 번에"),
+    ("checklist.html", "여행 준비 D-Day", "D-30부터 D-0까지 순서"),
+    ("baggage.html", "항공사 수하물 규정", "기내·위탁 무게·사이즈·추가 요금"),
+    ("passes.html", "교통패스 본전 계산기", "패스 vs 개별권 손익분기"),
+    ("calendar.html", "월별 시즌·최저가 캘린더", "12개월 기온·강수·가격"),
+    ("coupons.html", "여행 할인코드·쿠폰", "항공·숙소·투어 할인 정리"),
+    ("stays.html", "찐숙소 목록", "국내·해외 숙소 평점·1박 최저가"),
+    ("sos.html", "여행 중 위기상황 SOS", "10개국 긴급번호·현지어 카드"),
+    ("about.html", "서비스 소개", "비교 기준과 수익 구조"),
+    ("contact.html", "문의", "오류 정정·제안"),
+    ("privacy.html", "개인정보처리방침", "수집·이용·보관"),
+    ("terms.html", "이용약관", "서비스 이용 조건"),
+]
+
+
+def sitemap_page(out_root: Path, base: str) -> Path:
+    """v100: /sitemap/ — 도구·도시 허브·전체 가이드를 한 페이지 목차로."""
+    b = base.rstrip("/")
+    cats: dict[str, list[dict]] = {}
+    for g in GUIDES_LIST:
+        cats.setdefault(g.get("category") or "기타", []).append(g)
+    cat_order = sorted(cats.items(), key=lambda kv: (-len(kv[1]), kv[0]))
+
+    def li(href: str, label: str, sub: str = "") -> str:
+        s = f'<span>{esc(sub)}</span>' if sub else ""
+        return f'<li><a href="{href}">{esc(label)}</a>{s}</li>'
+
+    tool_items = "".join(li("../" + href, label, sub) for href, label, sub in SMP_TOOLS)
+    hub_items = "".join(
+        li(f"../{h['slug']}.html", h["name"], f"가이드 {len([x for x in (h.get('guides') or []) if x])}편 · 투어·숙소") for h in hub_list()
+    )
+    jump = "".join(
+        f'<a href="#c-{i}">{esc(name)} <b>{len(items)}</b></a>'
+        for i, (name, items) in enumerate(cat_order)
+    )
+    cat_blocks = []
+    for i, (name, items) in enumerate(cat_order):
+        items_sorted = sorted(items, key=lambda g: (g.get("category") != name, -(int(str(g.get("updated", "0")).replace("-", "") or 0))))
+        lis = "".join(
+            li(f"../guides/{g['slug']}.html", strip_tags(g.get("navTitle") or g["slug"]))
+            for g in items_sorted
+        )
+        cat_blocks.append(
+            f'<section class="smp-sec" id="c-{i}"><h2>{esc(name)} <span>{len(items)}편</span></h2>'
+            f'<ul class="smp-list">{lis}</ul></section>'
+        )
+
+    body = f"""<div class="pg-hero pg-hero--slim">
+  <div class="wrap">
+    <nav class="pg-crumb" aria-label="위치"><a href="../index.html">홈</a><i></i><b>전체 목차</b></nav>
+    <span class="pg-kicker">SITE MAP</span>
+    <div class="pg-head">
+      <h1>전체 목차 — 가이드 {len(GUIDES_LIST)}편, <em>두 번 클릭</em>이면 도착</h1>
+      <p class="dek">도구·준비 페이지 {len(SMP_TOOLS)}개, 도시 여행 페이지 {len(hub_list())}곳, 여행 가이드 {len(GUIDES_LIST)}편을 한 장에 모았습니다. 홈에서 이 페이지까지 한 번, 여기서 원하는 글로 한 번 더 누르면 됩니다.</p>
+      <div class="pg-meta"><span><b>트립픽 편집</b></span><i></i><span>최종 정리 {TODAY.strftime('%Y.%m.%d')}</span><i></i><span>RSS <a href="../feed.xml">feed.xml</a></span></div>
+    </div>
+  </div>
+</div>
+<div class="pg-body">
+  <div class="wrap smp">
+    <nav class="smp-jump" aria-label="카테고리 바로가기">{jump}</nav>
+    <section class="smp-sec">
+      <h2>도구·준비 <span>{len(SMP_TOOLS)}개</span></h2>
+      <ul class="smp-list smp-list--tools">{tool_items}</ul>
+    </section>
+    <section class="smp-sec">
+      <h2>도시별 여행 페이지 <span>{len(hub_list())}곳</span></h2>
+      <ul class="smp-list smp-list--tools">{hub_items}</ul>
+    </section>
+    {''.join(cat_blocks)}
+    <p class="smp-foot">찾는 글이 없으면 <a href="../guides/index.html">가이드 검색</a>에서 키워드로 찾거나, <a href="../feed.xml">RSS</a>로 새 글을 받아보세요.</p>
+  </div>
+</div>"""
+
+    org = {"@context": "https://schema.org", **org_ld(b)}
+    site = {"@context": "https://schema.org", **website_ld(b)}
+    org_json = json.dumps(org, ensure_ascii=False)
+    site_json = json.dumps(site, ensure_ascii=False)
+    page_ld = json.dumps({
+        "@context": "https://schema.org", "@type": "CollectionPage",
+        "name": f"트립픽 전체 목차 — 가이드 {len(GUIDES_LIST)}편",
+        "url": f"{b}/sitemap/", "inLanguage": "ko",
+        "isPartOf": {"@id": f"{b}/#website"},
+        "description": f"도구·준비 {len(SMP_TOOLS)}개, 도시 허브 {len(hub_list())}곳, 여행 가이드 {len(GUIDES_LIST)}편 전체 목차",
+        "mainEntity": {"@type": "ItemList", "numberOfItems": len(GUIDES_LIST) + len(SMP_TOOLS) + len(hub_list()),
+                       "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{b}/guides/{g['slug']}"}
+                                           for i, g in enumerate(GUIDES_LIST)]},
+    }, ensure_ascii=False)
+    crumb_ld = json.dumps({
+        "@context": "https://schema.org", "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "트립픽", "item": f"{b}/"},
+            {"@type": "ListItem", "position": 2, "name": "전체 목차", "item": f"{b}/sitemap/"},
+        ],
+    }, ensure_ascii=False)
+    return page(
+        out_root, "sitemap/index.html",
+        title=f"전체 목차 — 여행 가이드 {len(GUIDES_LIST)}편·도시 {len(hub_list())}곳 | 트립픽",
+        desc=f"트립픽 전체 목차. 도구·준비 {len(SMP_TOOLS)}개, 도시 여행 페이지 {len(hub_list())}곳, 여행 가이드 {len(GUIDES_LIST)}편을 카테고리별로 한 장에 정리했습니다.",
+        body=body, base=base, active="",
+        jsonld=(f'<script type="application/ld+json">{org_json}</script>\n'
+                f'<script type="application/ld+json">{site_json}</script>\n'
+                f'<script type="application/ld+json">{page_ld}</script>\n'
+                f'<script type="application/ld+json">{crumb_ld}</script>'),
+    )
+
+
+def write_feed(out_root: Path, base: str) -> Path:
+    """v100: /feed.xml — 최신 가이드 50편 RSS 2.0.
+
+    제목·링크·요약·최종 검증일을 담는다. 리더·검색엔진이 새 글을 자동으로 발견하게
+    하는 통로이고, 공통 <head> 의 alternate 링크가 이 파일을 가리킨다.
+    """
+    from email.utils import format_datetime as _fmt
+    b = base.rstrip("/")
+    top = sorted(GUIDES_LIST, key=lambda g: ((g.get("updated") or "") + (g.get("published") or "")), reverse=True)[:50]
+    now = datetime.now(ZoneInfo("Asia/Seoul"))
+
+    def _date(g: dict):
+        s = (g.get("updated") or g.get("published") or TODAY.isoformat())
+        try:
+            return datetime.strptime(s, "%Y-%m-%d").replace(hour=9, tzinfo=ZoneInfo("Asia/Seoul"))
+        except ValueError:
+            return now
+
+    items = []
+    for g in top:
+        link = f"{b}/guides/{g['slug']}"
+        items.append(
+            "    <item>\n"
+            f"      <title>{xml_esc(g.get('navTitle') or g['slug'])}</title>\n"
+            f"      <link>{xml_esc(link)}</link>\n"
+            f"      <guid isPermaLink=\"true\">{xml_esc(link)}</guid>\n"
+            f"      <description>{xml_esc(g.get('desc') or g.get('dek') or '')}</description>\n"
+            f"      <category>{xml_esc(g.get('category') or '')}</category>\n"
+            f"      <pubDate>{_fmt(_date(g))}</pubDate>\n"
+            "    </item>"
+        )
+    xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        "  <channel>\n"
+        "    <title>트립픽 여행 가이드</title>\n"
+        f"    <link>{b}/</link>\n"
+        "    <description>여행 코스·경비·교통·입국을 같은 기준으로 비교하는 트립픽의 새 가이드</description>\n"
+        "    <language>ko</language>\n"
+        f"    <lastBuildDate>{_fmt(now)}</lastBuildDate>\n"
+        f'    <atom:link href="{b}/feed.xml" rel="self" type="application/rss+xml" />\n'
+        + "\n".join(items)
+        + "\n  </channel>\n</rss>\n"
+    )
+    target = out_root / "feed.xml"
+    target.write_text(xml, encoding="utf-8")
+    print(f"[build_pages] feed.xml {len(top)}편 RSS 2.0")
+    return target
+
+
 def write_sitemap(out_root: Path, base: str):
     """사이트맵 4종을 쓴다.
 
@@ -6912,6 +7114,7 @@ def write_sitemap(out_root: Path, base: str):
         (f"{b}/baggage.html", "0.8", "monthly"),
         (f"{b}/checklist.html", "0.9", "monthly"),
         (f"{b}/prep.html", "0.9", "weekly"),
+        (f"{b}/sitemap/", "0.7", "weekly"),
         (f"{b}/sos.html", "0.9", "monthly"),
         (f"{b}/stays.html", "0.9", "weekly"),
         (f"{b}/passes.html", "0.9", "monthly"),
@@ -6979,6 +7182,10 @@ def write_assets(style: str, out_root: Path):
     js_src = CONTENT / "v25.js"
     if js_src.exists():
         shutil.copy2(js_src, out_root / "assets" / "trip-save.js")
+    # v100: 가이드 요약·링크 복사 + 토스트
+    js100 = CONTENT / "v100.js"
+    if js100.exists():
+        shutil.copy2(js100, out_root / "assets" / "tp-v100.js")
     # v35: 제휴 클릭 추적(tp_clicks_v1) + 「한 번에 예약·준비 묶음」 스크립트
     js35 = CONTENT / "v35.js"
     if js35.exists():
@@ -7201,6 +7408,8 @@ def main():
         if (ROOT / "search_index.json").resolve() != (out_root / "search_index.json").resolve():
             (ROOT / "search_index.json").write_text(payload, encoding="utf-8")
 
+    made.append(sitemap_page(out_root, args.base))
+    write_feed(out_root, args.base)
     write_sitemap(out_root, args.base)
     write_indexnow_key(out_root)
     not_found_page(out_root, args.base)
