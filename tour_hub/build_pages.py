@@ -3108,6 +3108,7 @@ PREP_GROUPS = [
             "us-esta-application-guide", "uk-eta-application-guide", "oceania-eta-nzeta",
             "europe-ees-etias-guide", "visit-japan-web-guide",
             "japan-visit-japan-web-qr-code-entry-guide", "korea-customs-duty-free-limit-guide",
+            "passport-six-month-validity-country-guide",
         ],
     },
     {
