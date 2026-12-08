@@ -61,11 +61,11 @@ tours = {t["id"] for t in load("tours.json")["tours"]}
 ess = {e["id"] for e in load("essentials.json")["products"]}
 
 print("[1] 규모")
-check(len(guides) == 399, f"가이드 {len(guides)}편 (기대 399)")
+check(len(guides) == 404, f"가이드 {len(guides)}편 (기대 404)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 452 and len(set(locs)) == 452, f"sitemap {len(locs)} URL (기대 452, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 400, "sitemap-guides 400")
+check(len(locs) == 457 and len(set(locs)) == 457, f"sitemap {len(locs)} URL (기대 457, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 405, "sitemap-guides 405")
 check(len(tours) == 179, f"제휴 상품 {len(tours)}건 유지 (기대 179)")
 check(len(ess) == 65, f"필수품 {len(ess)}건 유지 (기대 65)")
 

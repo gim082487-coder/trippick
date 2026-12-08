@@ -5,7 +5,7 @@
     <link>https://trippick.pages.dev/</link>
     <description>여행 코스·경비·교통·입국을 같은 기준으로 비교하는 트립픽의 새 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:34:44 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:35:57 +0900</lastBuildDate>
     <atom:link href="https://trippick.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>호치민 3박4일 — 꾸찌 135,000동</title>
@@ -19,7 +19,7 @@
       <title>시안 병마용 3박4일 — 120위안</title>
       <link>https://trippick.pages.dev/guides/xian-terracotta-3n4d-guide</link>
       <guid isPermaLink="true">https://trippick.pages.dev/guides/xian-terracotta-3n4d-guide</guid>
-      <description>시안 3박4일 총정리. 병마용 120위안·7일 전 예약·65,000명, 12월 마지막 입장 16:30, 성벽 54위안·자전거 45위안, 14호선 7위안·막차 22:24, 지하철 2위안, 무비자 30일(~2026-12-31). 2026-12-08 확인.</description>
+      <description>시안 3박4일 총정리. 병마용 120위안·7일 전 예약·65,000명, 12월 마지막 입장 16:30, 성벽 54위안·자전거 45위안, 14호선 7위안·막차 22:24, 지하철 2위안, 무비자 30일(~2028-12-31). 2026-12-08 확인.</description>
       <category>중국</category>
       <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
     </item>
@@ -84,6 +84,46 @@
       <link>https://trippick.pages.dev/guides/overseas-trip-budget-tiers-guide</link>
       <guid isPermaLink="true">https://trippick.pages.dev/guides/overseas-trip-budget-tiers-guide</guid>
       <description>해외여행 예산 총정리. 홍콩 3박5일 630,403원, 나트랑 759,050원, 후쿠오카 804,130원, 오사카 996,550원, 방콕 1,086,303원, 다낭 1,211,530원. 방콕 2인 131만·오사카 187만, 숙소 1박 최저가 비교. 2026-12-08 확인.</description>
+      <category>준비물·경비</category>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>하얼빈 빙등제 3박4일 — 328위안</title>
+      <link>https://trippick.pages.dev/guides/harbin-ice-festival-3n4d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/harbin-ice-festival-3n4d-guide</guid>
+      <description>하얼빈 빙등제 3박4일 총정리. 빙설대세계 328위안(약 64,784원), 12/24 이후 입장분 예매, 지난 시즌 12/17~2/21, 태양도 설박람회 12/27~3/3, 1월 평균 -18.4도, 인천 직항 2시간 25분, 2인 178만~202만 원. 2026-12-08 확인.</description>
+      <category>중국</category>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>부산·인천 출발 크루즈 — 178만 원과 숨은 비용</title>
+      <link>https://trippick.pages.dev/guides/busan-incheon-departure-cruise-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/busan-incheon-departure-cruise-guide</guid>
+      <description>부산·인천 출발 크루즈 총정리. 코스타 세레나 5박6일 내측 178만~208만 원, 선내팁 성인 $80·소아 $40, 일본 출국세 약 $25, 기항지 관광 18~28만 원, 인천 NCL 제이드 9박 293만 7,000원+서비스차지 $180, 인천항 2026 모항 12항차. 2026-12-08 확인.</description>
+      <category>일정·경비</category>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>부모님 해외여행 5곳 — 2인 57만~130만 원</title>
+      <link>https://trippick.pages.dev/guides/parents-overseas-trip-destinations-budget-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/parents-overseas-trip-destinations-budget-guide</guid>
+      <description>부모님 해외여행 5곳 비교. 후쿠오카 2인 112만 원, 오사카 57만, 오키나와 99만, 타이베이 130만, 다낭 94만(항공+3박 숙소+공항 이동). 70세 이상 교통약자우대·보험 가입 연령. 2026-12-08 확인.</description>
+      <category>일정·경비</category>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>2027 벚꽃 — 도쿄 3월 24일·삿포로 5월 1일</title>
+      <link>https://trippick.pages.dev/guides/japan-cherry-blossom-2027-forecast-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/japan-cherry-blossom-2027-forecast-guide</guid>
+      <description>2027 일본 벚꽃 개화 시기 총정리. 평년 개화 도쿄 3/24·만개 3/31, 후쿠오카 3/22, 교토 3/26, 오사카 3/27, 삿포로 5/1, 2026 실제 도쿄 3/19, 예보 발표 12월 중순~1월 말, 3박 2인 도쿄 112만·오사카 54만 원. 2026-12-08 확인.</description>
+      <category>계절·월별</category>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>첫 해외여행 — 8주 준비 달력</title>
+      <link>https://trippick.pages.dev/guides/first-overseas-trip-preparation-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/first-overseas-trip-preparation-guide</guid>
+      <description>첫 해외여행 준비 총정리. 여권 52,000원·온라인 8일, 인천공항 3시간 전·체크인 60분 전 마감, 액체 100ml·보조배터리 2개 160Wh, 면세 800달러·주류 2L, eSIM 4일 2,360원 vs 로밍 39,600원, 3박4일 59만~155만 원. 2026-12-08 확인.</description>
       <category>준비물·경비</category>
       <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
     </item>
@@ -179,7 +219,7 @@
       <title>청두 3박4일 — 판다기지 55위안</title>
       <link>https://trippick.pages.dev/guides/chengdu-3n4d-course-guide</link>
       <guid isPermaLink="true">https://trippick.pages.dev/guides/chengdu-3n4d-course-guide</guid>
-      <description>청두 3박4일 총정리. 무비자 30일(~2026-12-31), 판다기지 55위안·14일 전 예약, 톈푸공항 18호선 10위안·33분, 지하철 3일권 50위안, 낙산대불 당일치기, 2인 58만~113만원. 2026-12-07 확인.</description>
+      <description>청두 3박4일 총정리. 무비자 30일(~2028-12-31), 판다기지 55위안·14일 전 예약, 톈푸공항 18호선 10위안·33분, 지하철 3일권 50위안, 낙산대불 당일치기, 2인 58만~113만원. 2026-12-07 확인.</description>
       <category>중국</category>
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
     </item>
@@ -366,46 +406,6 @@
       <description>세부 오슬롭·가와산 총정리. 고래상어 관람 1,000·스노클링 1,500페소, 픽업 04:00, JMC 2020-01 규정(몸통 3m·꼬리 4m·선크림 금지), 투말로그 2026-10-28 휴장, 캐녀닝 3~4시간. 2026-12-06 확인.</description>
       <category>동남아</category>
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>괌 돌핀·수족관 — 휴관 주의</title>
-      <link>https://trippick.pages.dev/guides/guam-dolphin-watching-underwater-world-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/guam-dolphin-watching-underwater-world-guide</guid>
-      <description>괌 돌핀크루즈·수중전망대·사랑의 절벽 정리. 언더워터월드 휴관(2027 봄 재개), 피시아이 성인 $66·청소년 $54·어린이 $33, 사랑의 절벽 $3·09:00~19:00, 2인 $138. 2026-12-06 확인.</description>
-      <category>대만·괌</category>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>오키나와 케라마 — 도카시키 페리</title>
-      <link>https://trippick.pages.dev/guides/okinawa-kerama-snorkeling-ferry-tokashiki-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/okinawa-kerama-snorkeling-ferry-tokashiki-guide</guid>
-      <description>오키나와 케라마 도카시키 당일치기. 페리 2,200/4,180엔·고속선 3,300/6,270엔(2026-10-01 인상), 아하렌 버스 400엔, 구명조끼 필수, 12월 막배 15:30·감시원 없음. 2026-12-06 확인.</description>
-      <category>일본</category>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>도이인타논 — 300바트·일출</title>
-      <link>https://trippick.pages.dev/guides/chiangmai-doi-inthanon-national-park-tour-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/chiangmai-doi-inthanon-national-park-tour-guide</guid>
-      <description>치앙마이 도이인타논 총정리. 외국인 300바트·어린이 150·차 30·파고다 100바트, 일출 06:44·일몰 17:48, 꺼우매빤 11/1~5/31·가이드 200바트, 정상 0~5도, 2인 입장 1,030바트. 2026-12-06 확인.</description>
-      <category>동남아</category>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>센토사 — 루지·케이블카·쇼</title>
-      <link>https://trippick.pages.dev/guides/singapore-sentosa-skyline-luge-cable-car-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/singapore-sentosa-skyline-luge-cable-car-guide</guid>
-      <description>센토사 루지·케이블카·윙스 오브 타임 총정리. 루지 2/3/4회 28~45달러, 스카이패스 35/32.90, 윙스 22/19.80, 운영 08:45~22:00, 2인 170,459원, 12월 비 주의. 2026-12-06 확인.</description>
-      <category>동남아</category>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>도쿄 여행 꿀팁 — 실수 12가지</title>
-      <link>https://trippick.pages.dev/guides/tokyo-travel-tips-mistake-prevention-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/tokyo-travel-tips-mistake-prevention-guide</guid>
-      <description>도쿄 여행 실수 방지 12가지. 스카이라이너 2,580엔·N&apos;EX 3,140엔·리무진 1,300엔 비교, 메트로 24시간권 700엔, 기본 180엔, 러시아워 7:30~9:30, 면세 5,000엔 기준. 2026-12-05 확인.</description>
-      <category>일본</category>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>

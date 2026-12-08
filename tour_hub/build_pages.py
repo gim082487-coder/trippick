@@ -2582,6 +2582,106 @@ def hub_hotel_cards(hotels: list) -> str:
     )
 
 
+# ----------------------------------------------------------------------
+# v103: 도구 페이지 → 핵심 가이드 카드 + 제휴 CTA (전환·체류 보강)
+# ----------------------------------------------------------------------
+TOOL_GUIDES = {
+    "exchange": ["travel-card-fees-comparison", "currency-payment-fees",
+                 "korea-tax-free-overseas-card-dcc-guide", "overseas-card-dcc-atm-tips-guide",
+                 "japan-donki-tax-free-guide", "europe-shopping-tax-refund"],
+    "baggage": ["luggage-size-weight-airline-guide", "lcc-baggage-fee-saving-tips-guide",
+                "packing-powerbank-liquid", "japan-shinkansen-smart-ex-luggage-guide",
+                "airport-checkin-customs-guide", "first-overseas-trip-preparation-guide"],
+    "passes": ["osaka-amazing-pass", "tokyo-subway-ticket", "tokyo-subway-pass-vs-suica-guide",
+               "osaka-hankyu-hanshin-pass-vs-icoca-guide", "japan-shinkansen-jr-pass-guide",
+               "kyushu-rail-pass-yufuin-beppu"],
+    "checklist": ["first-overseas-trip-preparation-guide", "passport-application-guide",
+                  "airport-checkin-customs-guide", "esim-roaming-insurance-guide",
+                  "travel-card-packing-guide", "travel-insurance-guide"],
+    "coupons": ["dutyfree-pickup-counter-guide", "japan-donki-tax-free-guide",
+                "korea-tax-free-overseas-card-dcc-guide", "incheon-airport-smartpass-lounge",
+                "travel-card-fees-comparison", "europe-shopping-tax-refund"],
+    "calendar": ["japan-cherry-blossom-2027-forecast-guide", "spring-travel-destinations",
+                 "summer-travel-destinations", "autumn-travel-destinations",
+                 "winter-travel-destinations", "winter-december-best6"],
+    "stays": ["hotel-checkin-upgrade-tips-guide", "hotel-booking-timing-refund-tips",
+              "korea-hotelcation-onsen-winter-guide", "airbnb-vs-hotel-checklist-tips-guide",
+              "honeymoon-destinations-budget-guide", "parents-overseas-trip-destinations-budget-guide"],
+}
+TOOL_GUIDE_META = {
+    "exchange": ("환율·면세를 계산했으면, 실제 결제에서 새는 돈을 확인하세요",
+                 "카드 수수료·DCC·면세 환급 방식을 숫자로 비교한 글입니다.",
+                 ("해외 결제 수수료 0원 카드 비교", "카드별 환전·이용 수수료를 표로 비교",
+                  "https://kr.trip.com/hotels/?Allianceid=11407530&SID=336341874&trip_sub1=tool_exchange_hotel&trip_sub3=D21372570", "숙소 1박 최저가 보기")),
+    "baggage": ("수하물 규정을 확인했으면, 짐을 줄이는 순서로",
+                "기내 반입·위탁 무게를 실제 짐에 맞춘 글입니다.",
+                ("보조배터리·액체 규정", "공항에서 버리는 물품 165.3t의 정체",
+                 "https://link.coupang.com/a/iKiLyrquui", "10,000mAh 보조배터리 보기")),
+    "passes": ("패스 본전을 계산했으면, 동선을 정할 차례",
+               "패스로 도는 하루를 시간과 요금으로 짠 글입니다.",
+               ("오사카 주유패스 2일권", "시설 입장료 포함 본전 계산",
+                "https://kr.trip.com/things-to-do/?Allianceid=11407530&SID=336341874&trip_sub1=tool_passes_tour&trip_sub3=D21303312", "현지 투어·입장권 보기")),
+    "checklist": ("D-Day 체크를 마쳤으면, 남은 준비를 순서대로",
+                  "여권·통신·보험을 8주 달력으로 정리한 글입니다.",
+                  ("첫 해외여행 8주 준비", "여권 52,000원·공항 3시간·면세 800달러",
+                   "https://link.coupang.com/a/iKiP8FH93s", "여권지갑 보기")),
+    "coupons": ("쿠폰을 찾았으면, 현장에서 쓰는 순서까지",
+                "면세 환급·결제 수수료를 계산한 글입니다.",
+                ("인터넷면세점 인도장", "출국 3시간 전과 10일 규정",
+                 "https://kr.trip.com/things-to-do/?Allianceid=11407530&SID=336341874&trip_sub1=tool_coupons_tour&trip_sub3=D21303312", "현지 투어·입장권 보기")),
+    "calendar": ("날짜를 골랐으면, 그 주에 무엇이 열리는지",
+                 "벚꽃·단풍·겨울 시즌을 날짜와 요금으로 정리한 글입니다.",
+                 ("2027 벚꽃 개화 시기", "도쿄 3월 24일·삿포로 5월 1일",
+                  "https://kr.trip.com/hotels/?Allianceid=11407530&SID=336341874&trip_sub1=tool_calendar_hotel&trip_sub3=D21372570", "숙소 1박 최저가 보기")),
+    "stays": ("숙소를 골랐으면, 체크인에서 새는 돈을",
+              "디포짓·리조트피·예약 시점을 정리한 글입니다.",
+              ("호텔 디포짓 50~200달러", "체크인에서 업그레이드 요청까지",
+               "https://kr.trip.com/hotels/?Allianceid=11407530&SID=336341874&trip_sub1=tool_stays_hotel&trip_sub3=D21372570", "1박 최저가로 다시 비교")),
+}
+
+
+def tool_read_next(kind: str) -> str:
+    """도구 페이지 하단 — 관련 가이드 6편 카드 + 제휴 CTA(전환·체류 보강, v103)."""
+    by = {g["slug"]: g for g in GUIDES_LIST}
+    cards = []
+    for slug in TOOL_GUIDES.get(kind, []):
+        g = by.get(slug)
+        if not g:
+            continue
+        thumb = (
+            f'<div class="thumb"><picture>{pic_sources(g["image"], "", "(max-width:620px) 92vw, 346px")}'
+            f'<img src="{esc(g["image"])}" alt="{esc(g["imageAlt"])}" loading="lazy" decoding="async" width="640" height="360" /></picture></div>'
+            if g.get("image") else '<div class="thumb noimg">TRIPPICK GUIDE</div>'
+        )
+        cards.append(
+            f'<a class="gcard" href="guides/{g["slug"]}.html">{thumb}'
+            f'<div class="gc-body"><span class="tag">{esc(g["category"])}</span>'
+            f'<h3>{esc(g["navTitle"])}</h3><p>{esc(g["dek"])}</p>'
+            f'<div class="gc-foot"><b>{g["read"]}분</b> · {g["updated"].replace("-", ".")} 업데이트</div>'
+            f'</div></a>'
+        )
+    title, dek, cta = TOOL_GUIDE_META.get(kind, ("이어서 읽기", "", None))
+    cta_html = ""
+    if cta:
+        cta_html = (
+            f'<div class="pg-cta"><div><b>{esc(cta[0])}</b><p>{esc(cta[1])}</p></div>'
+            f'<div class="btns"><a class="buy" href="{esc(cta[2])}" target="_blank" rel="noopener sponsored">{esc(cta[3])} →</a>'
+            f'<a class="line" href="guides/index.html">가이드 404편 보기</a></div></div>'
+        )
+    return f"""
+<div class="pg-body">
+  <div class="wrap">
+    <section aria-labelledby="rnTitle">
+      <h2 id="rnTitle">{esc(title)}</h2>
+      <p class="dek">{esc(dek)}</p>
+      <div class="gi-grid">{''.join(cards)}</div>
+      {cta_html}
+    </section>
+  </div>
+</div>
+"""
+
+
 def hub_guide_cards(guides: list) -> str:
     cards = []
     for g in guides:
@@ -3570,6 +3670,7 @@ def exchange_page(out_root: Path, base: str) -> Path:
         faq,
         [("트립픽", ""), ("환율·면세 계산기", None)],
     )
+    body = body + tool_read_next("exchange")
     return page(
         out_root,
         "exchange.html",
@@ -3688,6 +3789,7 @@ def baggage_page(out_root: Path, base: str) -> Path:
         faq,
         [("트립픽", ""), ("항공사 수하물 규정", None)],
     )
+    body = body + tool_read_next("baggage")
     return page(
         out_root,
         "baggage.html",
@@ -3880,6 +3982,7 @@ def passes_page(out_root: Path, base: str) -> Path:
         faq,
         [("트립픽", ""), ("교통패스 본전 계산기", None)],
     )
+    body = body + tool_read_next("passes")
     return page(
         out_root,
         "passes.html",
@@ -4293,6 +4396,7 @@ def calendar_page(out_root: Path, base: str) -> Path:
         faq,
         [("트립픽", ""), ("월별 시즌 캘린더", None)],
     )
+    body = body + tool_read_next("calendar")
     return page(
         out_root,
         "calendar.html",
@@ -5036,6 +5140,7 @@ def stays_page(out_root: Path, base: str) -> Path:
 {compare_shell()}
 {stays_compare_json()}"""
 
+    body = body + tool_read_next("stays")
     return page(
         out_root,
         "stays.html",
@@ -5824,6 +5929,7 @@ def checklist_page(out_root: Path, base: str) -> Path:
   </div>
 </div>"""
 
+    body = body + tool_read_next("checklist")
     return page(
         out_root,
         "checklist.html",
@@ -6907,6 +7013,7 @@ def coupons_page(out_root: Path, base: str) -> Path:
 })();
 </script>"""
 
+    body = body + tool_read_next("coupons")
     return page(
         out_root,
         "coupons.html",

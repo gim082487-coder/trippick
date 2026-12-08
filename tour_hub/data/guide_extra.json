@@ -9286,6 +9286,66 @@
     "항공"
    ],
    "stayRegions": []
+  },
+  "harbin-ice-festival-3n4d-guide": {
+   "hub": null,
+   "regions": [
+    "cn"
+   ],
+   "tags": [
+    "겨울",
+    "동선"
+   ],
+   "stayRegions": []
+  },
+  "busan-incheon-departure-cruise-guide": {
+   "hub": null,
+   "regions": [
+    "kr"
+   ],
+   "tags": [
+    "크루즈",
+    "경비"
+   ],
+   "stayRegions": []
+  },
+  "parents-overseas-trip-destinations-budget-guide": {
+   "hub": null,
+   "regions": [
+    "jp",
+    "vn",
+    "tw"
+   ],
+   "tags": [
+    "효도",
+    "경비"
+   ],
+   "stayRegions": []
+  },
+  "japan-cherry-blossom-2027-forecast-guide": {
+   "hub": null,
+   "regions": [
+    "jp"
+   ],
+   "tags": [
+    "벚꽃",
+    "시즌"
+   ],
+   "stayRegions": [
+    "tokyo",
+    "osaka"
+   ]
+  },
+  "first-overseas-trip-preparation-guide": {
+   "hub": null,
+   "regions": [
+    "etc"
+   ],
+   "tags": [
+    "준비",
+    "항공"
+   ],
+   "stayRegions": []
   }
  }
 }
