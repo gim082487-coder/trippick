@@ -1,0 +1,176 @@
+{
+ "van_flight": {
+  "status": "200",
+  "title": "Challenge Validation",
+  "final": "https://kr.trip.com/flights/Seoul-to-Vancouver/tickets-SEL-YVR?flighttype=R&dcity=SEL&acity=YVR&Allianceid=11407530&SID=",
+  "url": "https://kr.trip.com/flights/Seoul-to-Vancouver/tickets-SEL-YVR?flighttype=R&dcity=SEL&acity=YVR&Allianceid=11407530&SID=336341874&trip_sub1=v104_van_flight&trip_sub3=D21275837"
+ },
+ "van_flight_back": {
+  "status": "200",
+  "title": "Challenge Validation",
+  "final": "https://kr.trip.com/flights/Vancouver-to-Seoul/tickets-YVR-SEL?flighttype=R&dcity=YVR&acity=SEL&Allianceid=11407530&SID=",
+  "url": "https://kr.trip.com/flights/Vancouver-to-Seoul/tickets-YVR-SEL?flighttype=R&dcity=YVR&acity=SEL&Allianceid=11407530&SID=336341874&trip_sub1=v104_van_flight_back&trip_sub3=D21275837"
+ },
+ "van_hotel": {
+  "status": "200",
+  "title": "밴쿠버 호텔 - 최저가 밴쿠버 호텔 예약 | 트립닷컴",
+  "final": "https://kr.trip.com/hotels/list?city=476&display=%EB%B0%B4%EC%BF%A0%EB%B2%84&optionId=476&optionType=City&optionName=%EB",
+  "url": "https://kr.trip.com/hotels/list?city=476&display=%EB%B0%B4%EC%BF%A0%EB%B2%84&optionId=476&optionType=City&optionName=%EB%B0%B4%EC%BF%A0%EB%B2%84&Allianceid=11407530&SID=336341874&trip_sub1=v104_van_hotel&trip_sub3=D21275837"
+ },
+ "van_tour": {
+  "status": "200",
+  "title": "어트랙션&amp;체험 | 전세계 명소 | 현지체험&amp;일일투어 | 트립닷컴",
+  "final": "https://kr.trip.com/things-to-do/?Allianceid=11407530&SID=336341874&trip_sub1=v104_van_tour&trip_sub3=D21303312",
+  "url": "https://kr.trip.com/things-to-do/?Allianceid=11407530&SID=336341874&trip_sub1=v104_van_tour&trip_sub3=D21303312"
+ },
+ "sin_flight": {
+  "status": "200",
+  "title": "Challenge Validation",
+  "final": "https://kr.trip.com/flights/Seoul-to-Singapore/tickets-SEL-SIN?flighttype=R&dcity=SEL&acity=SIN&Allianceid=11407530&SID=",
+  "url": "https://kr.trip.com/flights/Seoul-to-Singapore/tickets-SEL-SIN?flighttype=R&dcity=SEL&acity=SIN&Allianceid=11407530&SID=336341874&trip_sub1=v104_jb_flight&trip_sub3=D21275837"
+ },
+ "jb_hotel": {
+  "status": "200",
+  "title": "조호르바루 호텔 - 최저가 조호르바루 호텔 예약 | 트립닷컴",
+  "final": "https://kr.trip.com/hotels/list?city=1376&display=%EC%A1%B0%ED%98%B8%EB%A5%B4%EB%B0%94%EB%A3%A8&optionId=1376&optionType",
+  "url": "https://kr.trip.com/hotels/list?city=1376&display=%EC%A1%B0%ED%98%B8%EB%A5%B4%EB%B0%94%EB%A3%A8&optionId=1376&optionType=City&optionName=%EC%A1%B0%ED%98%B8%EB%A5%B4%EB%B0%94%EB%A3%A8&Allianceid=11407530&SID=336341874&trip_sub1=v104_jb_hotel&trip_sub3=D21275837"
+ },
+ "sg_hotel": {
+  "status": "200",
+  "title": "싱가포르 호텔 - 최저가 싱가포르 호텔 예약 | 트립닷컴",
+  "final": "https://kr.trip.com/hotels/list?city=73&display=%EC%8B%B1%EA%B0%80%ED%8F%AC%EB%A5%B4&optionId=73&optionType=City&optionN",
+  "url": "https://kr.trip.com/hotels/list?city=73&display=%EC%8B%B1%EA%B0%80%ED%8F%AC%EB%A5%B4&optionId=73&optionType=City&optionName=%EC%8B%B1%EA%B0%80%ED%8F%AC%EB%A5%B4&Allianceid=11407530&SID=336341874&trip_sub1=v104_jb_hotel&trip_sub3=D21275837"
+ },
+ "jb_tour": {
+  "status": "200",
+  "title": "어트랙션&amp;체험 | 전세계 명소 | 현지체험&amp;일일투어 | 트립닷컴",
+  "final": "https://kr.trip.com/things-to-do/?Allianceid=11407530&SID=336341874&trip_sub1=v104_jb_tour&trip_sub3=D21303312",
+  "url": "https://kr.trip.com/things-to-do/?Allianceid=11407530&SID=336341874&trip_sub1=v104_jb_tour&trip_sub3=D21303312"
+ },
+ "bkk_flight": {
+  "status": "200",
+  "title": "Challenge Validation",
+  "final": "https://kr.trip.com/flights/Seoul-to-Bangkok/tickets-SEL-BKK?flighttype=R&dcity=SEL&acity=BKK&Allianceid=11407530&SID=33",
+  "url": "https://kr.trip.com/flights/Seoul-to-Bangkok/tickets-SEL-BKK?flighttype=R&dcity=SEL&acity=BKK&Allianceid=11407530&SID=336341874&trip_sub1=v104_seollal_flight&trip_sub3=D21275837"
+ },
+ "nrt_flight": {
+  "status": "200",
+  "title": "Challenge Validation",
+  "final": "https://kr.trip.com/flights/Seoul-to-Tokyo/tickets-SEL-NRT?flighttype=R&dcity=SEL&acity=NRT&Allianceid=11407530&SID=3363",
+  "url": "https://kr.trip.com/flights/Seoul-to-Tokyo/tickets-SEL-NRT?flighttype=R&dcity=SEL&acity=NRT&Allianceid=11407530&SID=336341874&trip_sub1=v104_seollal_flight&trip_sub3=D21275837"
+ },
+ "dad_flight": {
+  "status": "200",
+  "title": "Challenge Validation",
+  "final": "https://kr.trip.com/flights/Seoul-to-Da-Nang/tickets-SEL-DAD?flighttype=R&dcity=SEL&acity=DAD&Allianceid=11407530&SID=33",
+  "url": "https://kr.trip.com/flights/Seoul-to-Da-Nang/tickets-SEL-DAD?flighttype=R&dcity=SEL&acity=DAD&Allianceid=11407530&SID=336341874&trip_sub1=v104_seollal_flight&trip_sub3=D21275837"
+ },
+ "bkk_hotel": {
+  "status": "200",
+  "title": "방콕 호텔 - 최저가 방콕 호텔 예약 | 트립닷컴",
+  "final": "https://kr.trip.com/hotels/list?city=359&display=%EB%B0%A9%EC%BD%95&optionId=359&optionType=City&optionName=%EB%B0%A9%EC",
+  "url": "https://kr.trip.com/hotels/list?city=359&display=%EB%B0%A9%EC%BD%95&optionId=359&optionType=City&optionName=%EB%B0%A9%EC%BD%95&Allianceid=11407530&SID=336341874&trip_sub1=v104_seollal_hotel&trip_sub3=D21275837"
+ },
+ "nrt_hotel": {
+  "status": "200",
+  "title": "도쿄 호텔 - 최저가 도쿄 호텔 예약 | 트립닷컴",
+  "final": "https://kr.trip.com/hotels/list?city=228&display=%EB%8F%84%EC%BF%84&optionId=228&optionType=City&optionName=%EB%8F%84%EC",
+  "url": "https://kr.trip.com/hotels/list?city=228&display=%EB%8F%84%EC%BF%84&optionId=228&optionType=City&optionName=%EB%8F%84%EC%BF%84&Allianceid=11407530&SID=336341874&trip_sub1=v104_seollal_hotel&trip_sub3=D21275837"
+ },
+ "seollal_tour": {
+  "status": "200",
+  "title": "어트랙션&amp;체험 | 전세계 명소 | 현지체험&amp;일일투어 | 트립닷컴",
+  "final": "https://kr.trip.com/things-to-do/?Allianceid=11407530&SID=336341874&trip_sub1=v104_seollal_tour&trip_sub3=D21303312",
+  "url": "https://kr.trip.com/things-to-do/?Allianceid=11407530&SID=336341874&trip_sub1=v104_seollal_tour&trip_sub3=D21303312"
+ },
+ "icn_tour": {
+  "status": "200",
+  "title": "어트랙션&amp;체험 | 전세계 명소 | 현지체험&amp;일일투어 | 트립닷컴",
+  "final": "https://kr.trip.com/things-to-do/?Allianceid=11407530&SID=336341874&trip_sub1=v104_icn_tour&trip_sub3=D21303312",
+  "url": "https://kr.trip.com/things-to-do/?Allianceid=11407530&SID=336341874&trip_sub1=v104_icn_tour&trip_sub3=D21303312"
+ },
+ "icn_hotel": {
+  "status": "200",
+  "title": "국내 호텔 검색 및 해외 숙소 예약을 편하게! | 트립닷컴",
+  "final": "https://kr.trip.com/hotels/?Allianceid=11407530&SID=336341874&trip_sub1=v104_icn_hotel&trip_sub3=D21372570",
+  "url": "https://kr.trip.com/hotels/?Allianceid=11407530&SID=336341874&trip_sub1=v104_icn_hotel&trip_sub3=D21372570"
+ },
+ "klook": {
+  "status": "403",
+  "title": "klook.com",
+  "final": "https://www.klook.com/ko/?aid=144067",
+  "url": "https://www.klook.com/ko/?aid=144067"
+ },
+ "cp_neckpillow": {
+  "status": "200",
+  "title": "Deeplink Redirect",
+  "final": "https://link.coupang.com/a/iKiNv5XIMC",
+  "url": "https://link.coupang.com/a/iKiNv5XIMC"
+ },
+ "cp_adapter": {
+  "status": "200",
+  "title": "Deeplink Redirect",
+  "final": "https://link.coupang.com/a/iKiDFEr6wm",
+  "url": "https://link.coupang.com/a/iKiDFEr6wm"
+ },
+ "cp_passport": {
+  "status": "200",
+  "title": "Deeplink Redirect",
+  "final": "https://link.coupang.com/a/iKiP8FH93s",
+  "url": "https://link.coupang.com/a/iKiP8FH93s"
+ },
+ "cp_powerbank": {
+  "status": "200",
+  "title": "Deeplink Redirect",
+  "final": "https://link.coupang.com/a/iKiLyrquui",
+  "url": "https://link.coupang.com/a/iKiLyrquui"
+ },
+ "cp_sleepmask": {
+  "status": "200",
+  "title": "Deeplink Redirect",
+  "final": "https://link.coupang.com/a/iKiUoBTOAm",
+  "url": "https://link.coupang.com/a/iKiUoBTOAm"
+ },
+ "cp_washbag": {
+  "status": "200",
+  "title": "Deeplink Redirect",
+  "final": "https://link.coupang.com/a/iKiSl9e5SK",
+  "url": "https://link.coupang.com/a/iKiSl9e5SK"
+ },
+ "cp_scale": {
+  "status": "200",
+  "title": "Deeplink Redirect",
+  "final": "https://link.coupang.com/a/iNuOrg1BqC",
+  "url": "https://link.coupang.com/a/iNuOrg1BqC"
+ },
+ "cp_carrier20": {
+  "status": "200",
+  "title": "Deeplink Redirect",
+  "final": "https://link.coupang.com/a/iKiHMeYyES",
+  "url": "https://link.coupang.com/a/iKiHMeYyES"
+ },
+ "cp_compress": {
+  "status": "200",
+  "title": "Deeplink Redirect",
+  "final": "https://link.coupang.com/a/iKiJGbykx2",
+  "url": "https://link.coupang.com/a/iKiJGbykx2"
+ },
+ "cp_umbrella": {
+  "status": "200",
+  "title": "Deeplink Redirect",
+  "final": "https://link.coupang.com/a/iNuTVziXcq",
+  "url": "https://link.coupang.com/a/iNuTVziXcq"
+ },
+ "cp_showerfilter": {
+  "status": "200",
+  "title": "Deeplink Redirect",
+  "final": "https://link.coupang.com/a/iNuR5MZMC4",
+  "url": "https://link.coupang.com/a/iNuR5MZMC4"
+ },
+ "sg_esim": {
+  "status": "200",
+  "title": "싱가포르 4G eSIM | Google Maps/Chat GPT 지원 | 일일 패키지/데이터 패키지 | 24시간 과금 | 1-30일 | QR code | Trip",
+  "final": "https://kr.trip.com/things-to-do/detail/46011732/?Allianceid=11407530&SID=336341874&trip_sub1=ess_sg_esim&trip_sub3=D213",
+  "url": "https://kr.trip.com/things-to-do/detail/46011732/?Allianceid=11407530&SID=336341874&trip_sub1=ess_sg_esim&trip_sub3=D21303312"
+ }
+}

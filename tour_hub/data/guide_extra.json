@@ -9346,6 +9346,66 @@
     "항공"
    ],
    "stayRegions": []
+  },
+  "vancouver-victoria-4n5d-course-guide": {
+   "hub": null,
+   "regions": [
+    "etc"
+   ],
+   "tags": [
+    "장거리",
+    "경비"
+   ],
+   "stayRegions": []
+  },
+  "airline-special-meal-request-guide": {
+   "hub": null,
+   "regions": [
+    "etc"
+   ],
+   "tags": [
+    "항공",
+    "준비"
+   ],
+   "stayRegions": []
+  },
+  "singapore-johor-bahru-1n2d-guide": {
+   "hub": null,
+   "regions": [
+    "sg",
+    "my"
+   ],
+   "tags": [
+    "국경",
+    "1박2일"
+   ],
+   "stayRegions": [
+    "singapore"
+   ]
+  },
+  "seollal-2027-overseas-trip-guide": {
+   "hub": null,
+   "regions": [
+    "etc"
+   ],
+   "tags": [
+    "시즌",
+    "경비"
+   ],
+   "stayRegions": []
+  },
+  "incheon-airport-overnight-sleep-shower-guide": {
+   "hub": null,
+   "regions": [
+    "kr"
+   ],
+   "tags": [
+    "공항",
+    "준비"
+   ],
+   "stayRegions": [
+    "seoul"
+   ]
   }
  }
 }

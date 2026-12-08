@@ -36,7 +36,7 @@ guides = json.loads((DATA / "guides.json").read_text(encoding="utf-8"))["guides"
 by_slug = {g["slug"]: g for g in guides}
 
 print("[1] 가이드 200편")
-check(len(guides) == 404, f"가이드 {len(guides)}편 (기대 404)")
+check(len(guides) == 409, f"가이드 {len(guides)}편 (기대 409)")
 
 NEW = {
     "tokyo-3n4d-course-budget": ["1,060엔", "1,500엔", "1,800엔", "2,700엔", "72시간"],
@@ -89,7 +89,7 @@ for slug in NEW:
 print("[3] 사이트맵")
 sm = ET.parse(OUT / "sitemap.xml").getroot()
 locs = [e.text for e in sm.findall("sm:url/sm:loc", NS)]
-check(len(locs) == 457, f"sitemap {len(locs)} URL (기대 457, 중복 0)")
+check(len(locs) == 462, f"sitemap {len(locs)} URL (기대 462, 중복 0)")
 check(len(set(locs)) == len(locs), "sitemap.xml 중복 0")
 for slug in NEW:
     check(f"https://trippick.pages.dev/guides/{slug}" in locs, f"sitemap 포함 {slug}")
@@ -120,7 +120,7 @@ print("[4] 레거시 정리·색인")
 check(not (ROOT / "exchange.html").exists(), "레거시 tour_hub/exchange.html 제거")
 check((ROOT / "content" / "pages" / "exchange.html").exists(), "정본 content/pages/exchange.html 유지")
 gi = (OUT / "guides" / "index.html").read_text(encoding="utf-8")
-check("404편" in gi, "/guides/ 364편 표기")
+check("409편" in gi, "/guides/ 364편 표기")
 tokyo = (OUT / "tokyo.html").read_text(encoding="utf-8")
 check("tokyo-3n4d-course-budget" in tokyo, "/tokyo 허브에 신규 가이드 연결")
 check((OUT / "exchange.html").exists(), "/exchange 빌드 정상")
