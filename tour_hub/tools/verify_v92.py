@@ -85,14 +85,14 @@ tours = {t["id"]: t for t in load("tours.json")["tours"]}
 ess = {e["id"] for e in load("essentials.json")["products"]}
 
 print("[1] 규모")
-check(len(guides) == 389, f"가이드 {len(guides)}편 (기대 389)")
+check(len(guides) == 394, f"가이드 {len(guides)}편 (기대 394)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 442 and len(set(locs)) == 442, f"sitemap {len(locs)} URL (기대 442, 중복 0)")
+check(len(locs) == 447 and len(set(locs)) == 447, f"sitemap {len(locs)} URL (기대 447, 중복 0)")
 check(len(tours) == 179, f"제휴 투어 {len(tours)}건 유지 (기대 179)")
 check(len(ess) == 65, f"필수품 {len(ess)}건 유지 (기대 65)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 390, "sitemap-guides 390")
-check(len(list(OUT.rglob("*.html"))) == 445, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 445)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 395, "sitemap-guides 395")
+check(len(list(OUT.rglob("*.html"))) == 450, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 450)")
 
 print("[2] 신규 8편 — 본문·표·FAQ·제휴")
 for slug in NEW:
@@ -171,13 +171,13 @@ missing = [s for s in NEW if f"{SITE}/guides/{s}" not in locs]
 check(not missing, f"사이트맵 누락 {len(missing)}편 {missing[:3]}")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
 home = read(OUT / "index.html")
-check("389편" in gi, "/guides/ 364편 표기")
-check("389편" in home, "홈 360편 표기")
+check("394편" in gi, "/guides/ 364편 표기")
+check("394편" in home, "홈 360편 표기")
 size = (OUT / "index.html").stat().st_size
 check(size <= 993280, f"홈 index.html {size:,}B (970KB 이하)")
 idx = json.loads(read(OUT / "search_index.json") or "{}").get("items", [])
 cnt = sum(1 for x in idx if x.get("k") == "guide")
-check(cnt == 389, f"검색 색인 가이드 {cnt}건 (기대 442)")
+check(cnt == 394, f"검색 색인 가이드 {cnt}건 (기대 447)")
 
 print("[6] 도구 허브 환율 통일")
 fx = load("fx.json")
@@ -216,4 +216,4 @@ if fails:
     for f in fails:
         print("  -", f)
     raise SystemExit(1)
-print("[verify_v92] PASS — 가이드 389편(v95 기준) · v92 신규 8편 + 도구 허브 환율 통일 전수 통과")
+print("[verify_v92] PASS — 가이드 394편(v95 기준) · v92 신규 8편 + 도구 허브 환율 통일 전수 통과")
