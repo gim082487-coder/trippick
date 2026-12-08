@@ -47,7 +47,7 @@ def check(ok, msg):
 def main():
     guides = load("guides.json")["guides"]
     by_slug = {g["slug"]: g for g in guides}
-    check(len(guides) == 394, f"가이드 {len(guides)}편 (기대 394)")
+    check(len(guides) == 399, f"가이드 {len(guides)}편 (기대 399)")
 
     # 1·2·7 신규 가이드
     for slug in NEW:

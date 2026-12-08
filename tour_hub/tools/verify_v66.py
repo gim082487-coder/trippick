@@ -5,7 +5,7 @@
 
 1. 가이드 200편 · 도시 허브 32곳 · 찐숙소 182곳 · 지역 코드 12개(말레이시아 추가)
 2. 신규 12편: 본문 3,000자(공백 제외)·표 5개·h2 5개·FAQ 5문항·제휴 5건·이미지·OG·확인값
-3. 사이트맵 225 URL · sitemap-index 3분할 합계 일치 · sitemap-guides 395 · 중복 0
+3. 사이트맵 225 URL · sitemap-index 3분할 합계 일치 · sitemap-guides 400 · 중복 0
 4. 허브 연결: /london /fukuoka /okinawa /sydney 에 신규 편 링크, /guides/ 364편 표기
 5. 역링크: 기존 가이드에서 신규 편으로 가는 본문 링크
 """
@@ -48,7 +48,7 @@ hubs = load("city_hubs.json")["cities"]
 extra = load("guide_extra.json")
 
 print("[1] 데이터 규모")
-check(len(guides) == 394, f"가이드 {len(guides)}편 (기대 394)")
+check(len(guides) == 399, f"가이드 {len(guides)}편 (기대 399)")
 check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳 (기대 32)")
 check("my" in {r["code"] for r in extra["regions"]}, "지역 코드에 말레이시아(my)")
 
@@ -119,7 +119,7 @@ for src, dst in BACK.items():
 print("[4] 사이트맵 225 URL")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 447, f"sitemap {len(locs)} URL (기대 447, 중복 0)")
+check(len(locs) == 452, f"sitemap {len(locs)} URL (기대 452, 중복 0)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 for slug in NEW:
     check(f"{SITE}/guides/{slug}" in locs, f"sitemap 에 /guides/{slug}")
@@ -134,11 +134,11 @@ for p in parts:
     print(f"    · {name}: {n}")
 check(tot == len(locs), f"sitemap-index 합계 {tot} = sitemap {len(locs)}")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 35, "sitemap-hubs 35")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 395, "sitemap-guides 395")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 400, "sitemap-guides 400")
 
 print("[5] 표기 숫자")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("394편" in gi, "/guides/ 364편 표기")
+check("399편" in gi, "/guides/ 364편 표기")
 st = read(OUT / "stays.html")
 check("190" in st, "/stays 198곳 표기")
 

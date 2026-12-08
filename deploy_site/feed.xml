@@ -5,7 +5,7 @@
     <link>https://trippick.pages.dev/</link>
     <description>여행 코스·경비·교통·입국을 같은 기준으로 비교하는 트립픽의 새 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:28:28 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:34:44 +0900</lastBuildDate>
     <atom:link href="https://trippick.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>호치민 3박4일 — 꾸찌 135,000동</title>
@@ -44,6 +44,46 @@
       <link>https://trippick.pages.dev/guides/dutyfree-pickup-counter-guide</link>
       <guid isPermaLink="true">https://trippick.pages.dev/guides/dutyfree-pickup-counter-guide</guid>
       <description>인터넷면세점 인도장 총정리. 주문 60~90일 전~출국 3시간 전, 인도장 T1 43번·탑승동 119번·T2 267~273/227~230번, 롯데 04:30·T2 05:00, 미수령 롯데 15일·신라 10일, 면세 800달러. 2026-12-08 확인.</description>
+      <category>준비물·경비</category>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>몽골 4박5일 — 테를지 15,000투그릭</title>
+      <link>https://trippick.pages.dev/guides/mongolia-ulaanbaatar-terelj-gobi-4n5d-course</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/mongolia-ulaanbaatar-terelj-gobi-4n5d-course</guid>
+      <description>몽골 4박5일 총정리. 무비자 90일(~2026-12-31), 직항 3시간 40분, 공항버스 15,000·택시 100,000투그릭, 테를지 입장 15,000+차량 3,000, 기마상 30,000, 고비 조인 4일 165~200달러, 게르 1박 6만~8만 투그릭. 2026-12-08 확인.</description>
+      <category>일정·경비</category>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>도쿄 2박3일 — 48시간권 1,500엔</title>
+      <link>https://trippick.pages.dev/guides/tokyo-2n3d-weekend-course-budget</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/tokyo-2n3d-weekend-course-budget</guid>
+      <description>도쿄 2박3일 총정리. 나리타 게이세이 1,060엔·스카이라이너 2,580엔, 하네다 게이큐 590엔, 지하철 48시간권 1,500엔, 스카이트리 1,800엔·시부야 스카이 2,700엔, 숙소 2박 41만 원~, 2인 74만 원. 2026-12-08 확인.</description>
+      <category>일본</category>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>국내 호캉스·온천 — 1박 5만 8,607원~</title>
+      <link>https://trippick.pages.dev/guides/korea-hotelcation-onsen-winter-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/korea-hotelcation-onsen-winter-guide</guid>
+      <description>국내 호캉스·온천 총정리. 속초 체스터톤스 90,408원, 거제 돔관광호텔 58,607원, 강릉 탑스텐 128,908원, 여수 소노캄 266,086원, 파라다이스시티 608,257원. 1박 2인·세금 포함, 조식·풀 운영·2객실 조건 확인. 2026-11 조회.</description>
+      <category>국내</category>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>신혼여행 7곳 — 4박 숙소 10만 원부터</title>
+      <link>https://trippick.pages.dev/guides/honeymoon-destinations-budget-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/honeymoon-destinations-budget-guide</guid>
+      <description>신혼여행 예산 총정리. 발리 4박 109,156원~, 괌 501,896원~, 하와이 2,836,408원~, 몰디브 세금 28.7%+그린택스 1인 1박 12달러, 전송 2인 28만~145만 원, 발리 입국비 2인 92,690원, 하와이 ESTA 40.62달러. 2026-12-08 확인.</description>
+      <category>일정·경비</category>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>1인 60만~120만 원 — 어디까지 가나</title>
+      <link>https://trippick.pages.dev/guides/overseas-trip-budget-tiers-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/overseas-trip-budget-tiers-guide</guid>
+      <description>해외여행 예산 총정리. 홍콩 3박5일 630,403원, 나트랑 759,050원, 후쿠오카 804,130원, 오사카 996,550원, 방콕 1,086,303원, 다낭 1,211,530원. 방콕 2인 131만·오사카 187만, 숙소 1박 최저가 비교. 2026-12-08 확인.</description>
       <category>준비물·경비</category>
       <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
     </item>
@@ -365,46 +405,6 @@
       <guid isPermaLink="true">https://trippick.pages.dev/guides/tokyo-travel-tips-mistake-prevention-guide</guid>
       <description>도쿄 여행 실수 방지 12가지. 스카이라이너 2,580엔·N&apos;EX 3,140엔·리무진 1,300엔 비교, 메트로 24시간권 700엔, 기본 180엔, 러시아워 7:30~9:30, 면세 5,000엔 기준. 2026-12-05 확인.</description>
       <category>일본</category>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>교토 여행 꿀팁 — 인파 피하기</title>
-      <link>https://trippick.pages.dev/guides/kyoto-travel-tips-crowd-avoidance-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/kyoto-travel-tips-crowd-avoidance-guide</guid>
-      <description>교토 여행 꿀팁·인파 회피. 시내버스 230엔·지하철 220엔·1일권 1,100엔(버스 1일권 폐지), 기요미즈데라 6:00 개문, 후시미이나리 무료 24시간, 아라시야마 오전 8시, 12월 일몰 16:45, 짐 보관과 버스 vs 전철 동선 2026-12-05 확인.</description>
-      <category>일본</category>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>오키나와 꿀팁 — 렌터카와 비</title>
-      <link>https://trippick.pages.dev/guides/okinawa-travel-tips-weather-driving-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/okinawa-travel-tips-weather-driving-guide</guid>
-      <description>오키나와 여행 꿀팁. 유이레일 250~390엔·1일권 1,000엔, 렌터카 없이 가는 법과 북부 동선, 1949년 국제면허 필요, 자차 보험 3종, 12월 21도/17도, 비 오는 날 실내 대안 8곳, 츄라우미·만좌모 동선 2026-12-05 확인.</description>
-      <category>일본</category>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>삿포로 겨울 꿀팁 — 빙판·지연</title>
-      <link>https://trippick.pages.dev/guides/sapporo-hokkaido-winter-tips-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/sapporo-hokkaido-winter-tips-guide</guid>
-      <description>삿포로·홋카이도 겨울 여행 꿀팁. 지하철 210~380엔·1일권 830엔·도니치카 520엔, 노면전차 230엔, 신치토세 1,150엔, 12월 일몰 16:00과 영하 5도, 빙판길 신발·지하보도·폭설 지연 대안, 조잔케이 온천 2026-12-05 확인.</description>
-      <category>일본</category>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>타이베이 꿀팁 — 이지카드·우산</title>
-      <link>https://trippick.pages.dev/guides/taipei-taiwan-travel-tips-essentials-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/taipei-taiwan-travel-tips-essentials-guide</guid>
-      <description>대만 타이베이 여행 꿀팁. 이지카드 100대만달러·MRT 20~65·공항MRT 160, 24시간권 180, 영수증 복권 8자리 추첨, 12월 19도/14도 우산, 야시장 가격, 110V A형 콘센트, 택시 기본요금 2026-12-05 확인.</description>
-      <category>대만·괌</category>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>홍콩·마카오 꿀팁 — 옥토퍼스·결제</title>
-      <link>https://trippick.pages.dev/guides/hongkong-macau-travel-tips-essentials-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/hongkong-macau-travel-tips-essentials-guide</guid>
-      <description>홍콩·마카오 여행 꿀팁. 옥토퍼스 보증금 50, 공항철도 120, 피크트램 82/116·스카이테라스 146, 스타페리 5.0, 트램 3.0, 차지 10~20·서비스 10%, 미드레벨 에스컬레이터 운영 시간, 마카오 페리·버스 6파타카 2026-12-05 확인.</description>
-      <category>중국</category>
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>

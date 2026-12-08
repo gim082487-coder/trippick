@@ -9229,6 +9229,63 @@
      "롯데 15일"
     ]
    ]
+  },
+  "mongolia-ulaanbaatar-terelj-gobi-4n5d-course": {
+   "hub": null,
+   "regions": [
+    "etc"
+   ],
+   "tags": [
+    "동선",
+    "경비"
+   ],
+   "stayRegions": []
+  },
+  "tokyo-2n3d-weekend-course-budget": {
+   "hub": "tokyo",
+   "regions": [
+    "jp"
+   ],
+   "tags": [
+    "패스",
+    "경비"
+   ],
+   "stayRegions": [
+    "tokyo"
+   ]
+  },
+  "korea-hotelcation-onsen-winter-guide": {
+   "hub": null,
+   "regions": [
+    "kr"
+   ],
+   "tags": [
+    "숙소",
+    "온천"
+   ],
+   "stayRegions": []
+  },
+  "honeymoon-destinations-budget-guide": {
+   "hub": null,
+   "regions": [
+    "etc"
+   ],
+   "tags": [
+    "숙소",
+    "경비"
+   ],
+   "stayRegions": []
+  },
+  "overseas-trip-budget-tiers-guide": {
+   "hub": null,
+   "regions": [
+    "etc"
+   ],
+   "tags": [
+    "경비",
+    "항공"
+   ],
+   "stayRegions": []
   }
  }
 }

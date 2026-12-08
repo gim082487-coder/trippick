@@ -2016,13 +2016,28 @@ def guides_index(out_root: Path, base: str) -> Path:
     </section>"""
         )
 
+    # v102: 목록 페이지에도 dateModified·inLanguage·ItemList 를 넣어 ‘언제 갱신된 목록인지’를
+    #       구조화 데이터로 남긴다(검색 결과의 날짜 표시·수집 우선순위에 쓰인다).
     listing = json.dumps(
         {
             "@context": "https://schema.org",
             "@type": "CollectionPage",
+            "@id": f"{base.rstrip('/')}/guides/#page",
             "name": "트립픽 여행 가이드",
             "description": "예약 전에 실제로 계산해 본 비용·동선·교통패스 손익분기 가이드 모음",
             "url": f"{base.rstrip('/')}/guides/",
+            "inLanguage": "ko",
+            "dateModified": max((g["updated"] for g in GUIDES_LIST), default=TODAY.isoformat()),
+            "isPartOf": {"@id": f"{base.rstrip('/')}/#website"},
+            "mainEntity": {
+                "@type": "ItemList",
+                "numberOfItems": len(GUIDES_LIST),
+                "itemListElement": [
+                    {"@type": "ListItem", "position": i,
+                     "url": f"{base.rstrip('/')}/guides/{g['slug']}", "name": g["navTitle"]}
+                    for i, g in enumerate(GUIDES_LIST, start=1)
+                ],
+            },
             "hasPart": [
                 {
                     "@type": "Article",
@@ -2654,9 +2669,13 @@ def hub_jsonld(hub: dict, tours: list, guides: list, base: str) -> str:
         "name": hub["seoTitle"],
         "description": hub["metaDesc"],
         "inLanguage": "ko",
+        # v102: 허브 데이터를 마지막으로 손본 날짜와 대표 키워드를 남긴다.
+        "dateModified": hub.get("updated") or "2026-11-20",
+        "keywords": ", ".join(k.strip() for k in (hub.get("keywords") or "").split(",")[:8] if k.strip()),
         "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": b + "/"},
         "about": {"@id": url + "#destination"},
         "mainEntity": {"@id": url + "#tours"},
+        "significantLink": [f"{b}/guides/", f"{b}/cities/"],
     }
     tour_ld = {
         "@type": "ItemList",
@@ -3198,7 +3217,8 @@ PREP_GROUPS = [
         "id": "plan", "kicker": "PLAN & COMPARE", "title": "예산·동행·시즌 비교",
         "desc": "혼자 vs 2인 실비, 부모님·아이 동반, 도시·계절 비교, 기념품 리스트, 여행 앱 세팅 — 일정을 정하기 전에 보는 글.",
         "slugs": [
-            "solo-vs-couple-travel-budget", "parents-family-travel-tips-guide",
+            "solo-vs-couple-travel-budget", "overseas-trip-budget-tiers-guide",
+            "honeymoon-destinations-budget-guide", "parents-family-travel-tips-guide",
             "kids-family-travel-flight-tips-guide", "travel-hacks-hotel-flight-restaurant",
             "japan-travel-tips-2026-essentials-guide", "japan-ryokan-onsen-etiquette-budget",
             "japan-small-cities-comparison", "osaka-vs-fukuoka-comparison",
@@ -3284,6 +3304,9 @@ def prep_page(out_root: Path, base: str) -> Path:
             "name": "출발 전 준비 가이드",
             "description": "목적지와 상관없이 출발 전에 준비하는 여행 가이드 모음",
             "url": f"{base.rstrip('/')}/prep",
+            "inLanguage": "ko",
+            "dateModified": max((x["updated"] for g in groups for x in g["items"]), default=TODAY.isoformat()),
+            "isPartOf": {"@id": f"{base.rstrip('/')}/#website"},
             "hasPart": [
                 {"@type": "Article", "headline": x["navTitle"],
                  "url": f"{base.rstrip('/')}/guides/{x['slug']}.html",
@@ -3386,6 +3409,8 @@ def cities_index(out_root: Path, base: str) -> Path:
             "description": hub_specs()["indexDesc"],
             "url": f"{b}/cities/",
             "inLanguage": "ko",
+            "dateModified": max(((h.get("updated") or "") for h in hubs), default=TODAY.isoformat()),
+            "isPartOf": {"@id": f"{b}/#website"},
             "hasPart": [
                 {"@type": "WebPage", "name": f"{h['name']} 여행", "url": f"{b}/{h['slug']}"}
                 for h in hubs
@@ -4685,6 +4710,9 @@ def stays_jsonld(base: str, groups: list) -> str:
         "name": f"국내·해외 테마별 찐숙소 추천 {sum(len(h) for _, h in groups)}곳 | 트립픽",
         "description": "국내 " + "·".join(r["name"] for r, _ in groups if r.get("scope") == "kr") + f" {sum(len(h) for r, h in groups if r.get('scope') == 'kr')}곳과 해외 {len([1 for r, _ in groups if r.get('scope') != 'kr'])}개 도시 {sum(len(h) for r, h in groups if r.get('scope') != 'kr')}곳, 숙소 {sum(len(h) for _, h in groups)}곳을 트립닷컴 평점·리뷰 수·1박 최저가로 비교하고, 권역(수도권·강원·경상·전라·제주)과 테마(호캉스·오션뷰·온천·역세권·가성비·가족)로 골라 도시 가이드로 이어집니다.",
         "url": f"{b}/stays",
+        "inLanguage": "ko",
+        "dateModified": max((d for d in (_basis_date(h.get("priceBasis", "")) for _, hs in groups for h in hs)
+                              if d <= TODAY.isoformat()), default=TODAY.isoformat()),
         "isPartOf": {"@type": "WebSite", "name": "트립픽", "url": f"{b}/"},
         "mainEntity": {"@type": "ItemList", "numberOfItems": sum(len(h) for _, h in groups), "itemListElement": items},
     }
@@ -4771,6 +4799,12 @@ def guide_stays_box(g: dict) -> str:
     return ('<div class="gsb"><b class="gsb-t">이 글의 일정에 묵을 숙소</b>'
             '<div class="gsb-rows">' + "".join(rows) + "</div>"
             '<p class="gsb-note">숙소 사진·평점·가격은 트립닷컴 조회값이고, 예약은 트립닷컴 제휴 링크로 이어집니다.</p></div>')
+
+
+def _basis_date(basis: str) -> str:
+    """priceBasis 문장에서 조회 날짜(YYYY-MM-DD)만 칸다 — 구조화 데이터용."""
+    m = re.search(r"(20\d{2}-\d{2}-\d{2})", basis or "")
+    return m.group(1) if m else TODAY.isoformat()
 
 
 def stays_page(out_root: Path, base: str) -> Path:
