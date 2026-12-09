@@ -5,7 +5,7 @@
     <link>https://trippick.pages.dev/</link>
     <description>여행 코스·경비·교통·입국을 같은 기준으로 비교하는 트립픽의 새 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 09 Dec 2026 16:05:35 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:08:45 +0900</lastBuildDate>
     <atom:link href="https://trippick.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>나가사키 2박3일 — 직항 주 4회·전차 150엔</title>
@@ -85,6 +85,46 @@
       <guid isPermaLink="true">https://trippick.pages.dev/guides/jordan-amman-petra-wadi-rum-5n7d-guide</guid>
       <description>요르단 5박7일 총정리. 도착비자 40디나르·요르단패스 70/75/80, 페트라 50·55·60디나르(당일 90), 와디럼 입장 5·지프 35~50디나르, JETT 버스 10~11디나르, 페트라 바이 나이트 30디나르, 2인 430만~560만 원. 2026-12-09 확인.</description>
       <category>유럽·장거리</category>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>해외 사고·배상책임 — 경찰 신고와 청구</title>
+      <link>https://trippick.pages.dev/guides/overseas-accident-liability-police-report-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/overseas-accident-liability-police-report-guide</guid>
+      <description>해외 사고 대처 총정리. 10개국 경찰·구급 번호와 공관 긴급번호, 경찰 신고서에 꼭 들어가야 할 6항목, 여행자보험 배상책임 보장·제외(가족·렌터카·업무), 영사 조력 범위, 청구 서류와 예상 비용 2026-12-09 확인.</description>
+      <category>준비물·경비</category>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>워킹홀리데이 12개국 — 나이·쿼터·비용</title>
+      <link>https://trippick.pages.dev/guides/working-holiday-visa-countries-application-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/working-holiday-visa-countries-application-guide</guid>
+      <description>워킹홀리데이 12개국 비교. 호주 18~35세 AU$840, 캐나다 10,239명 CAD 287.75, 일본 18~25세 무료, 영국 £340+IHS. 신청 방식·자금 증빙·세금·첫 달 비용 2026-12-09 확인.</description>
+      <category>준비물·경비</category>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>호텔 포인트 무료숙박 — 5체인 계산</title>
+      <link>https://trippick.pages.dev/guides/hotel-loyalty-points-free-night-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/hotel-loyalty-points-free-night-guide</guid>
+      <description>호텔 멤버십 5체인 비교. 메리어트는 5박=4박(전 등급), 힐튼은 5박째 무료(실버 이상), IHG 4박째는 미국 카드 전용, 힐튼 2026 등급 기준(10·25·50박), 포인트 환산 계산 2026-12-09 확인.</description>
+      <category>숙소·예약</category>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>미국 B1/B2 비자 — 인터뷰·185달러</title>
+      <link>https://trippick.pages.dev/guides/us-b1b2-visa-interview-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/us-b1b2-visa-interview-guide</guid>
+      <description>미국 B1/B2 비자 총정리. MRV 185달러와 ESTA 40.62달러 차이, 인터뷰 면제는 만료 12개월 내 갱신만, DS-160·서울 대사관 준비물, 214(b) 거절 대응과 일정 역산 2026-12-09 확인.</description>
+      <category>준비물·경비</category>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>숙박세·관광세 — 일본·유럽 도시별</title>
+      <link>https://trippick.pages.dev/guides/tourist-tax-accommodation-fee-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/tourist-tax-accommodation-fee-guide</guid>
+      <description>숙박세·관광세 총정리. 교토 200~10,000엔, 오사카 200~500엔, 삿포로 300~1,000엔, 도쿄 2027년 3%, 파리 8.45유로, 발리 15만 루피아, 4박 2인 계산까지 2026-12-09 확인.</description>
+      <category>숙소·예약</category>
       <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -366,46 +406,6 @@
       <description>시차 적응 3일 플랜. 방콕 -2시간·파리 -8·런던 -9·뉴욕 -14·하와이 -19, 동쪽이 더 힘든 이유, 출발 전 30분씩 조정, 기내 수면, 도착 첫날 24시간, 귀국 후 3일. 2026-12-07. 몸의 하루 주기는 한 번에 1시간씩만 옮겨갑니다.</description>
       <category>준비물·경비</category>
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>오사카 연말연시·신정 — 참배 시간과 백화점 휴무</title>
-      <link>https://trippick.pages.dev/guides/osaka-newyear-hatsumode-hours-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/osaka-newyear-hatsumode-hours-guide</guid>
-      <description>오사카 연말연시·신정 정리. 스미요시타이샤 12/31 22시~1/1 20시·1/2~3 6~19시, 주차장 12/31~1/3 폐쇄, 사천왕사 문 24시간·1/1 8시30분 개당, 다이마루·한큐 1/1·2 휴무 1/3 초매, USJ 파티패스 16,900엔.</description>
-      <category>일본</category>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>교토 신정 참배 — 오케라마이리·청수사 혼잡</title>
-      <link>https://trippick.pages.dev/guides/kyoto-hatsumode-okera-crowd-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/kyoto-hatsumode-okera-crowd-guide</guid>
-      <description>교토 신정 참배. 야사카신사 오케라마이리 12/31 19:30~1/1 05:00·화줄 1,000엔, 청수사 1/1~3 06:00~18:00(부적 08:00부터), 혼잡 09~16시, 버스 230엔·1일권 1,100엔, 12월 일몰 16:45. 2026-12-06 확인했습니다.</description>
-      <category>일본</category>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>후쿠오카 신정 — 산샤마이리 3곳 시간표</title>
-      <link>https://trippick.pages.dev/guides/fukuoka-newyear-sansha-mairi-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/fukuoka-newyear-sansha-mairi-guide</guid>
-      <description>후쿠오카 신정 산샤마이리. 하코자키구 1/1 00:00~1/2 21:00·1/3 06:00~21:00, 구시다신사 04:00~22:00, 스미요시신사 경내 상시, 1/3 13:00 타마세세리, 지하철 임시열차 30본(전년), 하카타한큐 1/2 개시. 2026-12-06 확인.</description>
-      <category>일본</category>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>도쿄 후쿠부쿠로·초매 2027 — 매장별 날짜</title>
-      <link>https://trippick.pages.dev/guides/tokyo-fukubukuro-hatsuuri-2027-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/tokyo-fukubukuro-hatsuuri-2027-guide</guid>
-      <description>도쿄 초매 2027. 이세탄 신주쿠·니혼바시 미츠코시 1/1 휴무·1/2 10:00~18:00, 다카시마야 신주쿠 1/3 09:30~18:30, 마츠야 긴자 1/3부터, 이온몰·요도바시·비크 1/1(전년). 온라인 예약 마감·후쿠부쿠로 가격. 2026-12-06 확인했습니다.</description>
-      <category>일본</category>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>타이베이 101 카운트다운·베이터우 온천</title>
-      <link>https://trippick.pages.dev/guides/taipei-newyear-101-countdown-beitou-onsen-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/taipei-newyear-101-countdown-beitou-onsen-guide</guid>
-      <description>타이베이 연말. 101 불꽃 1/1 00:00 약 6분·무료, 시청 광장 12/31 19:00~1/1 01:00, MRT 42시간(12/31 06:00~1/1 24:00), 신이구 22시 전면 통제, 베이터우 湯屋 90분 2,500~4,200NT, 12월 13일 비.</description>
-      <category>대만·괌</category>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>

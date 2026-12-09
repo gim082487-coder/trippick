@@ -9518,6 +9518,51 @@
     "5박7일"
    ],
    "stayRegions": []
+  },
+  "overseas-accident-liability-police-report-guide": {
+   "hub": null,
+   "regions": [],
+   "tags": [
+    "여행 안전",
+    "배상책임"
+   ],
+   "stayRegions": []
+  },
+  "working-holiday-visa-countries-application-guide": {
+   "hub": null,
+   "regions": [],
+   "tags": [
+    "워킹홀리데이",
+    "장기체류"
+   ],
+   "stayRegions": []
+  },
+  "hotel-loyalty-points-free-night-guide": {
+   "hub": null,
+   "regions": [],
+   "tags": [
+    "호텔 포인트",
+    "무료숙박"
+   ],
+   "stayRegions": []
+  },
+  "us-b1b2-visa-interview-guide": {
+   "hub": null,
+   "regions": [],
+   "tags": [
+    "미국 비자",
+    "인터뷰"
+   ],
+   "stayRegions": []
+  },
+  "tourist-tax-accommodation-fee-guide": {
+   "hub": null,
+   "regions": [],
+   "tags": [
+    "숙박세",
+    "관광세"
+   ],
+   "stayRegions": []
   }
  }
 }

@@ -1221,9 +1221,23 @@ def _ad_enabled() -> bool:
 
 
 def _ad_unit(slot: str) -> str:
+    """슬롯 이름 → 광고 단위 ID.
+
+    v107: 정확한 이름(guide-top 등)이 없으면 이름 끝의 위치(-top/-mid/-bottom)로
+    analytics.json 의 positions 단위를 쓴다. 도시 허브(hub-osaka-top)와 도구 페이지
+    (tool-exchange-mid)처럼 페이지마다 이름이 늘어나는 슬롯을 같은 3개 단위로 돌려 쓰되,
+    한 페이지 안에서는 위치가 달라 단위가 겹치지 않는다.
+    """
     units = ADS_CFG.get("slots") or {}
     v = str(units.get(slot) or "").strip()
-    return v if re.fullmatch(r"[0-9]{6,}", v) else ""
+    if re.fullmatch(r"[0-9]{6,}", v):
+        return v
+    pos = ADS_CFG.get("positions") or {}
+    for key in ("top", "mid", "bottom"):
+        if slot.endswith("-" + key):
+            v = str(pos.get(key) or "").strip()
+            return v if re.fullmatch(r"[0-9]{6,}", v) else ""
+    return ""
 
 
 def ad_slot(slot: str, title: str, text: str, href: str, cta: str, kicker: str = "트립픽 추천") -> str:
@@ -1237,11 +1251,18 @@ def ad_slot(slot: str, title: str, text: str, href: str, cta: str, kicker: str =
     """
     unit = _ad_unit(slot) if _ad_enabled() else ""
     if unit:
-        # v98: 송출이 안 된 광고(미충전)는 6초 뒤 자리를 접어 빈 상자만 남지 않게 한다.
+        # v98: 송출이 안 된 광고(미충전)는 4초 뒤 자리를 접어 빈 상자만 남지 않게 한다.
         #     채워진 광고(data-ad-status="filled")는 건드리지 않는다.
-        return f'''<aside class="adslot adslot--flat adslot--live" data-ad-slot="{slot}" aria-label="광고 영역">
+        # v107: 접힌 자리에는 같은 자리의 내부 추천 배너를 대신 보여준다(도구·허브 페이지가
+        #     미충전 상태에서 CTA를 통째로 잃지 않도록). 광고가 채워지면 배너는 숨는다.
+        return f'''<aside class="adslot adslot--flat adslot--live" data-ad-slot="{slot}" aria-label="광고·추천 영역">
   <span class="adslot-tag">광고</span>
   <ins class="adsbygoogle" style="display:block" data-ad-client="{ADSENSE_CLIENT}" data-ad-slot="{unit}" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <a class="adslot-in adslot-fallback" href="{href}">
+    <span class="adslot-tag">{kicker}</span>
+    <span class="adslot-copy"><b>{title}</b><span>{text}</span></span>
+    <span class="adslot-go">{cta} →</span>
+  </a>
   <script>(window.adsbygoogle=window.adsbygoogle||[]).push({{}});</script>
   <script>(function(){{var a=document.querySelector('.adslot--live[data-ad-slot="{slot}"]');if(!a)return;setTimeout(function(){{var i=a.querySelector('ins.adsbygoogle');if(!i||!i.getAttribute('data-adsbygoogle-status'))return;if(i.getAttribute('data-ad-status')==='filled')return;a.classList.add('is-empty');a.style.minHeight='0';a.style.margin='10px 0';a.style.padding='0';i.style.display='none';}},4000);}})();</script>
 </aside>'''
@@ -1252,6 +1273,32 @@ def ad_slot(slot: str, title: str, text: str, href: str, cta: str, kicker: str =
     <span class="adslot-go">{cta} →</span>
   </a>
 </aside>'''
+
+
+TOOL_AD_COPY = {
+    "mid": (
+        "이 페이지 계산, 내 날짜로 다시 해보기",
+        "인원·지역·스타일을 넣으면 항공·숙소·투어·eSIM 총액을 A/B/C안으로 보여줍니다.",
+        "index.html#planner",
+        "예산 계산기",
+    ),
+    "bottom": (
+        "숙소·항공은 도시별 최저가로",
+        "트립닷컴 파트너스 링크로 도시 35곳 숙소와 항공 노선을 같은 기준으로 비교합니다.",
+        "index.html#tripcom",
+        "숙소·항공 보기",
+    ),
+}
+
+
+def tool_ad(kind: str, pos: str) -> str:
+    """v107: 도구 페이지(환율·수하물·패스·체크리스트·쿠폰·캘린더·찐숙소·준비 허브) 광고 슬롯.
+
+    본문을 가리지 않는 자리(주요 표·계산기 뒤, FAQ 앞)에 넣고, 슬롯 이름을
+    `tool-<kind>-<pos>` 로 두어 페이지 안에서 단위가 겹치지 않게 한다.
+    """
+    title, text, href, cta = TOOL_AD_COPY[pos]
+    return ad_slot(f"tool-{kind}-{pos}", title, text, href, cta)
 
 
 def inject_mid_ad(body_html: str, slot_html: str) -> str:
@@ -2666,7 +2713,7 @@ def tool_read_next(kind: str) -> str:
         cta_html = (
             f'<div class="pg-cta"><div><b>{esc(cta[0])}</b><p>{esc(cta[1])}</p></div>'
             f'<div class="btns"><a class="buy" href="{esc(cta[2])}" target="_blank" rel="noopener sponsored">{esc(cta[3])} →</a>'
-            f'<a class="line" href="guides/index.html">가이드 404편 보기</a></div></div>'
+            f'<a class="line" href="guides/index.html">가이드 {len(GUIDES_LIST)}편 보기</a></div></div>'
         )
     return f"""
 <div class="pg-body">
@@ -3439,6 +3486,7 @@ def prep_page(out_root: Path, base: str) -> Path:
 {share_row('page')}
     <nav class="hub-jump" aria-label="이 페이지 목차">{jump}</nav>
 {tools}
+{tool_ad("prep", "mid")}
 {''.join(sections)}
 {ad_slot("prep-bottom", "내 날짜·예산으로 한 번에 계산", "지역·인원·스타일을 넣으면 항공·숙소·투어·eSIM 총액을 A/B/C안으로 보여줍니다.", "index.html#planner", "예산 계산기")}
 
@@ -3670,7 +3718,8 @@ def exchange_page(out_root: Path, base: str) -> Path:
         faq,
         [("트립픽", ""), ("환율·면세 계산기", None)],
     )
-    body = body + tool_read_next("exchange")
+    body = body.replace("<!-- @AD_MID -->", tool_ad("exchange", "mid"))
+    body = body + tool_ad("exchange", "bottom") + tool_read_next("exchange")
     return page(
         out_root,
         "exchange.html",
@@ -3789,7 +3838,8 @@ def baggage_page(out_root: Path, base: str) -> Path:
         faq,
         [("트립픽", ""), ("항공사 수하물 규정", None)],
     )
-    body = body + tool_read_next("baggage")
+    body = body.replace("<!-- @AD_MID -->", tool_ad("baggage", "mid"))
+    body = body + tool_ad("baggage", "bottom") + tool_read_next("baggage")
     return page(
         out_root,
         "baggage.html",
@@ -3982,7 +4032,8 @@ def passes_page(out_root: Path, base: str) -> Path:
         faq,
         [("트립픽", ""), ("교통패스 본전 계산기", None)],
     )
-    body = body + tool_read_next("passes")
+    body = body.replace("<!-- @AD_MID -->", tool_ad("passes", "mid"))
+    body = body + tool_ad("passes", "bottom") + tool_read_next("passes")
     return page(
         out_root,
         "passes.html",
@@ -4396,7 +4447,8 @@ def calendar_page(out_root: Path, base: str) -> Path:
         faq,
         [("트립픽", ""), ("월별 시즌 캘린더", None)],
     )
-    body = body + tool_read_next("calendar")
+    body = body.replace("<!-- @AD_MID -->", tool_ad("calendar", "mid"))
+    body = body + tool_ad("calendar", "bottom") + tool_read_next("calendar")
     return page(
         out_root,
         "calendar.html",
@@ -5097,6 +5149,7 @@ def stays_page(out_root: Path, base: str) -> Path:
       <button type="button" id="sfReset">필터 초기화</button>
     </div>
 
+    {tool_ad("stays", "mid")}
     <h2 class="sr-h2">테마로 바로 보기</h2>
     <div class="th-grid" aria-label="테마 바로가기">
       {theme_cards}
@@ -5140,7 +5193,7 @@ def stays_page(out_root: Path, base: str) -> Path:
 {compare_shell()}
 {stays_compare_json()}"""
 
-    body = body + tool_read_next("stays")
+    body = body + tool_ad("stays", "bottom") + tool_read_next("stays")
     return page(
         out_root,
         "stays.html",
@@ -5923,13 +5976,14 @@ def checklist_page(out_root: Path, base: str) -> Path:
     </div>
     <p class="snote">수수료는 2026-11-20 기준이며 정부 요금은 예고 없이 바뀝니다. 결제·출국 직전에 각 공식 사이트에서 다시 확인하세요. 자세한 서류 설명과 신청 링크는 <a href="index.html#checklist">홈 출국 준비 체크리스트</a>에 있습니다.</p>
 
+    {tool_ad("checklist", "mid")}
     <h2 class="sr-h2">여행 준비 자주 묻는 질문</h2>
     <div class="fqlist">{faq_html}</div>
 {share_row('page')}
   </div>
 </div>"""
 
-    body = body + tool_read_next("checklist")
+    body = body + tool_ad("checklist", "bottom") + tool_read_next("checklist")
     return page(
         out_root,
         "checklist.html",
@@ -6840,6 +6894,7 @@ def coupons_page(out_root: Path, base: str) -> Path:
 
         {''.join(sections)}
 
+        {tool_ad("coupons", "mid")}
         <h2 id="rules">쓰기 전에 확인할 것</h2>
         <ul>
           <li><b>결제 화면 금액이 기준</b> — 코드·쿠폰을 넣고 할인 줄이 생겼는지, 최종 결제액이 줄었는지 확인한 뒤 결제하세요.</li>
@@ -7013,7 +7068,7 @@ def coupons_page(out_root: Path, base: str) -> Path:
 })();
 </script>"""
 
-    body = body + tool_read_next("coupons")
+    body = body + tool_ad("coupons", "bottom") + tool_read_next("coupons")
     return page(
         out_root,
         "coupons.html",

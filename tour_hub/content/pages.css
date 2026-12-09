@@ -1747,6 +1747,9 @@ a.gsb-go:hover{border-color:var(--blue);text-decoration:none}
 .adslot.adslot--live.is-empty{min-height:0;margin:10px 0;padding:0}
 .adslot.adslot--live.is-empty .adslot-tag{display:none}
 .adslot.adslot--live.is-empty ins.adsbygoogle{display:none}
+/* v107: 광고 미충전 시 자리를 접고 같은 자리의 내부 추천 배너를 대신 보여준다 */
+.adslot--live .adslot-in.adslot-fallback{display:none}
+.adslot.adslot--live.is-empty .adslot-in.adslot-fallback{display:flex}
 @media(max-width:620px){
   .adslot.adslot--live{min-height:280px;padding:4px 0;margin:22px 0}
 }

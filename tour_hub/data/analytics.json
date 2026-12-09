@@ -9,12 +9,17 @@
  "adsense": {
   "enabled": true,
   "client": "ca-pub-9563082990728787",
-  "note": "v98(2026-12-07): 애드센스 콘솔에서 광고 단위 3개를 만들어 슬롯 ID를 채우고 enabled 를 true 로 켰습니다. 가이드 상단·본문 중간·하단에 <ins class=\"adsbygoogle\"> 가 들어가고, .adslot--live 로 최소 높이를 예약해 CLS 0 을 유지합니다. ads.txt 는 배포본 루트에 있습니다.",
+  "note": "v98(2026-12-07): 애드센스 콘솔에서 광고 단위 3개를 만들어 슬롯 ID를 채우고 enabled 를 true 로 켰습니다. 가이드 상단·본문 중간·하단에 <ins class=\"adsbygoogle\"> 가 들어가고, .adslot--live 로 최소 높이를 예약해 CLS 0 을 유지합니다. v107(2026-12-09): 같은 3개 단위를 도구 페이지(/exchange·/baggage·/passes·/checklist·/coupons·/calendar·/stays·/prep)와 도시 허브 35곳에도 배치합니다. 슬롯 이름이 -top/-mid/-bottom 으로 끝나면 아래 positions 의 단위를 씁니다(한 페이지에 같은 단위가 두 번 들어가지 않도록 위치별로 다른 단위).",
   "slots": {
    "guide-top": "3576261731",
    "guide-mid": "6036125309",
    "guide-bottom": "8118141970"
   },
-  "checked": "2026-12-07"
+  "positions": {
+   "top": "3576261731",
+   "mid": "6036125309",
+   "bottom": "8118141970"
+  },
+  "checked": "2026-12-09"
  }
 }
