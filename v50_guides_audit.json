@@ -21,7 +21,7 @@
   "aff": 13,
   "per": 372,
   "h2": 15,
-  "indeg": 11
+  "indeg": 10
  },
  {
   "file": "airline-special-meal-request-guide.html",
@@ -69,7 +69,7 @@
   "aff": 12,
   "per": 593,
   "h2": 11,
-  "indeg": 51
+  "indeg": 49
  },
  {
   "file": "airport-checkin-customs-guide.html",
@@ -81,7 +81,7 @@
   "aff": 10,
   "per": 525,
   "h2": 9,
-  "indeg": 36
+  "indeg": 35
  },
  {
   "file": "airport-lounge-card-guide.html",
@@ -441,7 +441,7 @@
   "aff": 13,
   "per": 406,
   "h2": 10,
-  "indeg": 8
+  "indeg": 7
  },
  {
   "file": "busan-yacht.html",
@@ -466,6 +466,18 @@
   "per": 432,
   "h2": 10,
   "indeg": 9
+ },
+ {
+  "file": "cancun-all-inclusive-isla-mujeres-5n7d-guide.html",
+  "slug": "cancun-all-inclusive-isla-mujeres-5n7d-guide",
+  "title": "칸쿤 5박7일 2026 — 올인클루시브 1박 $405·이슬라 무헤레스 페리 798페소 | 트립픽",
+  "h1": "칸쿤 5박 7일, 1박 $405 에 올인클루시브",
+  "desc": "칸쿤 5박7일 총정리. 직항 없음·경유 포함 평균 19시간, ADO 호텔존 170페소, R1 12~15페소, 치첸이차 697페소, 이슬라 무헤레스 페리 798페소, 올인클루시브 1박 2인 $405, 방문세 293페소, 2인 570만~810만 원. 2026-12-09 확인.",
+  "chars": 6408,
+  "aff": 11,
+  "per": 583,
+  "h2": 11,
+  "indeg": 16
  },
  {
   "file": "cebu-3n4d-course.html",
@@ -621,7 +633,7 @@
   "aff": 13,
   "per": 365,
   "h2": 6,
-  "indeg": 38
+  "indeg": 37
  },
  {
   "file": "da-nang-hoian-grab-vs-charter-car-price-guide.html",
@@ -753,7 +765,7 @@
   "aff": 14,
   "per": 304,
   "h2": 8,
-  "indeg": 9
+  "indeg": 12
  },
  {
   "file": "dubrovnik-split-plitvice-croatia-course.html",
@@ -801,7 +813,7 @@
   "aff": 10,
   "per": 454,
   "h2": 10,
-  "indeg": 7
+  "indeg": 15
  },
  {
   "file": "entry-immigration-guide.html",
@@ -813,7 +825,7 @@
   "aff": 9,
   "per": 798,
   "h2": 12,
-  "indeg": 76
+  "indeg": 77
  },
  {
   "file": "esim-roaming-insurance-guide.html",
@@ -861,7 +873,7 @@
   "aff": 9,
   "per": 425,
   "h2": 8,
-  "indeg": 51
+  "indeg": 49
  },
  {
   "file": "europe-night-train-ryanair-guide.html",
@@ -885,7 +897,7 @@
   "aff": 13,
   "per": 437,
   "h2": 8,
-  "indeg": 32
+  "indeg": 31
  },
  {
   "file": "europe-shopping-tax-refund.html",
@@ -921,7 +933,7 @@
   "aff": 13,
   "per": 431,
   "h2": 8,
-  "indeg": 46
+  "indeg": 45
  },
  {
   "file": "eurostar-paris-london-ticket-guide.html",
@@ -1161,7 +1173,7 @@
   "aff": 12,
   "per": 490,
   "h2": 8,
-  "indeg": 14
+  "indeg": 16
  },
  {
   "file": "guam-dolphin-watching-underwater-world-guide.html",
@@ -1209,7 +1221,7 @@
   "aff": 26,
   "per": 285,
   "h2": 11,
-  "indeg": 17
+  "indeg": 14
  },
  {
   "file": "gunsan-seonyudo-1n2d-guide.html",
@@ -1269,7 +1281,7 @@
   "aff": 12,
   "per": 481,
   "h2": 9,
-  "indeg": 12
+  "indeg": 11
  },
  {
   "file": "hawaii-guam-travel-tips-resort-fee-guide.html",
@@ -1281,7 +1293,7 @@
   "aff": 12,
   "per": 410,
   "h2": 13,
-  "indeg": 18
+  "indeg": 17
  },
  {
   "file": "hawaii-hyatt-vs-sheraton.html",
@@ -1317,7 +1329,7 @@
   "aff": 17,
   "per": 353,
   "h2": 9,
-  "indeg": 14
+  "indeg": 16
  },
  {
   "file": "hiroshima-miyajima-2n3d-guide.html",
@@ -1365,7 +1377,7 @@
   "aff": 10,
   "per": 502,
   "h2": 12,
-  "indeg": 14
+  "indeg": 12
  },
  {
   "file": "hongkong-airport-express-ael-vs-bus-guide.html",
@@ -1560,6 +1572,18 @@
   "indeg": 9
  },
  {
+  "file": "india-golden-triangle-delhi-agra-jaipur-5n7d-guide.html",
+  "slug": "india-golden-triangle-delhi-agra-jaipur-5n7d-guide",
+  "title": "인도 골든트라이앵글 5박7일 2026 — 타지마할 1,100루피·e비자 $25 | 트립픽",
+  "h1": "인도 골든트라이앵글 5박 7일, 타지마할 1,100루피",
+  "desc": "인도 골든트라이앵글 5박7일. 인천–델리 직항 8시간 45분, e비자 30일 $25(+3%), 공항철도 64루피, 타지마할 1,100+200루피(금 휴관), 아그라포트 650, 암베르 1,000·하와마할 600루피, 2인 350만~480만 원. 2026-12-09 확인.",
+  "chars": 5144,
+  "aff": 10,
+  "per": 514,
+  "h2": 11,
+  "indeg": 13
+ },
+ {
   "file": "international-driving-permit-guide.html",
   "slug": "international-driving-permit-guide",
   "title": "국제운전면허증 9,000원·유효기간 1년 — 발급·영문면허 총정리 | 트립픽",
@@ -1593,7 +1617,7 @@
   "aff": 10,
   "per": 326,
   "h2": 8,
-  "indeg": 20
+  "indeg": 21
  },
  {
   "file": "italy-florence-uffizi-duomo-ticket-guide.html",
@@ -2025,7 +2049,19 @@
   "aff": 10,
   "per": 501,
   "h2": 13,
-  "indeg": 8
+  "indeg": 10
+ },
+ {
+  "file": "jordan-amman-petra-wadi-rum-5n7d-guide.html",
+  "slug": "jordan-amman-petra-wadi-rum-5n7d-guide",
+  "title": "요르단 5박7일 2026 — 요르단패스 70디나르·페트라 50디나르 | 트립픽",
+  "h1": "요르단 5박 7일, 패스 70디나르 로 페트라까지",
+  "desc": "요르단 5박7일 총정리. 도착비자 40디나르·요르단패스 70/75/80, 페트라 50·55·60디나르(당일 90), 와디럼 입장 5·지프 35~50디나르, JETT 버스 10~11디나르, 페트라 바이 나이트 30디나르, 2인 430만~560만 원. 2026-12-09 확인.",
+  "chars": 5395,
+  "aff": 11,
+  "per": 490,
+  "h2": 12,
+  "indeg": 17
  },
  {
   "file": "kanazawa-shirakawago-toyama-alpine-course.html",
@@ -2145,7 +2181,7 @@
   "aff": 9,
   "per": 503,
   "h2": 6,
-  "indeg": 10
+  "indeg": 9
  },
  {
   "file": "kota-kinabalu-3n4d-course.html",
@@ -2397,7 +2433,7 @@
   "aff": 10,
   "per": 532,
   "h2": 14,
-  "indeg": 9
+  "indeg": 8
  },
  {
   "file": "luang-prabang-4n5d-guide.html",
@@ -2409,7 +2445,7 @@
   "aff": 10,
   "per": 619,
   "h2": 16,
-  "indeg": 7
+  "indeg": 5
  },
  {
   "file": "luggage-size-weight-airline-guide.html",
@@ -2541,7 +2577,19 @@
   "aff": 10,
   "per": 494,
   "h2": 11,
-  "indeg": 15
+  "indeg": 14
+ },
+ {
+  "file": "morocco-marrakech-fes-sahara-6n8d-guide.html",
+  "slug": "morocco-marrakech-fes-sahara-6n8d-guide",
+  "title": "모로코 6박8일 2026 — 사하라 3일 €70·마라케시–페즈 기차 260디람 | 트립픽",
+  "h1": "모로코 6박 8일, 사하라 3일 €70 부터",
+  "desc": "모로코 6박8일 총정리. 90일 무비자, 인천–카사블랑카 20시간 30분(경유), ONCF 카사블랑카–마라케시 120~160디람, 마라케시–페즈 260디람, 사하라 3일 €70~120, 마조렐 170디람, 2인 400만~550만 원. 2026-12-09 확인.",
+  "chars": 5506,
+  "aff": 10,
+  "per": 551,
+  "h2": 10,
+  "indeg": 13
  },
  {
   "file": "munich-neuschwanstein-salzburg-course.html",
@@ -2561,9 +2609,9 @@
   "title": "나가사키 2박3일 2026 — 직항 주 4회·전차 150엔·군함도 4,700엔·글러버 1,300엔 | 트립픽",
   "h1": "나가사키 2박 3일, 전차 150엔 으로 군함도까지",
   "desc": "나가사키 2박3일. 직항 주 4회·1시간 30분, 공항버스 1,400엔, 전차 150엔·1일권 600엔, 군함도 4,700+650엔, 글러버 1,300·로프웨이 1,900·데지마 1,100·원폭 200엔, 2인 130만~174만 원. 2026-12-09 확인.",
-  "chars": 5652,
+  "chars": 5664,
   "aff": 12,
-  "per": 471,
+  "per": 472,
   "h2": 10,
   "indeg": 14
  },
@@ -2625,7 +2673,7 @@
   "aff": 10,
   "per": 466,
   "h2": 6,
-  "indeg": 13
+  "indeg": 15
  },
  {
   "file": "newyork-summit-edge-top-of-the-rock-guide.html",
@@ -2985,7 +3033,7 @@
   "aff": 10,
   "per": 568,
   "h2": 9,
-  "indeg": 39
+  "indeg": 38
  },
  {
   "file": "osaka-namba-umeda-shopping-taxfree.html",
@@ -3081,7 +3129,7 @@
   "aff": 12,
   "per": 412,
   "h2": 15,
-  "indeg": 15
+  "indeg": 16
  },
  {
   "file": "overseas-card-payment-exchange-rate-guide.html",
@@ -3105,7 +3153,7 @@
   "aff": 12,
   "per": 410,
   "h2": 11,
-  "indeg": 16
+  "indeg": 15
  },
  {
   "file": "overseas-roaming-esim-install-troubleshooting.html",
@@ -3117,7 +3165,7 @@
   "aff": 11,
   "per": 472,
   "h2": 9,
-  "indeg": 29
+  "indeg": 28
  },
  {
   "file": "overseas-sick-hospital-insurance-claim.html",
@@ -3141,7 +3189,7 @@
   "aff": 10,
   "per": 490,
   "h2": 13,
-  "indeg": 14
+  "indeg": 15
  },
  {
   "file": "packing-powerbank-liquid.html",
@@ -3189,7 +3237,7 @@
   "aff": 12,
   "per": 443,
   "h2": 10,
-  "indeg": 11
+  "indeg": 10
  },
  {
   "file": "paris-4n5d-budget.html",
@@ -3357,7 +3405,19 @@
   "aff": 11,
   "per": 452,
   "h2": 11,
-  "indeg": 9
+  "indeg": 8
+ },
+ {
+  "file": "peru-lima-cusco-machu-picchu-5n7d-guide.html",
+  "slug": "peru-lima-cusco-machu-picchu-5n7d-guide",
+  "title": "페루 5박7일 2026 — 마추픽추 152솔·기차 $62·쿠스코 관광권 130솔 | 트립픽",
+  "h1": "페루 5박 7일, 마추픽추 152솔",
+  "desc": "페루 5박7일 총정리. 직항 없음·최단 21시간 40분(LAX), 리마 공항버스 20솔, 마추픽추 152솔+보전료 11솔(2026-11-14~12-31 면제), 기차 $62, 버스 $24, 쿠스코 관광권 130솔, 2인 570만~770만 원. 2026-12-09 확인.",
+  "chars": 5165,
+  "aff": 10,
+  "per": 516,
+  "h2": 10,
+  "indeg": 12
  },
  {
   "file": "phu-quoc-3n4d-4n5d-course.html",
@@ -3477,7 +3537,7 @@
   "aff": 10,
   "per": 405,
   "h2": 7,
-  "indeg": 9
+  "indeg": 8
  },
  {
   "file": "sapporo-biei-winter.html",
@@ -3753,7 +3813,7 @@
   "aff": 12,
   "per": 407,
   "h2": 9,
-  "indeg": 14
+  "indeg": 13
  },
  {
   "file": "singapore-sentosa-skyline-luge-cable-car-guide.html",
@@ -3825,7 +3885,7 @@
   "aff": 15,
   "per": 398,
   "h2": 8,
-  "indeg": 12
+  "indeg": 11
  },
  {
   "file": "southeast-asia-gift-list.html",
@@ -3849,7 +3909,7 @@
   "aff": 9,
   "per": 534,
   "h2": 6,
-  "indeg": 11
+  "indeg": 10
  },
  {
   "file": "southeast-asia-rental-car-license-guide.html",
@@ -3873,7 +3933,7 @@
   "aff": 10,
   "per": 424,
   "h2": 12,
-  "indeg": 9
+  "indeg": 11
  },
  {
   "file": "spain-barcelona-madrid.html",
@@ -3909,7 +3969,7 @@
   "aff": 12,
   "per": 405,
   "h2": 11,
-  "indeg": 13
+  "indeg": 12
  },
  {
   "file": "spring-travel-destinations.html",
@@ -4569,7 +4629,7 @@
   "aff": 9,
   "per": 449,
   "h2": 8,
-  "indeg": 19
+  "indeg": 18
  },
  {
   "file": "travel-packing-minimalist-checklist-guide.html",
@@ -4581,7 +4641,7 @@
   "aff": 13,
   "per": 369,
   "h2": 15,
-  "indeg": 13
+  "indeg": 12
  },
  {
   "file": "turkey-istanbul-cappadocia-guide.html",
@@ -4593,7 +4653,7 @@
   "aff": 14,
   "per": 370,
   "h2": 6,
-  "indeg": 8
+  "indeg": 11
  },
  {
   "file": "uk-eta-application-guide.html",
@@ -4641,7 +4701,7 @@
   "aff": 9,
   "per": 487,
   "h2": 7,
-  "indeg": 20
+  "indeg": 21
  },
  {
   "file": "us-west-4canyons.html",
@@ -4677,7 +4737,7 @@
   "aff": 12,
   "per": 402,
   "h2": 9,
-  "indeg": 6
+  "indeg": 4
  },
  {
   "file": "usj-express-pass.html",
@@ -4701,7 +4761,7 @@
   "aff": 12,
   "per": 447,
   "h2": 12,
-  "indeg": 19
+  "indeg": 14
  },
  {
   "file": "vancouver-victoria-4n5d-course-guide.html",
@@ -4833,7 +4893,7 @@
   "aff": 9,
   "per": 465,
   "h2": 7,
-  "indeg": 34
+  "indeg": 35
  },
  {
   "file": "visit-japan-web-guide.html",

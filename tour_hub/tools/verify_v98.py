@@ -6,11 +6,11 @@
     python3 tools/verify_v98.py
 
 검사 항목
- 1. 규모 — 가이드 379 · 허브 35 · 사이트맵 431 · sitemap-guides 415 · HTML 434 · 검색 색인 593
+ 1. 규모 — 가이드 379 · 허브 35 · 사이트맵 431 · sitemap-guides 420 · HTML 434 · 검색 색인 593
  2. 신규 5편 — 본문 4,000자+ · 표 15+ · FAQ 5 · related 4+ · 히어로/OG/WebP · /prep 링크
  3. 본문 제휴 — 5편 각 8건+ · rel=sponsored/target=_blank 누락 0(사이트 전체)
  4. 애드센스 — enabled=true · 슬롯 3개 ID · 가이드마다 ins 3개(상단·중단·하단) · adslot--live · ads.txt
- 5. 표기 — 홈·/guides/ 379편 · /prep 159편
+ 5. 표기 — 홈·/guides/ 379편 · /prep 164편
 """
 from __future__ import annotations
 
@@ -61,15 +61,15 @@ by = {g["slug"]: g for g in guides}
 hubs = load("city_hubs.json")["cities"]
 
 print("[1] 규모")
-check(len(guides) == 414, f"가이드 {len(guides)}편 (기대 414)")
+check(len(guides) == 419, f"가이드 {len(guides)}편 (기대 419)")
 check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳 (기대 35)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 467 and len(set(locs)) == 467, f"sitemap {len(locs)} URL (기대 467, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 415, "sitemap-guides 415")
-check(len(list(OUT.rglob("*.html"))) == 470, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 470)")
+check(len(locs) == 472 and len(set(locs)) == 472, f"sitemap {len(locs)} URL (기대 472, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 420, "sitemap-guides 420")
+check(len(list(OUT.rglob("*.html"))) == 475, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 475)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 628 and c["가이드"] == 414 and c["도시"] == 35,
+check(len(idx) == 633 and c["가이드"] == 419 and c["도시"] == 35,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
 
 print("[2] 신규 고단가 5편")
@@ -129,7 +129,7 @@ for p in (OUT / "guides").glob("*.html"):
     if sorted(ins) != sorted(SLOTS.values()) or html.count('<ins class="adsbygoogle"') != 3:
         missing.append(p.name)
 check(not missing, f"가이드 3슬롯 렌더 누락 {len(missing)}편 {missing[:3]}")
-check(len([p for p in (OUT / "guides").glob("*.html") if p.name != "index.html"]) == 414,
+check(len([p for p in (OUT / "guides").glob("*.html") if p.name != "index.html"]) == 419,
       "가이드 HTML 379개")
 sample = read(OUT / "guides" / f"{NEW[0]}.html")
 order = [sample.find(f'data-ad-slot="{u}"') for u in (SLOTS["guide-top"], SLOTS["guide-mid"], SLOTS["guide-bottom"])]
@@ -151,12 +151,12 @@ for slug in NEW:
     check(og.size == (1200, 630), f"{slug} OG {og.size}")
 
 print("[6] 표기")
-check(len(re.findall(r'class="prep-item"', prep)) == 159, "/prep 159편")
+check(len(re.findall(r'class="prep-item"', prep)) == 164, "/prep 164편")
 home = read(OUT / "index.html")
-check("가이드 414편" in home, "홈 가이드 414편 표기")
+check("가이드 419편" in home, "홈 가이드 419편 표기")
 gi = read(OUT / "guides" / "index.html")
-check("414편" in gi, "/guides/ 379편 표기")
-check(len([x for x in read(OUT / "sitemap.xml").split("<url>")[1:]]) == 467, "사이트맵 url 블록 431")
+check("419편" in gi, "/guides/ 379편 표기")
+check(len([x for x in read(OUT / "sitemap.xml").split("<url>")[1:]]) == 472, "사이트맵 url 블록 431")
 
 print()
 if fails:

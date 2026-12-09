@@ -53,7 +53,7 @@ tours = load("tours.json")
 extra = load("guide_extra.json")["guides"]
 
 print("[1] 규모")
-check(len(guides) == 414, f"가이드 {len(guides)}편 (기대 414)")
+check(len(guides) == 419, f"가이드 {len(guides)}편 (기대 419)")
 check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳")
 check(len(tours["tours"]) == 179 and len(tours["cities"]) == 47,
       f"제휴 상품 {len(tours['tours'])}건 · 도시 {len(tours['cities'])}곳 (기대 179·47)")
@@ -61,13 +61,13 @@ check(len(tours["tours"]) == 179 and len(tours["cities"]) == 47,
 print("[2] 사이트맵 271")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 467, f"sitemap {len(locs)} URL (기대 467, 중복 0)")
+check(len(locs) == 472, f"sitemap {len(locs)} URL (기대 472, 중복 0)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 idx = ET.fromstring(read(OUT / "sitemap-index.xml"))
 parts = [e.text for e in idx.findall("sm:sitemap/sm:loc", NS)]
 tot = sum(len(re.findall(r"<loc>", read(OUT / p.rsplit("/", 1)[-1]))) for p in parts)
-check(len(parts) == 3 and tot == 467, f"sitemap-index {len(parts)}분할 합계 {tot}")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 415, "sitemap-guides 415")
+check(len(parts) == 3 and tot == 472, f"sitemap-index {len(parts)}분할 합계 {tot}")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 420, "sitemap-guides 420")
 
 print("[3] 신규 6편")
 NEW = {
@@ -167,12 +167,12 @@ for slug in NEW:
 
 print("[6] 표기")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("414편" in gi, "/guides/ 364편 표기")
+check("419편" in gi, "/guides/ 364편 표기")
 idx_items = json.loads(read(OUT / "search_index.json"))["items"]
 counts: dict = {}
 for it in idx_items:
     counts[it["k"]] = counts.get(it["k"], 0) + 1
-check(counts.get("guide") == 414, f"검색 색인 가이드 {counts.get('guide')}건")
+check(counts.get("guide") == 419, f"검색 색인 가이드 {counts.get('guide')}건")
 home = read(OUT / "index.html")
 check(len(re.findall(r'<article class="pcard', home)) == 179, f"홈 상품 카드 {len(re.findall(r'<article class=\"pcard', home))}장 (기대 179)")
 check(all(x["id"] in home for x in new), "신규 상품 41건 홈 카드 노출")

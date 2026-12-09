@@ -9463,6 +9463,61 @@
     "준비"
    ],
    "stayRegions": []
+  },
+  "cancun-all-inclusive-isla-mujeres-5n7d-guide": {
+   "hub": null,
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "올인클루시브",
+    "5박7일"
+   ],
+   "stayRegions": []
+  },
+  "morocco-marrakech-fes-sahara-6n8d-guide": {
+   "hub": null,
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "사하라",
+    "6박8일"
+   ],
+   "stayRegions": []
+  },
+  "peru-lima-cusco-machu-picchu-5n7d-guide": {
+   "hub": null,
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "마추픽추",
+    "5박7일"
+   ],
+   "stayRegions": []
+  },
+  "india-golden-triangle-delhi-agra-jaipur-5n7d-guide": {
+   "hub": null,
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "골든트라이앵글",
+    "5박7일"
+   ],
+   "stayRegions": []
+  },
+  "jordan-amman-petra-wadi-rum-5n7d-guide": {
+   "hub": null,
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "페트라",
+    "5박7일"
+   ],
+   "stayRegions": []
   }
  }
 }
