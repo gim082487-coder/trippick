@@ -1,0 +1,156 @@
+[
+ {
+  "slug": "cancun-all-inclusive-isla-mujeres-5n7d-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "broken": 0,
+  "ins": 4,
+  "errors": [],
+  "h1": "칸쿤 5박 7일, 1박 $405에 올인클루시브",
+  "ok": true
+ },
+ {
+  "slug": "morocco-marrakech-fes-sahara-6n8d-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "broken": 0,
+  "ins": 4,
+  "errors": [],
+  "h1": "모로코 6박 8일, 사하라 3일 €70부터",
+  "ok": true
+ },
+ {
+  "slug": "peru-lima-cusco-machu-picchu-5n7d-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "broken": 0,
+  "ins": 4,
+  "errors": [],
+  "h1": "페루 5박 7일, 마추픽추 152솔",
+  "ok": true
+ },
+ {
+  "slug": "india-golden-triangle-delhi-agra-jaipur-5n7d-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "broken": 0,
+  "ins": 4,
+  "errors": [],
+  "h1": "인도 골든트라이앵글 5박 7일, 타지마할 1,100루피",
+  "ok": true
+ },
+ {
+  "slug": "jordan-amman-petra-wadi-rum-5n7d-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "broken": 0,
+  "ins": 4,
+  "errors": [],
+  "h1": "요르단 5박 7일, 패스 70디나르로 페트라까지",
+  "ok": true
+ },
+ {
+  "slug": "cancun-all-inclusive-isla-mujeres-5n7d-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "broken": 0,
+  "ins": 4,
+  "errors": [],
+  "h1": "칸쿤 5박 7일, 1박 $405에 올인클루시브",
+  "ok": true
+ },
+ {
+  "slug": "morocco-marrakech-fes-sahara-6n8d-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "broken": 0,
+  "ins": 4,
+  "errors": [],
+  "h1": "모로코 6박 8일, 사하라 3일 €70부터",
+  "ok": true
+ },
+ {
+  "slug": "peru-lima-cusco-machu-picchu-5n7d-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "broken": 0,
+  "ins": 4,
+  "errors": [],
+  "h1": "페루 5박 7일, 마추픽추 152솔",
+  "ok": true
+ },
+ {
+  "slug": "india-golden-triangle-delhi-agra-jaipur-5n7d-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "broken": 0,
+  "ins": 4,
+  "errors": [],
+  "h1": "인도 골든트라이앵글 5박 7일, 타지마할 1,100루피",
+  "ok": true
+ },
+ {
+  "slug": "jordan-amman-petra-wadi-rum-5n7d-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "broken": 0,
+  "ins": 4,
+  "errors": [],
+  "h1": "요르단 5박 7일, 패스 70디나르로 페트라까지",
+  "ok": true
+ },
+ {
+  "page": "guides_index",
+  "shows_419": true
+ }
+]
