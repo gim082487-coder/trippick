@@ -9406,6 +9406,63 @@
    "stayRegions": [
     "seoul"
    ]
+  },
+  "nagasaki-2n3d-tram-hashima-guide": {
+   "hub": null,
+   "regions": [
+    "jp"
+   ],
+   "tags": [
+    "2박3일",
+    "온천"
+   ],
+   "stayRegions": []
+  },
+  "ishigaki-miyakojima-4n5d-guide": {
+   "hub": null,
+   "regions": [
+    "jp"
+   ],
+   "tags": [
+    "섬",
+    "4박5일"
+   ],
+   "stayRegions": [
+    "okinawa"
+   ]
+  },
+  "uzbekistan-tashkent-samarkand-bukhara-5n6d-guide": {
+   "hub": null,
+   "regions": [
+    "etc"
+   ],
+   "tags": [
+    "중앙아시아",
+    "5박6일"
+   ],
+   "stayRegions": []
+  },
+  "nordic-copenhagen-stockholm-6n8d-guide": {
+   "hub": null,
+   "regions": [
+    "etc"
+   ],
+   "tags": [
+    "북유럽",
+    "6박8일"
+   ],
+   "stayRegions": []
+  },
+  "overseas-rental-car-deposit-insurance-guide": {
+   "hub": null,
+   "regions": [
+    "etc"
+   ],
+   "tags": [
+    "렌터카",
+    "준비"
+   ],
+   "stayRegions": []
   }
  }
 }
