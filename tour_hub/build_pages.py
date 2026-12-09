@@ -1264,7 +1264,7 @@ def ad_slot(slot: str, title: str, text: str, href: str, cta: str, kicker: str =
     <span class="adslot-go">{cta} →</span>
   </a>
   <script>(window.adsbygoogle=window.adsbygoogle||[]).push({{}});</script>
-  <script>(function(){{var a=document.querySelector('.adslot--live[data-ad-slot="{slot}"]');if(!a)return;setTimeout(function(){{var i=a.querySelector('ins.adsbygoogle');if(!i||!i.getAttribute('data-adsbygoogle-status'))return;if(i.getAttribute('data-ad-status')==='filled')return;a.classList.add('is-empty');a.style.minHeight='0';a.style.margin='10px 0';a.style.padding='0';i.style.display='none';}},4000);}})();</script>
+  <script>(function(){{var a=document.querySelector('.adslot--live[data-ad-slot="{slot}"]');if(!a)return;var n=0,t=setInterval(function(){{var i=a.querySelector('ins.adsbygoogle');if(!i){{clearInterval(t);return;}}var s=i.getAttribute('data-ad-status');if(s==='filled'){{clearInterval(t);return;}}if(s==='unfilled'||++n>=13){{clearInterval(t);a.classList.add('is-empty');a.style.minHeight='0';a.style.margin='10px 0';a.style.padding='0';i.style.display='none';}}}},300);}})();</script>
 </aside>'''
     return f'''<aside class="adslot adslot--flat" data-ad-slot="{slot}" aria-label="광고·추천 영역">
   <a class="adslot-in" href="{href}">

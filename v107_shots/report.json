@@ -1,0 +1,290 @@
+[
+ {
+  "page": "guides/overseas-accident-liability-police-report-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "해외에서 사고, 경찰 신고서가 없으면 보험도 없다",
+  "ok": true
+ },
+ {
+  "page": "guides/working-holiday-visa-countries-application-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "워킹홀리데이, 나이와 쿼터가 먼저입니다",
+  "ok": true
+ },
+ {
+  "page": "guides/hotel-loyalty-points-free-night-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "포인트로 5박 예약하면 1박이 공짜입니다",
+  "ok": true
+ },
+ {
+  "page": "guides/us-b1b2-visa-interview-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "ESTA로 안 되면 B1/B2 인터뷰입니다",
+  "ok": true
+ },
+ {
+  "page": "guides/tourist-tax-accommodation-fee-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "체크인 때 더 내는 돈, 숙박세입니다",
+  "ok": true
+ },
+ {
+  "page": "exchange",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 4,
+  "ads": 3,
+  "slots": 2,
+  "broken": 0,
+  "errors": [],
+  "h1": "엔화·동·바트, 결제 전에 원화로 바로 계산",
+  "ok": true
+ },
+ {
+  "page": "checklist",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 4,
+  "ads": 3,
+  "slots": 2,
+  "broken": 0,
+  "errors": [],
+  "h1": "여행 준비 D-Day 순서 — 4단계로 정리",
+  "ok": true
+ },
+ {
+  "page": "prep",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 0,
+  "ads": 3,
+  "slots": 2,
+  "broken": 0,
+  "errors": [],
+  "h1": "출발 전 준비, 목적지와 상관없이 한 곳에서",
+  "ok": true
+ },
+ {
+  "page": "osaka",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 4,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "오사카·교토 여행, 투어·맛집·선물·숙소를 한 페이지에",
+  "ok": true
+ },
+ {
+  "page": "guides/overseas-accident-liability-police-report-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "해외에서 사고, 경찰 신고서가 없으면 보험도 없다",
+  "ok": true
+ },
+ {
+  "page": "guides/working-holiday-visa-countries-application-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "워킹홀리데이, 나이와 쿼터가 먼저입니다",
+  "ok": true
+ },
+ {
+  "page": "guides/hotel-loyalty-points-free-night-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "포인트로 5박 예약하면 1박이 공짜입니다",
+  "ok": true
+ },
+ {
+  "page": "guides/us-b1b2-visa-interview-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "ESTA로 안 되면 B1/B2 인터뷰입니다",
+  "ok": true
+ },
+ {
+  "page": "guides/tourist-tax-accommodation-fee-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "체크인 때 더 내는 돈, 숙박세입니다",
+  "ok": true
+ },
+ {
+  "page": "exchange",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 4,
+  "ads": 3,
+  "slots": 2,
+  "broken": 0,
+  "errors": [],
+  "h1": "엔화·동·바트, 결제 전에 원화로 바로 계산",
+  "ok": true
+ },
+ {
+  "page": "checklist",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 4,
+  "ads": 3,
+  "slots": 2,
+  "broken": 0,
+  "errors": [],
+  "h1": "여행 준비 D-Day 순서 — 4단계로 정리",
+  "ok": true
+ },
+ {
+  "page": "prep",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 0,
+  "ads": 3,
+  "slots": 2,
+  "broken": 0,
+  "errors": [],
+  "h1": "출발 전 준비, 목적지와 상관없이 한 곳에서",
+  "ok": true
+ },
+ {
+  "page": "osaka",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 4,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "오사카·교토 여행, 투어·맛집·선물·숙소를 한 페이지에",
+  "ok": true
+ }
+]
