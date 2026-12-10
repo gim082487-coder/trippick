@@ -5,8 +5,48 @@
     <link>https://trippick.pages.dev/</link>
     <description>여행 코스·경비·교통·입국을 같은 기준으로 비교하는 트립픽의 새 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:34:12 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:26:34 +0900</lastBuildDate>
     <atom:link href="https://trippick.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>가고시마 2박3일 — 페리 250엔·모래찜질 1,500엔</title>
+      <link>https://trippick.pages.dev/guides/kagoshima-2n3d-sakurajima-ibusuki-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/kagoshima-2n3d-sakurajima-ibusuki-guide</guid>
+      <description>가고시마 2박3일 총정리. 사쿠라지마 페리 250엔·15분, 시내 전차 200엔·1일권 700엔, 센간엔 1,600엔, 이부스키 모래찜질 1,500엔, 공항버스 1,500엔과 2인 경비까지 2026-12-11 확인.</description>
+      <category>일본</category>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>오카야마 2박3일 — 후락원 500엔·카와후네 1,000엔</title>
+      <link>https://trippick.pages.dev/guides/okayama-kurashiki-2n3d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/okayama-kurashiki-2n3d-guide</guid>
+      <description>오카야마·구라시키 2박3일 정리. 후락원 500엔, 후락원+오카야마성 공통권 800엔, 오하라 미술관 2,000엔, 구라시키 카와후네 1,000엔, JR 330엔·17분, 공항버스 1,000엔과 2인 경비까지 2026-12-11 확인.</description>
+      <category>일본</category>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>베를린 3박4일 — 박물관섬 24유로·ABC 5유로</title>
+      <link>https://trippick.pages.dev/guides/berlin-3n4d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/berlin-3n4d-guide</guid>
+      <description>베를린 3박4일 정리. VBB AB 4.00유로·공항 ABC 5.00유로, 24시간권 11.20유로, 박물관섬 24유로, 베를린대성당 15유로, 국회의사당 돔 무료 예약, 포츠담 5.00유로와 2인 경비까지 2026-12-11 확인.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>끄라비 3박4일 — 라이레이 100밧·피피 450밧</title>
+      <link>https://trippick.pages.dev/guides/krabi-3n4d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/krabi-3n4d-guide</guid>
+      <description>끄라비 아오낭 3박4일 정리. 공항 셔틀 150밧, 라이레이 롱테일 100밧, 피피 페리 450밧·스피드보트 820밧부터, 4아일랜드 600밧부터, 공원료 200~400밧, 타이거케이브 무료와 2인 경비까지 2026-12-11 확인.</description>
+      <category>동남아</category>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>벨기에 2박3일 — 브뤼셀·브뤼헤 종탑 15유로</title>
+      <link>https://trippick.pages.dev/guides/belgium-brussels-bruges-ghent-2n3d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/belgium-brussels-bruges-ghent-2n3d-guide</guid>
+      <description>벨기에 2박3일 정리. 공항 열차 약 11.60유로·17분, STIB 1회 2.40유로, 아토미움 17유로, 브뤼헤 종탑 15유로, 브뤼헤 기차 16~19유로, 겐트 10유로와 2인 경비까지 2026-12-11 확인.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>프라하 3박4일 — 성 450 CZK·72시간권 350</title>
       <link>https://trippick.pages.dev/guides/prague-3n4d-course-budget-guide</link>
@@ -364,46 +404,6 @@
       <link>https://trippick.pages.dev/guides/overseas-card-payment-exchange-rate-guide</link>
       <guid isPermaLink="true">https://trippick.pages.dev/guides/overseas-card-payment-exchange-rate-guide</guid>
       <description>해외 결제 환율·수수료 정리. 비자·마스터 1~1.1%+0.18%, 아멕스 1.4%, 100만 원당 11,800~15,800원, 접수일 환율, 취소 환차손 보상 1544-7000, DCC 차단, 트래블카드 0원. 2026-12-07 확인했습니다.</description>
-      <category>준비물·경비</category>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>유로스타 파리–런던 — 75분 전 도착</title>
-      <link>https://trippick.pages.dev/guides/eurostar-paris-london-ticket-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/eurostar-paris-london-ticket-guide</guid>
-      <description>파리 북역에서 런던 세인트판크라스까지 2시간 16분입니다. 스탠더드 편도 €44부터지만 출발 75분 전에 도착해야 하고, 개찰구는 30분 전에 닫힙니다. 영국 ETA £20과 2026년 EES 등록까지 정리했습니다.</description>
-      <category>유럽·장거리</category>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>앙코르와트 3박4일 — 1일권 $37</title>
-      <link>https://trippick.pages.dev/guides/siem-reap-angkor-wat-3n4d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/siem-reap-angkor-wat-3n4d-guide</guid>
-      <description>앙코르와트 3박4일 총정리. 패스 $37/$62/$72, 3일권 7일 내 사용, 16:45 일몰 규칙, 앙코르와트 05:00~17:30, 툭툭 스몰 $18~25, 시엠립공항 택시 $35·셔틀 $8, e-비자·e-Arrival. 2026-12-07 확인했습니다.</description>
-      <category>동남아</category>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>로바니에미 3박4일 — 야간열차 €59</title>
-      <link>https://trippick.pages.dev/guides/rovaniemi-aurora-santa-3n4d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/rovaniemi-aurora-santa-3n4d-guide</guid>
-      <description>핀란드 로바니에미 3박4일. VR 야간열차 €59·11시간 51분, 핀에어 헬싱키–로바니에미 1시간 15분, 산타마을 무료·사진 €57, 허스키 €63·사파리 €189, 오로라 투어 €89, 방한복 대여 €35. 2026-12-07 확인했습니다.</description>
-      <category>겨울·시즌</category>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>아테네·산토리니 — 페리 €46.50</title>
-      <link>https://trippick.pages.dev/guides/athens-santorini-5n7d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/athens-santorini-5n7d-guide</guid>
-      <description>그리스 5박7일. 아크로폴리스 €30·박물관 €20, 공항 메트로 €9·왕복 €16·3일권 €20, 페리 €46.50~82, 항공 12월 58,200원, 산토리니 케이블카 €10, 아크로티리 €20, 버스 €2.20. 2026-12-07 확인했습니다.</description>
-      <category>유럽·장거리</category>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>여권 6개월 — 나라별 기준표</title>
-      <link>https://trippick.pages.dev/guides/passport-six-month-validity-country-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/passport-six-month-validity-country-guide</guid>
-      <description>여권 유효기간 6개월 규정 총정리. 나라별 기준표(베트남·태국·대만·싱가포르 6개월, 일본·미국 없음, 솅겐 3개월, 홍콩 1개월), 입국일 계산법, 항공사 탑승 거부, 재발급 52,000원·8일, 긴급여권 제한. 2026-12-07 확인했습니다.</description>
       <category>준비물·경비</category>
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
     </item>

@@ -3694,6 +3694,7 @@ def exchange_page(out_root: Path, base: str) -> Path:
     body = body.replace("{{FX_DATE}}", (fx.get("fallbackUpdatedKst") or "")[:10].replace("-", "."))
     body = body.replace("{{BASIS_DATE}}", (fx.get("staticBasis") or {}).get("date", ""))
     body = body.replace("{{BASIS_JPY}}", f'{load_json("planner.json")["fx"]["JPY100"]:,}')
+    body = body.replace("{{BASIS_SOURCE}}", (fx.get("staticBasis") or {}).get("source", ""))
     payload = json.dumps(fx, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     body = body.replace(
         "<!-- @FX_DATA -->",

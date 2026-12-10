@@ -9618,6 +9618,61 @@
     "동굴"
    ],
    "stayRegions": []
+  },
+  "kagoshima-2n3d-sakurajima-ibusuki-guide": {
+   "hub": null,
+   "regions": [
+    "jp"
+   ],
+   "tags": [
+    "코스",
+    "온천"
+   ],
+   "stayRegions": []
+  },
+  "okayama-kurashiki-2n3d-guide": {
+   "hub": null,
+   "regions": [
+    "jp"
+   ],
+   "tags": [
+    "코스",
+    "정원"
+   ],
+   "stayRegions": []
+  },
+  "berlin-3n4d-guide": {
+   "hub": null,
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "코스",
+    "박물관"
+   ],
+   "stayRegions": []
+  },
+  "krabi-3n4d-guide": {
+   "hub": null,
+   "regions": [
+    "th"
+   ],
+   "tags": [
+    "휴양",
+    "섬"
+   ],
+   "stayRegions": []
+  },
+  "belgium-brussels-bruges-ghent-2n3d-guide": {
+   "hub": null,
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "코스",
+    "기차"
+   ],
+   "stayRegions": []
   }
  }
 }

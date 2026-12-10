@@ -3153,7 +3153,27 @@ def main() -> int:
 
     html = TEMPLATE.read_text(encoding="utf-8")
 
+    # v109: 홈의 고정 환산 기준일을 fx.json staticBasis 하나에서 가져온다.
+    # (예전에는 템플릿에 2026.11.18 이 박혀 있어 /exchange·tp-data.json 의 2026-11-20 과 어긋났다)
+    _sb = (json.loads((DATA / "fx.json").read_text(encoding="utf-8")).get("staticBasis") or {})
+
+    def _sb_rate(code: str) -> float:
+        try:
+            return float(str((_sb.get("perUnit") or {}).get(code) or "0").split()[0])
+        except ValueError:
+            return 0.0
+
+    _rates = []
+    if _sb_rate("JPY"):
+        _rates.append(f"100엔 = {round(_sb_rate('JPY') * 100):,}원")
+    if _sb_rate("USD"):
+        _rates.append(f"1달러 = {round(_sb_rate('USD')):,}원")
+    if _sb_rate("EUR"):
+        _rates.append(f"1유로 = {round(_sb_rate('EUR')):,}원")
+
     tokens = {
+        "FX_BASIS_DATE": _sb.get("date", ""),
+        "FX_BASIS_RATES": " · ".join(_rates),
         "TOTAL": str(len(data["tours"])),
         "CITY_COUNT": str(len(data["cities"])),
         "FOOD_INTRO": food_intro_line(rest),

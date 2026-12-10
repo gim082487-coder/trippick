@@ -68,13 +68,13 @@ def main() -> None:
     gspec = load("guides.json")
     guides = gspec["guides"]
     by = {g["slug"]: g for g in guides}
-    check(len(guides) == 429, f"가이드 {len(guides)}편 (기대 429)")
+    check(len(guides) == 434, f"가이드 {len(guides)}편 (기대 434)")
 
     hubs = {c["slug"]: c for c in load("city_hubs.json")["cities"]}
     check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳 (기대 32)")
 
     stays = load("stays.json")
-    check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 429)")
+    check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 434)")
 
     extra = load("guide_extra.json")["guides"]
     credits = load("photo_credits.json")["photos"]
@@ -164,7 +164,7 @@ def main() -> None:
     sm = read(OUT / "sitemap.xml")
     locs = re.findall(r"<loc>([^<]+)</loc>", sm)
     lastmods = set(re.findall(r"<lastmod>([^<]+)</lastmod>", sm))
-    check(len(locs) == 482, f"sitemap {len(locs)} URL (기대 482, 중복 0)")
+    check(len(locs) == 487, f"sitemap {len(locs)} URL (기대 487, 중복 0)")
     _today = __import__("datetime").datetime.now(__import__("zoneinfo").ZoneInfo("Asia/Seoul")).date().isoformat()
     _bad = [d for d in lastmods if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) or d > _today]
     _gdates = {g["updated"] for g in json.loads((DATA / "guides.json").read_text(encoding="utf-8"))["guides"]}

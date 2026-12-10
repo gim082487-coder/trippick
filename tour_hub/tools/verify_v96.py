@@ -6,11 +6,11 @@
     python3 tools/verify_v96.py
 
 검사 항목
- 1. 규모 — 가이드 364 · 허브 35 · 사이트맵 416 · sitemap-guides 430 · HTML 419 · 검색 색인 578
+ 1. 규모 — 가이드 364 · 허브 35 · 사이트맵 416 · sitemap-guides 435 · HTML 419 · 검색 색인 578
  2. 신규 4편 — 본문 4,000자+ · 표 14+ · FAQ 5 · related 5+ · 히어로/OG/WebP · 허브 연결
  3. 본문 제휴 — 4편 각 7건+ · rel=sponsored/target=_blank 누락 0(사이트 전체)
  4. 환율 표기 — 838원 표기 전부에 기준일(고정 2026-11-20) 표기 · v94_audit 통과
- 5. /prep 174편 유지 · 사이트맵에 신규 URL 포함
+ 5. /prep 179편 유지 · 사이트맵에 신규 URL 포함
 """
 from __future__ import annotations
 
@@ -60,15 +60,15 @@ hubs = load("city_hubs.json")["cities"]
 hby = {h["slug"]: h for h in hubs}
 
 print("[1] 규모")
-check(len(guides) == 429, f"가이드 {len(guides)}편 (기대 429)")
+check(len(guides) == 434, f"가이드 {len(guides)}편 (기대 434)")
 check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳 (기대 35)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 482 and len(set(locs)) == 482, f"sitemap {len(locs)} URL (기대 482, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 430, "sitemap-guides 430")
-check(len(list(OUT.rglob("*.html"))) == 485, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 485)")
+check(len(locs) == 487 and len(set(locs)) == 487, f"sitemap {len(locs)} URL (기대 487, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 435, "sitemap-guides 435")
+check(len(list(OUT.rglob("*.html"))) == 490, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 490)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 643 and c["가이드"] == 429 and c["도시"] == 35,
+check(len(idx) == 648 and c["가이드"] == 434 and c["도시"] == 35,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
 
 print("[2] 신규 가이드 4편")
@@ -137,12 +137,12 @@ check(r.returncode == 0, f"v94_audit 통과 — {tail[0].strip()}")
 
 print("[5] /prep·홈")
 ph = read(OUT / "prep.html")
-check(len(re.findall(r'class="prep-item"', ph)) == 174, "/prep 174편 유지")
+check(len(re.findall(r'class="prep-item"', ph)) == 179, "/prep 179편 유지")
 home = read(OUT / "index.html")
-check("가이드 429편" in home, "홈 가이드 429편 표기")
+check("가이드 434편" in home, "홈 가이드 434편 표기")
 check("2026년 12월 기준" in home, "홈 2026년 12월 기준")
 gi = read(OUT / "guides" / "index.html")
-check("429편" in gi, "/guides/ 364편 표기")
+check("434편" in gi, "/guides/ 364편 표기")
 
 print()
 if fails:
