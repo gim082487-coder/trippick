@@ -1,0 +1,308 @@
+[
+ {
+  "page": "guides/prague-3n4d-course-budget-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 12,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "프라하 3박4일, 입장료부터 다시 계산했습니다",
+  "ok": true
+ },
+ {
+  "page": "guides/vienna-3n4d-course-budget-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 11,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "비엔나 3박4일, 궁전 두 곳이 예산의 절반입니다",
+  "ok": true
+ },
+ {
+  "page": "guides/budapest-3n4d-course-nightview-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 10,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "부다페스트 3박4일, 야경과 온천으로 짜면 이렇습니다",
+  "ok": true
+ },
+ {
+  "page": "guides/abu-dhabi-1n2d-daytrip-louvre-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 11,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "아부다비, 두바이에서 버스 25디르함으로 다녀오기",
+  "ok": true
+ },
+ {
+  "page": "guides/slovenia-ljubljana-bled-postojna-2n3d-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 11,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "슬로베니아 2박3일, 류블랴나 거점이면 이렇게 됩니다",
+  "ok": true
+ },
+ {
+  "page": "guides",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 0,
+  "tables": 0,
+  "ads": 2,
+  "slots": 1,
+  "broken": 0,
+  "errors": [],
+  "h1": "예약 전에 숫자로 확인하는 여행 가이드",
+  "ok": true
+ },
+ {
+  "page": "prep",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 0,
+  "tables": 0,
+  "ads": 3,
+  "slots": 2,
+  "broken": 0,
+  "errors": [],
+  "h1": "출발 전 준비, 목적지와 상관없이 한 곳에서",
+  "ok": true
+ },
+ {
+  "page": "exchange",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 4,
+  "tables": 1,
+  "ads": 3,
+  "slots": 2,
+  "broken": 0,
+  "errors": [],
+  "h1": "엔화·동·바트, 결제 전에 원화로 바로 계산",
+  "ok": true
+ },
+ {
+  "page": "osaka",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 4,
+  "tables": 1,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "오사카·교토 여행, 투어·맛집·선물·숙소를 한 페이지에",
+  "ok": true
+ },
+ {
+  "page": "guides/prague-3n4d-course-budget-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 12,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "프라하 3박4일, 입장료부터 다시 계산했습니다",
+  "ok": true
+ },
+ {
+  "page": "guides/vienna-3n4d-course-budget-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 11,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "비엔나 3박4일, 궁전 두 곳이 예산의 절반입니다",
+  "ok": true
+ },
+ {
+  "page": "guides/budapest-3n4d-course-nightview-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 10,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "부다페스트 3박4일, 야경과 온천으로 짜면 이렇습니다",
+  "ok": true
+ },
+ {
+  "page": "guides/abu-dhabi-1n2d-daytrip-louvre-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 11,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "아부다비, 두바이에서 버스 25디르함으로 다녀오기",
+  "ok": true
+ },
+ {
+  "page": "guides/slovenia-ljubljana-bled-postojna-2n3d-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 11,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "슬로베니아 2박3일, 류블랴나 거점이면 이렇게 됩니다",
+  "ok": true
+ },
+ {
+  "page": "guides",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 0,
+  "tables": 0,
+  "ads": 2,
+  "slots": 1,
+  "broken": 0,
+  "errors": [],
+  "h1": "예약 전에 숫자로 확인하는 여행 가이드",
+  "ok": true
+ },
+ {
+  "page": "prep",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 0,
+  "tables": 0,
+  "ads": 3,
+  "slots": 2,
+  "broken": 0,
+  "errors": [],
+  "h1": "출발 전 준비, 목적지와 상관없이 한 곳에서",
+  "ok": true
+ },
+ {
+  "page": "exchange",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 4,
+  "tables": 1,
+  "ads": 3,
+  "slots": 2,
+  "broken": 0,
+  "errors": [],
+  "h1": "엔화·동·바트, 결제 전에 원화로 바로 계산",
+  "ok": true
+ },
+ {
+  "page": "osaka",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 4,
+  "tables": 1,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "오사카·교토 여행, 투어·맛집·선물·숙소를 한 페이지에",
+  "ok": true
+ }
+]
