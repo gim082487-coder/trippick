@@ -9563,6 +9563,61 @@
     "관광세"
    ],
    "stayRegions": []
+  },
+  "prague-3n4d-course-budget-guide": {
+   "hub": null,
+   "regions": [
+    "eu"
+   ],
+   "tags": [
+    "코스",
+    "경비"
+   ],
+   "stayRegions": []
+  },
+  "vienna-3n4d-course-budget-guide": {
+   "hub": null,
+   "regions": [
+    "eu"
+   ],
+   "tags": [
+    "코스",
+    "궁전"
+   ],
+   "stayRegions": []
+  },
+  "budapest-3n4d-course-nightview-guide": {
+   "hub": null,
+   "regions": [
+    "eu"
+   ],
+   "tags": [
+    "야경",
+    "온천"
+   ],
+   "stayRegions": []
+  },
+  "abu-dhabi-1n2d-daytrip-louvre-guide": {
+   "hub": null,
+   "regions": [
+    "me"
+   ],
+   "tags": [
+    "당일치기",
+    "중동"
+   ],
+   "stayRegions": []
+  },
+  "slovenia-ljubljana-bled-postojna-2n3d-guide": {
+   "hub": null,
+   "regions": [
+    "eu"
+   ],
+   "tags": [
+    "호수",
+    "동굴"
+   ],
+   "stayRegions": []
   }
  }
 }
