@@ -59,15 +59,15 @@ NEW = [
 ]
 
 print("[1] 규모")
-check(len(guides) == 434, f"가이드 {len(guides)}편 (기대 434)")
+check(len(guides) == 439, f"가이드 {len(guides)}편 (기대 439)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 487 and len(set(locs)) == 487, f"sitemap {len(locs)} URL (기대 487, 중복 0)")
+check(len(locs) == 492 and len(set(locs)) == 492, f"sitemap {len(locs)} URL (기대 492, 중복 0)")
 idx = ET.fromstring(read(OUT / "sitemap-index.xml"))
 parts = [e.text for e in idx.findall("sm:sitemap/sm:loc", NS)]
 tot = sum(len(re.findall(r"<loc>", read(OUT / p.rsplit("/", 1)[-1]))) for p in parts)
-check(len(parts) == 3 and tot == 487, f"sitemap-index {len(parts)}분할 합계 {tot}")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 435, "sitemap-guides 435")
+check(len(parts) == 3 and tot == 492, f"sitemap-index {len(parts)}분할 합계 {tot}")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 440, "sitemap-guides 440")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 35, "sitemap-hubs 35")
 
 print("[2] 신규 3편")
@@ -134,8 +134,8 @@ back = {"sapporo-hokkaido-3n4d-winter": "hokkaido-asahikawa-noboribetsu-winter-c
 missed = [s for s, t in back.items() if t not in (by_slug[s].get("related") or [])]
 check(not missed, f"기존 {len(back)}편 → 신규 역링크 (없는 것 {missed})")
 gi = read(OUT / "guides" / "index.html")
-check("가이드 434편" in gi, "/guides/ 364편 표기")
-check("434편" in home, "홈 가이드 수 표기 266편")
+check("가이드 439편" in gi, "/guides/ 364편 표기")
+check("439편" in home, "홈 가이드 수 표기 266편")
 
 print("[6] 서치콘솔 action.md")
 act = read(ACT)

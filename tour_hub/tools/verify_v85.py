@@ -67,11 +67,11 @@ tours = {t["id"]: t for t in load("tours.json")["tours"]}
 ess = {e["id"]: e for e in load("essentials.json")["products"]}
 
 print("[1] 규모")
-check(len(guides) == 434, f"가이드 {len(guides)}편 (기대 434)")
+check(len(guides) == 439, f"가이드 {len(guides)}편 (기대 439)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 487 and len(set(locs)) == 487, f"sitemap {len(locs)} URL (기대 487, 중복 0)")
-check(len(tours) == 179, f"제휴 투어 {len(tours)}건 유지 (기대 179)")
+check(len(locs) == 492 and len(set(locs)) == 492, f"sitemap {len(locs)} URL (기대 492, 중복 0)")
+check(len(tours) == 179, f"제휴 투어 {len(tours)}건 유지 (기대 184)")
 check(len(ess) == 65, f"필수품 {len(ess)}건 유지 (기대 65)")
 
 CTA_WORDS = ("할인가 확인하고 예약", "특가·잔여석 보기", "쿠팡 최저가 보기", "최저가 확인하기")
@@ -196,7 +196,7 @@ check(not leak, f"가이드 외 페이지에 CRO 블록 {len(leak)}건 {leak[:3]
 dupe = [g["slug"] for g in guides if read(OUT / "guides" / f"{g['slug']}.html").count('id="gqbar"') != 1]
 check(not dupe, f"gqbar id 개수 이상 {len(dupe)}편 {dupe[:3]}")
 bar_js = sum(1 for g in guides if 'assets/tp-v85.js' in read(OUT / "guides" / f"{g['slug']}.html"))
-check(bar_js == 434, f"tp-v85.js 로드 {bar_js}편 (기대 434)")
+check(bar_js == 439, f"tp-v85.js 로드 {bar_js}편 (기대 439)")
 
 print("[10] 내부 메모 누출 0 · 홈 크기")
 INTERNAL = ("쇼핑 커넥트 최고 요율", "노출 위치 조정", "리스크를 감안", "검색 카드 표기")

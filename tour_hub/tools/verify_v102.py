@@ -6,13 +6,13 @@
     python3 tools/verify_v102.py
 
 검사 항목
- 1. 규모 — 가이드 399 · 허브 35 · 사이트맵 452 · sitemap-guides 435 · HTML 455 · 검색 색인 613 · /prep 144
+ 1. 규모 — 가이드 399 · 허브 35 · 사이트맵 452 · sitemap-guides 440 · HTML 455 · 검색 색인 613 · /prep 144
  2. 허브 35곳 제목·설명 — 연도(2026) 표기 · 지난 달 표기 0 · 브랜드 표기 · 설명 길이 · 중복 0
  3. 허브 구조화 데이터 — CollectionPage(dateModified·keywords·inLanguage) · ItemList 2 · BreadcrumbList · FAQPage
- 4. 목록 페이지 — /guides/·/cities/·/prep·/stays CollectionPage dateModified · /guides/ ItemList 434
+ 4. 목록 페이지 — /guides/·/cities/·/prep·/stays CollectionPage dateModified · /guides/ ItemList 439
  5. 신규 5편 — 본문 4,000자+ · 표 8+ · FAQ 5 · related 6(양방향) · 히어로/OG/WebP · 제휴 8+
  6. 제목 정비 — 짧은 제목 보강 17편 · 한글 자리에 남은 일본어 표기 0
- 7. 표기 — 홈 가이드 434편 · /guides/ 399편 · JSON-LD 파싱 오류 0
+ 7. 표기 — 홈 가이드 439편 · /guides/ 399편 · JSON-LD 파싱 오류 0
 """
 from __future__ import annotations
 
@@ -86,15 +86,15 @@ FIXED_TITLES = [
 AFF = ("trip.com", "klook", "coupang", "naver.me")
 
 print("[1] 규모")
-check(len(guides) == 434, f"가이드 {len(guides)}편 (기대 434)")
+check(len(guides) == 439, f"가이드 {len(guides)}편 (기대 439)")
 check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳 (기대 35)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 487 and len(set(locs)) == 487, f"sitemap {len(locs)} URL (기대 487, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 435, "sitemap-guides 435")
-check(len(list(OUT.rglob("*.html"))) == 490, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 490)")
+check(len(locs) == 492 and len(set(locs)) == 492, f"sitemap {len(locs)} URL (기대 492, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 440, "sitemap-guides 440")
+check(len(list(OUT.rglob("*.html"))) == 495, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 495)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 648 and c["가이드"] == 434 and c["도시"] == 35,
+check(len(idx) == 653 and c["가이드"] == 439 and c["도시"] == 35,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
 check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 179, "/prep 179편")
 
@@ -213,8 +213,8 @@ check(len(short) <= 16, f"제목 30자 미만 {len(short)}편 (정비 후 16편 
 
 print("[7] 표기·JSON-LD")
 home = read(OUT / "index.html")
-check("가이드 434편" in home, "홈 가이드 434편 표기")
-check("434편" in read(OUT / "guides" / "index.html"), "/guides/ 399편 표기")
+check("가이드 439편" in home, "홈 가이드 439편 표기")
+check("439편" in read(OUT / "guides" / "index.html"), "/guides/ 399편 표기")
 all_err = []
 for p in OUT.rglob("*.html"):
     for raw in re.findall(r'<script type="application/ld\+json">(.*?)</script>', read(p), re.S):

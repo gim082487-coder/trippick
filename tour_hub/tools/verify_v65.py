@@ -49,9 +49,9 @@ stays = load("stays.json")
 tc = load("tripcom.json")
 
 print("[1] 데이터 규모")
-check(len(guides) == 434, f"가이드 {len(guides)}편 (기대 434)")
+check(len(guides) == 439, f"가이드 {len(guides)}편 (기대 439)")
 check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳 (기대 32)")
-check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 434)")
+check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 439)")
 check(len(stays["regions"]) == 53, f"숙소 지역 {len(stays['regions'])}곳 (기대 53)")
 check(len(tc["tickets"]) == 23, f"입장권 {len(tc['tickets'])}건 (기대 23)")
 check(len(tc["transfers"]) == 33, f"공항픽업 {len(tc['transfers'])}건 (기대 33)")
@@ -132,7 +132,7 @@ for kind in ("tickets", "transfers", "esims"):
 print("[5] 사이트맵 225 URL")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 487, f"sitemap {len(locs)} URL (기대 487, 중복 0)")
+check(len(locs) == 492, f"sitemap {len(locs)} URL (기대 492, 중복 0)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 for slug in HUBS:
     check(f"{SITE}/{slug}" in locs, f"sitemap 에 /{slug}")
@@ -151,7 +151,7 @@ for p in parts:
     print(f"    · {name}: {n}")
 check(tot == len(locs), f"sitemap-index 합계 {tot} = sitemap {len(locs)}")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 35, "sitemap-hubs 35")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 435, "sitemap-guides 435")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 440, "sitemap-guides 440")
 
 print("[6] 표기 숫자")
 cities = read(OUT / "cities" / "index.html")
@@ -159,7 +159,7 @@ check("CITY GUIDES · 35곳" in re.sub(r"\s+", " ", cities) or "도시 35곳" in
 st = read(OUT / "stays.html")
 check("226" in st, "/stays 226곳 표기")
 gi = read(OUT / "guides" / "index.html")
-check("434편" in re.sub(r"\s+", " ", gi), "/guides/ 364편 표기")
+check("439편" in re.sub(r"\s+", " ", gi), "/guides/ 364편 표기")
 
 print()
 if fails:

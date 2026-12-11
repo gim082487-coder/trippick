@@ -9673,6 +9673,61 @@
     "기차"
    ],
    "stayRegions": []
+  },
+  "taiwan-easycard-vs-ipass-comparison-guide": {
+   "hub": "taipei",
+   "regions": [
+    "tw"
+   ],
+   "tags": [
+    "교통",
+    "패스"
+   ],
+   "stayRegions": []
+  },
+  "bangkok-bts-mrt-rabbit-card-fare-touch-guide": {
+   "hub": "bangkok",
+   "regions": [
+    "th"
+   ],
+   "tags": [
+    "교통",
+    "패스"
+   ],
+   "stayRegions": []
+  },
+  "kyoto-subway-bus-1day-pass-fare-ic-guide": {
+   "hub": "kyoto",
+   "regions": [
+    "jp"
+   ],
+   "tags": [
+    "교통",
+    "패스"
+   ],
+   "stayRegions": []
+  },
+  "fukuoka-subway-1day-pass-touch-fare-guide": {
+   "hub": "fukuoka",
+   "regions": [
+    "jp"
+   ],
+   "tags": [
+    "교통",
+    "패스"
+   ],
+   "stayRegions": []
+  },
+  "osaka-metro-enjoy-eco-card-1day-pass-guide": {
+   "hub": "osaka",
+   "regions": [
+    "jp"
+   ],
+   "tags": [
+    "교통",
+    "패스"
+   ],
+   "stayRegions": []
   }
  }
 }

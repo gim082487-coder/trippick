@@ -100,7 +100,7 @@ def main():
     gspec = load("guides.json")
     guides = gspec["guides"]
     by = {g["slug"]: g for g in guides}
-    check(len(guides) == 434, f"가이드 {len(guides)}편 (기대 434)")
+    check(len(guides) == 439, f"가이드 {len(guides)}편 (기대 439)")
 
     extra = load("guide_extra.json")
     ex = extra["guides"]
@@ -209,7 +209,7 @@ def main():
     sm_out = read(OUT / "sitemap.xml")
     locs = re.findall(r"<loc>([^<]+)</loc>", sm_out)
     lastmods = set(re.findall(r"<lastmod>([^<]+)</lastmod>", sm_out))
-    check(len(locs) == 487, f"sitemap {len(locs)} URL (기대 487, 중복 0)")
+    check(len(locs) == 492, f"sitemap {len(locs)} URL (기대 492, 중복 0)")
     _today = __import__("datetime").datetime.now(__import__("zoneinfo").ZoneInfo("Asia/Seoul")).date().isoformat()
     _bad = [d for d in lastmods if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) or d > _today]
     _gdates = {g["updated"] for g in json.loads((DATA / "guides.json").read_text(encoding="utf-8"))["guides"]}

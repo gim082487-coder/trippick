@@ -5,7 +5,7 @@
     <link>https://trippick.pages.dev/</link>
     <description>여행 코스·경비·교통·입국을 같은 기준으로 비교하는 트립픽의 새 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:45:48 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:26:36 +0900</lastBuildDate>
     <atom:link href="https://trippick.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>가고시마 2박3일 — 페리 250엔·모래찜질 1,500엔</title>
@@ -45,6 +45,46 @@
       <guid isPermaLink="true">https://trippick.pages.dev/guides/belgium-brussels-bruges-ghent-2n3d-guide</guid>
       <description>벨기에 2박3일 정리. 공항 열차 약 11.60유로·17분, STIB 1회 2.40유로, 아토미움 17유로, 브뤼헤 종탑 15유로, 브뤼헤 기차 16~19유로, 겐트 10유로와 2인 경비까지 2026-12-11 확인.</description>
       <category>유럽·장거리</category>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>이지카드 vs 아이패스 — 카드값 100·환불 20</title>
+      <link>https://trippick.pages.dev/guides/taiwan-easycard-vs-ipass-comparison-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/taiwan-easycard-vs-ipass-comparison-guide</guid>
+      <description>대만 이지카드·아이패스 비교. 카드값 NT$100(환불 불가)·잔액 환불 NT$20, 타이베이 MRT 20~65·상시 할인 5·10·15%(2026-01-03), 공항 MRT 160, 가오슝 20~60, THSR 자유석 불가까지 2026-12-11 확인.</description>
+      <category>대만·괌</category>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>BTS 래빗 vs MRT 터치 — 17~65밧</title>
+      <link>https://trippick.pages.dev/guides/bangkok-bts-mrt-rabbit-card-fare-touch-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/bangkok-bts-mrt-rabbit-card-fare-touch-guide</guid>
+      <description>방콕 BTS·MRT·래빗카드 정리. BTS 17~47밧(확장 65), 래빗 발급 120·1일권 150, MRT 블루 17~44·퍼플 14~42, 공항철도 15~45, EMV 터치 조건과 2027 공통요금까지 2026-12-11 확인.</description>
+      <category>동남아</category>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>교토 1일권 — 1,100엔·버스 700엔 폐지</title>
+      <link>https://trippick.pages.dev/guides/kyoto-subway-bus-1day-pass-fare-ic-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/kyoto-subway-bus-1day-pass-fare-ic-guide</guid>
+      <description>교토 교통 정리. 버스 1일권 700엔 폐지(2023-09-30), 지하철·버스 1일권 1,100·어린이 550, 지하철 1일권 800, 버스 230, 지하철 220~360, 이코카·스이카와 신용카드 불가까지 2026-12-11 확인.</description>
+      <category>일본</category>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>후쿠오카 1일권 640엔 vs 카드 터치</title>
+      <link>https://trippick.pages.dev/guides/fukuoka-subway-1day-pass-touch-fare-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/fukuoka-subway-1day-pass-touch-fare-guide</guid>
+      <description>후쿠오카 지하철 정리. 1일권 640·어린이 320, 신용카드 터치 1일 상한 640·월 12,570, 요금 210~380, 공항–하카타 260·5분, 공항철도 셔틀 10분, 가족권 800·1,000까지 2026-12-11 확인.</description>
+      <category>일본</category>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>오사카 엔조이 에코 — 평일 820·주말 620</title>
+      <link>https://trippick.pages.dev/guides/osaka-metro-enjoy-eco-card-1day-pass-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/osaka-metro-enjoy-eco-card-1day-pass-guide</guid>
+      <description>오사카 메트로 1일권 정리. 엔조이 에코 평일 820·주말 620·어린이 310, 요금 190~390, 유메시마 제외, 주유패스 3,500·2일 5,000, 시설 3곳 4,700엔 비교까지 2026-12-11 확인.</description>
+      <category>일본</category>
       <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -366,46 +406,6 @@
       <description>인천공항 밤새기. 다락휴 3시간 32,000원·12시간 69,000원, T1 2027-01-18부터 예약 불가, 스파앳홈 24시간 12,000원, T2 샤워 단독 10,000원, 유료 샤워실 05~23시, 막차 23:38·첫차 05:14. 2026-12-08 확인했습니다.</description>
       <category>준비물·경비</category>
       <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>항공권 취소·환불 — 91일 전 0원</title>
-      <link>https://trippick.pages.dev/guides/airline-ticket-cancellation-refund-fee-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/airline-ticket-cancellation-refund-fee-guide</guid>
-      <description>항공권 취소·환불 수수료 총정리. 대한항공 국내선 3,000/5,000/7,000원, 국제선 91일 전 무료, 제주항공 BASIC 60,000원, 게이트 노쇼 20만 원, 24시간 무료 취소, 공항이용료 전액 환급. 2026-12-07 확인했습니다.</description>
-      <category>준비물·경비</category>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>카드 무료 여행자보험 — 결제 조건</title>
-      <link>https://trippick.pages.dev/guides/credit-card-travel-insurance-benefit-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/credit-card-travel-insurance-benefit-guide</guid>
-      <description>카드 무료 여행자보험 총정리. 항공권 전액 결제 조건, KB국민 1억·1,000만·90일, 현대·롯데·NH 조건, 빠지는 담보(상해사망·질병의료비), 현대해상 청구 1660-3701. 2026-12-07 확인. 확인했습니다.</description>
-      <category>준비물·경비</category>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>가족 로밍 vs eSIM — 4인 5일</title>
-      <link>https://trippick.pages.dev/guides/roaming-plan-vs-esim-family-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/roaming-plan-vs-esim-family-guide</guid>
-      <description>가족 해외 데이터 비교. KT 함께 쓰는 로밍 5GB 33,000원(1~5인·30일), 하루종일 베이직 11,000원, SKT OnePass 9,900원, eSIM 1일 590원, 4인 5일 총액 11,800~198,000원. 2026-12-07 확인했습니다.</description>
-      <category>준비물·경비</category>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>장기체류·워홀 보험 — 90일 이후</title>
-      <link>https://trippick.pages.dev/guides/long-stay-working-holiday-travel-insurance-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/long-stay-working-holiday-travel-insurance-guide</guid>
-      <description>장기체류·워홀·유학 보험 정리. 여행자보험 90일 한도, 장기체류보험 3개월~1년, DB 워홀 불가·메리츠 가능, 건강보험 3개월 면제, 실손 중지·환급, 청구 3년·종료 후 180일. 2026-12-07 확인. 확인했습니다.</description>
-      <category>준비물·경비</category>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>해외 결제 환율 — 수수료 1.18%</title>
-      <link>https://trippick.pages.dev/guides/overseas-card-payment-exchange-rate-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/overseas-card-payment-exchange-rate-guide</guid>
-      <description>해외 결제 환율·수수료 정리. 비자·마스터 1~1.1%+0.18%, 아멕스 1.4%, 100만 원당 11,800~15,800원, 접수일 환율, 취소 환차손 보상 1544-7000, DCC 차단, 트래블카드 0원. 2026-12-07 확인했습니다.</description>
-      <category>준비물·경비</category>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>

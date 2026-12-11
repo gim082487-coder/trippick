@@ -123,7 +123,7 @@ bad_card = 0
 for c in cards:
     if not re.search(r'class="book" href="https://', c) or 'data-price="' not in c:
         bad_card += 1
-check(len(cards) == 179 and bad_card == 0, f"찜을 만들 수 있는 카드 {len(cards)}장 (URL·가격 없는 카드 {bad_card})")
+check(len(cards) == 184 and bad_card == 0, f"찜을 만들 수 있는 카드 {len(cards)}장 (URL·가격 없는 카드 {bad_card})")
 check(home.count('data-tu="') >= 20, f"도시 섹션 트립닷컴 보조 링크 data-tu {home.count('data-tu=')}곳 (기대 20+) ")
 
 kind2, cmp2 = compare_payload(stays)
