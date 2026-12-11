@@ -12,7 +12,7 @@
     베를린 ABC 5.00·박물관섬 24 / 끄라비 롱테일 100·피피 450 / 벨기에 공항열차 11.60·종탑 15
  4. 백로그 정비 — 만좌모 100엔·주차 무료, 유이레일 360엔·27분(330/19 제거), 츄라우미 라스트 17:30,
     MTR 침사추이–센트럴 10.6, AEL 그룹 왕복 340 vs 430, 스타페리 2027-01-25
- 5. 환율 기준일 — 홈 2026-11-20·FX 토큰, 2026.11.18 제거, /exchange staticBasis·12-10 병기, tp-data asof
+ 5. 환율 기준일 — 홈 2026-11-20·FX 토큰, 2026.11.18 제거, /exchange staticBasis·고시일=fx.json(fallbackUpdatedKst), tp-data asof
  6. 전편 감사 — related 6+ · 제휴 6+ · 역링크 20+ · 홈 434편 · JSON-LD · 애드센스 3슬롯
 """
 from __future__ import annotations
@@ -176,7 +176,8 @@ check("{{FX_BASIS" not in home, "FX 토큰 잔여 없음")
 ex = read(OUT / "exchange.html")
 check("2026-11-20 기준 100엔 = 838원" in ex, "/exchange 2026-11-20 기준")
 check("2026-11-18 00:02 UTC" in ex, "/exchange staticBasis.source 표기")
-check("2026.12.10 고시" in ex, "/exchange 12-10 실시간 병기")
+fx_date = (json.loads(read(DATA / "fx.json"))["fallbackUpdatedKst"][:10]).replace("-", ".")
+check(f"{fx_date} 고시" in ex, f"/exchange 실시간 고시일 = fx.json {fx_date}")
 tpd = json.loads(read(OUT / "data" / "tp-data.json"))
 check(tpd["fx"]["asof"] == "2026-11-20", f"tp-data asof {tpd['fx']['asof']}")
 
