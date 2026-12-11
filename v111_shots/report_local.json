@@ -1,0 +1,376 @@
+[
+ {
+  "page": "guides/seoul-climate-card-tourist-pass-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 9,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "서울 3일, 10,000원으로 다닙니다",
+  "ok": true
+ },
+ {
+  "page": "guides/visit-busan-pass-24-48h-big3-big5-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 10,
+  "ads": 4,
+  "slots": 3,
+  "broken": 1,
+  "errors": [],
+  "h1": "부산 패스, 세 곳만 골라도 남습니다",
+  "ok": false
+ },
+ {
+  "page": "guides/roma-pass-vs-omnia-card-colosseum-vatican-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 9,
+  "ads": 4,
+  "slots": 3,
+  "broken": 2,
+  "errors": [],
+  "h1": "로마 패스, 바티칸은 없습니다",
+  "ok": false
+ },
+ {
+  "page": "guides/amsterdam-i-amsterdam-city-card-vs-gvb-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 11,
+  "ads": 4,
+  "slots": 3,
+  "broken": 3,
+  "errors": [],
+  "h1": "암스테르담 카드, 반 고흐는 없습니다",
+  "ok": false
+ },
+ {
+  "page": "guides/edinburgh-scotland-highlands-3n4d-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 10,
+  "ads": 4,
+  "slots": 3,
+  "broken": 3,
+  "errors": [],
+  "h1": "에든버러 3박4일, 증기기차는 4월부터",
+  "ok": false
+ },
+ {
+  "page": "guides",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 0,
+  "tables": 0,
+  "ads": 2,
+  "slots": 1,
+  "broken": 0,
+  "errors": [],
+  "h1": "예약 전에 숫자로 확인하는 여행 가이드",
+  "ok": true
+ },
+ {
+  "page": "seoul",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 3,
+  "tables": 1,
+  "ads": 4,
+  "slots": 3,
+  "broken": 3,
+  "errors": [],
+  "h1": "서울 여행, 맛집·숙소·1일 동선을 한 페이지에",
+  "ok": false
+ },
+ {
+  "page": "busan",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 3,
+  "tables": 1,
+  "ads": 4,
+  "slots": 3,
+  "broken": 3,
+  "errors": [],
+  "h1": "부산 여행, 요트·국밥·숙소를 한 페이지에",
+  "ok": false
+ },
+ {
+  "page": "rome",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 3,
+  "tables": 1,
+  "ads": 4,
+  "slots": 3,
+  "broken": 3,
+  "errors": [],
+  "h1": "로마 여행, 투어·숙소·이탈리아 일주를 한 페이지에",
+  "ok": false
+ },
+ {
+  "page": "amsterdam",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 1,
+  "tables": 0,
+  "ads": 4,
+  "slots": 3,
+  "broken": 3,
+  "errors": [],
+  "h1": "암스테르담 여행, 예약 3곳·운하·숙소를 한 페이지에",
+  "ok": false
+ },
+ {
+  "page": "london",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 3,
+  "tables": 1,
+  "ads": 4,
+  "slots": 3,
+  "broken": 3,
+  "errors": [],
+  "h1": "런던 여행, 숙소·공항 이동·당일투어를 한 페이지에",
+  "ok": false
+ },
+ {
+  "page": "guides/seoul-climate-card-tourist-pass-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 9,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "서울 3일, 10,000원으로 다닙니다",
+  "ok": true
+ },
+ {
+  "page": "guides/visit-busan-pass-24-48h-big3-big5-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 10,
+  "ads": 4,
+  "slots": 3,
+  "broken": 1,
+  "errors": [],
+  "h1": "부산 패스, 세 곳만 골라도 남습니다",
+  "ok": false
+ },
+ {
+  "page": "guides/roma-pass-vs-omnia-card-colosseum-vatican-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 9,
+  "ads": 4,
+  "slots": 3,
+  "broken": 2,
+  "errors": [],
+  "h1": "로마 패스, 바티칸은 없습니다",
+  "ok": false
+ },
+ {
+  "page": "guides/amsterdam-i-amsterdam-city-card-vs-gvb-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 11,
+  "ads": 4,
+  "slots": 3,
+  "broken": 3,
+  "errors": [],
+  "h1": "암스테르담 카드, 반 고흐는 없습니다",
+  "ok": false
+ },
+ {
+  "page": "guides/edinburgh-scotland-highlands-3n4d-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 10,
+  "ads": 4,
+  "slots": 3,
+  "broken": 3,
+  "errors": [],
+  "h1": "에든버러 3박4일, 증기기차는 4월부터",
+  "ok": false
+ },
+ {
+  "page": "guides",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 0,
+  "tables": 0,
+  "ads": 2,
+  "slots": 1,
+  "broken": 0,
+  "errors": [],
+  "h1": "예약 전에 숫자로 확인하는 여행 가이드",
+  "ok": true
+ },
+ {
+  "page": "seoul",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 3,
+  "tables": 1,
+  "ads": 4,
+  "slots": 3,
+  "broken": 3,
+  "errors": [],
+  "h1": "서울 여행, 맛집·숙소·1일 동선을 한 페이지에",
+  "ok": false
+ },
+ {
+  "page": "busan",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 3,
+  "tables": 1,
+  "ads": 4,
+  "slots": 3,
+  "broken": 3,
+  "errors": [],
+  "h1": "부산 여행, 요트·국밥·숙소를 한 페이지에",
+  "ok": false
+ },
+ {
+  "page": "rome",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 3,
+  "tables": 1,
+  "ads": 4,
+  "slots": 3,
+  "broken": 3,
+  "errors": [],
+  "h1": "로마 여행, 투어·숙소·이탈리아 일주를 한 페이지에",
+  "ok": false
+ },
+ {
+  "page": "amsterdam",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 1,
+  "tables": 0,
+  "ads": 4,
+  "slots": 3,
+  "broken": 3,
+  "errors": [],
+  "h1": "암스테르담 여행, 예약 3곳·운하·숙소를 한 페이지에",
+  "ok": false
+ },
+ {
+  "page": "london",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 3,
+  "tables": 1,
+  "ads": 4,
+  "slots": 3,
+  "broken": 3,
+  "errors": [],
+  "h1": "런던 여행, 숙소·공항 이동·당일투어를 한 페이지에",
+  "ok": false
+ }
+]

@@ -5,7 +5,7 @@
     <link>https://trippick.pages.dev/</link>
     <description>여행 코스·경비·교통·입국을 같은 기준으로 비교하는 트립픽의 새 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 14:43:18 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:06:26 +0900</lastBuildDate>
     <atom:link href="https://trippick.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>가고시마 2박3일 — 페리 250엔·모래찜질 1,500엔</title>
@@ -85,6 +85,46 @@
       <guid isPermaLink="true">https://trippick.pages.dev/guides/osaka-metro-enjoy-eco-card-1day-pass-guide</guid>
       <description>오사카 메트로 1일권 정리. 엔조이 에코 평일 820·주말 620·어린이 310, 요금 190~390, 유메시마 제외, 주유패스 3,500·2일 5,000, 시설 3곳 4,700엔 비교까지 2026-12-11 확인.</description>
       <category>일본</category>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>기후동행카드 단기권 — 1일 5,000원</title>
+      <link>https://trippick.pages.dev/guides/seoul-climate-card-tourist-pass-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/seoul-climate-card-tourist-pass-guide</guid>
+      <description>서울 기후동행카드 단기권 정리. 1일 5,000·2일 8,000·3일 10,000·5일 15,000·7일 20,000, 공항철도 하차만, 신분당선·GTX 제외, 실물카드 3,000원, K-패스·모두의 카드 비교까지 2026-12-11 확인.</description>
+      <category>국내</category>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>비짓부산패스 — BIG3 45,000</title>
+      <link>https://trippick.pages.dev/guides/visit-busan-pass-24-48h-big3-big5-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/visit-busan-pass-24-48h-big3-big5-guide</guid>
+      <description>비짓부산패스 손익 정리. 24h 55,000·48h 85,000·BIG3 45,000·BIG5 65,000, 외국인 전용, 해변열차 모든역권 포함·스카이캡슐 제외, 엑스더스카이 29,000·송도 24,000까지 2026-12-11 확인.</description>
+      <category>국내</category>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>로마 패스 vs 옴니아 — 38 vs 149유로</title>
+      <link>https://trippick.pages.dev/guides/roma-pass-vs-omnia-card-colosseum-vatican-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/roma-pass-vs-omnia-card-colosseum-vatican-guide</guid>
+      <description>로마 패스 vs 옴니아 카드 정리. 48h 38·72h 62.90, 무료 1~2곳, 콜로세움 18·예약 2유로·아레나 제외, 바티칸 20(+5), ATAC 22, 옴니아 149의 손익분기까지 2026-12-11 확인.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>암스테르담 카드 — 67~140유로</title>
+      <link>https://trippick.pages.dev/guides/amsterdam-i-amsterdam-city-card-vs-gvb-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/amsterdam-i-amsterdam-city-card-vs-gvb-guide</guid>
+      <description>아이 암스테르담 시티카드 정리. 24h 67·48h 94·72h 115·96h 130·120h 140유로, 반 고흐·안네 프랑크 미포함, GVB 72h 21.50, NS 공항 5.50, 박물관 정가와 손익까지 2026-12-11 확인.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>에든버러 3박4일 — 성 23.50</title>
+      <link>https://trippick.pages.dev/guides/edinburgh-scotland-highlands-3n4d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/edinburgh-scotland-highlands-3n4d-guide</guid>
+      <description>에든버러·스코틀랜드 3박4일 일정 정리. 성 23.50(현장 26), 공항 트램 7.90, 스카이 3일 투어 220, 자코바이트 76·4~10월 운행, 스코트레일 몰레이그 9.20, 1인 현지 예산까지 2026-12-11 확인.</description>
+      <category>유럽·장거리</category>
       <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
@@ -364,46 +404,6 @@
       <link>https://trippick.pages.dev/guides/first-overseas-trip-preparation-guide</link>
       <guid isPermaLink="true">https://trippick.pages.dev/guides/first-overseas-trip-preparation-guide</guid>
       <description>첫 해외여행 준비 총정리. 여권 52,000원·온라인 8일, 인천공항 3시간 전·체크인 60분 전 마감, 액체 100ml·보조배터리 2개 160Wh, 면세 800달러·주류 2L, eSIM 4일 2,360원 vs 로밍 39,600원, 3박4일 59만~155만 원.</description>
-      <category>준비물·경비</category>
-      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>밴쿠버·빅토리아 4박5일 — 페리 1시간 35분</title>
-      <link>https://trippick.pages.dev/guides/vancouver-victoria-4n5d-course-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/vancouver-victoria-4n5d-course-guide</guid>
-      <description>밴쿠버·빅토리아 4박5일. 인천 직항 9시간 45분, eTA 7캐나다달러, Canada Line 10.70, BC페리 성인 22.05·차+운전자 115.50캐나다달러, 캐필라노 75·부차트 41캐나다달러, 숙소 1박 3만~25만 원, 2인 304만~324만 원.</description>
-      <category>미주</category>
-      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>특별기내식 — 출발 24시간 전 무료</title>
-      <link>https://trippick.pages.dev/guides/airline-special-meal-request-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/airline-special-meal-request-guide</guid>
-      <description>특별기내식 신청 총정리. 대한항공·아시아나 출발 24시간 전 무료, 공동운항 48시간, 에어프레미아 영업일 48시간, 진에어 48시간, 티웨이 3일, 제주항공 72시간. AVML·VGML·LSML·GFML·CHML 코드와 유아·어린이식 연령 기준, 알레르기 주의.</description>
-      <category>준비물·경비</category>
-      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>싱가포르→조호르바루 1박2일 — 육로 국경</title>
-      <link>https://trippick.pages.dev/guides/singapore-johor-bahru-1n2d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/singapore-johor-bahru-1n2d-guide</guid>
-      <description>싱가포르→조호르바루 1박2일. CW1 2.60싱가포르달러, 셔틀 테브라우 5싱가포르달러·5분, MDAC 3일 이내 무료, 레고랜드 테마파크 성인 205링깃, 숙소 1박 2만 7,662원부터, 2인 32만~45만 원. 2026-12-08 확인했습니다.</description>
-      <category>동남아</category>
-      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>2027 설연휴 — 2월 6~9일·연차 3일이면 9일</title>
-      <link>https://trippick.pages.dev/guides/seollal-2027-overseas-trip-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/seollal-2027-overseas-trip-guide</guid>
-      <description>2027 설연휴. 설날 2/7, 연휴 2/6~9(대체공휴일 2/9), 연차 3일이면 9일. 설 연휴 예약 일본 32.6%·동남아 31.7%·중국 13.8%, 1분기 +28.7%, 지난 설 인천공항 일평균 23만 1,010명, 2인 3박4일 154만~236만 원.</description>
-      <category>계절·월별</category>
-      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>인천공항 밤새기 — 다락휴 3시간 32,000원</title>
-      <link>https://trippick.pages.dev/guides/incheon-airport-overnight-sleep-shower-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/incheon-airport-overnight-sleep-shower-guide</guid>
-      <description>인천공항 밤새기. 다락휴 3시간 32,000원·12시간 69,000원, T1 2027-01-18부터 예약 불가, 스파앳홈 24시간 12,000원, T2 샤워 단독 10,000원, 유료 샤워실 05~23시, 막차 23:38·첫차 05:14. 2026-12-08 확인했습니다.</description>
       <category>준비물·경비</category>
       <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
     </item>
