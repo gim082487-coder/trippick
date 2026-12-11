@@ -23,12 +23,12 @@ FONT_NOTO = Path("/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.otf")
 # slug, source file, alt, kicker, line1, line2, sub, crop-top, og file, credit
 JOBS = [
     ("taiwan-easycard-vs-ipass-comparison-guide",
-     "taiwan-easycard-vs-ipass-comparison-guide.jpg",
-     "아이패스 카드 뒷면", "트립픽 · 대만",
+     "taiwan.jpg",
+     "타오위안 공항 MRT 일반열차와 승강장", "트립픽 · 대만",
      "이지카드 vs 아이패스", "카드값 100 · 환불 20",
      "공항 MRT 160 · 상시 할인 5·10·15%  |  2026.12", 0.5,
      "v110-taiwan-og.jpg",
-     "사진: Solomon203 / Wikimedia Commons, CC BY-SA 4.0"),
+     "사진: MiNe from Taipei, Taiwan / Wikimedia Commons, CC BY 2.0"),
     ("bangkok-bts-mrt-rabbit-card-fare-touch-guide",
      "bkk2.jpg",
      "방콕 BTS 승강장과 열차", "트립픽 · 방콕",

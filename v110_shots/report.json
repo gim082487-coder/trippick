@@ -1,0 +1,274 @@
+[
+ {
+  "page": "guides/taiwan-easycard-vs-ipass-comparison-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 10,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "이지카드와 아이패스, 어느 쪽이 유리한가",
+  "ok": true
+ },
+ {
+  "page": "guides/bangkok-bts-mrt-rabbit-card-fare-touch-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 10,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "방콕은 카드가 두 개입니다",
+  "ok": true
+ },
+ {
+  "page": "guides/kyoto-subway-bus-1day-pass-fare-ic-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 9,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "교토 1일권, 700엔짜리는 없습니다",
+  "ok": true
+ },
+ {
+  "page": "guides/fukuoka-subway-1day-pass-touch-fare-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 9,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "후쿠오카는 카드 터치가 1일권입니다",
+  "ok": true
+ },
+ {
+  "page": "guides/osaka-metro-enjoy-eco-card-1day-pass-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 10,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "오사카 1일권, 주말엔 620엔입니다",
+  "ok": true
+ },
+ {
+  "page": "guides",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 0,
+  "tables": 0,
+  "ads": 2,
+  "slots": 1,
+  "broken": 0,
+  "errors": [],
+  "h1": "예약 전에 숫자로 확인하는 여행 가이드",
+  "ok": true
+ },
+ {
+  "page": "taipei",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 4,
+  "tables": 1,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "타이베이 여행, 투어·맛집·선물·숙소를 한 페이지에",
+  "ok": true
+ },
+ {
+  "page": "osaka",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 4,
+  "tables": 1,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "오사카·교토 여행, 투어·맛집·선물·숙소를 한 페이지에",
+  "ok": true
+ },
+ {
+  "page": "guides/taiwan-easycard-vs-ipass-comparison-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 10,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "이지카드와 아이패스, 어느 쪽이 유리한가",
+  "ok": true
+ },
+ {
+  "page": "guides/bangkok-bts-mrt-rabbit-card-fare-touch-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 10,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "방콕은 카드가 두 개입니다",
+  "ok": true
+ },
+ {
+  "page": "guides/kyoto-subway-bus-1day-pass-fare-ic-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 9,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "교토 1일권, 700엔짜리는 없습니다",
+  "ok": true
+ },
+ {
+  "page": "guides/fukuoka-subway-1day-pass-touch-fare-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 9,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "후쿠오카는 카드 터치가 1일권입니다",
+  "ok": true
+ },
+ {
+  "page": "guides/osaka-metro-enjoy-eco-card-1day-pass-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 10,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "오사카 1일권, 주말엔 620엔입니다",
+  "ok": true
+ },
+ {
+  "page": "guides",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 0,
+  "tables": 0,
+  "ads": 2,
+  "slots": 1,
+  "broken": 0,
+  "errors": [],
+  "h1": "예약 전에 숫자로 확인하는 여행 가이드",
+  "ok": true
+ },
+ {
+  "page": "taipei",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 4,
+  "tables": 1,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "타이베이 여행, 투어·맛집·선물·숙소를 한 페이지에",
+  "ok": true
+ },
+ {
+  "page": "osaka",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 4,
+  "tables": 1,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "오사카·교토 여행, 투어·맛집·선물·숙소를 한 페이지에",
+  "ok": true
+ }
+]
