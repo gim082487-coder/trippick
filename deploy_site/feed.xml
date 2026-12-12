@@ -5,8 +5,48 @@
     <link>https://trippick.pages.dev/</link>
     <description>여행 코스·경비·교통·입국을 같은 기준으로 비교하는 트립픽의 새 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 09:47:32 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:38:32 +0900</lastBuildDate>
     <atom:link href="https://trippick.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>니스·모나코·에즈 3박4일 — 기차 6.10</title>
+      <link>https://trippick.pages.dev/guides/nice-monaco-eze-cotedazur-3n4d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/nice-monaco-eze-cotedazur-3n4d-guide</guid>
+      <description>니스·모나코·에즈 3박4일 정리. 트램 편도 1.70·공항 왕복 10, 모나코 기차 6.10(20분), 에즈 정원 10, 해양박물관 20.50, 카지노 20, 1인 현지 예산까지 2026-12-12 공식 요금으로 확인.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>뉴질랜드 북섬 4박5일 — 홉비튼 130</title>
+      <link>https://trippick.pages.dev/guides/newzealand-north-island-auckland-rotorua-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/newzealand-north-island-auckland-rotorua-guide</guid>
+      <description>뉴질랜드 북섬 4박5일 정리. NZeTA 117, 홉비튼 130, 와이토모 85, 티푸이아 105, 와이오타푸 49, 인터시티 25~60, 공항 버스+기차 6.50, 1인 현지 예산까지 2026-12-12 공식 요금 확인.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>시카고 3박4일 — 시티패스 144달러</title>
+      <link>https://trippick.pages.dev/guides/chicago-3n4d-architecture-citypass-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/chicago-3n4d-architecture-citypass-guide</guid>
+      <description>시카고 3박4일 정리. 시티패스 144(5곳·9일), 스카이덱 32(패스트 55), 아트인스티튜트 32, 필드박물관 30, 건축 크루즈 39, 오헤어 블루라인 5, 1인 현지 예산까지 2026-12-12 공식 요금 확인.</description>
+      <category>미주</category>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>더블린·모허 절벽 3박4일 — 투어 75</title>
+      <link>https://trippick.pages.dev/guides/ireland-dublin-cliffs-of-moher-3n4d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/ireland-dublin-cliffs-of-moher-3n4d-guide</guid>
+      <description>더블린·모허 절벽 3박4일 정리. 켈스의 서 21.50, 기네스 스토어하우스 24, 절벽 투어 75, 절벽 온라인 8·게이트 15, 리프 방문자 8·18·24, 공항버스 9, 1인 예산까지 2026-12-12 공식 요금 확인.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>헬싱키·탈린 2박3일 — 페리 22유로</title>
+      <link>https://trippick.pages.dev/guides/helsinki-tallinn-ferry-2n3d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/helsinki-tallinn-ferry-2n3d-guide</guid>
+      <description>헬싱키·탈린 2박3일 정리. HSL AB 3.30·공항 4.50, 페리 편도 15·당일 왕복 12~22, 탈린 카드 43, 바다비행기 항구 22, 헬싱키 대성당 8, 1인 예산까지 2026-12-12 공식 요금 확인.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>가고시마 2박3일 — 페리 250엔·모래찜질 1,500엔</title>
       <link>https://trippick.pages.dev/guides/kagoshima-2n3d-sakurajima-ibusuki-guide</link>
@@ -364,46 +404,6 @@
       <link>https://trippick.pages.dev/guides/overseas-trip-budget-tiers-guide</link>
       <guid isPermaLink="true">https://trippick.pages.dev/guides/overseas-trip-budget-tiers-guide</guid>
       <description>해외여행 예산 총정리. 홍콩 3박5일 630,403원, 나트랑 759,050원, 후쿠오카 804,130원, 오사카 996,550원, 방콕 1,086,303원, 다낭 1,211,530원. 방콕 2인 131만·오사카 187만, 숙소 1박 최저가 비교. 2026-12-08 확인.</description>
-      <category>준비물·경비</category>
-      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>하얼빈 빙등제 3박4일 — 328위안</title>
-      <link>https://trippick.pages.dev/guides/harbin-ice-festival-3n4d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/harbin-ice-festival-3n4d-guide</guid>
-      <description>하얼빈 빙등제 3박4일 총정리. 빙설대세계 328위안(약 64,784원), 12/24 이후 입장분 예매, 지난 시즌 12/17~2/21, 태양도 설박람회 12/27~3/3, 1월 평균 -18.4도, 인천 직항 2시간 25분, 2인 178만~202만 원.</description>
-      <category>중국</category>
-      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>부산·인천 출발 크루즈 — 178만 원과 숨은 비용</title>
-      <link>https://trippick.pages.dev/guides/busan-incheon-departure-cruise-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/busan-incheon-departure-cruise-guide</guid>
-      <description>부산·인천 출발 크루즈 총정리. 코스타 세레나 5박6일 내측 178만~208만 원, 선내팁 성인 $80·소아 $40, 일본 출국세 약 $25, 기항지 관광 18~28만 원, 인천 NCL 제이드 9박 293만 7,000원+서비스차지 $180, 인천항 2026 모항 12항차.</description>
-      <category>일정·경비</category>
-      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>부모님 해외여행 5곳 — 2인 57만~130만 원</title>
-      <link>https://trippick.pages.dev/guides/parents-overseas-trip-destinations-budget-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/parents-overseas-trip-destinations-budget-guide</guid>
-      <description>부모님 해외여행 5곳 비교. 후쿠오카 2인 112만 원, 오사카 57만, 오키나와 99만, 타이베이 130만, 다낭 94만(항공+3박 숙소+공항 이동). 70세 이상 교통약자우대·보험 가입 연령. 2026-12-08 확인했습니다.</description>
-      <category>일정·경비</category>
-      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>2027 벚꽃 — 도쿄 3월 24일·삿포로 5월 1일</title>
-      <link>https://trippick.pages.dev/guides/japan-cherry-blossom-2027-forecast-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/japan-cherry-blossom-2027-forecast-guide</guid>
-      <description>2027 일본 벚꽃 개화 시기 총정리. 평년 개화 도쿄 3/24·만개 3/31, 후쿠오카 3/22, 교토 3/26, 오사카 3/27, 삿포로 5/1, 2026 실제 도쿄 3/19, 예보 발표 12월 중순~1월 말, 3박 2인 도쿄 112만·오사카 54만 원.</description>
-      <category>계절·월별</category>
-      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>첫 해외여행 — 8주 준비 달력</title>
-      <link>https://trippick.pages.dev/guides/first-overseas-trip-preparation-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/first-overseas-trip-preparation-guide</guid>
-      <description>첫 해외여행 준비 총정리. 여권 52,000원·온라인 8일, 인천공항 3시간 전·체크인 60분 전 마감, 액체 100ml·보조배터리 2개 160Wh, 면세 800달러·주류 2L, eSIM 4일 2,360원 vs 로밍 39,600원, 3박4일 59만~155만 원.</description>
       <category>준비물·경비</category>
       <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
     </item>

@@ -1,0 +1,52 @@
+{
+ "nice.jpg": {
+  "title": "File:Èze and Èze-bord-de-Mer 01.jpg",
+  "artist": "Spike",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%C3%88ze_and_%C3%88ze-bord-de-Mer_01.jpg",
+  "size": [
+   10145,
+   5340
+  ]
+ },
+ "nz.jpg": {
+  "title": "File:Hobbiton, Part II - Hobbiton9750.jpg",
+  "artist": "lumoplank",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hobbiton,_Part_II_-_Hobbiton9750.jpg",
+  "size": [
+   5241,
+   3930
+  ]
+ },
+ "chicago.jpg": {
+  "title": "File:Architecture tour on Chicago River (9433688038).jpg",
+  "artist": "Roy Luck",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Architecture_tour_on_Chicago_River_(9433688038).jpg",
+  "size": [
+   5184,
+   3456
+  ]
+ },
+ "ireland.jpg": {
+  "title": "File:Ireland Cliffs of Moher BW 2025-09-11 13-47-21.jpg",
+  "artist": "Berthold Werner",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ireland_Cliffs_of_Moher_BW_2025-09-11_13-47-21.jpg",
+  "size": [
+   5948,
+   2839
+  ]
+ },
+ "helsinki.jpg": {
+  "title": "File:Helsinki Senate Square and Helsinki Cathedral in May 2026.jpg",
+  "artist": "JIP",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Helsinki_Senate_Square_and_Helsinki_Cathedral_in_May_2026.jpg",
+  "size": [
+   4608,
+   3456
+  ]
+ }
+}

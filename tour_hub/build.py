@@ -2868,6 +2868,14 @@ def finder_default_view(payload: dict) -> tuple[str, str]:
         why.append(f"{FD_SEASON_NAME.get(r['code'], '상관없음')} 평균 {se['temp']}도 · 비 {se['rain']}일")
         why.append(f"시즌 점수 {se['score']}")
         price_note = (f"{people}인 총액 · 1인 " + _fd_man(r["est"] / people)) if people > 1 else "1인 총액"
+        jump = ""
+        if c.get("deep"):
+            d = c["deep"]
+            jump = ('<div class="fd-jump">'
+                    f'<a href="{_fd_esc(d["c"])}">일정표</a>'
+                    f'<a href="{_fd_esc(d["g"])}">가이드 모음</a>'
+                    f'<a href="{_fd_esc(d["s"])}">숙소 목록</a>'
+                    '</div>')
         parts.append(
             '<article class="fd-item">'
             f'<div class="fd-top"><span class="fd-rank">{i + 1}</span>'
@@ -2876,6 +2884,7 @@ def finder_default_view(payload: dict) -> tuple[str, str]:
             f'<span class="fd-price{" over" if r["cls"] == 2 else ""}">{_fd_man(r["est"])}'
             f'<em>{_fd_esc(price_note)}</em></span></div>'
             f'<p class="fd-why">{_fd_esc(" · ".join(why))}</p>'
+            f'{jump}'
             '<div class="fd-parts">'
             f'<a class="fd-part" href="{_fd_esc(c["stay"]["u"])}" target="_blank" rel="noopener sponsored">'
             f'<span>숙소 · 최저가</span><b>{_fd_esc(c["stay"]["n"])}</b>'
@@ -2887,7 +2896,7 @@ def finder_default_view(payload: dict) -> tuple[str, str]:
             '<div class="fd-acts">'
             f'<a class="fd-go primary" href="{_fd_esc(c["stay"]["u"])}" target="_blank" rel="noopener sponsored">숙소 예약</a>'
             f'<a class="fd-go" href="{_fd_esc(c["tour"]["u"])}" target="_blank" rel="noopener sponsored">투어 보기</a>'
-            f'<a class="fd-go" href="{_fd_esc(c["hub"])}">도시 페이지</a>'
+            f'<a class="fd-go" href="{_fd_esc(c["hub"])}">도시 허브</a>'
             '</div></article>'
         )
     list_html = "".join(parts) or '<p class="fd-note">조건에 맞는 도시를 찾지 못했습니다. 예산을 한 단계 올려 보세요.</p>'
@@ -2906,6 +2915,10 @@ def finder_payload() -> str:
     stays = json.loads((DATA / "stays.json").read_text(encoding="utf-8"))
     tours = json.loads((DATA / "tours.json").read_text(encoding="utf-8"))["tours"]
     theme_name = {t["code"]: t["name"] for t in ((season.get("filters") or {}).get("themes") or [])}
+    hub_by_city = {}
+    for h in json.loads((DATA / "city_hubs.json").read_text(encoding="utf-8"))["cities"]:
+        for cid in (h.get("cityIds") or [h["slug"]]):
+            hub_by_city[cid] = h
     out = []
     for c in season["cities"]:
         fare = c.get("fare")
@@ -2941,11 +2954,19 @@ def finder_payload() -> str:
             hub = f"/stays#{reg}"
         else:
             hub = "/calendar"
+        hubrec = hub_by_city.get(c["id"])
+        deep = None
+        if hubrec:
+            hs = hubrec["slug"]
+            course = next((g for g in (hubrec.get("guides") or [])
+                           if re.search(r"course|-\d+d|n\d+d", g)), None)
+            deep = {"h": f"/{hs}", "g": f"/{hs}#guides", "s": f"/{hs}#stay",
+                    "c": f"/guides/{course}" if course else f"/{hs}#guides"}
         out.append({
             "id": c["id"], "n": c["name"], "flag": c.get("flag") or "",
             "country": c.get("country") or "", "region": c.get("region") or "",
             "trip": c.get("trip") or "international",
-            "fare": fare, "se": seasons, "hub": hub,
+            "fare": fare, "se": seasons, "hub": hub, "deep": deep,
             "stay": {"n": stay["name"], "p": stay["price"], "sc": stay["score"],
                      "u": stay["url"], "z": stay.get("zone") or "", "r": reg},
             "tour": {"n": tour["title"], "p": tour["sale"], "u": tour["url"],

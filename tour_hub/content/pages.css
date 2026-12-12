@@ -23,7 +23,7 @@
 .pg-head h1 em{font-style:normal;color:var(--blue)}
 .pg-head .dek{margin:0;font-size:clamp(14px,1.5vw,16.5px);line-height:1.72;color:var(--ink-2);max-width:800px}
 .pg-meta{display:flex;flex-wrap:wrap;align-items:center;gap:7px 16px;margin:20px 0 0;font-size:12.3px;color:var(--ink-3)}
-.pg-meta span{display:inline-flex;align-items:center;gap:6px}
+.pg-meta span{display:inline-flex;align-items:center;gap:6px;min-width:0;max-width:100%;overflow-wrap:anywhere}
 .pg-meta b{color:var(--ink-2);font-weight:700}
 .pg-meta i{width:3px;height:14px;background:var(--line);display:inline-block}
 .pg-hero-img{margin:26px 0 0;border-radius:var(--r-lg);overflow:hidden;background:var(--line);box-shadow:var(--sh-2);position:relative}

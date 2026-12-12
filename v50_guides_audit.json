@@ -81,7 +81,7 @@
   "aff": 12,
   "per": 598,
   "h2": 11,
-  "indeg": 50
+  "indeg": 48
  },
  {
   "file": "airport-checkin-customs-guide.html",
@@ -93,7 +93,7 @@
   "aff": 10,
   "per": 531,
   "h2": 9,
-  "indeg": 35
+  "indeg": 34
  },
  {
   "file": "airport-lounge-card-guide.html",
@@ -105,7 +105,7 @@
   "aff": 10,
   "per": 451,
   "h2": 8,
-  "indeg": 11
+  "indeg": 9
  },
  {
   "file": "amsterdam-canal-cruise-anne-frank-vangogh-guide.html",
@@ -117,7 +117,19 @@
   "aff": 9,
   "per": 593,
   "h2": 10,
-  "indeg": 8
+  "indeg": 12
+ },
+ {
+  "file": "amsterdam-i-amsterdam-city-card-vs-gvb-guide.html",
+  "slug": "amsterdam-i-amsterdam-city-card-vs-gvb-guide",
+  "title": "아이 암스테르담 시티카드 vs GVB 2026 — 67~140유로 손익 계산 | 트립픽",
+  "h1": "암스테르담 카드, 반 고흐는 없습니다",
+  "desc": "아이 암스테르담 시티카드 정리. 24h 67·48h 94·72h 115·96h 130·120h 140유로, 반 고흐·안네 프랑크 미포함, GVB 72h 21.50, NS 공항 5.50, 박물관 정가와 손익까지 2026-12-11 확인.",
+  "chars": 5701,
+  "aff": 11,
+  "per": 518,
+  "h2": 13,
+  "indeg": 17
  },
  {
   "file": "aomori-hakodate-tohoku-winter-course.html",
@@ -141,7 +153,7 @@
   "aff": 12,
   "per": 423,
   "h2": 9,
-  "indeg": 9
+  "indeg": 8
  },
  {
   "file": "autumn-travel-destinations.html",
@@ -177,7 +189,7 @@
   "aff": 14,
   "per": 355,
   "h2": 8,
-  "indeg": 16
+  "indeg": 15
  },
  {
   "file": "bali-nusa-penida-east-west-tour-guide.html",
@@ -213,7 +225,7 @@
   "aff": 10,
   "per": 384,
   "h2": 8,
-  "indeg": 18
+  "indeg": 16
  },
  {
   "file": "bangkok-3n4d-budget.html",
@@ -225,7 +237,7 @@
   "aff": 10,
   "per": 431,
   "h2": 9,
-  "indeg": 14
+  "indeg": 12
  },
  {
   "file": "bangkok-3n4d-course.html",
@@ -237,7 +249,7 @@
   "aff": 10,
   "per": 430,
   "h2": 5,
-  "indeg": 28
+  "indeg": 29
  },
  {
   "file": "bangkok-airport-suvarnabhumi-vs-donmueang-transfer-guide.html",
@@ -249,7 +261,7 @@
   "aff": 10,
   "per": 475,
   "h2": 14,
-  "indeg": 9
+  "indeg": 10
  },
  {
   "file": "bangkok-airport.html",
@@ -261,7 +273,7 @@
   "aff": 10,
   "per": 366,
   "h2": 7,
-  "indeg": 18
+  "indeg": 15
  },
  {
   "file": "bangkok-ayutthaya-floating-market-guide.html",
@@ -273,7 +285,19 @@
   "aff": 14,
   "per": 364,
   "h2": 8,
-  "indeg": 6
+  "indeg": 5
+ },
+ {
+  "file": "bangkok-bts-mrt-rabbit-card-fare-touch-guide.html",
+  "slug": "bangkok-bts-mrt-rabbit-card-fare-touch-guide",
+  "title": "방콕 BTS·MRT·래빗카드 2026 — 요금 17~65밧·터치 결제·환승 정리 | 트립픽",
+  "h1": "방콕은 카드가 두 개 입니다",
+  "desc": "방콕 BTS·MRT·래빗카드 정리. BTS 17~47밧(확장 65), 래빗 발급 120·1일권 150, MRT 블루 17~44·퍼플 14~42, 공항철도 15~45, EMV 터치 조건과 2027 공통요금까지 2026-12-11 확인.",
+  "chars": 5242,
+  "aff": 12,
+  "per": 437,
+  "h2": 11,
+  "indeg": 20
  },
  {
   "file": "bangkok-chatuchak-weekend-market-shopping-guide.html",
@@ -285,7 +309,7 @@
   "aff": 11,
   "per": 454,
   "h2": 10,
-  "indeg": 17
+  "indeg": 16
  },
  {
   "file": "bangkok-icon-siam-jodd-fairs-nightmarket-guide.html",
@@ -297,7 +321,7 @@
   "aff": 12,
   "per": 402,
   "h2": 13,
-  "indeg": 17
+  "indeg": 20
  },
  {
   "file": "bangkok-pattaya-3n5d-course-budget.html",
@@ -321,7 +345,7 @@
   "aff": 12,
   "per": 400,
   "h2": 13,
-  "indeg": 15
+  "indeg": 14
  },
  {
   "file": "bangkok-thailand-travel-tips-scam-guide.html",
@@ -333,7 +357,7 @@
   "aff": 15,
   "per": 338,
   "h2": 8,
-  "indeg": 19
+  "indeg": 20
  },
  {
   "file": "bangkok-wat-arun-chao-phraya-dinner-cruise-guide.html",
@@ -345,7 +369,7 @@
   "aff": 12,
   "per": 451,
   "h2": 14,
-  "indeg": 23
+  "indeg": 19
  },
  {
   "file": "barcelona-gaudi-montserrat-3n4d-guide.html",
@@ -384,6 +408,18 @@
   "indeg": 16
  },
  {
+  "file": "belgium-brussels-bruges-ghent-2n3d-guide.html",
+  "slug": "belgium-brussels-bruges-ghent-2n3d-guide",
+  "title": "벨기에 2박3일 코스·경비 2026 — 브뤼셀·브뤼헤 종탑 15유로·공항열차 | 트립픽",
+  "h1": "벨기에 2박3일, 기차로 1시간 안에 세 도시",
+  "desc": "벨기에 2박3일 정리. 공항 열차 약 11.60유로·17분, STIB 1회 2.40유로, 아토미움 17유로, 브뤼헤 종탑 15유로, 브뤼헤 기차 16~19유로, 겐트 10유로와 2인 경비까지 2026-12-11 확인.",
+  "chars": 4934,
+  "aff": 11,
+  "per": 449,
+  "h2": 10,
+  "indeg": 12
+ },
+ {
   "file": "beppu-onsen-1n2d-course.html",
   "slug": "beppu-onsen-1n2d-course",
   "title": "벳푸 온천 1박2일 — 지옥순례 2,400엔·모래찜질 1,500엔 | 트립픽",
@@ -393,6 +429,18 @@
   "aff": 10,
   "per": 490,
   "h2": 7,
+  "indeg": 11
+ },
+ {
+  "file": "berlin-3n4d-guide.html",
+  "slug": "berlin-3n4d-guide",
+  "title": "베를린 3박4일 코스·경비 2026 — 박물관섬 24유로·교통 4유로·국회의사당 돔 | 트립픽",
+  "h1": "베를린 3박4일, 무료 명소 부터 채웁니다",
+  "desc": "베를린 3박4일 정리. VBB AB 4.00유로·공항 ABC 5.00유로, 24시간권 11.20유로, 박물관섬 24유로, 베를린대성당 15유로, 국회의사당 돔 무료 예약, 포츠담 5.00유로와 2인 경비까지 2026-12-11 확인.",
+  "chars": 5013,
+  "aff": 11,
+  "per": 456,
+  "h2": 10,
   "indeg": 11
  },
  {
@@ -429,7 +477,7 @@
   "aff": 12,
   "per": 448,
   "h2": 9,
-  "indeg": 17
+  "indeg": 16
  },
  {
   "file": "busan-fukuoka-ferry-new-camellia-guide.html",
@@ -441,7 +489,7 @@
   "aff": 11,
   "per": 482,
   "h2": 9,
-  "indeg": 11
+  "indeg": 12
  },
  {
   "file": "busan-haeundae-gwangalli-2d.html",
@@ -453,7 +501,7 @@
   "aff": 10,
   "per": 453,
   "h2": 8,
-  "indeg": 27
+  "indeg": 28
  },
  {
   "file": "busan-incheon-departure-cruise-guide.html",
@@ -573,7 +621,7 @@
   "aff": 12,
   "per": 474,
   "h2": 9,
-  "indeg": 15
+  "indeg": 14
  },
  {
   "file": "chiangmai-bangkok-cool-season-guide.html",
@@ -624,6 +672,18 @@
   "indeg": 10
  },
  {
+  "file": "chicago-3n4d-architecture-citypass-guide.html",
+  "slug": "chicago-3n4d-architecture-citypass-guide",
+  "title": "시카고 3박4일 — 시티패스 144·스카이덱 32·건축 크루즈 39 | 트립픽",
+  "h1": "시카고 3박4일, 패스 144달러 의 손익",
+  "desc": "시카고 3박4일 정리. 시티패스 144(5곳·9일), 스카이덱 32(패스트 55), 아트인스티튜트 32, 필드박물관 30, 건축 크루즈 39, 오헤어 블루라인 5, 1인 현지 예산까지 2026-12-12 공식 요금 확인.",
+  "chars": 4912,
+  "aff": 10,
+  "per": 491,
+  "h2": 9,
+  "indeg": 22
+ },
+ {
   "file": "china-visa-free-alipay-wechat-pay-guide.html",
   "slug": "china-visa-free-alipay-wechat-pay-guide",
   "title": "중국 무비자 입국·알리페이 결제 — 200위안 3% (2026) | 트립픽",
@@ -657,7 +717,7 @@
   "aff": 13,
   "per": 370,
   "h2": 6,
-  "indeg": 37
+  "indeg": 35
  },
  {
   "file": "da-nang-hoian-grab-vs-charter-car-price-guide.html",
@@ -729,7 +789,7 @@
   "aff": 15,
   "per": 468,
   "h2": 9,
-  "indeg": 27
+  "indeg": 28
  },
  {
   "file": "danang-hoian-rainy.html",
@@ -801,7 +861,7 @@
   "aff": 14,
   "per": 385,
   "h2": 10,
-  "indeg": 6
+  "indeg": 4
  },
  {
   "file": "dutyfree-pickup-counter-guide.html",
@@ -825,7 +885,19 @@
   "aff": 14,
   "per": 319,
   "h2": 7,
-  "indeg": 14
+  "indeg": 13
+ },
+ {
+  "file": "edinburgh-scotland-highlands-3n4d-guide.html",
+  "slug": "edinburgh-scotland-highlands-3n4d-guide",
+  "title": "에든버러·스코틀랜드 하이랜드 3박4일 — 성 23.50·자코바이트 76 | 트립픽",
+  "h1": "에든버러 3박4일, 증기기차는 4월부터",
+  "desc": "에든버러·스코틀랜드 3박4일 일정 정리. 성 23.50(현장 26), 공항 트램 7.90, 스카이 3일 투어 220, 자코바이트 76·4~10월 운행, 스코트레일 몰레이그 9.20, 1인 현지 예산까지 2026-12-11 확인.",
+  "chars": 5280,
+  "aff": 11,
+  "per": 480,
+  "h2": 10,
+  "indeg": 24
  },
  {
   "file": "egypt-cairo-luxor-tour-guide.html",
@@ -849,7 +921,7 @@
   "aff": 9,
   "per": 805,
   "h2": 12,
-  "indeg": 74
+  "indeg": 72
  },
  {
   "file": "esim-roaming-insurance-guide.html",
@@ -873,7 +945,7 @@
   "aff": 13,
   "per": 266,
   "h2": 6,
-  "indeg": 12
+  "indeg": 10
  },
  {
   "file": "europe-christmas-market-winter-course.html",
@@ -885,7 +957,7 @@
   "aff": 13,
   "per": 505,
   "h2": 12,
-  "indeg": 6
+  "indeg": 10
  },
  {
   "file": "europe-ees-etias-guide.html",
@@ -897,7 +969,7 @@
   "aff": 9,
   "per": 432,
   "h2": 8,
-  "indeg": 48
+  "indeg": 51
  },
  {
   "file": "europe-night-train-ryanair-guide.html",
@@ -909,7 +981,7 @@
   "aff": 9,
   "per": 428,
   "h2": 8,
-  "indeg": 12
+  "indeg": 11
  },
  {
   "file": "europe-pickpocket-tax-refund-guide.html",
@@ -933,7 +1005,7 @@
   "aff": 9,
   "per": 476,
   "h2": 7,
-  "indeg": 17
+  "indeg": 16
  },
  {
   "file": "europe-switzerland-italy-rail-luggage-guide.html",
@@ -969,7 +1041,7 @@
   "aff": 13,
   "per": 441,
   "h2": 11,
-  "indeg": 14
+  "indeg": 10
  },
  {
   "file": "first-overseas-trip-preparation-guide.html",
@@ -993,7 +1065,7 @@
   "aff": 12,
   "per": 579,
   "h2": 8,
-  "indeg": 21
+  "indeg": 20
  },
  {
   "file": "flight-delay-card-lost-emergency.html",
@@ -1029,7 +1101,7 @@
   "aff": 13,
   "per": 432,
   "h2": 13,
-  "indeg": 26
+  "indeg": 27
  },
  {
   "file": "fukuoka-dazaifu-yanagawa-nishitetsu-pass-guide.html",
@@ -1041,7 +1113,7 @@
   "aff": 12,
   "per": 485,
   "h2": 9,
-  "indeg": 15
+  "indeg": 16
  },
  {
   "file": "fukuoka-hakata-tenjin-shopping-guide.html",
@@ -1053,7 +1125,7 @@
   "aff": 10,
   "per": 402,
   "h2": 9,
-  "indeg": 12
+  "indeg": 11
  },
  {
   "file": "fukuoka-hakata-tenjin-shopping-taxfree-guide.html",
@@ -1065,7 +1137,7 @@
   "aff": 12,
   "per": 400,
   "h2": 12,
-  "indeg": 10
+  "indeg": 12
  },
  {
   "file": "fukuoka-mojiko-shimonoseki-daytrip.html",
@@ -1077,7 +1149,7 @@
   "aff": 10,
   "per": 437,
   "h2": 10,
-  "indeg": 8
+  "indeg": 7
  },
  {
   "file": "fukuoka-newyear-sansha-mairi-guide.html",
@@ -1092,6 +1164,18 @@
   "indeg": 14
  },
  {
+  "file": "fukuoka-subway-1day-pass-touch-fare-guide.html",
+  "slug": "fukuoka-subway-1day-pass-touch-fare-guide",
+  "title": "후쿠오카 지하철 1일권 640엔·카드 터치 상한 2026 — 공항 260엔 | 트립픽",
+  "h1": "후쿠오카는 카드 터치가 1일권 입니다",
+  "desc": "후쿠오카 지하철 정리. 1일권 640·어린이 320, 신용카드 터치 1일 상한 640·월 12,570, 요금 210~380, 공항–하카타 260·5분, 공항철도 셔틀 10분, 가족권 800·1,000까지 2026-12-11 확인.",
+  "chars": 5003,
+  "aff": 11,
+  "per": 455,
+  "h2": 10,
+  "indeg": 15
+ },
+ {
   "file": "fukuoka-travel-tips-local-guide.html",
   "slug": "fukuoka-travel-tips-local-guide",
   "title": "후쿠오카 여행 꿀팁 2026 — 국제선 셔틀·하카타 락커·나카스 야타이 | 트립픽",
@@ -1101,7 +1185,7 @@
   "aff": 10,
   "per": 501,
   "h2": 10,
-  "indeg": 18
+  "indeg": 20
  },
  {
   "file": "fukuoka-yufuin-3n4d-course.html",
@@ -1113,7 +1197,7 @@
   "aff": 14,
   "per": 422,
   "h2": 9,
-  "indeg": 22
+  "indeg": 25
  },
  {
   "file": "fukuoka-yufuin-no-mori-vs-bus-reservation-guide.html",
@@ -1125,7 +1209,7 @@
   "aff": 11,
   "per": 434,
   "h2": 13,
-  "indeg": 8
+  "indeg": 6
  },
  {
   "file": "fukuoka-yufuin.html",
@@ -1137,7 +1221,7 @@
   "aff": 10,
   "per": 399,
   "h2": 8,
-  "indeg": 35
+  "indeg": 33
  },
  {
   "file": "gangwon-bustour.html",
@@ -1269,7 +1353,7 @@
   "aff": 10,
   "per": 457,
   "h2": 8,
-  "indeg": 20
+  "indeg": 22
  },
  {
   "file": "hakone-kawaguchiko-fuji-onsen-course.html",
@@ -1356,6 +1440,18 @@
   "indeg": 16
  },
  {
+  "file": "helsinki-tallinn-ferry-2n3d-guide.html",
+  "slug": "helsinki-tallinn-ferry-2n3d-guide",
+  "title": "헬싱키·탈린 2박3일 — 페리 22·HSL 4.50·탈린 카드 43 | 트립픽",
+  "h1": "헬싱키·탈린 2박3일, 배로 두 나라",
+  "desc": "헬싱키·탈린 2박3일 정리. HSL AB 3.30·공항 4.50, 페리 편도 15·당일 왕복 12~22, 탈린 카드 43, 바다비행기 항구 22, 헬싱키 대성당 8, 1인 예산까지 2026-12-12 공식 요금 확인.",
+  "chars": 4877,
+  "aff": 11,
+  "per": 443,
+  "h2": 8,
+  "indeg": 20
+ },
+ {
   "file": "hiroshima-miyajima-2n3d-guide.html",
   "slug": "hiroshima-miyajima-2n3d-guide",
   "title": "히로시마 미야지마 2박3일 2026 — 페리 200엔·평화기념관 200엔·로프웨이 2,000엔 | 트립픽",
@@ -1365,7 +1461,7 @@
   "aff": 10,
   "per": 566,
   "h2": 9,
-  "indeg": 13
+  "indeg": 12
  },
  {
   "file": "ho-chi-minh-3n4d-course-guide.html",
@@ -1445,9 +1541,9 @@
   "title": "홍콩·마카오 3박4일 코스 — 교통·숙소·2인 경비 (2026) | 트립픽",
   "h1": "홍콩·마카오 3박4일, 셔틀 65홍콩달러 와 페리 194의 차이",
   "desc": "홍콩·마카오 3박4일 코스를 에어포트익스프레스 73~120홍콩달러, 대교 셔틀 65·페리 194홍콩달러, 옥토퍼스 대여형 200·판매형 39, 피크트램 116으로 계산했습니다. 홍콩 2박·마카오 1박 숙소와 2인 경비까지 2026-11-30 확인값.",
-  "chars": 6373,
+  "chars": 6585,
   "aff": 13,
-  "per": 490,
+  "per": 507,
   "h2": 10,
   "indeg": 25
  },
@@ -1461,7 +1557,7 @@
   "aff": 13,
   "per": 380,
   "h2": 10,
-  "indeg": 9
+  "indeg": 8
  },
  {
   "file": "hongkong-macau-travel-tips-essentials-guide.html",
@@ -1469,9 +1565,9 @@
   "title": "홍콩·마카오 여행 꿀팁 — 옥토퍼스·공항철도 120홍콩달러·피크트램 82 2026 | 트립픽",
   "h1": "홍콩·마카오, 옥토퍼스 하나로 끝내는 법",
   "desc": "홍콩·마카오 여행 꿀팁. 옥토퍼스 보증금 50, 공항철도 120, 피크트램 82/116·스카이테라스 146, 스타페리 5.0, 트램 3.0, 차지 10~20·서비스 10%, 미드레벨 에스컬레이터 운영 시간, 마카오 페리·버스 6파타카 2026-12-05 확인했습니다.",
-  "chars": 5121,
+  "chars": 5297,
   "aff": 14,
-  "per": 366,
+  "per": 378,
   "h2": 8,
   "indeg": 16
  },
@@ -1481,9 +1577,9 @@
   "title": "홍콩 교통 총정리 — 공항철도 요금·2~4인 그룹티켓·옥토퍼스·A21 버스 (2026) | 트립픽",
   "h1": "홍콩 공항철도, 2인 그룹이면 HK$170",
   "desc": "홍콩 교통(2026-11-30 확인). AEL 홍콩역 120·가우룽 105·칭이 73, 그룹 2/3/4인 170/230/280, 옥토퍼스 대여형 200·판매형 39, A21 34.6·N21 23.8, 3박4일 2인 14만~20만 원.",
-  "chars": 4525,
+  "chars": 4719,
   "aff": 10,
-  "per": 452,
+  "per": 472,
   "h2": 6,
   "indeg": 15
  },
@@ -1493,9 +1589,9 @@
   "title": "홍콩 피크트램 요금 82홍콩달러·스카이테라스428 182·일몰 17:38 2026 | 트립픽",
   "h1": "빅토리아 피크, 트램과 428에서 야경 보는 시간",
   "desc": "홍콩 빅토리아 피크 트램(편도 HK$82·왕복 HK$116)과 스카이테라스 428(세트 왕복 HK$182), 운영시간 07:30~23:00·428 08:30~22:00, 12월 일몰 17:38, 버스 15번 HK$13, 스타페리 HK$5까지 2026-12-04 확인값.",
-  "chars": 5435,
+  "chars": 5518,
   "aff": 11,
-  "per": 494,
+  "per": 502,
   "h2": 12,
   "indeg": 15
  },
@@ -1521,7 +1617,7 @@
   "aff": 13,
   "per": 379,
   "h2": 15,
-  "indeg": 9
+  "indeg": 8
  },
  {
   "file": "hotel-loyalty-points-free-night-guide.html",
@@ -1629,7 +1725,19 @@
   "aff": 10,
   "per": 428,
   "h2": 10,
-  "indeg": 10
+  "indeg": 9
+ },
+ {
+  "file": "ireland-dublin-cliffs-of-moher-3n4d-guide.html",
+  "slug": "ireland-dublin-cliffs-of-moher-3n4d-guide",
+  "title": "더블린·모허 절벽 3박4일 — 켈스의 서 21.50·절벽 투어 75 | 트립픽",
+  "h1": "더블린 3박4일, 절벽은 투어로",
+  "desc": "더블린·모허 절벽 3박4일 정리. 켈스의 서 21.50, 기네스 스토어하우스 24, 절벽 투어 75, 절벽 온라인 8·게이트 15, 리프 방문자 8·18·24, 공항버스 9, 1인 예산까지 2026-12-12 공식 요금 확인.",
+  "chars": 5388,
+  "aff": 10,
+  "per": 539,
+  "h2": 11,
+  "indeg": 20
  },
  {
   "file": "ishigaki-miyakojima-4n5d-guide.html",
@@ -1653,7 +1761,7 @@
   "aff": 10,
   "per": 332,
   "h2": 8,
-  "indeg": 20
+  "indeg": 19
  },
  {
   "file": "italy-florence-uffizi-duomo-ticket-guide.html",
@@ -1665,7 +1773,7 @@
   "aff": 12,
   "per": 394,
   "h2": 14,
-  "indeg": 8
+  "indeg": 6
  },
  {
   "file": "italy-rome-florence-venice.html",
@@ -1677,7 +1785,7 @@
   "aff": 13,
   "per": 348,
   "h2": 7,
-  "indeg": 29
+  "indeg": 25
  },
  {
   "file": "italy-travel-tips-zlt-pickpocket-guide.html",
@@ -1689,7 +1797,7 @@
   "aff": 14,
   "per": 358,
   "h2": 9,
-  "indeg": 15
+  "indeg": 16
  },
  {
   "file": "japan-budget-gift-list-coworker-parents-guide.html",
@@ -1773,7 +1881,7 @@
   "aff": 14,
   "per": 370,
   "h2": 9,
-  "indeg": 30
+  "indeg": 29
  },
  {
   "file": "japan-mobile-suica-pasmo-icoca-guide.html",
@@ -1845,7 +1953,7 @@
   "aff": 14,
   "per": 361,
   "h2": 8,
-  "indeg": 14
+  "indeg": 13
  },
  {
   "file": "japan-shinkansen-jr-pass-guide.html",
@@ -1893,7 +2001,7 @@
   "aff": 12,
   "per": 440,
   "h2": 7,
-  "indeg": 7
+  "indeg": 6
  },
  {
   "file": "japan-small-cities-comparison.html",
@@ -1905,7 +2013,7 @@
   "aff": 10,
   "per": 395,
   "h2": 8,
-  "indeg": 12
+  "indeg": 13
  },
  {
   "file": "japan-souvenir-list.html",
@@ -2001,7 +2109,7 @@
   "aff": 10,
   "per": 313,
   "h2": 6,
-  "indeg": 14
+  "indeg": 13
  },
  {
   "file": "jeju-east-west-rental-car-course.html",
@@ -2085,7 +2193,7 @@
   "aff": 10,
   "per": 507,
   "h2": 13,
-  "indeg": 11
+  "indeg": 15
  },
  {
   "file": "jordan-amman-petra-wadi-rum-5n7d-guide.html",
@@ -2100,6 +2208,18 @@
   "indeg": 15
  },
  {
+  "file": "kagoshima-2n3d-sakurajima-ibusuki-guide.html",
+  "slug": "kagoshima-2n3d-sakurajima-ibusuki-guide",
+  "title": "가고시마 2박3일 코스·경비 2026 — 사쿠라지마 페리 250엔·이부스키 모래찜질 | 트립픽",
+  "h1": "가고시마 2박3일, 사쿠라지마 를 배로 건너갑니다",
+  "desc": "가고시마 2박3일 총정리. 사쿠라지마 페리 250엔·15분, 시내 전차 200엔·1일권 700엔, 센간엔 1,600엔, 이부스키 모래찜질 1,500엔, 공항버스 1,500엔과 2인 경비까지 2026-12-11 확인.",
+  "chars": 5153,
+  "aff": 11,
+  "per": 468,
+  "h2": 9,
+  "indeg": 11
+ },
+ {
   "file": "kanazawa-shirakawago-toyama-alpine-course.html",
   "slug": "kanazawa-shirakawago-toyama-alpine-course",
   "title": "가나자와·시라카와고·다테야마 알펜루트 3박4일 — 시라카와고 버스 2,900엔·겐로쿠엔 320엔 | 트립픽",
@@ -2109,7 +2229,7 @@
   "aff": 14,
   "per": 462,
   "h2": 10,
-  "indeg": 8
+  "indeg": 7
  },
  {
   "file": "kansai-airport-osaka-kyoto-transfer.html",
@@ -2121,7 +2241,7 @@
   "aff": 10,
   "per": 468,
   "h2": 7,
-  "indeg": 14
+  "indeg": 15
  },
  {
   "file": "kaohsiung-tainan-3n4d-course.html",
@@ -2133,7 +2253,7 @@
   "aff": 9,
   "per": 462,
   "h2": 7,
-  "indeg": 6
+  "indeg": 8
  },
  {
   "file": "kids-family-travel-flight-tips-guide.html",
@@ -2169,7 +2289,7 @@
   "aff": 13,
   "per": 398,
   "h2": 8,
-  "indeg": 7
+  "indeg": 5
  },
  {
   "file": "korea-customs-duty-free-limit-guide.html",
@@ -2181,7 +2301,7 @@
   "aff": 10,
   "per": 411,
   "h2": 9,
-  "indeg": 11
+  "indeg": 9
  },
  {
   "file": "korea-hotelcation-onsen-winter-guide.html",
@@ -2193,7 +2313,7 @@
   "aff": 10,
   "per": 492,
   "h2": 12,
-  "indeg": 10
+  "indeg": 9
  },
  {
   "file": "korea-newyear-sunrise-spots-guide.html",
@@ -2232,6 +2352,18 @@
   "indeg": 5
  },
  {
+  "file": "krabi-3n4d-guide.html",
+  "slug": "krabi-3n4d-guide",
+  "title": "끄라비 3박4일 코스·경비 2026 — 라이레이 100밧·피피 페리 450밧·공원료 | 트립픽",
+  "h1": "끄라비 3박4일, 배 세 번 이면 끝납니다",
+  "desc": "끄라비 아오낭 3박4일 정리. 공항 셔틀 150밧, 라이레이 롱테일 100밧, 피피 페리 450밧·스피드보트 820밧부터, 4아일랜드 600밧부터, 공원료 200~400밧, 타이거케이브 무료와 2인 경비까지 2026-12-11 확인.",
+  "chars": 5118,
+  "aff": 11,
+  "per": 465,
+  "h2": 10,
+  "indeg": 13
+ },
+ {
   "file": "kumamoto-aso-mount-kurokawa-onsen-course.html",
   "slug": "kumamoto-aso-mount-kurokawa-onsen-course",
   "title": "구마모토·아소·쿠로카와 온천 2박3일 코스 2026 | 트립픽",
@@ -2241,7 +2373,7 @@
   "aff": 10,
   "per": 487,
   "h2": 8,
-  "indeg": 6
+  "indeg": 8
  },
  {
   "file": "kyoto-2n3d-course-budget.html",
@@ -2253,7 +2385,7 @@
   "aff": 15,
   "per": 292,
   "h2": 7,
-  "indeg": 19
+  "indeg": 21
  },
  {
   "file": "kyoto-arashiyama-fushimi-inari-1day-course.html",
@@ -2265,7 +2397,7 @@
   "aff": 13,
   "per": 462,
   "h2": 10,
-  "indeg": 9
+  "indeg": 8
  },
  {
   "file": "kyoto-bustour-vs-diy.html",
@@ -2277,7 +2409,7 @@
   "aff": 10,
   "per": 440,
   "h2": 8,
-  "indeg": 7
+  "indeg": 10
  },
  {
   "file": "kyoto-hatsumode-okera-crowd-guide.html",
@@ -2289,7 +2421,7 @@
   "aff": 9,
   "per": 566,
   "h2": 10,
-  "indeg": 14
+  "indeg": 13
  },
  {
   "file": "kyoto-kinkakuji-ryoanji-nijo-course-guide.html",
@@ -2313,7 +2445,19 @@
   "aff": 11,
   "per": 483,
   "h2": 13,
-  "indeg": 20
+  "indeg": 19
+ },
+ {
+  "file": "kyoto-subway-bus-1day-pass-fare-ic-guide.html",
+  "slug": "kyoto-subway-bus-1day-pass-fare-ic-guide",
+  "title": "교토 지하철·버스 1일권 1,100엔 — 버스 1일권 폐지·IC 비교 2026 | 트립픽",
+  "h1": "교토 1일권, 700엔짜리는 없습니다",
+  "desc": "교토 교통 정리. 버스 1일권 700엔 폐지(2023-09-30), 지하철·버스 1일권 1,100·어린이 550, 지하철 1일권 800, 버스 230, 지하철 220~360, 이코카·스이카와 신용카드 불가까지 2026-12-11 확인.",
+  "chars": 5025,
+  "aff": 11,
+  "per": 457,
+  "h2": 11,
+  "indeg": 15
  },
  {
   "file": "kyoto-travel-tips-crowd-avoidance-guide.html",
@@ -2325,7 +2469,7 @@
   "aff": 15,
   "per": 337,
   "h2": 7,
-  "indeg": 17
+  "indeg": 16
  },
  {
   "file": "kyoto-uji-byodoin-matcha-halfday-guide.html",
@@ -2349,7 +2493,7 @@
   "aff": 11,
   "per": 456,
   "h2": 11,
-  "indeg": 16
+  "indeg": 18
  },
  {
   "file": "la-las-vegas-grand-canyon-course.html",
@@ -2361,7 +2505,7 @@
   "aff": 9,
   "per": 433,
   "h2": 5,
-  "indeg": 7
+  "indeg": 9
  },
  {
   "file": "lcc-baggage-fee-saving-tips-guide.html",
@@ -2397,7 +2541,7 @@
   "aff": 10,
   "per": 396,
   "h2": 7,
-  "indeg": 13
+  "indeg": 21
  },
  {
   "file": "london-harry-potter-studio-booking-guide.html",
@@ -2409,7 +2553,7 @@
   "aff": 12,
   "per": 396,
   "h2": 13,
-  "indeg": 5
+  "indeg": 7
  },
  {
   "file": "london-oyster-vs-contactless-card-guide.html",
@@ -2421,7 +2565,7 @@
   "aff": 13,
   "per": 366,
   "h2": 10,
-  "indeg": 10
+  "indeg": 7
  },
  {
   "file": "london-tower-bridge-borough-market-guide.html",
@@ -2433,7 +2577,7 @@
   "aff": 11,
   "per": 470,
   "h2": 10,
-  "indeg": 13
+  "indeg": 9
  },
  {
   "file": "london-transport-heathrow-guide.html",
@@ -2445,7 +2589,7 @@
   "aff": 10,
   "per": 436,
   "h2": 7,
-  "indeg": 19
+  "indeg": 18
  },
  {
   "file": "london-uk-travel-tips-essentials-guide.html",
@@ -2457,7 +2601,7 @@
   "aff": 13,
   "per": 382,
   "h2": 8,
-  "indeg": 15
+  "indeg": 14
  },
  {
   "file": "long-stay-working-holiday-travel-insurance-guide.html",
@@ -2553,7 +2697,7 @@
   "aff": 13,
   "per": 388,
   "h2": 10,
-  "indeg": 7
+  "indeg": 6
  },
  {
   "file": "maldives-resort-transfer-budget.html",
@@ -2589,7 +2733,7 @@
   "aff": 10,
   "per": 394,
   "h2": 7,
-  "indeg": 11
+  "indeg": 14
  },
  {
   "file": "milan-como-verona-course-guide.html",
@@ -2601,7 +2745,7 @@
   "aff": 13,
   "per": 371,
   "h2": 8,
-  "indeg": 15
+  "indeg": 14
  },
  {
   "file": "mongolia-ulaanbaatar-terelj-gobi-4n5d-course.html",
@@ -2649,7 +2793,7 @@
   "aff": 12,
   "per": 477,
   "h2": 10,
-  "indeg": 13
+  "indeg": 11
  },
  {
   "file": "nagoya-3n4d-course-budget.html",
@@ -2709,7 +2853,7 @@
   "aff": 10,
   "per": 472,
   "h2": 6,
-  "indeg": 15
+  "indeg": 18
  },
  {
   "file": "newyork-summit-edge-top-of-the-rock-guide.html",
@@ -2721,7 +2865,7 @@
   "aff": 12,
   "per": 394,
   "h2": 13,
-  "indeg": 6
+  "indeg": 8
  },
  {
   "file": "newyork-usa-travel-tips-tipping-guide.html",
@@ -2733,7 +2877,19 @@
   "aff": 13,
   "per": 389,
   "h2": 10,
-  "indeg": 15
+  "indeg": 13
+ },
+ {
+  "file": "newzealand-north-island-auckland-rotorua-guide.html",
+  "slug": "newzealand-north-island-auckland-rotorua-guide",
+  "title": "뉴질랜드 북섬 4박5일 — 홉비튼 130·와이토모 85·NZeTA 117 | 트립픽",
+  "h1": "북섬 4박5일, 홉비튼과 간헐천 을 한 줄로",
+  "desc": "뉴질랜드 북섬 4박5일 정리. NZeTA 117, 홉비튼 130, 와이토모 85, 티푸이아 105, 와이오타푸 49, 인터시티 25~60, 공항 버스+기차 6.50, 1인 현지 예산까지 2026-12-12 공식 요금 확인.",
+  "chars": 5765,
+  "aff": 11,
+  "per": 524,
+  "h2": 11,
+  "indeg": 20
  },
  {
   "file": "newzealand-south-island-queenstown-milford.html",
@@ -2745,7 +2901,7 @@
   "aff": 12,
   "per": 410,
   "h2": 8,
-  "indeg": 8
+  "indeg": 9
  },
  {
   "file": "nha-trang-dalat-3n4d-course.html",
@@ -2781,7 +2937,7 @@
   "aff": 10,
   "per": 519,
   "h2": 9,
-  "indeg": 20
+  "indeg": 21
  },
  {
   "file": "nhatrang-dalat-tour-vs-free.html",
@@ -2808,6 +2964,18 @@
   "indeg": 15
  },
  {
+  "file": "nice-monaco-eze-cotedazur-3n4d-guide.html",
+  "slug": "nice-monaco-eze-cotedazur-3n4d-guide",
+  "title": "니스·모나코·에즈 3박4일 — 기차 6.10·에즈 정원 10유로·교통패스 | 트립픽",
+  "h1": "남프랑스 3박4일, 기차로 모나코 까지",
+  "desc": "니스·모나코·에즈 3박4일 정리. 트램 편도 1.70·공항 왕복 10, 모나코 기차 6.10(20분), 에즈 정원 10, 해양박물관 20.50, 카지노 20, 1인 현지 예산까지 2026-12-12 공식 요금으로 확인.",
+  "chars": 5764,
+  "aff": 11,
+  "per": 524,
+  "h2": 9,
+  "indeg": 21
+ },
+ {
   "file": "nikko-kinugawa-1n2d-guide.html",
   "slug": "nikko-kinugawa-1n2d-guide",
   "title": "닛코 1박2일 2026 — 닛코패스 3,000엔·도쇼구 1,600엔·스페시아 X 1,940엔 | 트립픽",
@@ -2829,7 +2997,7 @@
   "aff": 12,
   "per": 420,
   "h2": 11,
-  "indeg": 13
+  "indeg": 11
  },
  {
   "file": "nordic-iceland-aurora-ringroad.html",
@@ -2841,7 +3009,7 @@
   "aff": 10,
   "per": 439,
   "h2": 10,
-  "indeg": 7
+  "indeg": 8
  },
  {
   "file": "norway-fjords-flam-bergen-oslo-course.html",
@@ -2853,7 +3021,7 @@
   "aff": 13,
   "per": 393,
   "h2": 10,
-  "indeg": 10
+  "indeg": 8
  },
  {
   "file": "oceania-eta-nzeta.html",
@@ -2868,14 +3036,26 @@
   "indeg": 20
  },
  {
+  "file": "okayama-kurashiki-2n3d-guide.html",
+  "slug": "okayama-kurashiki-2n3d-guide",
+  "title": "오카야마·구라시키 2박3일 2026 — 후락원 500엔·오하라 2,000엔·카와후네 | 트립픽",
+  "h1": "오카야마 2박3일, 정원과 창고 골목 을 한 번에",
+  "desc": "오카야마·구라시키 2박3일 정리. 후락원 500엔, 후락원+오카야마성 공통권 800엔, 오하라 미술관 2,000엔, 구라시키 카와후네 1,000엔, JR 330엔·17분, 공항버스 1,000엔과 2인 경비까지 2026-12-11 확인.",
+  "chars": 5001,
+  "aff": 10,
+  "per": 500,
+  "h2": 10,
+  "indeg": 16
+ },
+ {
   "file": "okinawa-3n4d-course.html",
   "slug": "okinawa-3n4d-course",
   "title": "오키나와 3박4일 코스 렌터카·숙소 — 츄라우미 2,180엔·유이레일 290엔 | 트립픽",
   "h1": "오키나와 3박4일, 나하 3박 vs 나하 2박+온나 1박",
   "desc": "오키나와 3박4일 코스. 숙소 6곳 1박 6만 6,400원~22만 2,461원(2인), 렌터카 3일 16만 7,092~22만 5,574원, 츄라우미 2,180엔, 유이레일 공항→국제거리 290엔·13분, 2인 현지 경비 66만~119만 원(항공 제외). 2026-11 확인.",
-  "chars": 5933,
+  "chars": 6033,
   "aff": 10,
-  "per": 593,
+  "per": 603,
   "h2": 7,
   "indeg": 21
  },
@@ -2885,9 +3065,9 @@
   "title": "오키나와 츄라우미 북부 당일치기 — 버스투어 vs 렌터카 | 트립픽",
   "h1": "츄라우미 수족관, 북부 하루 를 고르는 법",
   "desc": "오키나와 츄라우미 북부 당일치기. 수족관 2,180엔, 노선버스 왕복 4,000엔, 버스투어 44,900원~, 렌터카 6,600엔, 2인 9만~15만 원. 나하에서 츄라우미까지 차로 2시간, 노선버스로 2시간 10분입니다.",
-  "chars": 4394,
+  "chars": 4681,
   "aff": 10,
-  "per": 439,
+  "per": 468,
   "h2": 11,
   "indeg": 11
  },
@@ -2921,9 +3101,9 @@
   "title": "오키나와 렌터카 vs 유이레일 — 6,600엔·ETC 1,040엔 (2026) | 트립픽",
   "h1": "오키나와 교통, 렌터카 6,600엔 과 유이레일 290엔",
   "desc": "오키나와 교통(2026-11). 유이레일 290~390엔·1일권 1,000·2일권 1,800, 렌터카 6,600엔, 나하~교다 ETC 1,040·현금 1,610, 주차 200~500엔/시간, 2인 3박4일 13만~20만 원.",
-  "chars": 4019,
+  "chars": 4118,
   "aff": 10,
-  "per": 402,
+  "per": 412,
   "h2": 7,
   "indeg": 11
  },
@@ -2933,11 +3113,11 @@
   "title": "오키나와 여행 꿀팁 — 유이레일 250엔·렌터카·비 오는 날 대안 2026 | 트립픽",
   "h1": "오키나와, 렌터카 없이 반은 못 봅니다",
   "desc": "오키나와 여행 꿀팁. 유이레일 250~390엔·1일권 1,000엔, 렌터카 없이 가는 법과 북부 동선, 1949년 국제면허 필요, 자차 보험 3종, 12월 21도/17도, 비 오는 날 실내 대안 8곳, 츄라우미·만좌모 동선 2026-12-05 확인했습니다.",
-  "chars": 5408,
+  "chars": 5500,
   "aff": 14,
-  "per": 386,
+  "per": 393,
   "h2": 7,
-  "indeg": 15
+  "indeg": 14
  },
  {
   "file": "okinawa-winter-whale-watching-course.html",
@@ -2973,7 +3153,7 @@
   "aff": 10,
   "per": 474,
   "h2": 8,
-  "indeg": 23
+  "indeg": 20
  },
  {
   "file": "osaka-dotonbori-shinsekai-night-food-guide.html",
@@ -2985,7 +3165,7 @@
   "aff": 12,
   "per": 408,
   "h2": 13,
-  "indeg": 21
+  "indeg": 19
  },
  {
   "file": "osaka-food-route.html",
@@ -2997,7 +3177,7 @@
   "aff": 10,
   "per": 490,
   "h2": 7,
-  "indeg": 20
+  "indeg": 18
  },
  {
   "file": "osaka-fukuoka-local-gift-list-guide.html",
@@ -3021,7 +3201,7 @@
   "aff": 13,
   "per": 381,
   "h2": 10,
-  "indeg": 10
+  "indeg": 12
  },
  {
   "file": "osaka-kansai-airport-haruka-vs-rapit-guide.html",
@@ -3033,7 +3213,7 @@
   "aff": 11,
   "per": 466,
   "h2": 12,
-  "indeg": 7
+  "indeg": 9
  },
  {
   "file": "osaka-kobe-nara-daytrip-guide.html",
@@ -3045,7 +3225,7 @@
   "aff": 10,
   "per": 396,
   "h2": 8,
-  "indeg": 14
+  "indeg": 18
  },
  {
   "file": "osaka-kuromon-market-namba-kaiyukan-guide.html",
@@ -3057,7 +3237,7 @@
   "aff": 12,
   "per": 500,
   "h2": 14,
-  "indeg": 21
+  "indeg": 20
  },
  {
   "file": "osaka-kyoto-3n4d.html",
@@ -3069,7 +3249,19 @@
   "aff": 10,
   "per": 574,
   "h2": 9,
-  "indeg": 37
+  "indeg": 38
+ },
+ {
+  "file": "osaka-metro-enjoy-eco-card-1day-pass-guide.html",
+  "slug": "osaka-metro-enjoy-eco-card-1day-pass-guide",
+  "title": "오사카 엔조이 에코 카드 820/620엔 — 본전·주유패스 비교 2026 | 트립픽",
+  "h1": "오사카 1일권, 주말엔 620엔 입니다",
+  "desc": "오사카 메트로 1일권 정리. 엔조이 에코 평일 820·주말 620·어린이 310, 요금 190~390, 유메시마 제외, 주유패스 3,500·2일 5,000, 시설 3곳 4,700엔 비교까지 2026-12-11 확인.",
+  "chars": 4966,
+  "aff": 11,
+  "per": 451,
+  "h2": 11,
+  "indeg": 19
  },
  {
   "file": "osaka-namba-umeda-shopping-taxfree.html",
@@ -3081,7 +3273,7 @@
   "aff": 11,
   "per": 465,
   "h2": 9,
-  "indeg": 7
+  "indeg": 5
  },
  {
   "file": "osaka-newyear-hatsumode-hours-guide.html",
@@ -3117,7 +3309,7 @@
   "aff": 12,
   "per": 408,
   "h2": 12,
-  "indeg": 17
+  "indeg": 16
  },
  {
   "file": "osaka-usj-transfer.html",
@@ -3165,7 +3357,7 @@
   "aff": 10,
   "per": 635,
   "h2": 12,
-  "indeg": 11
+  "indeg": 10
  },
  {
   "file": "overseas-card-dcc-atm-tips-guide.html",
@@ -3201,7 +3393,7 @@
   "aff": 12,
   "per": 415,
   "h2": 11,
-  "indeg": 17
+  "indeg": 19
  },
  {
   "file": "overseas-roaming-esim-install-troubleshooting.html",
@@ -3249,7 +3441,7 @@
   "aff": 9,
   "per": 464,
   "h2": 6,
-  "indeg": 44
+  "indeg": 43
  },
  {
   "file": "palawan-el-nido-coron-course.html",
@@ -3273,7 +3465,7 @@
   "aff": 13,
   "per": 377,
   "h2": 15,
-  "indeg": 12
+  "indeg": 11
  },
  {
   "file": "parents-overseas-trip-destinations-budget-guide.html",
@@ -3285,7 +3477,7 @@
   "aff": 12,
   "per": 448,
   "h2": 10,
-  "indeg": 10
+  "indeg": 9
  },
  {
   "file": "paris-4n5d-budget.html",
@@ -3293,11 +3485,11 @@
   "title": "파리 4박5일 경비 총정리 — 2인 179만·루브르 €32·교통 €70 (2026) | 트립픽",
   "h1": "파리 4박 5일, 둘이 179만 원",
   "desc": "파리 4박5일 2인 경비(2026-11). 숙소 4박 790,612, 교통 212,390, 루브르 94,211, 센강 크루즈 32,858, 식비 662,400 = 1,792,471원. 항공 2인 170만~260만 원 별도, 택스리펀 €100부터 실환급 10~15%.",
-  "chars": 4448,
+  "chars": 4439,
   "aff": 10,
-  "per": 445,
+  "per": 444,
   "h2": 9,
-  "indeg": 24
+  "indeg": 23
  },
  {
   "file": "paris-disneyland-ticket-transfer-guide.html",
@@ -3305,9 +3497,9 @@
   "title": "파리 디즈니랜드 티켓·RER A·대기줄·예산 | 트립픽",
   "h1": "1일권은 52~150유로 , RER A는 2.55유로",
   "desc": "파리 디즈니랜드 날짜지정·본플랑·리베르테 티켓 비교, 월별·요일별 가격, 운영 시간과 12월 31일, RER A 2.55유로와 공항 이동, 프리미어 액세스 가격, 2인 예산. 날짜별 1일 1파크 52~150유로, 12/31 새벽 1시까지, RER A 2.55유로",
-  "chars": 4793,
+  "chars": 4783,
   "aff": 11,
-  "per": 436,
+  "per": 435,
   "h2": 9,
   "indeg": 5
  },
@@ -3329,11 +3521,11 @@
   "title": "파리 여행 꿀팁 — 지하철 2.55유로·나비고 이지·소매치기·일요일 휴무 2026 | 트립픽",
   "h1": "파리, 티켓 2.55유로와 소매치기",
   "desc": "파리 여행 꿀팁. 지하철 2.55유로·버스 2.05·나비고 이지 2유로·10회 17.35, CDG 택시 56/65유로, 소매치기 다발 구역, 유료 화장실 0.5~1유로, 일요일 휴무, 팁·물값, 12월 8도/3도 2026-12-05 확인했습니다.",
-  "chars": 5075,
+  "chars": 5111,
   "aff": 14,
-  "per": 362,
+  "per": 365,
   "h2": 8,
-  "indeg": 14
+  "indeg": 13
  },
  {
   "file": "paris-london-5n7d.html",
@@ -3345,7 +3537,7 @@
   "aff": 12,
   "per": 439,
   "h2": 7,
-  "indeg": 30
+  "indeg": 28
  },
  {
   "file": "paris-london-january-sale-shopping-guide.html",
@@ -3357,7 +3549,7 @@
   "aff": 10,
   "per": 504,
   "h2": 9,
-  "indeg": 13
+  "indeg": 12
  },
  {
   "file": "paris-louvre-orsay-museum-reservation-guide.html",
@@ -3365,11 +3557,11 @@
   "title": "파리 루브르 32유로·오르세 예약·휴관일 2026 | 트립픽",
   "h1": "루브르와 오르세, 요일부터 정하세요",
   "desc": "파리 루브르(비유럽 성인 32유로·화요일 휴관·수금 21시)와 오르세(16유로·월요일 휴관·목요일 21:45)를 하루에 보는 방법을 정리했습니다. 무료입장 조건, 첫 금요일 18시 이후, 교통 2.55유로, 2026-12-04 확인값.",
-  "chars": 5530,
+  "chars": 5537,
   "aff": 11,
   "per": 503,
   "h2": 14,
-  "indeg": 17
+  "indeg": 13
  },
  {
   "file": "paris-metro-navigo-guide.html",
@@ -3377,11 +3569,11 @@
   "title": "파리 교통권 총정리 — 나비고 이지·주간권·공항 RER B·2026 요금 (2026) | 트립픽",
   "h1": "파리 교통, 2026년엔 1회 €2.55 하나만 기억하세요",
   "desc": "파리 교통권(2026-11). 메트로 1회 €2.55·버스 €2.05·공항 €14·주르 €12.30·세멘 €32.40·비지트 30.60/63.80/78, 나비고 이지 €2, CDG RER B·오를리 14호선, 3박4일 최적 조합 €57.70, 2인 17만 6천 원.",
-  "chars": 4169,
+  "chars": 4206,
   "aff": 10,
-  "per": 417,
+  "per": 421,
   "h2": 6,
-  "indeg": 22
+  "indeg": 24
  },
  {
   "file": "paris-mont-saint-michel-giverny.html",
@@ -3389,11 +3581,11 @@
   "title": "파리 근교 몽생미셸·지베르니 — 교통·요금 2026 | 트립픽",
   "h1": "몽생미셸과 지베르니, 같은 날은 안 됩니다",
   "desc": "파리 근교 몽생미셸·지베르니. TGV 10유로부터, 케올리스 왕복 25유로, 수도원 13~16유로, 코치투어 89유로, 모네 정원 13유로, 셔틀 10유로, 2인 357,247원. TGV 파리–렌 10유로부터, 케올리스 버스 왕복 25유로, 수도원 13~16유로",
-  "chars": 4330,
+  "chars": 4319,
   "aff": 10,
-  "per": 433,
+  "per": 432,
   "h2": 8,
-  "indeg": 8
+  "indeg": 9
  },
  {
   "file": "paris-museum-pass-vs-individual-tickets-guide.html",
@@ -3401,11 +3593,11 @@
   "title": "파리 뮤지엄패스 2026 — 2일 85유로 본전 계산 | 트립픽",
   "h1": "뮤지엄패스는 85·105·125유로 , 62유로는 옛날 값",
   "desc": "파리 뮤지엄패스 2026년 가격과 개별 입장권을 비교했습니다. 루브르 32유로·오르세 16유로·베르사유 35유로 기준 본전 계산, 시간대 예약, 무료 입장까지 정리. 2026년 뮤지엄패스는 2일 85·4일 105·6일 125유로입니다.",
-  "chars": 5007,
+  "chars": 5004,
   "aff": 13,
   "per": 385,
   "h2": 10,
-  "indeg": 12
+  "indeg": 13
  },
  {
   "file": "paris-versailles-palace-ticket-rer-c-guide.html",
@@ -3417,7 +3609,7 @@
   "aff": 11,
   "per": 455,
   "h2": 9,
-  "indeg": 15
+  "indeg": 13
  },
  {
   "file": "passport-application-guide.html",
@@ -3429,7 +3621,7 @@
   "aff": 9,
   "per": 703,
   "h2": 9,
-  "indeg": 19
+  "indeg": 18
  },
  {
   "file": "passport-phone-lost-emergency.html",
@@ -3501,7 +3693,7 @@
   "aff": 9,
   "per": 457,
   "h2": 9,
-  "indeg": 6
+  "indeg": 10
  },
  {
   "file": "prague-3n4d-course-budget-guide.html",
@@ -3513,7 +3705,7 @@
   "aff": 12,
   "per": 534,
   "h2": 11,
-  "indeg": 18
+  "indeg": 15
  },
  {
   "file": "qingdao-2n3d-course.html",
@@ -3540,6 +3732,18 @@
   "indeg": 8
  },
  {
+  "file": "roma-pass-vs-omnia-card-colosseum-vatican-guide.html",
+  "slug": "roma-pass-vs-omnia-card-colosseum-vatican-guide",
+  "title": "로마 패스 2026 — 48h 38유로·72h 62.90 vs 옴니아 149유로 손익 | 트립픽",
+  "h1": "로마 패스, 바티칸은 없습니다",
+  "desc": "로마 패스 vs 옴니아 카드 정리. 48h 38·72h 62.90, 무료 1~2곳, 콜로세움 18·예약 2유로·아레나 제외, 바티칸 20(+5), ATAC 22, 옴니아 149의 손익분기까지 2026-12-11 확인.",
+  "chars": 5211,
+  "aff": 12,
+  "per": 434,
+  "h2": 10,
+  "indeg": 21
+ },
+ {
   "file": "rome-south-italy-daytrip-guide.html",
   "slug": "rome-south-italy-daytrip-guide",
   "title": "로마에서 폼페이·카프리·아말피 당일치기 — 폼페이 €20, 기차 €3.30 (2026) | 트립픽",
@@ -3549,7 +3753,7 @@
   "aff": 10,
   "per": 398,
   "h2": 7,
-  "indeg": 9
+  "indeg": 8
  },
  {
   "file": "rome-trevi-pantheon-spanish-steps-guide.html",
@@ -3561,7 +3765,7 @@
   "aff": 11,
   "per": 460,
   "h2": 10,
-  "indeg": 11
+  "indeg": 14
  },
  {
   "file": "rome-vatican-colosseum-booking-guide.html",
@@ -3573,7 +3777,7 @@
   "aff": 10,
   "per": 412,
   "h2": 6,
-  "indeg": 20
+  "indeg": 24
  },
  {
   "file": "rovaniemi-aurora-santa-3n4d-guide.html",
@@ -3585,7 +3789,7 @@
   "aff": 12,
   "per": 467,
   "h2": 10,
-  "indeg": 12
+  "indeg": 9
  },
  {
   "file": "saipan-3n4d-course-budget.html",
@@ -3645,7 +3849,7 @@
   "aff": 12,
   "per": 403,
   "h2": 12,
-  "indeg": 15
+  "indeg": 14
  },
  {
   "file": "sapporo-otaru-biei-summer-course.html",
@@ -3693,7 +3897,7 @@
   "aff": 13,
   "per": 443,
   "h2": 8,
-  "indeg": 41
+  "indeg": 44
  },
  {
   "file": "sendai-zao-snow-monster-ginzan-onsen-course.html",
@@ -3720,6 +3924,18 @@
   "indeg": 10
  },
  {
+  "file": "seoul-climate-card-tourist-pass-guide.html",
+  "slug": "seoul-climate-card-tourist-pass-guide",
+  "title": "서울 기후동행카드 단기권 2026 — 1일 5,000·3일 10,000·30일권 폐지 | 트립픽",
+  "h1": "서울 3일, 10,000원 으로 다닙니다",
+  "desc": "서울 기후동행카드 단기권 정리. 1일 5,000·2일 8,000·3일 10,000·5일 15,000·7일 20,000, 공항철도 하차만, 신분당선·GTX 제외, 실물카드 3,000원, K-패스·모두의 카드 비교까지 2026-12-11 확인.",
+  "chars": 5720,
+  "aff": 11,
+  "per": 520,
+  "h2": 11,
+  "indeg": 17
+ },
+ {
   "file": "seoul-gyeongbokgung-bukchon-hanbok-guide.html",
   "slug": "seoul-gyeongbokgung-bukchon-hanbok-guide",
   "title": "경복궁 한복 무료입장·화요일 휴궁·북촌 레드존 10~17시 코스 2026 | 트립픽",
@@ -3729,7 +3945,7 @@
   "aff": 11,
   "per": 522,
   "h2": 12,
-  "indeg": 15
+  "indeg": 18
  },
  {
   "file": "seoul-korea-travel-tips-transit-apps-guide.html",
@@ -3741,7 +3957,7 @@
   "aff": 12,
   "per": 418,
   "h2": 13,
-  "indeg": 17
+  "indeg": 20
  },
  {
   "file": "seoul-lotteworld-everland-ticket-transfer-guide.html",
@@ -3753,7 +3969,7 @@
   "aff": 13,
   "per": 440,
   "h2": 9,
-  "indeg": 11
+  "indeg": 8
  },
  {
   "file": "seoul-seongsu-bukchon-1d.html",
@@ -3765,7 +3981,7 @@
   "aff": 10,
   "per": 438,
   "h2": 7,
-  "indeg": 30
+  "indeg": 28
  },
  {
   "file": "seoul-yeouido-hannam-seongsu-2n3d-course.html",
@@ -3777,7 +3993,7 @@
   "aff": 11,
   "per": 434,
   "h2": 9,
-  "indeg": 7
+  "indeg": 9
  },
  {
   "file": "shanghai-2n3d-3n4d-course.html",
@@ -3921,7 +4137,7 @@
   "aff": 12,
   "per": 417,
   "h2": 9,
-  "indeg": 14
+  "indeg": 12
  },
  {
   "file": "sokcho-yangyang-2d.html",
@@ -3957,7 +4173,7 @@
   "aff": 15,
   "per": 402,
   "h2": 8,
-  "indeg": 11
+  "indeg": 10
  },
  {
   "file": "southeast-asia-gift-list.html",
@@ -3993,7 +4209,7 @@
   "aff": 9,
   "per": 543,
   "h2": 10,
-  "indeg": 13
+  "indeg": 12
  },
  {
   "file": "spain-andalusia-seville-granada.html",
@@ -4017,7 +4233,7 @@
   "aff": 13,
   "per": 331,
   "h2": 7,
-  "indeg": 22
+  "indeg": 21
  },
  {
   "file": "spain-portugal-9-vs-11.html",
@@ -4089,7 +4305,7 @@
   "aff": 14,
   "per": 463,
   "h2": 10,
-  "indeg": 11
+  "indeg": 13
  },
  {
   "file": "switzerland-jungfrau-zermatt-pass.html",
@@ -4113,7 +4329,7 @@
   "aff": 12,
   "per": 413,
   "h2": 11,
-  "indeg": 15
+  "indeg": 14
  },
  {
   "file": "sydney-4n5d-course.html",
@@ -4137,7 +4353,7 @@
   "aff": 13,
   "per": 383,
   "h2": 13,
-  "indeg": 16
+  "indeg": 15
  },
  {
   "file": "taipei-101-observatory-xiangshan-nightview-guide.html",
@@ -4149,7 +4365,7 @@
   "aff": 11,
   "per": 487,
   "h2": 10,
-  "indeg": 18
+  "indeg": 16
  },
  {
   "file": "taipei-3n4d-course-budget.html",
@@ -4209,7 +4425,7 @@
   "aff": 15,
   "per": 337,
   "h2": 8,
-  "indeg": 20
+  "indeg": 21
  },
  {
   "file": "taipei-ximending-raohe-nightmarket-food-guide.html",
@@ -4221,7 +4437,7 @@
   "aff": 12,
   "per": 406,
   "h2": 13,
-  "indeg": 19
+  "indeg": 18
  },
  {
   "file": "taipei-yehliu-shifen-jiufen-bus-vs-taxi-guide.html",
@@ -4233,7 +4449,7 @@
   "aff": 11,
   "per": 481,
   "h2": 11,
-  "indeg": 11
+  "indeg": 8
  },
  {
   "file": "taipei-yehliu.html",
@@ -4246,6 +4462,18 @@
   "per": 362,
   "h2": 8,
   "indeg": 15
+ },
+ {
+  "file": "taiwan-easycard-vs-ipass-comparison-guide.html",
+  "slug": "taiwan-easycard-vs-ipass-comparison-guide",
+  "title": "대만 이지카드 vs 아이패스 2026 — 카드값 NT$100·환불 20·공항 MRT 160 | 트립픽",
+  "h1": "이지카드와 아이패스, 어느 쪽이 유리한가",
+  "desc": "대만 이지카드·아이패스 비교. 카드값 NT$100(환불 불가)·잔액 환불 NT$20, 타이베이 MRT 20~65·상시 할인 5·10·15%(2026-01-03), 공항 MRT 160, 가오슝 20~60, THSR 자유석 불가까지 2026-12-11 확인.",
+  "chars": 5878,
+  "aff": 12,
+  "per": 490,
+  "h2": 10,
+  "indeg": 19
  },
  {
   "file": "taiwan-hongkong-gift-list.html",
@@ -4293,7 +4521,7 @@
   "aff": 10,
   "per": 357,
   "h2": 6,
-  "indeg": 10
+  "indeg": 7
  },
  {
   "file": "taiwan-taichung-sunmoonlake-2n3d-guide.html",
@@ -4305,7 +4533,7 @@
   "aff": 10,
   "per": 479,
   "h2": 14,
-  "indeg": 14
+  "indeg": 15
  },
  {
   "file": "taiwan-taipei-airport-mrt-vs-kuokuang-bus-guide.html",
@@ -4317,7 +4545,7 @@
   "aff": 10,
   "per": 471,
   "h2": 13,
-  "indeg": 9
+  "indeg": 12
  },
  {
   "file": "taiwan-transport-thsr-guide.html",
@@ -4329,7 +4557,7 @@
   "aff": 10,
   "per": 427,
   "h2": 7,
-  "indeg": 16
+  "indeg": 18
  },
  {
   "file": "takamatsu-naoshima-art-island-course.html",
@@ -4365,7 +4593,7 @@
   "aff": 10,
   "per": 395,
   "h2": 7,
-  "indeg": 14
+  "indeg": 16
  },
  {
   "file": "thailand-souvenir-list.html",
@@ -4641,7 +4869,7 @@
   "aff": 10,
   "per": 500,
   "h2": 11,
-  "indeg": 11
+  "indeg": 9
  },
  {
   "file": "travel-adapter-voltage-world-guide.html",
@@ -4653,7 +4881,7 @@
   "aff": 9,
   "per": 425,
   "h2": 7,
-  "indeg": 9
+  "indeg": 8
  },
  {
   "file": "travel-card-fees-comparison.html",
@@ -4665,7 +4893,7 @@
   "aff": 9,
   "per": 671,
   "h2": 11,
-  "indeg": 40
+  "indeg": 38
  },
  {
   "file": "travel-card-packing-guide.html",
@@ -4701,7 +4929,7 @@
   "aff": 9,
   "per": 535,
   "h2": 8,
-  "indeg": 52
+  "indeg": 50
  },
  {
   "file": "travel-medication-rules-guide.html",
@@ -4749,7 +4977,7 @@
   "aff": 9,
   "per": 471,
   "h2": 6,
-  "indeg": 11
+  "indeg": 13
  },
  {
   "file": "ulleung-2n3d.html",
@@ -4773,7 +5001,7 @@
   "aff": 10,
   "per": 496,
   "h2": 12,
-  "indeg": 9
+  "indeg": 10
  },
  {
   "file": "us-east-canada-10d.html",
@@ -4785,7 +5013,7 @@
   "aff": 9,
   "per": 351,
   "h2": 6,
-  "indeg": 17
+  "indeg": 16
  },
  {
   "file": "us-esta-application-guide.html",
@@ -4797,7 +5025,7 @@
   "aff": 9,
   "per": 494,
   "h2": 7,
-  "indeg": 22
+  "indeg": 20
  },
  {
   "file": "us-west-4canyons.html",
@@ -4809,7 +5037,7 @@
   "aff": 9,
   "per": 376,
   "h2": 6,
-  "indeg": 22
+  "indeg": 20
  },
  {
   "file": "usa-rental-car-insurance-guide.html",
@@ -4821,7 +5049,7 @@
   "aff": 9,
   "per": 591,
   "h2": 6,
-  "indeg": 15
+  "indeg": 14
  },
  {
   "file": "usa-sanfrancisco-yosemite-monterey-course.html",
@@ -4893,7 +5121,7 @@
   "aff": 11,
   "per": 506,
   "h2": 10,
-  "indeg": 19
+  "indeg": 18
  },
  {
   "file": "vietnam-4cities-comparison-guide.html",
@@ -4929,7 +5157,7 @@
   "aff": 10,
   "per": 343,
   "h2": 8,
-  "indeg": 32
+  "indeg": 31
  },
  {
   "file": "vietnam-golf-54-vs-36.html",
@@ -5002,6 +5230,18 @@
   "per": 472,
   "h2": 7,
   "indeg": 37
+ },
+ {
+  "file": "visit-busan-pass-24-48h-big3-big5-guide.html",
+  "slug": "visit-busan-pass-24-48h-big3-big5-guide",
+  "title": "비짓부산패스 2026 — 24시간 55,000·BIG3 45,000·BIG5 손익 계산 | 트립픽",
+  "h1": "부산 패스, 세 곳만 골라도 남습니다",
+  "desc": "비짓부산패스 손익 정리. 24h 55,000·48h 85,000·BIG3 45,000·BIG5 65,000, 외국인 전용, 해변열차 모든역권 포함·스카이캡슐 제외, 엑스더스카이 29,000·송도 24,000까지 2026-12-11 확인.",
+  "chars": 5418,
+  "aff": 11,
+  "per": 493,
+  "h2": 11,
+  "indeg": 15
  },
  {
   "file": "visit-japan-web-guide.html",

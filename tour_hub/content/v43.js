@@ -634,6 +634,7 @@
           '<div class="fd-name"><b>' + esc(c.n) + '</b><span>' + esc(c.country) + ' · ' + esc(gapTxt) + '</span></div>' +
           '<span class="fd-price' + (r.cls === 2 ? ' over' : '') + '">' + fdMan(r.est) + '<em>' + (fd.people > 1 ? fd.people + '인 총액 · 1인 ' + fdMan(r.est / fd.people) : '1인 총액') + '</em></span></div>' +
           '<p class="fd-why">' + esc(why.join(' · ')) + '</p>' +
+          (c.deep ? '<div class="fd-jump"><a href="' + esc(c.deep.c) + '">일정표</a><a href="' + esc(c.deep.g) + '">가이드 모음</a><a href="' + esc(c.deep.s) + '">숙소 목록</a></div>' : '') +
           '<div class="fd-parts">' +
           '<a class="fd-part" href="' + esc(c.stay.u) + '" target="_blank" rel="noopener sponsored"><span>숙소 · 최저가</span><b>' + esc(c.stay.n) + '</b><em>1박 ' + won(c.stay.p) + '원 · ' + c.stay.sc + '점 · ' + esc(c.stay.z) + '</em></a>' +
           '<a class="fd-part" href="' + esc(c.tour.u) + '" target="_blank" rel="noopener sponsored"><span>투어 · 최저가</span><b>' + esc(c.tour.n) + '</b><em>1인 ' + won(c.tour.p) + '원 · ' + esc(c.tour.d) + '</em></a>' +
@@ -641,7 +642,7 @@
           '<div class="fd-acts">' +
           '<a class="fd-go primary" href="' + esc(c.stay.u) + '" target="_blank" rel="noopener sponsored">숙소 예약</a>' +
           '<a class="fd-go" href="' + esc(c.tour.u) + '" target="_blank" rel="noopener sponsored">투어 보기</a>' +
-          '<a class="fd-go" href="' + esc(c.hub) + '">도시 페이지</a>' +
+          '<a class="fd-go" href="' + esc(c.hub) + '">도시 허브</a>' +
           '</div></article>';
       });
       fdList.innerHTML = html || '<p class="fd-note">조건에 맞는 도시를 찾지 못했습니다. 예산을 한 단계 올려 보세요.</p>';

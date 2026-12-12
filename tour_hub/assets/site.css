@@ -2605,6 +2605,12 @@
   .fd-part b{display:block;font-size:12.6px;font-weight:750;color:var(--ink);line-height:1.45;margin-top:2px;
     overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
   .fd-part em{display:block;font-style:normal;font-size:11.4px;color:var(--ink-2);font-weight:650;margin-top:3px}
+  .fd-jump{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+  .fd-jump a{display:inline-flex;align-items:center;min-height:32px;padding:6px 11px;border-radius:9px;
+    background:var(--blue-soft);color:var(--blue-700);font-size:11.8px;font-weight:800;white-space:nowrap;
+    transition:background .15s,color .15s}
+  .fd-jump a:first-child{background:var(--blue);color:#fff}
+  .fd-jump a:hover{background:var(--blue);color:#fff}
   .fd-acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
   .fd-go{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:750;color:var(--ink-2);
     border:1px solid var(--line);border-radius:10px;padding:7px 11px;background:#fff;transition:.15s}
@@ -2653,6 +2659,7 @@
     .finder{padding:22px 0 4px}
     .fd-card{padding:14px 14px 16px;border-radius:18px}
     .fd-parts{grid-template-columns:1fr}
+    .fd-jump a{flex:1 1 auto;justify-content:center;min-height:36px;font-size:12px}
     .fd-price{font-size:15.5px}
     .fd-item{padding:12px 13px}
     .wl-row{grid-template-columns:52px minmax(0,1fr) auto;gap:8px}
@@ -2832,7 +2839,7 @@
 .pg-head h1 em{font-style:normal;color:var(--blue)}
 .pg-head .dek{margin:0;font-size:clamp(14px,1.5vw,16.5px);line-height:1.72;color:var(--ink-2);max-width:800px}
 .pg-meta{display:flex;flex-wrap:wrap;align-items:center;gap:7px 16px;margin:20px 0 0;font-size:12.3px;color:var(--ink-3)}
-.pg-meta span{display:inline-flex;align-items:center;gap:6px}
+.pg-meta span{display:inline-flex;align-items:center;gap:6px;min-width:0;max-width:100%;overflow-wrap:anywhere}
 .pg-meta b{color:var(--ink-2);font-weight:700}
 .pg-meta i{width:3px;height:14px;background:var(--line);display:inline-block}
 .pg-hero-img{margin:26px 0 0;border-radius:var(--r-lg);overflow:hidden;background:var(--line);box-shadow:var(--sh-2);position:relative}

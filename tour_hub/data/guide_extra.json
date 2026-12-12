@@ -9783,6 +9783,61 @@
     "일정"
    ],
    "stayRegions": []
+  },
+  "nice-monaco-eze-cotedazur-3n4d-guide": {
+   "hub": "paris",
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "일정",
+    "교통"
+   ],
+   "stayRegions": []
+  },
+  "newzealand-north-island-auckland-rotorua-guide": {
+   "hub": "sydney",
+   "regions": [
+    "etc"
+   ],
+   "tags": [
+    "일정",
+    "자연"
+   ],
+   "stayRegions": []
+  },
+  "chicago-3n4d-architecture-citypass-guide": {
+   "hub": "newyork",
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "패스",
+    "일정"
+   ],
+   "stayRegions": []
+  },
+  "ireland-dublin-cliffs-of-moher-3n4d-guide": {
+   "hub": "london",
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "일정",
+    "투어"
+   ],
+   "stayRegions": []
+  },
+  "helsinki-tallinn-ferry-2n3d-guide": {
+   "hub": "amsterdam",
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "페리",
+    "일정"
+   ],
+   "stayRegions": []
   }
  }
 }
