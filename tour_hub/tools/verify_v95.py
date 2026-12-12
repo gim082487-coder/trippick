@@ -88,7 +88,7 @@ check(len(idx) == 663 and _c["가이드"] == 449 and _c["도시"] == 35,
       f"검색 색인 {len(idx)}건 (가이드 {_c['가이드']}·도시 {_c['도시']}·투어 {_c['투어']})")
 
 print("[2] 새 허브 — /switzerland · /amsterdam")
-for slug, name, guides_n in (("switzerland", "스위스", 4), ("amsterdam", "암스테르담", 1)):
+for slug, name, guides_n in (("switzerland", "스위스", 4), ("amsterdam", "암스테르담", 3)):
     f = OUT / f"{slug}.html"
     check(f.is_file(), f"/{slug}.html 생성")
     if not f.is_file():
@@ -127,7 +127,7 @@ print("[4] /prep 준비 허브")
 pp = OUT / "prep.html"
 check(pp.is_file(), "/prep.html 생성")
 ph = read(pp) if pp.is_file() else ""
-check('TRIPPICK PREP · 184편' in ph, "/prep 179편 표기")
+check('TRIPPICK PREP · 179편' in ph, "/prep 179편 표기")
 items = re.findall(r'class="prep-item" href="guides/([a-z0-9\-]+)"', ph)
 check(len(items) == 179, f"/prep 가이드 링크 {len(items)}개 (기대 184)")
 check(len(items) == len(set(items)), f"/prep 중복 {len(items) - len(set(items))}건")

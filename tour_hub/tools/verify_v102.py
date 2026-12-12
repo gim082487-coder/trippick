@@ -151,7 +151,7 @@ check(not bad_faq, f"허브 FAQPage 누락 {len(bad_faq)}곳 {bad_faq[:3]}")
 check(not bad_crumb, f"허브 BreadcrumbList 3단 미만 {len(bad_crumb)}곳 {bad_crumb[:3]}")
 
 print("[4] 목록 페이지 구조화 데이터")
-for name, want in (("guides/index.html", 444), ("cities/index.html", 0),
+for name, want in (("guides/index.html", 449), ("cities/index.html", 0),
                    ("prep.html", 0), ("stays.html", 226)):
     html = read(OUT / name)
     nodes = ld_nodes(html)

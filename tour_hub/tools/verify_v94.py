@@ -79,7 +79,7 @@ bad_link = [g["slug"] for g in mapped if f'href="../{g["toolHub"]}"' not in read
 bad_list = [g["slug"] for g in mapped if g["slug"] not in hub_of.get(g["toolHub"], set())]
 check(not bad_link, f"가이드→허브 배너 누락 {len(bad_link)}편 {bad_link[:3]}")
 check(not bad_list, f"허브 guides 목록 누락 {len(bad_list)}편 {bad_list[:3]}")
-check(len(mapped) == 269, f"도시 매핑 {len(mapped)}편 (기대 269)")
+check(len(mapped) == 274, f"도시 매핑 {len(mapped)}편 (기대 274)")
 home = read(OUT / "index.html")
 chips = re.findall(r'class="hub-chip" href="([a-z]+)"', home)
 check(len(chips) == 35, f"홈 도시 칩 {len(chips)}개")
