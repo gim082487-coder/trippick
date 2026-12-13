@@ -1,3 +1,34 @@
+## v113 — 2026-12-13 · 도시 가이드 5편(449 → **454편**) · 사이트맵 507 URL · 마카오/홍콩 5건 정비
+
+### 배포
+- 커밋 `4c3a1a8`(본작업) · `1d2385f`(꿀팁 FAQ·요약 후속) → `main` 푸시(`0409913..1d2385f`), Cloudflare Pages 반영(사이트맵 **507 URL 전부 200**)
+- 가이드 **454편**, 사이트맵 **507 URL**, sitemap-guides **455**, HTML **510개**, 내부 링크 **62,597개 실패 0**, 검색 색인 **668건**(가이드 454·도시 35·투어 179), `/prep` **179편**
+- IndexNow **507 URL** 6배치(100·100·100·100·100·7) 전부 **200**
+- 스크린샷 **28뷰**(PC 1280×800·모바일 390×844, 신규 5편+가이드목록+허브 5곳+마카오 3편): 넘침 0·깨진 이미지 0·pageerror 0 → `v113_shots/`(`local_*`·`live_*`), `v113_shots_run.py`
+- `verify_v36`·`verify_v109`~`verify_v112`·신규 `verify_v113` PASS
+
+### 1. 신규 5편 (기존 449편 슬러그·제목·키워드 대조 — 같은 주제 전용 글 0건)
+| 슬러그 | 제목 | 핵심 확인값 |
+|---|---|---|
+| `malta-valletta-gozo-blue-lagoon-3n4d-guide` | 몰타 3박4일 | 버스 **2.00**(겨울·2시간 환승)·12회권 **19**, 공항 **TD4 3.00**(X1~X4 2025-04-20 폐지), 고조 **도보 왕복 4.65·25분**(므자르 지불·야간 4.05), 코미노 **15**(10세 미만 7)+무료 시간제 패스, 성요한 **15**, 지하묘지 **35**(80명/일), 환경기여금 **1.50/박·상한 22.50** |
+| `strasbourg-colmar-alsace-2n3d-guide` | 스트라스부르·콜마르 2박3일 | 파리 **TGV 1시간 43분·19부터**(18편), 콜마르 **TER 6·30분**, CTS **1.90/2.10/2.50·24H 4.60·TRIO 10.20**, 대성당 **플랫폼 10·시계 4**(마켓 기간 상연 중단), 마켓 **11/27~12/24·11/23~12/29** |
+| `poland-krakow-warsaw-auschwitz-3n4d-guide` | 바르샤바·크라쿠프 3박4일 | EIP **2시간 15분·152즈워티**(조기 99·프로모 29), 아우슈비츠 **무료 패스 온라인만(2026-03-01~)·12월 13시 이후 무가이드**·가이드 **150**, 비엘리치카 **159**, ZTM **24h 20·48h 40·70분 통합 10**, 바벨 **95** |
+| `quebec-montreal-old-quebec-4n5d-guide` | 몬트리올·퀘벡시티 4박5일 | **747 11.25**(1회권 불가), VIA **3시간 26분·47부터**, RTC **3.85·1일 10.50**, 푸니쿨라 **7**, 몽모랑시 **10.42·케이블카 14.95**(12/19~1/3만), 세금 **14.975%** |
+| `karuizawa-shinkansen-outlet-1n2d-guide` | 가루이자와 1박2일 | 신칸센 **6,130·1시간 3~18분**(왕복 12,260), 와이드패스 **16,000**(단독은 3,740엔 손해), 폭포 버스 **720·25분**, 톤보노유 **12~3월 1,350**, 아울렛 10~19시 |
+
+- 사진: Wikimedia Commons 5장(Frank Vincentz CC BY-SA 3.0·Dietmar Rabich CC BY-SA 4.0·Ingo Mehling CC BY-SA 4.0·Wilfredo Rodríguez CC0·Σ64 CC BY 4.0) → 히어로 1200×800+WebP 480/720/960+OG 1200×630(`tools/v113_images.py`·`v113_download_photos.py`, `photo_credits.json` v113)
+- related 6편 전부 양방향, 기존 **36편** 역링크(`tools/apply_v113_guides.py`), 허브 5곳(로마·파리·암스테르담·뉴욕·도쿄) 최상단 연결
+
+### 2. 마카오·홍콩 정비 (`tools/v113_macau_fix.py`)
+- 3박4일: 2인 왕복 페리 **388 → 776**(388은 2인 편도), 차액 **128 → 516홍콩달러(87,307원)**, 숙소·교통 원화 재계산(합계 1,030,590원·1인 515,295원)
+- 페리 비교: 왕복 총액 표에 **주말·야간 976·968 / 주중 낮 776·768** 병기, 본문 "평일 131,299원·주말 165,139원"
+- 꿀팁: 마카오 페리 **160~190 → 194·192(주말 212·209·야간 242)** — 본문·표·FAQ·guide_extra 요약까지
+- 코타이: 택시 기본 **19 → 21파타카**, **공항·타이파 승차 +8** 명시
+- 마카오·홍콩 **5편 HKD/MOP 원화 169.20원**(fx.json 2026-12-13 고시) 단일화, `fx.json` staticBasis에 **PLN 330.19·CAD 936.29**(2026-11-20 ECB) 추가
+
+### 확인 기준
+- 모든 요금은 공식 페이지(publictransport.com.mt·gozochannel.com·cominoferries.com·blcomino.com·stjohnscocathedral.com·heritagemalta.mt·mta.com.mt / sncf-connect.com·cts-strasbourg.eu·cathedrale-strasbourg.fr·noel-colmar.com·musee-unterlinden.com / intercity.pl·visit.auschwitz.org·bilety.kopalnia.pl·bilety.wawel.krakow.pl·ztp.krakow.pl / stm.info·viarail.ca·rtcquebec.ca·sepaq.com·funiculaire.ca / jreast.co.jp·kkkg.co.jp·seibubus.co.jp·hoshino-area.jp·karuizawa-psp.jp)에서 2026-12-13 확인한 값만 사용.
+
 ## v112 — 2026-12-12 · 도시 가이드 5편(444 → **449편**) · 사이트맵 502 URL · 파리 요금 정비 · 홈 모바일 직행 동선
 
 ### 배포
