@@ -9838,6 +9838,61 @@
     "일정"
    ],
    "stayRegions": []
+  },
+  "malta-valletta-gozo-blue-lagoon-3n4d-guide": {
+   "hub": "rome",
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "일정",
+    "교통"
+   ],
+   "stayRegions": []
+  },
+  "strasbourg-colmar-alsace-2n3d-guide": {
+   "hub": "paris",
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "일정",
+    "시즌·서류"
+   ],
+   "stayRegions": []
+  },
+  "poland-krakow-warsaw-auschwitz-3n4d-guide": {
+   "hub": "amsterdam",
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "일정",
+    "교통"
+   ],
+   "stayRegions": []
+  },
+  "quebec-montreal-old-quebec-4n5d-guide": {
+   "hub": "newyork",
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "일정",
+    "경비"
+   ],
+   "stayRegions": []
+  },
+  "karuizawa-shinkansen-outlet-1n2d-guide": {
+   "hub": "tokyo",
+   "regions": [
+    "jp"
+   ],
+   "tags": [
+    "일정",
+    "온천"
+   ],
+   "stayRegions": []
   }
  }
 }
