@@ -158,6 +158,8 @@ check("165,315" not in ferry and "163,960" not in ferry, "페리 표 옛 원화(
 tips = read(ROOT / "content" / "guides" / "hongkong-macau-travel-tips-essentials-guide.html")
 check("194" in tips and "192" in tips and "242" in tips, "꿀팁 마카오 페리 194·192·242")
 check("160~190" not in tips, "꿀팁 옛 160~190 잔존 0")
+check("160~190" not in read(DATA / "guides.json") and "160~190" not in read(DATA / "guide_extra.json"),
+      "꿀팁 FAQ·요약 데이터에도 옛 160~190 잔존 0")
 cotai = read(ROOT / "content" / "guides" / "macau-cotai-strip-free-shuttle-gondola-guide.html")
 check('<td class="num">21</td>' in cotai and "공항·타이파 승차 +8" in cotai, "택시 21파타카·+8 명시")
 old_rates = ["170.5321", "169.38", "171.53", "1홍콩달러 = 168원"]
