@@ -1,8 +1,8 @@
 {
  "api": "https://open.er-api.com/v6/latest/KRW",
  "apiNote": "open.er-api.com(ExchangeRate-API 무료 공개 엔드포인트) → 실패 시 cdn.jsdelivr.net/@fawazahmed0/currency-api — 하루 1회 갱신",
- "fallbackUpdatedKst": "2026-12-13 09:02",
- "fallbackSource": "2026-12-13 00:02 UTC(한국 09:02) open.er-api.com 고시값(1 KRW 기준 역산, time_last_update_utc=Sun, 13 Dec 2026 00:02:32 +0000). 주 API가 2026-11-23 이후 하루 1회 정상 갱신 중이라 jsDelivr 백업 없이 주 API 값을 씁니다. 전일(2026-12-12) 대비 변동은 최대 0.02%(HKD -0.02%)로 사실상 보합(HKD -0.02%·THB +0.01%·PHP +0.00%·TWD -0.00%·JPY +0.00%·USD -0.00%·VND +0.00%·EUR +0.00%·SGD +0.00%·CNY +0.00%·AUD +0.00%·GBP +0.00%)이고, 고정 환산 기준(staticBasis, 2026-11-20) 대비로는 AUD -3.81%·EUR -2.67%·GBP -2.43%·JPY -1.96%·VND -1.93%·THB -1.18%·TWD -1.02%·USD -0.79%입니다. 3%를 넘은 통화는 호주달러(-3.81%) 한 건이며, 고정 원화 표기(수천 개)와 묶인 staticBasis·planner.json fx는 이 작업에서 임의로 바꾸지 않고 그대로 두었으므로 전면 재계산 여부는 별도 작업으로 판단합니다.",
+ "fallbackUpdatedKst": "2026-12-14 09:02",
+ "fallbackSource": "2026-12-14 00:02 UTC(한국 09:02) open.er-api.com 고시값(1 KRW 기준 역산, time_last_update_utc=Mon, 14 Dec 2026 00:02:31 +0000). 주 API가 2026-11-23 이후 하루 1회 정상 갱신 중이라 jsDelivr 백업 없이 주 API 값을 씁니다. 전일(2026-12-13) 대비 변동은 최대 0.14%(EUR -0.14%)로 사실상 보합(EUR -0.14%·VND -0.08%·PHP -0.02%·AUD +0.00%·JPY -0.00%·USD +0.00%·SGD -0.00%·CNY -0.00%·GBP -0.00%·THB +0.04%·TWD +0.04%·HKD +0.05%)이고, 고정 환산 기준(staticBasis, 2026-11-20) 대비로는 AUD -3.81%·PLN -3.12%·EUR -2.81%·NZD -2.76%·GBP -2.43%·VND -2.00%·JPY -1.96%·CAD -1.47%·THB -1.14%·TWD -0.98%·USD -0.79%입니다. 3%를 넘은 통화는 호주달러(-3.81%)와 폴란드 즈워티(-3.12%) 두 건이며, PLN은 전일에도 -3.11%로 이미 3%를 넘은 상태였습니다. 고정 원화 표기(수천 개)와 묶인 staticBasis·planner.json fx는 이 작업에서 임의로 바꾸지 않고 그대로 두었으므로 전면 재계산 여부는 별도 작업으로 판단합니다.",
  "currencies": [
   {
    "code": "JPY",
@@ -11,7 +11,7 @@
    "symbol": "¥",
    "unit": 100,
    "decimals": 0,
-   "krw": 8.2189,
+   "krw": 8.2187,
    "presets": [
     1000,
     5000,
@@ -41,7 +41,7 @@
    "symbol": "฿",
    "unit": 1,
    "decimals": 0,
-   "krw": 39.0351,
+   "krw": 39.0518,
    "presets": [
     500,
     1000,
@@ -56,7 +56,7 @@
    "symbol": "NT$",
    "unit": 1,
    "decimals": 0,
-   "krw": 40.0753,
+   "krw": 40.0914,
    "presets": [
     500,
     1000,
@@ -71,7 +71,7 @@
    "symbol": "₱",
    "unit": 1,
    "decimals": 1,
-   "krw": 20.6676,
+   "krw": 20.6624,
    "presets": [
     1000,
     5000,
@@ -101,7 +101,7 @@
    "symbol": "€",
    "unit": 1,
    "decimals": 2,
-   "krw": 1432.6648,
+   "krw": 1430.6152,
    "presets": [
     50,
     100,
@@ -131,7 +131,7 @@
    "symbol": "HK$",
    "unit": 1,
    "decimals": 1,
-   "krw": 169.2047,
+   "krw": 169.2907,
    "presets": [
     500,
     1000,
