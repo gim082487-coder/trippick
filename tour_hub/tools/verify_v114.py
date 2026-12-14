@@ -164,6 +164,8 @@ mixed = {k: v for k, v in mixed.items() if v}
 check(not mixed, f"런던 3편 환율 1,715.27 단일 (옛 값 잔존 {mixed})")
 check(all("1,715.27" in read(ROOT / "content" / "guides" / f"{n}.html") for n in london3),
       "런던 3편 1,715.27원 표기")
+check(all("1,715.27" in (by[n].get("fxNote") or "") for n in london3), "런던 3편 fxNote 1,715.27")
+check(not any(r in (by[n].get("fxNote") or "") for n in london3 for r in old_rates), "런던 3편 fxNote 옛 환율 0")
 oy = read(ROOT / "content" / "guides" / "london-oyster-vs-contactless-card-guide.html")
 check("3.90파운드" in oy and "4.80파운드" in oy and "5.90파운드" in oy, "오이스터 글 존 요금 TfL 2026(3.90·4.80·5.90)")
 check("4.30파운드" not in oy and "6.70파운드" not in oy, "오이스터 글 옛 요금(4.30·6.70) 잔존 0")
