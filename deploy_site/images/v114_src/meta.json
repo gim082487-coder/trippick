@@ -1,0 +1,67 @@
+{
+ "tokyo_hp.jpg": {
+  "title": "File:Warner Bros. Studio Tour Tokyo entrance (1) 2023-08-17.jpg",
+  "artist": "Asanagi",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Warner_Bros._Studio_Tour_Tokyo_entrance_(1)_2023-08-17.jpg",
+  "size": [
+   4032,
+   3024
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Warner_Bros._Studio_Tour_Tokyo_entrance_%281%29_2023-08-17.jpg/3840px-Warner_Bros._Studio_Tour_Tokyo_entrance_%281%29_2023-08-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "file": "tokyo_hp.jpg",
+  "bytes": 3745414
+ },
+ "shizuoka.jpg": {
+  "title": "File:Mount Fuji from Nihondaira.JPG",
+  "artist": "Alpsdake",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_from_Nihondaira.JPG",
+  "size": [
+   5184,
+   3456
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Mount_Fuji_from_Nihondaira.JPG/3840px-Mount_Fuji_from_Nihondaira.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "file": "shizuoka.jpg",
+  "bytes": 2121611
+ },
+ "hallstatt.jpg": {
+  "title": "File:Hallstatt village and mountain reflections on Lake Hallstatt, Austria.jpg",
+  "artist": "Gopavasanth",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hallstatt_village_and_mountain_reflections_on_Lake_Hallstatt,_Austria.jpg",
+  "size": [
+   4032,
+   3024
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Hallstatt_village_and_mountain_reflections_on_Lake_Hallstatt%2C_Austria.jpg/3840px-Hallstatt_village_and_mountain_reflections_on_Lake_Hallstatt%2C_Austria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "file": "hallstatt.jpg",
+  "bytes": 1458133
+ },
+ "aomori.jpg": {
+  "title": "File:Sukayu Onsen Winter.jpg",
+  "artist": "Nogiuchi",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sukayu_Onsen_Winter.jpg",
+  "size": [
+   3648,
+   2736
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/08/Sukayu_Onsen_Winter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "file": "aomori.jpg",
+  "bytes": 3555627
+ },
+ "sagrada.jpg": {
+  "title": "File:Nativity towers, Sagrada Familia, Barcelona 08.jpg",
+  "artist": "Ank Kumar",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nativity_towers,_Sagrada_Familia,_Barcelona_08.jpg",
+  "size": [
+   6000,
+   4000
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Nativity_towers%2C_Sagrada_Familia%2C_Barcelona_08.jpg/3840px-Nativity_towers%2C_Sagrada_Familia%2C_Barcelona_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "file": "sagrada.jpg",
+  "bytes": 2299561
+ }
+}

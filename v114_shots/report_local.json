@@ -1,0 +1,480 @@
+[
+ {
+  "page": "guides/tokyo-harry-potter-studio-booking-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 9,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "도쿄 해리포터 스튜디오, 예매가 절반",
+  "ok": true
+ },
+ {
+  "page": "guides/shizuoka-fuji-view-2n3d-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 13,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "시즈오카 2박3일, 바다에서 보는 후지산",
+  "ok": true
+ },
+ {
+  "page": "guides/hallstatt-salzkammergut-daytrip-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 12,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "할슈타트, 버스·기차·배로 들어가기",
+  "ok": true
+ },
+ {
+  "page": "guides/aomori-oirase-gorge-sukayu-onsen-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 13,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "아오모리 2박3일, 눈의 계류와 온천",
+  "ok": true
+ },
+ {
+  "page": "guides/barcelona-sagrada-familia-tickets-towers-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 14,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "사그라다 파밀리아, 종탑까지 예매하기",
+  "ok": true
+ },
+ {
+  "page": "guides",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 0,
+  "tables": 0,
+  "ads": 2,
+  "slots": 1,
+  "broken": 0,
+  "errors": [],
+  "h1": "예약 전에 숫자로 확인하는 여행 가이드",
+  "ok": true
+ },
+ {
+  "page": "tokyo",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 4,
+  "tables": 1,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "도쿄 여행, 투어·맛집·선물·숙소를 한 페이지에",
+  "ok": true
+ },
+ {
+  "page": "barcelona",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 3,
+  "tables": 1,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "바르셀로나 여행, 가우디·숙소·스페인 일주를 한 페이지에",
+  "ok": true
+ },
+ {
+  "page": "sapporo",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 3,
+  "tables": 1,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "삿포로 여행, 숙소·공항 이동·눈축제를 한 페이지에",
+  "ok": true
+ },
+ {
+  "page": "switzerland",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 1,
+  "tables": 0,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "스위스 여행, 패스·산악열차·숙소를 한 페이지에",
+  "ok": true
+ },
+ {
+  "page": "guides/london-transport-heathrow-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 8,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "런던 교통, 공항 £5.90부터 £26까지",
+  "ok": true
+ },
+ {
+  "page": "guides/london-oyster-vs-contactless-card-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 15,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "오이스터는 10.50파운드, 그마저 환불 안 됩니다",
+  "ok": true
+ },
+ {
+  "page": "guides/london-harry-potter-studio-booking-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 14,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "해리포터 스튜디오, £58.50과 매진 대안",
+  "ok": true
+ },
+ {
+  "page": "",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 8,
+  "tables": 1,
+  "ads": 1,
+  "slots": 0,
+  "broken": 0,
+  "errors": [
+   "Unexpected end of JSON input"
+  ],
+  "h1": "설레는 여행은,동선에서 시작됩니다",
+  "ok": true
+ },
+ {
+  "page": "guides/tokyo-harry-potter-studio-booking-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 9,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "도쿄 해리포터 스튜디오, 예매가 절반",
+  "ok": true
+ },
+ {
+  "page": "guides/shizuoka-fuji-view-2n3d-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 13,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "시즈오카 2박3일, 바다에서 보는 후지산",
+  "ok": true
+ },
+ {
+  "page": "guides/hallstatt-salzkammergut-daytrip-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 12,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "할슈타트, 버스·기차·배로 들어가기",
+  "ok": true
+ },
+ {
+  "page": "guides/aomori-oirase-gorge-sukayu-onsen-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 13,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "아오모리 2박3일, 눈의 계류와 온천",
+  "ok": true
+ },
+ {
+  "page": "guides/barcelona-sagrada-familia-tickets-towers-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 14,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "사그라다 파밀리아, 종탑까지 예매하기",
+  "ok": true
+ },
+ {
+  "page": "guides",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 0,
+  "tables": 0,
+  "ads": 2,
+  "slots": 1,
+  "broken": 0,
+  "errors": [],
+  "h1": "예약 전에 숫자로 확인하는 여행 가이드",
+  "ok": true
+ },
+ {
+  "page": "tokyo",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 4,
+  "tables": 1,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "도쿄 여행, 투어·맛집·선물·숙소를 한 페이지에",
+  "ok": true
+ },
+ {
+  "page": "barcelona",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 3,
+  "tables": 1,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "바르셀로나 여행, 가우디·숙소·스페인 일주를 한 페이지에",
+  "ok": true
+ },
+ {
+  "page": "sapporo",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 3,
+  "tables": 1,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "삿포로 여행, 숙소·공항 이동·눈축제를 한 페이지에",
+  "ok": true
+ },
+ {
+  "page": "switzerland",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 1,
+  "tables": 0,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "스위스 여행, 패스·산악열차·숙소를 한 페이지에",
+  "ok": true
+ },
+ {
+  "page": "guides/london-transport-heathrow-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 8,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "런던 교통, 공항 £5.90부터 £26까지",
+  "ok": true
+ },
+ {
+  "page": "guides/london-oyster-vs-contactless-card-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 15,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "오이스터는 10.50파운드, 그마저 환불 안 됩니다",
+  "ok": true
+ },
+ {
+  "page": "guides/london-harry-potter-studio-booking-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 14,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "해리포터 스튜디오, £58.50과 매진 대안",
+  "ok": true
+ },
+ {
+  "page": "",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 8,
+  "tables": 1,
+  "ads": 1,
+  "slots": 0,
+  "broken": 0,
+  "errors": [],
+  "h1": "설레는 여행은,동선에서 시작됩니다",
+  "ok": true
+ }
+]

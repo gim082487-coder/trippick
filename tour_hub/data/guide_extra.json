@@ -9897,6 +9897,61 @@
     "온천"
    ],
    "stayRegions": []
+  },
+  "tokyo-harry-potter-studio-booking-guide": {
+   "hub": "tokyo",
+   "regions": [
+    "jp"
+   ],
+   "tags": [
+    "예약",
+    "일정"
+   ],
+   "stayRegions": []
+  },
+  "shizuoka-fuji-view-2n3d-guide": {
+   "hub": "tokyo",
+   "regions": [
+    "jp"
+   ],
+   "tags": [
+    "일정",
+    "교통패스"
+   ],
+   "stayRegions": []
+  },
+  "hallstatt-salzkammergut-daytrip-guide": {
+   "hub": "switzerland",
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "일정",
+    "겨울"
+   ],
+   "stayRegions": []
+  },
+  "aomori-oirase-gorge-sukayu-onsen-guide": {
+   "hub": "sapporo",
+   "regions": [
+    "jp"
+   ],
+   "tags": [
+    "온천",
+    "겨울"
+   ],
+   "stayRegions": []
+  },
+  "barcelona-sagrada-familia-tickets-towers-guide": {
+   "hub": "barcelona",
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "예약",
+    "건축"
+   ],
+   "stayRegions": []
   }
  }
 }
