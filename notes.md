@@ -1,3 +1,43 @@
+## v115 — 2026-12-15 · **사이트맵 noindex 해제 + GSC 재제출** · 신규 가이드 5편(459 → **464편**) · 사이트맵 517 URL · 런던 환율 통일
+
+### 0. 최우선: 사이트맵 `X-Robots-Tag: noindex` 해제 (GSC "가져올 수 없음" 원인)
+- 원인: v88이 `_headers`의 `/sitemap*.xml` 블록에 `X-Robots-Tag: noindex, follow`를 내보내고 있었다. 12-15 새벽 GSC가 `sitemap-index.xml`을 `noindex`로 읽어 **"사이트맵을 읽을 수 없음"** 상태가 됐다.
+- 수정: 사이트맵 블록을 `! X-Robots-Tag`(상속 헤더 제거, 값 재부여 없음)만 남겼다. `deploy_site/_headers` 동일 복사 확인(커밋 `207dde6`).
+- 라이브 실측(수정 전 → 후): `/sitemap-index.xml`·`/sitemap.xml`·`/sitemap-guides.xml`·`/sitemap-hubs.xml`·`/sitemap-core.xml` **전부 `x-robots-tag: noindex, follow` → 헤더 없음**(HTTP 200, `content-type: application/xml` 유지). `/`·`/robots.txt`의 `index, follow`는 그대로.
+- GSC(계정 김국진 gim082487@gmail.com, 속성 `https://trippick.pages.dev/`):
+  - Sitemaps에서 `/sitemap-index.xml` **재제출**("사이트맵이 제출됨", 제출일 2026. 12. 15.). 행 메뉴에 삭제 항목이 없어 재제출로 처리.
+  - URL 검사 → **실시간 테스트**: `https://trippick.pages.dev/sitemap-index.xml` **"URL을 Google에 등록할 수 있음" / "페이지 색인을 생성할 수 있음"**(2026. 12. 15. 오후 2:14 테스트). 목록의 "가져올 수 없음"은 noindex 상태였던 오늘 새벽 읽기 결과가 남은 것이고, 재읽기 후 갱신된다.
+  - 스크린샷: `v115_shots/gsc_v115_sitemap_before-*.png`·`gsc_v115_sitemap_resubmitted-*.png`·`gsc_v115_live_test_sitemap-*.png`
+- 옛 `verify_v88`의 "사이트맵 noindex" 검사는 v115 기준(상속 제거·noindex 없음)으로 갱신.
+
+### 배포
+- 커밋 `207dde6`(noindex 해제) · `f4a9be5`(가이드 5편·백로그) · `627d5e8`(코사무이 사진·OG 폰트 후속) → `main` 푸시(`0480062..627d5e8`), Cloudflare Pages 반영
+- 가이드 **464편**, 사이트맵 **517 URL**(전수 200), sitemap-guides **465**, HTML **520개**, 내부 링크 **63,876개 실패 0**, 검색 색인 **678건**(가이드 464·도시 35·투어 179), `/prep` **182편**
+- IndexNow **517 URL** 6배치(100·100·100·100·100·17) 전부 **200**
+- 스크린샷 **30뷰**(PC 1280×800·모바일 390×844 — 신규 5편+가이드목록+허브 4곳(rome·barcelona·bangkok·sydney)+사그라다 2편+런던 2편+홈): **넘침 0·깨진 이미지 0·pageerror 0** → `v115_shots/`(`live_*`), `v115_shots_run.py`
+- `verify_v36`·`verify_v114`·신규 **`verify_v115` PASS** (`v115_live_check.py` 517 URL 전수 200·헤더 noindex 없음)
+
+### 1. 신규 5편 (기존 459편 슬러그·제목·키워드 대조 — 같은 주제 전용 글 0건)
+| 슬러그 | 제목 | 핵심 확인값(공식) |
+|---|---|---|
+| `/guides/cinque-terre-monterosso-vernazza-daytrip-guide` | 친퀘테레, 카드 두 종류로 걷는 다섯 마을 | **트레노 MS 2026**: 1일 A 22.00 / B 29.50 / C 35.00유로(3/14~11/1), **11/2~12/31 단일 17.30유로**; 2일 36.50·51.00·61.00 / 29.00, 3일 49·68·81 / 34.00; **트레킹 카드** 1일 10.00(혼잡 15.00); **단일권 5·8·10유로·75분 1회**; **플러스 카드 폐지·비아 델 아모레 통합(예약제)**; 12/19~20·1/9~10·2/6~7 코르닐리아~라 스페치아 48시간 중단 |
+| `/guides/mallorca-palma-soller-3n4d-guide` | 마요르카 3박4일, 겨울엔 버스로 소예르 | **소예르 철도** 편도 23·왕복 30, 부뇨라 11·19, **트램 10**, **열차+트램 콤보 40**; **열차 11/23~2/1 운휴·트램 11/23~12/22 버스 대체**; **204번 06:10~00:00 30분 간격(35~45분)**; **TIB·EMT 타리헤타 카드 2026 무료**(잔액 5유로 권장); A1 5유로·EMT 2유로; 대성당 공식 **10**·플랫폼 11·오디오 16·테라스 25(3~11월)·12월 15:15 마감·일요일 관람 없음 |
+| `/guides/koh-samui-ang-thong-3n4d-guide` | 코사무이 3박4일, 앙통이 열리는 날 | **앙통 2026-11-01~12-15 폐쇄, 12-16 재개(기상 조건부)**; 입장료 외국인 **300바트**·어린이 150·태국인 40, 캠핑 80·방갈로 600; 투어 **1,800~3,000바트**(클룩 1,700~); **BKK~USM 3,000~5,500바트**, URT 2,000+페리; **시트란 230·라자 250·롬프라야 450바트** |
+| `/guides/cairns-great-barrier-reef-kuranda-3n4d-guide` | 케언즈 3박4일, 리프와 열대우림을 하루씩 | **스카이레일 편도 74·왕복 111·픽업 138**, **열차+스카이레일 콤보 145.50**·골드 +57; **리프 275~338달러**(에볼루션 275·GA 312·리프매직 325~·퀵실버 338); **EMC 8.50달러(2027-04-01 9.00)**, 연료할증 10, 이송 45; **12월 스팅어 시즌 라이크라** |
+| `/guides/georgia-tbilisi-kazbegi-4n5d-guide` | 트빌리시·카즈베기 4박5일, 무비자 1년의 나라 | **무비자 365일**(정령 255호)·도착비자 없음; **2026-01-01부터 보험 3만 라리(30,000) 의무**; **337번 1라리**(해외카드 1.50); 메트로마니 2라리·1회 1라리; **카즈베기 마슈르카 20라리**(08~19시 11편)·셰어택시 40~60·전용차 150~250; **게르게티 왕복차 50~70라리**(1인 15~20) |
+
+- 사진: Wikimedia Commons 5장(trolvag CC BY-SA 3.0·Robert Wetzlmayr CC BY-SA 4.0·zoomion.ch CC BY-SA 3.0·Ank Kumar CC BY-SA 4.0·Andrzej Wójtowicz CC BY-SA 2.0) → 히어로 1200×800 + WebP 480/720/960 + OG 1200×630, `data/photo_credits.json` `v115/`(`tools/v115_download_photos.py`·`v115_images.py`)
+- 데이터: `tools/apply_v115_guides.py`(guides.json·guide_extra, 기존 가이드 역링크, 허브 4곳 최상단), `tools/bump_v115_counts.py`(464·517·520·465·678·182), `tools/verify_v115.py`·`v115_live_check.py` 신설
+- OG 폰트 경로 버그 수정: `NotoSansCJKkr-Regular.otf` → `.ttf`(없는 경로라 킥커·요약이 두부(□)로 나오던 문제). v115 OG 5장 재생성, `v114_images.py`도 같은 경로로 고침
+
+### 2. 백로그 정비(v114 후속)
+- **바르셀로나 사그라다 상호 역할 정비**: 예매·종탑 글에는 "이 글은 예매와 종탑 선택만, 하루 동선은 하루 코스 글" 문단을, 하루 코스 글에는 "두 곳을 묶는 동선이 주제, 티켓 종류·종탑 예매는 예매 글" 문단을 서로 링크와 함께 넣어 역할을 갈랐다.
+- **런던 환율 통일**: 잔여 런던·영국 4편(`london-4n5d-course-budget`·`london-tower-bridge-borough-market-guide`·`london-uk-travel-tips-essentials-guide`·`uk-eta-application-guide`)과 `paris-london-5n7d`의 파운드 표기를 **1,715.27원**(사이트 공통 런던 환율)으로 통일. 표의 £↔원 쌍·본문 계산(£156·£39×2·£10×2 등)을 재계산(1,760.56·1,712.33·1,712·1,757.98 잔존 0). 파리 구간 유로는 1,472.04 유지.
+
+### 3. 검증 메모
+- `verify_v36`·`verify_v114`·`verify_v115` PASS, `build_pages --check-links` 실패 0.
+- 옛 회차 `verify_v41~v113` 32개는 **회차 고정값**(제휴 상품 179건 vs 184, v82 역링크 슬롯, v94 교토 허브 8편, v96 838원 기준 표기, v108 역링크 19/20 등)으로 실패한다. v115에서 related가 7편이 된 글의 `== 6` 검사(v111·v112)와 `/prep 179편` 표기는 새 값(182)으로 보정했다. 이번 변경으로 사이트 기능·색인에 영향은 없다.
+
 ## v114 — 2026-12-14 · 신규 가이드 5편(454 → **459편**) · 사이트맵 512 URL · 런던 4건 정비 · 홈 기준일 12월
 
 ### 배포
