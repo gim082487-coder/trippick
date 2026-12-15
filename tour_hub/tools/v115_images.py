@@ -15,7 +15,7 @@ SRC = ROOT / "images" / "v115_src"
 DEST = ROOT / "images" / "v115"
 OG = ROOT / "images" / "og"
 FONT_BOLD = Path("/workspace/tmp_font/Pretendard-Bold.otf")
-FONT_NOTO = Path("/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.otf")
+FONT_NOTO = Path("/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.ttf")
 
 # slug, source, alt, kicker, line1, line2, sub, crop-top, og name, credit
 JOBS = [
@@ -33,7 +33,7 @@ JOBS = [
      "차웽 해변과 코사무이 바다", "트립픽 · 코사무이",
      "코사무이 3박4일", "앙통 12월 16일 재개",
      "입장료 300바트 · 직항 3,000바트~  |  2026.12", 0.5,
-     "v115-samui-og.jpg", "사진: Damian Moore / Wikimedia Commons, CC BY-SA 2.0"),
+     "v115-samui-og.jpg", "사진: zoomion.ch / Wikimedia Commons, CC BY-SA 3.0"),
     ("cairns-great-barrier-reef-kuranda-3n4d-guide", "cairns.jpg",
      "케언즈 그레이트 배리어 리프 항공 전경", "트립픽 · 케언즈",
      "케언즈 3박4일", "리프 275~338달러",

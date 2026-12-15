@@ -15,7 +15,7 @@ SRC = ROOT / "images" / "v114_src"
 DEST = ROOT / "images" / "v114"
 OG = ROOT / "images" / "og"
 FONT_BOLD = Path("/workspace/tmp_font/Pretendard-Bold.otf")
-FONT_NOTO = Path("/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.otf")
+FONT_NOTO = Path("/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.ttf")
 
 # slug, source, alt, kicker, line1, line2, sub, crop-top, og name, credit
 JOBS = [
