@@ -137,7 +137,7 @@
       <p class="dek">공개 환율을 페이지에서 한 번만 불러와 12개 통화를 원화로 바꿔 줍니다. 아래에서는 2026년 11월 1일부터 공항 환급으로 바뀐 <b>일본 면세</b>까지, 결제액을 넣으면 환급 예상액과 실부담 원화가 바로 나옵니다.</p>
       <div class="pg-meta">
         <span><b id="fxStatusText">환율 불러오는 중…</b></span><i></i>
-        <span id="fxBaseMeta">기준 환율 <b id="fxBaseDate">2026.12.14</b> 고시</span><i></i>
+        <span id="fxBaseMeta">기준 환율 <b id="fxBaseDate">2026.12.15</b> 고시</span><i></i>
         <span>참고용 · 은행·카드사 환율과 다름</span>
       </div>
       <p class="fx-preset" id="fxPreset" hidden></p>
@@ -277,24 +277,24 @@
         <section class="rt-card" id="rates" aria-labelledby="rtTitle">
           <div class="rt-top">
             <h2 id="rtTitle">오늘의 기준 환율</h2>
-            <span id="rtUpdated">2026.12.14 고시</span>
+            <span id="rtUpdated">2026.12.15 고시</span>
           </div>
           <div class="rt-scroll">
             <table class="rt-table">
               <thead><tr><th scope="col">통화</th><th scope="col">1단위</th><th scope="col">100단위</th><th scope="col">1만원으로</th></tr></thead>
               <tbody id="rtBody">
-                <tr><th scope="row">¥ 일본 엔 <em>JPY</em></th><td>8.219원</td><td>822원</td><td>1,217엔</td></tr>
+                <tr><th scope="row">¥ 일본 엔 <em>JPY</em></th><td>8.190원</td><td>819원</td><td>1,221엔</td></tr>
                 <tr><th scope="row">₫ 베트남 동 <em>VND</em></th><td>0.051원</td><td>5.09원</td><td>196,464동</td></tr>
-                <tr><th scope="row">฿ 태국 바트 <em>THB</em></th><td>39.05원</td><td>3,905원</td><td>256.1바트</td></tr>
-                <tr><th scope="row">NT$ 대만 달러 <em>TWD</em></th><td>40.09원</td><td>4,009원</td><td>249.4대만달러</td></tr>
-                <tr><th scope="row">₱ 필리핀 페소 <em>PHP</em></th><td>20.66원</td><td>2,066원</td><td>484.0페소</td></tr>
+                <tr><th scope="row">฿ 태국 바트 <em>THB</em></th><td>38.89원</td><td>3,889원</td><td>257.2바트</td></tr>
+                <tr><th scope="row">NT$ 대만 달러 <em>TWD</em></th><td>40.03원</td><td>4,003원</td><td>249.8대만달러</td></tr>
+                <tr><th scope="row">₱ 필리핀 페소 <em>PHP</em></th><td>20.65원</td><td>2,065원</td><td>484.3페소</td></tr>
                 <tr><th scope="row">US$ 미국 달러 <em>USD</em></th><td>1,324.50원</td><td>132,450원</td><td>7.6달러</td></tr>
-                <tr><th scope="row">€ 유로 <em>EUR</em></th><td>1,430.62원</td><td>143,062원</td><td>7.0유로</td></tr>
-                <tr><th scope="row">S$ 싱가포르 달러 <em>SGD</em></th><td>1,022.49원</td><td>102,249원</td><td>9.8싱가포르달러</td></tr>
-                <tr><th scope="row">HK$ 홍콩 달러 <em>HKD</em></th><td>169.29원</td><td>16,929원</td><td>59.1홍콩달러</td></tr>
-                <tr><th scope="row">CN¥ 중국 위안 <em>CNY</em></th><td>198.97원</td><td>19,897원</td><td>50.3위안</td></tr>
-                <tr><th scope="row">A$ 호주 달러 <em>AUD</em></th><td>865.05원</td><td>86,505원</td><td>11.6호주달러</td></tr>
-                <tr><th scope="row">£ 영국 파운드 <em>GBP</em></th><td>1,715.27원</td><td>171,527원</td><td>5.8파운드</td></tr>
+                <tr><th scope="row">€ 유로 <em>EUR</em></th><td>1,426.53원</td><td>142,653원</td><td>7.0유로</td></tr>
+                <tr><th scope="row">S$ 싱가포르 달러 <em>SGD</em></th><td>1,020.41원</td><td>102,041원</td><td>9.8싱가포르달러</td></tr>
+                <tr><th scope="row">HK$ 홍콩 달러 <em>HKD</em></th><td>169.12원</td><td>16,912원</td><td>59.1홍콩달러</td></tr>
+                <tr><th scope="row">CN¥ 중국 위안 <em>CNY</em></th><td>197.90원</td><td>19,790원</td><td>50.5위안</td></tr>
+                <tr><th scope="row">A$ 호주 달러 <em>AUD</em></th><td>856.90원</td><td>85,690원</td><td>11.7호주달러</td></tr>
+                <tr><th scope="row">£ 영국 파운드 <em>GBP</em></th><td>1,703.58원</td><td>170,358원</td><td>5.9파운드</td></tr>
               </tbody>
             </table>
           </div>
@@ -348,7 +348,7 @@
         </div>
         <div class="side-card">
           <h3>이 페이지 기준</h3>
-          <p>환율은 공개 환율 API 두 곳(open.er-api.com → jsDelivr currency-api)을 차례로 시도하고, 둘 다 연결되지 않으면 마지막으로 받아 둔 2026.12.14 고시값을 그대로 보여줍니다.</p>
+          <p>환율은 공개 환율 API 두 곳(open.er-api.com → jsDelivr currency-api)을 차례로 시도하고, 둘 다 연결되지 않으면 마지막으로 받아 둔 2026.12.15 고시값을 그대로 보여줍니다.</p>
           <p>일본 면세 제도는 일본 세관 <b>2026.11.1 리펀드 방식</b> 안내와 관광청 안내를 기준으로 정리했습니다. 매장·환급 사업자별 수수료와 운영 방식은 다를 수 있습니다.</p>
         </div>
       </aside>
@@ -356,7 +356,7 @@
   </div>
 </div>
 
-<script type="application/json" id="fxData">{"api":"https://open.er-api.com/v6/latest/KRW","apiNote":"open.er-api.com(ExchangeRate-API 무료 공개 엔드포인트) → 실패 시 cdn.jsdelivr.net/@fawazahmed0/currency-api — 하루 1회 갱신","fallbackUpdatedKst":"2026-12-14 09:02","fallbackSource":"2026-12-14 00:02 UTC(한국 09:02) open.er-api.com 고시값(1 KRW 기준 역산, time_last_update_utc=Mon, 14 Dec 2026 00:02:31 +0000). 주 API가 2026-11-23 이후 하루 1회 정상 갱신 중이라 jsDelivr 백업 없이 주 API 값을 씁니다. 전일(2026-12-13) 대비 변동은 최대 0.14%(EUR -0.14%)로 사실상 보합(EUR -0.14%·VND -0.08%·PHP -0.02%·AUD +0.00%·JPY -0.00%·USD +0.00%·SGD -0.00%·CNY -0.00%·GBP -0.00%·THB +0.04%·TWD +0.04%·HKD +0.05%)이고, 고정 환산 기준(staticBasis, 2026-11-20) 대비로는 AUD -3.81%·PLN -3.12%·EUR -2.81%·NZD -2.76%·GBP -2.43%·VND -2.00%·JPY -1.96%·CAD -1.47%·THB -1.14%·TWD -0.98%·USD -0.79%입니다. 3%를 넘은 통화는 호주달러(-3.81%)와 폴란드 즈워티(-3.12%) 두 건이며, PLN은 전일에도 -3.11%로 이미 3%를 넘은 상태였습니다. 고정 원화 표기(수천 개)와 묶인 staticBasis·planner.json fx는 이 작업에서 임의로 바꾸지 않고 그대로 두었으므로 전면 재계산 여부는 별도 작업으로 판단합니다.","currencies":[{"code":"JPY","name":"일본 엔","label":"엔","symbol":"¥","unit":100,"decimals":0,"krw":8.2187,"presets":[1000,5000,10000,30000]},{"code":"VND","name":"베트남 동","label":"동","symbol":"₫","unit":100,"decimals":0,"krw":0.0509,"presets":[100000,500000,1000000,2000000]},{"code":"THB","name":"태국 바트","label":"바트","symbol":"฿","unit":1,"decimals":0,"krw":39.0518,"presets":[500,1000,2000,5000]},{"code":"TWD","name":"대만 달러","label":"대만달러","symbol":"NT$","unit":1,"decimals":0,"krw":40.0914,"presets":[500,1000,2000,5000]},{"code":"PHP","name":"필리핀 페소","label":"페소","symbol":"₱","unit":1,"decimals":1,"krw":20.6624,"presets":[1000,5000,10000,20000]},{"code":"USD","name":"미국 달러","label":"달러","symbol":"US$","unit":1,"decimals":2,"krw":1324.5033,"presets":[50,100,200,500]},{"code":"EUR","name":"유로","label":"유로","symbol":"€","unit":1,"decimals":2,"krw":1430.6152,"presets":[50,100,200,500]},{"code":"SGD","name":"싱가포르 달러","label":"싱가포르달러","symbol":"S$","unit":1,"decimals":2,"krw":1022.4949,"presets":[50,100,200,500]},{"code":"HKD","name":"홍콩 달러","label":"홍콩달러","symbol":"HK$","unit":1,"decimals":1,"krw":169.2907,"presets":[500,1000,2000,5000]},{"code":"CNY","name":"중국 위안","label":"위안","symbol":"CN¥","unit":1,"decimals":0,"krw":198.9654,"presets":[500,1000,2000,5000]},{"code":"AUD","name":"호주 달러","label":"호주달러","symbol":"A$","unit":1,"decimals":2,"krw":865.0519,"presets":[100,200,500,1000]},{"code":"GBP","name":"영국 파운드","label":"파운드","symbol":"£","unit":1,"decimals":2,"krw":1715.2659,"presets":[50,100,200,500]}],"taxRates":[{"id":"10","label":"일반 물품","sub":"10% 세율","rate":10},{"id":"8","label":"식료품·소모품","sub":"8% 경감세율","rate":8}],"taxPresets":[5500,11000,22000,55000,110000],"staticBasis":{"date":"2026-11-20","source":"고정 환산은 2026-11-18 00:02 UTC 고시값(엔·동·밧·대만달러·달러)과 2026-11-20 ECB 고시(유로·파운드, planner.json fx와 동일)를 함께 씁니다 · 맛집·선물·가이드·교통패스·준비물 계산기 공통","perUnit":{"JPY":"8.3834 (100엔 = 838원)","VND":"0.0519 (100동 = 5.19원)","THB":"39.5007","TWD":"40.4875 (100대만달러 = 4,049원)","USD":"1335.11","EUR":"1472.04 (2026-11-20 ECB · planner.json과 동일)","GBP":"1757.98 (2026-11-20 ECB · planner.json과 동일)","AUD":"899.28","NZD":"734","PLN":"330.19 (2026-11-20 ECB · 4.4583 PLN/EUR)","CAD":"936.29 (2026-11-20 ECB · 1.5723 CAD/EUR)"},"note":"사이트의 모든 고정 원화 환산은 이 기준 하나로 계산한다. /exchange의 실시간 환율과 다를 수 있고, 카드사 청구 환율·수수료는 별도."}}</script>
+<script type="application/json" id="fxData">{"api":"https://open.er-api.com/v6/latest/KRW","apiNote":"open.er-api.com(ExchangeRate-API 무료 공개 엔드포인트) → 실패 시 cdn.jsdelivr.net/@fawazahmed0/currency-api — 하루 1회 갱신","fallbackUpdatedKst":"2026-12-15 09:02","fallbackSource":"2026-12-15 00:02 UTC(한국 09:02) open.er-api.com 고시값(1 KRW 기준 역산, time_last_update_utc=Tue, 15 Dec 2026 00:02:31 +0000). 주 API가 2026-11-23 이후 하루 1회 정상 갱신 중이라 jsDelivr 백업 없이 주 API 값을 씁니다. 전일(2026-12-14) 대비 변동은 최대 0.94%(AUD -0.94%)로 소폭 하락(AUD -0.94%·GBP -0.68%·CNY -0.53%·THB -0.42%·JPY -0.35%·EUR -0.29%·SGD -0.20%·TWD -0.16%·HKD -0.10%·PHP -0.07%·VND +0.00%·USD +0.00%)이고, 고정 환산 기준(staticBasis, 2026-11-20) 대비로는 AUD -4.71%·PLN -3.46%·NZD -3.31%·EUR -3.09%·GBP -3.09%·JPY -2.31%·VND -1.93%·CAD -1.83%·THB -1.56%·TWD -1.14%·USD -0.79%입니다. 3%를 넘은 통화는 5건(AUD·PLN·NZD·EUR·GBP)이며, EUR·NZD·GBP는 이번에 새로 3%를 넘었습니다(전일 EUR -2.81%·NZD -2.76%·GBP -2.43%). 고정 원화 표기(수천 개)와 묶인 staticBasis·planner.json fx는 이 작업에서 임의로 바꾸지 않고 그대로 두었으므로 전면 재계산 여부는 별도 작업으로 판단합니다.","currencies":[{"code":"JPY","name":"일본 엔","label":"엔","symbol":"¥","unit":100,"decimals":0,"krw":8.1899,"presets":[1000,5000,10000,30000]},{"code":"VND","name":"베트남 동","label":"동","symbol":"₫","unit":100,"decimals":0,"krw":0.0509,"presets":[100000,500000,1000000,2000000]},{"code":"THB","name":"태국 바트","label":"바트","symbol":"฿","unit":1,"decimals":0,"krw":38.8863,"presets":[500,1000,2000,5000]},{"code":"TWD","name":"대만 달러","label":"대만달러","symbol":"NT$","unit":1,"decimals":0,"krw":40.0256,"presets":[500,1000,2000,5000]},{"code":"PHP","name":"필리핀 페소","label":"페소","symbol":"₱","unit":1,"decimals":1,"krw":20.6475,"presets":[1000,5000,10000,20000]},{"code":"USD","name":"미국 달러","label":"달러","symbol":"US$","unit":1,"decimals":2,"krw":1324.5033,"presets":[50,100,200,500]},{"code":"EUR","name":"유로","label":"유로","symbol":"€","unit":1,"decimals":2,"krw":1426.5335,"presets":[50,100,200,500]},{"code":"SGD","name":"싱가포르 달러","label":"싱가포르달러","symbol":"S$","unit":1,"decimals":2,"krw":1020.4082,"presets":[50,100,200,500]},{"code":"HKD","name":"홍콩 달러","label":"홍콩달러","symbol":"HK$","unit":1,"decimals":1,"krw":169.1189,"presets":[500,1000,2000,5000]},{"code":"CNY","name":"중국 위안","label":"위안","symbol":"CN¥","unit":1,"decimals":0,"krw":197.9022,"presets":[500,1000,2000,5000]},{"code":"AUD","name":"호주 달러","label":"호주달러","symbol":"A$","unit":1,"decimals":2,"krw":856.898,"presets":[100,200,500,1000]},{"code":"GBP","name":"영국 파운드","label":"파운드","symbol":"£","unit":1,"decimals":2,"krw":1703.5775,"presets":[50,100,200,500]}],"taxRates":[{"id":"10","label":"일반 물품","sub":"10% 세율","rate":10},{"id":"8","label":"식료품·소모품","sub":"8% 경감세율","rate":8}],"taxPresets":[5500,11000,22000,55000,110000],"staticBasis":{"date":"2026-11-20","source":"고정 환산은 2026-11-18 00:02 UTC 고시값(엔·동·밧·대만달러·달러)과 2026-11-20 ECB 고시(유로·파운드, planner.json fx와 동일)를 함께 씁니다 · 맛집·선물·가이드·교통패스·준비물 계산기 공통","perUnit":{"JPY":"8.3834 (100엔 = 838원)","VND":"0.0519 (100동 = 5.19원)","THB":"39.5007","TWD":"40.4875 (100대만달러 = 4,049원)","USD":"1335.11","EUR":"1472.04 (2026-11-20 ECB · planner.json과 동일)","GBP":"1757.98 (2026-11-20 ECB · planner.json과 동일)","AUD":"899.28","NZD":"734","PLN":"330.19 (2026-11-20 ECB · 4.4583 PLN/EUR)","CAD":"936.29 (2026-11-20 ECB · 1.5723 CAD/EUR)"},"note":"사이트의 모든 고정 원화 환산은 이 기준 하나로 계산한다. /exchange의 실시간 환율과 다를 수 있고, 카드사 청구 환율·수수료는 별도."}}</script>
 <script>
 (function () {
   var root = document.getElementById('fxData');
