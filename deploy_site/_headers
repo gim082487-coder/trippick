@@ -15,11 +15,12 @@
   X-Content-Type-Options: nosniff
   X-Robots-Tag: index, follow
 
-# 1-1) v88: 사이트맵 XML 은 색인 대상이 아니라 ‘링크를 따라라’만 남긴다
-#      (위 /* 규칙에서 내려온 X-Robots-Tag 를 먼저 떼지 않으면 두 값이 함께 나간다)
+# 1-1) v115: 사이트맵 XML 에는 X-Robots-Tag 를 아예 내보내지 않는다
+#      (v88 은 `noindex, follow` 를 내보냈는데, 2026-12-15 GSC 가 sitemap-index.xml 을
+#       `noindex` 로 읽어 "사이트맵을 읽을 수 없음" 상태가 됐다 → 전면 해제)
+#      위 /* 규칙에서 내려온 값을 떼고, 아무 값도 다시 붙이지 않는다.
 /sitemap*.xml
   ! X-Robots-Tag
-  X-Robots-Tag: noindex, follow
 
 # 2) CSS·JS — 1일
 /assets/*

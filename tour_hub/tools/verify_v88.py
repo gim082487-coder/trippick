@@ -152,8 +152,10 @@ print("[5] _headers")
 hdrs = read(OUT / "_headers")
 src_hdrs = read(ROOT / "_headers")
 check("X-Robots-Tag: index, follow" in hdrs, "_headers 에 X-Robots-Tag: index, follow")
-check(re.search(r"/sitemap\*\.xml[^\n]*\n(?:[ \t]+![^\n]*\n)?[ \t]+X-Robots-Tag: noindex, follow", hdrs) is not None,
-      "사이트맵 XML 은 상속 헤더를 떼고 noindex, follow")
+# v115: GSC 가 사이트맵 noindex 로 "읽을 수 없음" 이 되면서 v88 의 `noindex, follow` 를 걷어냈다.
+check(re.search(r"/sitemap\*\.xml[^\n]*\n[ \t]+! X-Robots-Tag", hdrs) is not None
+      and "X-Robots-Tag: noindex" not in hdrs,
+      "사이트맵 XML 은 상속 헤더를 떼고 X-Robots-Tag 없음 (v115 noindex 해제)")
 check(hdrs == src_hdrs, "배포본 _headers = tour_hub/_headers")
 
 print("[6] 광고 스위치")
