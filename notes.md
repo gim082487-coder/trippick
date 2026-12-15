@@ -8,7 +8,8 @@
   - Sitemaps에서 `/sitemap-index.xml` **재제출**("사이트맵이 제출됨", 제출일 2026. 12. 15.). 행 메뉴에 삭제 항목이 없어 재제출로 처리.
   - URL 검사 → **실시간 테스트**: `https://trippick.pages.dev/sitemap-index.xml` **"URL을 Google에 등록할 수 있음" / "페이지 색인을 생성할 수 있음"**(2026. 12. 15. 오후 2:14 테스트). 목록의 "가져올 수 없음"은 noindex 상태였던 오늘 새벽 읽기 결과가 남은 것이고, 재읽기 후 갱신된다.
   - 스크린샷: `v115_shots/gsc_v115_sitemap_before-*.png`·`gsc_v115_sitemap_resubmitted-*.png`·`gsc_v115_live_test_sitemap-*.png`
-- 옛 `verify_v88`의 "사이트맵 noindex" 검사는 v115 기준(상속 제거·noindex 없음)으로 갱신.
+
+  - 색인 생성 요청: 신규 **코사무이 가이드** 요청 완료(우선순위 크롤링 대기열 추가). 같은 날 두 번째 요청은 **일일 할당량 초과** — 나머지 신규 4편은 사이트맵·IndexNow로만 알렸으니 내일 회차에 요청 가능.- 옛 `verify_v88`의 "사이트맵 noindex" 검사는 v115 기준(상속 제거·noindex 없음)으로 갱신.
 
 ### 배포
 - 커밋 `207dde6`(noindex 해제) · `f4a9be5`(가이드 5편·백로그) · `627d5e8`(코사무이 사진·OG 폰트 후속) → `main` 푸시(`0480062..627d5e8`), Cloudflare Pages 반영
