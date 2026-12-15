@@ -9952,6 +9952,61 @@
     "건축"
    ],
    "stayRegions": []
+  },
+  "cinque-terre-monterosso-vernazza-daytrip-guide": {
+   "hub": null,
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "일정",
+    "교통패스"
+   ],
+   "stayRegions": []
+  },
+  "mallorca-palma-soller-3n4d-guide": {
+   "hub": "barcelona",
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "일정",
+    "교통패스"
+   ],
+   "stayRegions": []
+  },
+  "koh-samui-ang-thong-3n4d-guide": {
+   "hub": "bangkok",
+   "regions": [
+    "sea"
+   ],
+   "tags": [
+    "일정",
+    "섬"
+   ],
+   "stayRegions": []
+  },
+  "cairns-great-barrier-reef-kuranda-3n4d-guide": {
+   "hub": "sydney",
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "일정",
+    "자연"
+   ],
+   "stayRegions": []
+  },
+  "georgia-tbilisi-kazbegi-4n5d-guide": {
+   "hub": null,
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "일정",
+    "겨울"
+   ],
+   "stayRegions": []
   }
  }
 }

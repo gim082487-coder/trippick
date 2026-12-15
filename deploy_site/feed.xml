@@ -5,8 +5,48 @@
     <link>https://trippick.pages.dev/</link>
     <description>여행 코스·경비·교통·입국을 같은 기준으로 비교하는 트립픽의 새 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:09:49 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:30:31 +0900</lastBuildDate>
     <atom:link href="https://trippick.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>친퀘테레 — 카드 17.30유로·열차 단일권</title>
+      <link>https://trippick.pages.dev/guides/cinque-terre-monterosso-vernazza-daytrip-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/cinque-terre-monterosso-vernazza-daytrip-guide</guid>
+      <description>친퀘테레 카드·열차 정리. 트레노 MS 1일 22~35유로(12월 17.30), 트레킹 10유로, 단일권 5·8·10유로·75분, 비아 델 아모레 2026 통합·예약제, 12월 19~20일 열차 중단까지 공식 확인.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>마요르카 3박4일 — 소예르 열차 30유로</title>
+      <link>https://trippick.pages.dev/guides/mallorca-palma-soller-3n4d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/mallorca-palma-soller-3n4d-guide</guid>
+      <description>마요르카 3박4일 정리. 소예르 열차 23·30유로·트램 10·콤보 40, 11/23~2/1 열차 운휴와 204번 30분 간격, TIB·EMT 무료 카드 조건, 대성당 10유로·공항 A1 5유로·숙소 지역까지 2026-12 확인.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>코사무이 3박4일 — 앙통 12/16 재개</title>
+      <link>https://trippick.pages.dev/guides/koh-samui-ang-thong-3n4d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/koh-samui-ang-thong-3n4d-guide</guid>
+      <description>코사무이·앙통 3박4일 정리. 앙통 11/1~12/15 폐쇄·12/16 재개, 입장료 300바트, 투어 1,800~3,000바트, BKK 직항 3,000~5,500바트, 페리 230~450바트, 숙소 지역 비교까지 확인.</description>
+      <category>동남아</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>케언즈 3박4일 — 리프 275달러·쿠란다 145.50</title>
+      <link>https://trippick.pages.dev/guides/cairns-great-barrier-reef-kuranda-3n4d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/cairns-great-barrier-reef-kuranda-3n4d-guide</guid>
+      <description>케언즈 3박4일 정리. 리프 투어 275~338달러·EMC 8.50달러, 쿠란다 콤보 145.50·스카이레일 왕복 111달러, 연료할증 10·이송 45, 12월 스팅어 시즌과 리프 취소 대안 일정까지 2026 공식 요금표 확인.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>조지아 4박5일 — 무비자 365일·마슈르카 20라리</title>
+      <link>https://trippick.pages.dev/guides/georgia-tbilisi-kazbegi-4n5d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/georgia-tbilisi-kazbegi-4n5d-guide</guid>
+      <description>조지아 4박5일 정리. 무비자 365일·여행자보험 3만 라리 의무, 공항 337번 1라리, 메트로 1라리, 카즈베기 마슈르카 20라리·시각표, 게르게티 왕복차 50~70라리, 2인 58만 원~까지 2026-12 확인.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>도쿄 해리포터 스튜디오 — 6,600엔 예매</title>
       <link>https://trippick.pages.dev/guides/tokyo-harry-potter-studio-booking-guide</link>
@@ -365,46 +405,6 @@
       <guid isPermaLink="true">https://trippick.pages.dev/guides/morocco-marrakech-fes-sahara-6n8d-guide</guid>
       <description>모로코 6박8일 총정리. 90일 무비자, 인천–카사블랑카 20시간 30분(경유), ONCF 카사블랑카–마라케시 120~160디람, 마라케시–페즈 260디람, 사하라 3일 €70~120, 마조렐 170디람, 2인 400만~550만 원. 2026-12-09 확인했습니다.</description>
       <category>유럽·장거리</category>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>페루 5박7일 — 마추픽추 152솔</title>
-      <link>https://trippick.pages.dev/guides/peru-lima-cusco-machu-picchu-5n7d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/peru-lima-cusco-machu-picchu-5n7d-guide</guid>
-      <description>페루 5박7일 총정리. 직항 없음·최단 21시간 40분(LAX), 리마 공항버스 20솔, 마추픽추 152솔+보전료 11솔(2026-11-14~12-31 면제), 기차 $62, 버스 $24, 쿠스코 관광권 130솔, 2인 570만~770만 원. 2026-12-09 확인했습니다.</description>
-      <category>미주</category>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>인도 골든트라이앵글 5박7일 — 타지마할 1,100루피</title>
-      <link>https://trippick.pages.dev/guides/india-golden-triangle-delhi-agra-jaipur-5n7d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/india-golden-triangle-delhi-agra-jaipur-5n7d-guide</guid>
-      <description>인도 골든트라이앵글 5박7일. 인천–델리 직항 8시간 45분, e비자 30일 $25(+3%), 공항철도 64루피, 타지마할 1,100+200루피(금 휴관), 아그라포트 650, 암베르 1,000·하와마할 600루피, 2인 350만~480만 원. 2026-12-09 확인했습니다.</description>
-      <category>유럽·장거리</category>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>요르단 5박7일 — 요르단패스 70디나르</title>
-      <link>https://trippick.pages.dev/guides/jordan-amman-petra-wadi-rum-5n7d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/jordan-amman-petra-wadi-rum-5n7d-guide</guid>
-      <description>요르단 5박7일 총정리. 도착비자 40디나르·요르단패스 70/75/80, 페트라 50·55·60디나르(당일 90), 와디럼 입장 5·지프 35~50디나르, JETT 버스 10~11디나르, 페트라 바이 나이트 30디나르, 2인 430만~560만 원. 2026-12-09 확인.</description>
-      <category>유럽·장거리</category>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>해외 사고·배상책임 — 경찰 신고와 청구</title>
-      <link>https://trippick.pages.dev/guides/overseas-accident-liability-police-report-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/overseas-accident-liability-police-report-guide</guid>
-      <description>해외 사고 대처 총정리. 10개국 경찰·구급 번호와 공관 긴급번호, 경찰 신고서에 꼭 들어가야 할 6항목, 여행자보험 배상책임 보장·제외(가족·렌터카·업무), 영사 조력 범위, 청구 서류와 예상 비용 2026-12-09 확인.</description>
-      <category>준비물·경비</category>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>워킹홀리데이 12개국 — 나이·쿼터·비용</title>
-      <link>https://trippick.pages.dev/guides/working-holiday-visa-countries-application-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/working-holiday-visa-countries-application-guide</guid>
-      <description>워킹홀리데이 12개국 비교. 호주 18~35세 AU$840, 캐나다 10,239명 CAD 287.75, 일본 18~25세 무료, 영국 £340+IHS. 신청 방식·자금 증빙·세금·첫 달 비용 2026-12-09 확인.</description>
-      <category>준비물·경비</category>
       <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
