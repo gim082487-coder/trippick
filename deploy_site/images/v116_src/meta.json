@@ -1,0 +1,57 @@
+{
+ "venice.jpg": {
+  "title": "File:Gondolas on Grand Canal - Venice, Italy - panoramio.jpg",
+  "artist": "Sergey Ashmarin",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gondolas_on_Grand_Canal_-_Venice,_Italy_-_panoramio.jpg",
+  "size": [
+   2784,
+   1800
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Gondolas_on_Grand_Canal_-_Venice%2C_Italy_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "doha.jpg": {
+  "title": "File:Doha MIA Park Skyline View 06.jpg",
+  "artist": "Zairon",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Doha_MIA_Park_Skyline_View_06.jpg",
+  "size": [
+   4296,
+   2997
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Doha_MIA_Park_Skyline_View_06.jpg/3840px-Doha_MIA_Park_Skyline_View_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "almaty.jpg": {
+  "title": "File:Late Summer at Ile-Alatau National Park.jpg",
+  "artist": "Aidos.taibekuly",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Late_Summer_at_Ile-Alatau_National_Park.jpg",
+  "size": [
+   4032,
+   3024
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Late_Summer_at_Ile-Alatau_National_Park.jpg/3840px-Late_Summer_at_Ile-Alatau_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "fuji.jpg": {
+  "title": "File:August 2009, sunrise seen from top of Mount Fuji -95556.jpeg",
+  "artist": "Syced",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:August_2009,_sunrise_seen_from_top_of_Mount_Fuji_-95556.jpeg",
+  "size": [
+   2048,
+   1536
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d0/August_2009%2C_sunrise_seen_from_top_of_Mount_Fuji_-95556.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "canada.jpg": {
+  "title": "File:Vancouver skyline and halos.jpg",
+  "artist": "NeilK",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vancouver_skyline_and_halos.jpg",
+  "size": [
+   2048,
+   1536
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Vancouver_skyline_and_halos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ }
+}
