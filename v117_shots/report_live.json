@@ -1,0 +1,376 @@
+[
+ {
+  "page": "guides/germany-munich-neuschwanstein-romantic-road-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 0,
+  "tables": 11,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "뮌헨 5박7일, 성 하나에 21유로, 기차 하루에 47유로",
+  "ok": true
+ },
+ {
+  "page": "guides/los-angeles-3n4d-course-budget",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 0,
+  "tables": 12,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "LA 3박4일, 디즈니 하루 값이 날짜로 두 배",
+  "ok": true
+ },
+ {
+  "page": "guides/tromso-aurora-norway-3n4d-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 0,
+  "tables": 12,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "트롬쇠 3박4일, 오로라는 첫날 밤에 잡습니다",
+  "ok": true
+ },
+ {
+  "page": "guides/kenya-masai-mara-safari-6n8d-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 0,
+  "tables": 11,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "케냐 사파리 6박8일, 공원료가 숙박비보다 큽니다",
+  "ok": true
+ },
+ {
+  "page": "guides/san-francisco-3n4d-course-budget",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 0,
+  "tables": 12,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "샌프란시스코 3박4일, 차 없이 다니는 도시",
+  "ok": true
+ },
+ {
+  "page": "guides",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 0,
+  "tables": 0,
+  "ads": 2,
+  "slots": 1,
+  "broken": 0,
+  "errors": [],
+  "h1": "예약 전에 숫자로 확인하는 여행 가이드",
+  "ok": true
+ },
+ {
+  "page": "guides/vietnam-souvenir-list",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 5,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "다낭 기념품, 한시장에서 얼마까지 깎나",
+  "ok": true
+ },
+ {
+  "page": "guides/travel-insurance-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 4,
+  "tables": 4,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "해외여행자보험, 휴대폰은 되고 분실은 안 됩니다",
+  "ok": true
+ },
+ {
+  "page": "guides/osaka-hankyu-hanshin-pass-vs-icoca-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 16,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "700엔 한큐 패스는 없습니다, 지금은 1,300엔",
+  "ok": true
+ },
+ {
+  "page": "prep",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 0,
+  "tables": 0,
+  "ads": 3,
+  "slots": 2,
+  "broken": 0,
+  "errors": [],
+  "h1": "출발 전 준비, 목적지와 상관없이 한 곳에서",
+  "ok": true
+ },
+ {
+  "page": "",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 8,
+  "tables": 1,
+  "ads": 1,
+  "slots": 0,
+  "broken": 0,
+  "errors": [],
+  "h1": "설레는 여행은,동선에서 시작됩니다",
+  "ok": true
+ },
+ {
+  "page": "guides/germany-munich-neuschwanstein-romantic-road-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 0,
+  "tables": 11,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "뮌헨 5박7일, 성 하나에 21유로, 기차 하루에 47유로",
+  "ok": true
+ },
+ {
+  "page": "guides/los-angeles-3n4d-course-budget",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 0,
+  "tables": 12,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "LA 3박4일, 디즈니 하루 값이 날짜로 두 배",
+  "ok": true
+ },
+ {
+  "page": "guides/tromso-aurora-norway-3n4d-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 0,
+  "tables": 12,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "트롬쇠 3박4일, 오로라는 첫날 밤에 잡습니다",
+  "ok": true
+ },
+ {
+  "page": "guides/kenya-masai-mara-safari-6n8d-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 0,
+  "tables": 11,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "케냐 사파리 6박8일, 공원료가 숙박비보다 큽니다",
+  "ok": true
+ },
+ {
+  "page": "guides/san-francisco-3n4d-course-budget",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 0,
+  "tables": 12,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "샌프란시스코 3박4일, 차 없이 다니는 도시",
+  "ok": true
+ },
+ {
+  "page": "guides",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 0,
+  "tables": 0,
+  "ads": 2,
+  "slots": 1,
+  "broken": 0,
+  "errors": [],
+  "h1": "예약 전에 숫자로 확인하는 여행 가이드",
+  "ok": true
+ },
+ {
+  "page": "guides/vietnam-souvenir-list",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 5,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "다낭 기념품, 한시장에서 얼마까지 깎나",
+  "ok": true
+ },
+ {
+  "page": "guides/travel-insurance-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 4,
+  "tables": 4,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "해외여행자보험, 휴대폰은 되고 분실은 안 됩니다",
+  "ok": true
+ },
+ {
+  "page": "guides/osaka-hankyu-hanshin-pass-vs-icoca-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 16,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "700엔 한큐 패스는 없습니다, 지금은 1,300엔",
+  "ok": true
+ },
+ {
+  "page": "prep",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 0,
+  "tables": 0,
+  "ads": 3,
+  "slots": 2,
+  "broken": 0,
+  "errors": [],
+  "h1": "출발 전 준비, 목적지와 상관없이 한 곳에서",
+  "ok": true
+ },
+ {
+  "page": "",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 8,
+  "tables": 1,
+  "ads": 1,
+  "slots": 0,
+  "broken": 0,
+  "errors": [],
+  "h1": "설레는 여행은,동선에서 시작됩니다",
+  "ok": true
+ }
+]
