@@ -1,0 +1,57 @@
+{
+ "munich.jpg": {
+  "title": "File:Castle Neuschwanstein.jpg",
+  "artist": "Softeis",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Castle_Neuschwanstein.jpg",
+  "size": [
+   2970,
+   1944
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Castle_Neuschwanstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "losangeles.jpg": {
+  "title": "File:Downtown Los Angeles Skyline from 10 freeway.jpg",
+  "artist": "",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Downtown_Los_Angeles_Skyline_from_10_freeway.jpg",
+  "size": [
+   2047,
+   1424
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/90/Downtown_Los_Angeles_Skyline_from_10_freeway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "tromso.jpg": {
+  "title": "File:Aurorakveilmottinden.jpg",
+  "artist": "Osopolar",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aurorakveilmottinden.jpg",
+  "size": [
+   2000,
+   1339
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Aurorakveilmottinden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "kenya.jpg": {
+  "title": "File:Bull Elephant, Maasai Mara - Flickr - . Ray in Manila.jpg",
+  "artist": ". Ray in Manila",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bull_Elephant,_Maasai_Mara_-_Flickr_-_._Ray_in_Manila.jpg",
+  "size": [
+   3127,
+   2953
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Bull_Elephant%2C_Maasai_Mara_-_Flickr_-_._Ray_in_Manila.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "sanfrancisco.jpg": {
+  "title": "File:Fort Point National Historic Site and Golden Gate Bridge.jpg",
+  "artist": "Brocken Inaglory",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fort_Point_National_Historic_Site_and_Golden_Gate_Bridge.jpg",
+  "size": [
+   2000,
+   1333
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Fort_Point_National_Historic_Site_and_Golden_Gate_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ }
+}

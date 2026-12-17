@@ -1,0 +1,181 @@
+{
+ "note": "v117: GSC '크롤링됨 - 현재 색인이 생성되지 않음'(2026-12-14 기준 66건) 중 색인된 페이지에서 오는 링크가 0~1개인 가이드를, 색인된 73개 페이지에서 이어 주는 내부 링크 목록. 키는 색인된 페이지의 슬러그, 값은 끌어올릴 미색인 글 슬러그(최대 4개 표시). 출처: Search Console 페이지 보고서(2026-12-14) + deploy_site 링크 그래프 계산(2026-12-17).",
+ "basis": "2026-12-17 링크 그래프: 미색인 가이드 20편이 색인 페이지에서 오는 링크 0개(중앙값 1개). 미색인 허브 8곳은 이미 24~31개 링크를 받아 링크 부족이 원인이 아니므로 허브는 대상에서 제외.",
+ "pages": {
+  "osaka-hankyu-hanshin-pass-vs-icoca-guide": [
+   "kansai-airport-osaka-kyoto-transfer",
+   "osaka-food-route",
+   "osaka-kyoto-3n4d"
+  ],
+  "osaka-travel-tips-mistake-prevention-guide": [
+   "osaka-food-route",
+   "osaka-kyoto-3n4d",
+   "usj-express-pass"
+  ],
+  "osaka-usj-transfer": [
+   "usj-express-pass",
+   "osaka-food-route",
+   "kansai-airport-osaka-kyoto-transfer"
+  ],
+  "tokyo-subway-ticket": [
+   "tokyo-food-route",
+   "tokyo-package-4d-vs-3d",
+   "osaka-kyoto-3n4d"
+  ],
+  "nhatrang-3n4d-food-resort": [
+   "nha-trang-dalat-3n4d-course",
+   "danang-hoian-rainy",
+   "southeast-asia-gift-list"
+  ],
+  "danang-vs-nhatrang-comparison": [
+   "nha-trang-dalat-3n4d-course",
+   "danang-hoian-rainy",
+   "southeast-asia-rental-car-license-guide"
+  ],
+  "vietnam-4cities-comparison-guide": [
+   "nha-trang-dalat-3n4d-course",
+   "southeast-asia-rental-car-license-guide"
+  ],
+  "vietnam-souvenir-list": [
+   "nha-trang-dalat-3n4d-course",
+   "southeast-asia-gift-list",
+   "korea-customs-duty-free-limit-guide"
+  ],
+  "vietnam-esim": [
+   "southeast-asia-rental-car-license-guide",
+   "nha-trang-dalat-3n4d-course",
+   "southeast-asia-gift-list"
+  ],
+  "paris-4n5d-budget": [
+   "europe-night-train-ryanair-guide",
+   "spain-andalusia-seville-granada",
+   "london-transport-heathrow-guide"
+  ],
+  "paris-london-5n7d": [
+   "london-4n5d-course-budget",
+   "london-transport-heathrow-guide",
+   "europe-night-train-ryanair-guide"
+  ],
+  "lisbon-porto-4n5d-course": [
+   "spain-andalusia-seville-granada",
+   "barcelona-gaudi-montserrat-3n4d-guide"
+  ],
+  "spain-barcelona-madrid": [
+   "barcelona-gaudi-montserrat-3n4d-guide",
+   "spain-andalusia-seville-granada"
+  ],
+  "spain-portugal-9-vs-11": [
+   "spain-andalusia-seville-granada",
+   "barcelona-gaudi-montserrat-3n4d-guide"
+  ],
+  "europe-train-eurail-vs-point": [
+   "europe-night-train-ryanair-guide",
+   "london-transport-heathrow-guide",
+   "barcelona-gaudi-montserrat-3n4d-guide"
+  ],
+  "italy-9d-packages": [
+   "italy-rome-florence-venice",
+   "barcelona-gaudi-montserrat-3n4d-guide"
+  ],
+  "taipei-3n4d-course-budget": [
+   "taiwan-transport-thsr-guide",
+   "taipei-food-route"
+  ],
+  "taipei-food-route": [
+   "taiwan-transport-thsr-guide",
+   "taipei-3n4d-course-budget"
+  ],
+  "taipei-yehliu": [
+   "taiwan-transport-thsr-guide",
+   "taipei-3n4d-course-budget"
+  ],
+  "hongkong-macau-3n4d-course": [
+   "hongkong-octopus-ael-guide",
+   "macau-1n2d-ferry-bus-guide",
+   "hongkong-octopus-ael-guide"
+  ],
+  "travel-insurance-guide": [
+   "overseas-sick-hospital-insurance-claim",
+   "passport-phone-lost-emergency",
+   "korea-customs-duty-free-limit-guide"
+  ],
+  "visa-free-stay-duration-guide": [
+   "passport-phone-lost-emergency",
+   "korea-customs-duty-free-limit-guide"
+  ],
+  "currency-payment-fees": [
+   "korea-customs-duty-free-limit-guide",
+   "travel-card-fees-comparison",
+   "packing-powerbank-liquid"
+  ],
+  "airport-arrival-city-transfer-guide": [
+   "kansai-airport-osaka-kyoto-transfer",
+   "bangkok-airport",
+   "incheon-yeongjongdo-2d"
+  ],
+  "incheon-airport-fast-track-t1-t2-guide": [
+   "korea-customs-duty-free-limit-guide",
+   "packing-powerbank-liquid"
+  ],
+  "incheon-airport-smartpass-lounge": [
+   "korea-customs-duty-free-limit-guide",
+   "packing-powerbank-liquid"
+  ],
+  "guam-resorts": [
+   "guam-4n5d-course",
+   "guam-vs-saipan-comparison",
+   "usa-rental-car-insurance-guide"
+  ],
+  "hawaii-hyatt-vs-sheraton": [
+   "guam-vs-saipan-comparison",
+   "usa-rental-car-insurance-guide",
+   "guam-4n5d-course"
+  ],
+  "oceania-eta-nzeta": [
+   "southeast-asia-rental-car-license-guide",
+   "guam-4n5d-course",
+   "guam-vs-saipan-comparison"
+  ],
+  "us-east-canada-10d": [
+   "usa-rental-car-insurance-guide",
+   "southeast-asia-rental-car-license-guide",
+   "packing-powerbank-liquid"
+  ],
+  "seoul-yeouido-hannam-seongsu-2n3d-course": [
+   "incheon-yeongjongdo-2d",
+   "jeju-aircarotel-3-packages"
+  ],
+  "seoul-seongsu-bukchon-1d": [
+   "incheon-yeongjongdo-2d",
+   "jeju-aircarotel-3-packages"
+  ],
+  "jeju-3n4d": [
+   "jeju-aircarotel-3-packages",
+   "incheon-yeongjongdo-2d"
+  ],
+  "gangwon-ski": [
+   "incheon-yeongjongdo-2d",
+   "jeju-aircarotel-3-packages"
+  ],
+  "ulleung-2n3d": [
+   "incheon-yeongjongdo-2d",
+   "jeju-aircarotel-3-packages"
+  ],
+  "yeosu-night-sea-2d": [
+   "incheon-yeongjongdo-2d",
+   "jeju-aircarotel-3-packages"
+  ],
+  "gyeongju-hwangridangil-2d": [
+   "incheon-yeongjongdo-2d",
+   "jeju-aircarotel-3-packages"
+  ],
+  "busan-haeundae-gwangalli-2d": [
+   "incheon-yeongjongdo-2d",
+   "jeju-aircarotel-3-packages"
+  ],
+  "busan-yacht": [
+   "incheon-yeongjongdo-2d",
+   "jeju-aircarotel-3-packages"
+  ]
+ }
+}

@@ -6,7 +6,7 @@
     python3 tools/verify_v99.py
 
 검사 항목
- 1. 규모 — 가이드 384 · 허브 35 · 사이트맵 436 · sitemap-guides 470 · HTML 439 · 검색 색인 598 · /prep 131
+ 1. 규모 — 가이드 384 · 허브 35 · 사이트맵 436 · sitemap-guides 475 · HTML 439 · 검색 색인 598 · /prep 131
  2. 신규 5편 — 본문 4,000자+ · 표 15+ · FAQ 5 · related 4+ · 히어로/OG/WebP · 사이트맵
  3. 본문 제휴 — 5편 각 8건+ · rel=sponsored/target=_blank 누락 0(사이트 전체)
  4. 연결 — 도시 허브(파리·런던)·역링크 양방향
@@ -68,15 +68,15 @@ by = {g["slug"]: g for g in guides}
 hubs = load("city_hubs.json")["cities"]
 
 print("[1] 규모")
-check(len(guides) == 469, f"가이드 {len(guides)}편 (기대 469)")
+check(len(guides) == 474, f"가이드 {len(guides)}편 (기대 474)")
 check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳 (기대 35)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 522 and len(set(locs)) == 522, f"sitemap {len(locs)} URL (기대 522, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 470, "sitemap-guides 470")
-check(len(list(OUT.rglob("*.html"))) == 525, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 525)")
+check(len(locs) == 527 and len(set(locs)) == 527, f"sitemap {len(locs)} URL (기대 527, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 475, "sitemap-guides 475")
+check(len(list(OUT.rglob("*.html"))) == 530, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 530)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 683 and c["가이드"] == 469 and c["도시"] == 35,
+check(len(idx) == 688 and c["가이드"] == 474 and c["도시"] == 35,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
 
 print("[2] 신규 5편 — 본문·표·FAQ·이미지")
@@ -146,12 +146,12 @@ for slug in NEW:
     check(og.size == (1200, 630), f"{slug} OG {og.size}")
 
 print("[6] 표기")
-check(len(re.findall(r'class="prep-item"', prep)) == 185, "/prep 182편")
+check(len(re.findall(r'class="prep-item"', prep)) == 190, "/prep 182편")
 home = read(OUT / "index.html")
-check("가이드 469편" in home, "홈 가이드 469편 표기")
+check("가이드 474편" in home, "홈 가이드 474편 표기")
 gi = read(OUT / "guides" / "index.html")
-check("469편" in gi, "/guides/ 384편 표기")
-check(len([x for x in read(OUT / "sitemap.xml").split("<url>")[1:]]) == 522, "사이트맵 url 블록 436")
+check("474편" in gi, "/guides/ 384편 표기")
+check(len([x for x in read(OUT / "sitemap.xml").split("<url>")[1:]]) == 527, "사이트맵 url 블록 436")
 check(len(read(OUT / "guides" / "index.html")) > 0, "가이드 색인 생성")
 
 print()

@@ -1309,6 +1309,47 @@ def inject_mid_ad(body_html: str, slot_html: str) -> str:
     return body_html + "\n\n" + slot_html
 
 
+
+# ----------------------------------------------------------------------
+# v117: 색인된 페이지 → 아직 색인되지 않은 글 내부 링크 블록 (data/link_boost.json)
+# ----------------------------------------------------------------------
+_BOOST: dict | None = None
+
+
+def boost_state() -> dict:
+    global _BOOST
+    if _BOOST is None:
+        try:
+            _BOOST = json.loads((DATA / "link_boost.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            _BOOST = {}
+    return _BOOST
+
+
+def boost_guides(guide: dict) -> str:
+    """GSC 에서 '크롤링됨 - 색인 안 됨'으로 남은 글을 색인된 글에서 이어 주는 사이드 카드.
+
+    색인된 페이지만 `link_boost.json` 에 키가 있으므로, 나머지 글에는 아무것도 그리지 않는다.
+    """
+    targets = (boost_state().get("pages") or {}).get(guide["slug"]) or []
+    by = {g["slug"]: g for g in GUIDES_LIST}
+    items = []
+    for slug in targets[:4]:
+        t = by.get(slug)
+        if not t or t["slug"] == guide["slug"]:
+            continue
+        items.append(
+            f'        <li><a href="{t["slug"]}.html">{esc(t["navTitle"])}<span>{esc(t["category"])} · {t["read"]}분</span></a></li>'
+        )
+    if len(items) < 2:
+        return ""
+    return f"""    <div class="side-card">
+      <h3>이 주제 더 보기</h3>
+      <ul class="side-list">
+{chr(10).join(items)}
+      </ul>
+    </div>"""
+
 def side_common(up: str) -> str:
     return f"""    <div class="side-card side-common">
       <h3>바로가기</h3>
@@ -1963,6 +2004,7 @@ def guide_page(out_root: Path, g: dict, base: str) -> Path:
       <aside class="pg-side">
 {product_cards(g, skip=_skip)}
 {related_guides(g)}
+{boost_guides(g)}
 {side_common('../')}
       </aside>
     </div>

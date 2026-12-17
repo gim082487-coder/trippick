@@ -6,7 +6,7 @@
     python3 tools/verify_v115.py
 
 검사 항목
- 1. 규모 — 가이드 464 · 허브 35 · 사이트맵 517 · sitemap-guides 470 · HTML 520 · 검색 색인 678 · /prep 182
+ 1. 규모 — 가이드 464 · 허브 35 · 사이트맵 517 · sitemap-guides 475 · HTML 520 · 검색 색인 678 · /prep 182
  2. 신규 5편 — 본문 4,000자+ · 표 9+ · FAQ 5 · related 6(양방향 5+) · 히어로/OG/WebP · 제휴 8~12 · 사진 크레딧
  3. 수치 스팟체크 — 친퀘테레 17.30·22.00·35.00·10.00 / 마요르카 23·30·40·10 / 코사무이 300·1,800·450 /
     케언즈 74·145.50·338·8.50 / 조지아 20·1·60·30,000
@@ -65,17 +65,17 @@ by = {g["slug"]: g for g in guides}
 hubs = load("city_hubs.json")["cities"]
 
 print("[1] 규모")
-check(len(guides) == 469, f"가이드 {len(guides)}편 (기대 469)")
+check(len(guides) == 474, f"가이드 {len(guides)}편 (기대 474)")
 check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳 (기대 35)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 522 and len(set(locs)) == 522, f"sitemap {len(locs)} URL (기대 522, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 470, "sitemap-guides 470")
-check(len(list(OUT.rglob("*.html"))) == 525, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 525)")
+check(len(locs) == 527 and len(set(locs)) == 527, f"sitemap {len(locs)} URL (기대 527, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 475, "sitemap-guides 475")
+check(len(list(OUT.rglob("*.html"))) == 530, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 530)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 683 and c["가이드"] == 469 and c["도시"] == 35,
+check(len(idx) == 688 and c["가이드"] == 474 and c["도시"] == 35,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
-check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 185, "/prep 182편")
+check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 190, "/prep 182편")
 
 print("[2] 신규 5편")
 credits = load("photo_credits.json").get("photos") or {}
@@ -212,8 +212,8 @@ check(not broken, f"related 끊긴 링크 {len(broken)}건 {broken[:3]}")
 back_total = sum(1 for g in guides if any(g["slug"] in (by[r].get("related") or []) for r in (g.get("related") or [])))
 check(back_total >= 30, f"역링크 있는 글 {back_total}편 (기대 30+)")
 home = read(OUT / "index.html")
-check("가이드 469편" in home, "홈 가이드 469편 표기")
-check("가이드 469편" in read(OUT / "guides" / "index.html"), "/guides/ 464편 표기")
+check("가이드 474편" in home, "홈 가이드 474편 표기")
+check("가이드 474편" in read(OUT / "guides" / "index.html"), "/guides/ 464편 표기")
 for slug in NEW:
     page = read(OUT / "guides" / f"{slug}.html")
     ins = re.findall(r'class="adsbygoogle"', page)
