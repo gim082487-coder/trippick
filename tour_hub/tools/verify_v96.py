@@ -6,7 +6,7 @@
     python3 tools/verify_v96.py
 
 검사 항목
- 1. 규모 — 가이드 364 · 허브 35 · 사이트맵 416 · sitemap-guides 475 · HTML 419 · 검색 색인 578
+ 1. 규모 — 가이드 364 · 허브 35 · 사이트맵 416 · sitemap-guides 480 · HTML 419 · 검색 색인 578
  2. 신규 4편 — 본문 4,000자+ · 표 14+ · FAQ 5 · related 5+ · 히어로/OG/WebP · 허브 연결
  3. 본문 제휴 — 4편 각 7건+ · rel=sponsored/target=_blank 누락 0(사이트 전체)
  4. 환율 표기 — 838원 표기 전부에 기준일(고정 2026-11-20) 표기 · v94_audit 통과
@@ -60,15 +60,15 @@ hubs = load("city_hubs.json")["cities"]
 hby = {h["slug"]: h for h in hubs}
 
 print("[1] 규모")
-check(len(guides) == 474, f"가이드 {len(guides)}편 (기대 474)")
+check(len(guides) == 479, f"가이드 {len(guides)}편 (기대 479)")
 check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳 (기대 35)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 527 and len(set(locs)) == 527, f"sitemap {len(locs)} URL (기대 527, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 475, "sitemap-guides 475")
-check(len(list(OUT.rglob("*.html"))) == 530, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 530)")
+check(len(locs) == 532 and len(set(locs)) == 532, f"sitemap {len(locs)} URL (기대 532, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 480, "sitemap-guides 480")
+check(len(list(OUT.rglob("*.html"))) == 535, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 535)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 688 and c["가이드"] == 474 and c["도시"] == 35,
+check(len(idx) == 693 and c["가이드"] == 479 and c["도시"] == 35,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
 
 print("[2] 신규 가이드 4편")
@@ -139,10 +139,10 @@ print("[5] /prep·홈")
 ph = read(OUT / "prep.html")
 check(len(re.findall(r'class="prep-item"', ph)) == 179, "/prep 182편 유지")
 home = read(OUT / "index.html")
-check("가이드 474편" in home, "홈 가이드 474편 표기")
+check("가이드 479편" in home, "홈 가이드 479편 표기")
 check("2026년 12월 기준" in home, "홈 2026년 12월 기준")
 gi = read(OUT / "guides" / "index.html")
-check("474편" in gi, "/guides/ 364편 표기")
+check("479편" in gi, "/guides/ 364편 표기")
 
 print()
 if fails:

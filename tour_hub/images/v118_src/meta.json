@@ -1,0 +1,57 @@
+{
+ "yokohama.jpg": {
+  "title": "File:Minato mirai.skyline.1.jpg",
+  "artist": "Douglas P Perkins",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Minato_mirai.skyline.1.jpg",
+  "size": [
+   2000,
+   1313
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/58/Minato_mirai.skyline.1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "tsushima.jpg": {
+  "title": "File:Watatsumi.torii.jpg",
+  "artist": "ブルーノ・プラス",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Watatsumi.torii.jpg",
+  "size": [
+   3648,
+   2736
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Watatsumi.torii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "arrivalcard.jpg": {
+  "title": "File:Suvarnabhumi Airport Terminal Building Departures Level.jpg",
+  "artist": "Khaosaming",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Suvarnabhumi_Airport_Terminal_Building_Departures_Level.jpg",
+  "size": [
+   2048,
+   1536
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/95/Suvarnabhumi_Airport_Terminal_Building_Departures_Level.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "orlando.jpg": {
+  "title": "File:Cinderellas castle walt disney world.jpg",
+  "artist": "Scott",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cinderellas_castle_walt_disney_world.jpg",
+  "size": [
+   2039,
+   1433
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/81/Cinderellas_castle_walt_disney_world.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "hangzhou.jpg": {
+  "title": "File:Leifeng Pagoda and West Lake, Hangzhou 120529 2.jpg",
+  "artist": "DXR",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_and_West_Lake,_Hangzhou_120529_2.jpg",
+  "size": [
+   4889,
+   3238
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Leifeng_Pagoda_and_West_Lake%2C_Hangzhou_120529_2.jpg/3840px-Leifeng_Pagoda_and_West_Lake%2C_Hangzhou_120529_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ }
+}

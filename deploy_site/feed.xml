@@ -5,8 +5,48 @@
     <link>https://trippick.pages.dev/</link>
     <description>여행 코스·경비·교통·입국을 같은 기준으로 비교하는 트립픽의 새 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:45:34 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:29:08 +0900</lastBuildDate>
     <atom:link href="https://trippick.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>요코하마 1박2일 — 도쿄역 530엔·에어캐빈 1,000엔</title>
+      <link>https://trippick.pages.dev/guides/yokohama-1n2d-minatomirai-daytrip-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/yokohama-1n2d-minatomirai-daytrip-guide</guid>
+      <description>요코하마 1박2일 정리. 도쿄역 JR 530엔·시부야 도큐 310엔, 미나토미라이선 1일권 460엔, 에어캐빈 1,000엔, 컵누들 500엔·라멘박물관 450엔·산케이엔 900엔, 스카이 가든 휴관까지 2026년 값으로 계산.</description>
+      <category>일본</category>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>대마도 1박2일 — 부산항 1시간 20분·편도 90,000원</title>
+      <link>https://trippick.pages.dev/guides/tsushima-1n2d-ferry-hitakatsu-izuhara-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/tsushima-1n2d-ferry-hitakatsu-izuhara-guide</guid>
+      <description>대마도 1박2일 정리. 부산항에서 히타카츠·이즈하라 3개 선사 편도 90,000~120,000원·일본 출국세 3,000엔, 버스 1일권 1,040엔, 렌터카 국제면허, 한국전망대·만관교 2인 경비를 2026년 값으로 계산.</description>
+      <category>일본</category>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>동남아·대만 입국신고서 8종 — 전부 무료, 3~7일 전</title>
+      <link>https://trippick.pages.dev/guides/southeast-asia-arrival-card-tdac-etravel-mdac-sgac-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/southeast-asia-arrival-card-tdac-etravel-mdac-sgac-guide</guid>
+      <description>동남아·대만 입국신고서 8종 정리. 태국 TDAC·필리핀 eTravel·싱가포르 SGAC·말레이시아 MDAC·대만 TWAC·캄보디아 e-Arrival·인도네시아 All Indonesia·베트남 PAI의 공식 주소와 무료·제출 시점을 비교.</description>
+      <category>준비물·경비</category>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>올랜도 5박7일 — 디즈니 119~229달러·에픽 134.99달러</title>
+      <link>https://trippick.pages.dev/guides/orlando-5n7d-disney-universal-epic-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/orlando-5n7d-disney-universal-epic-guide</guid>
+      <description>올랜도 5박7일 정리. 디즈니 1일 119~229달러·파크호퍼, 유니버설 스페셜 3일 297달러·에픽 134.99달러, 주차 35달러, Mears Connect 17.60달러, ESTA 40.62달러까지 2026년 값 계산.</description>
+      <category>미주</category>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>항저우 2박3일 — 서호 무료·영은사 무료 예약·고속철 48위안</title>
+      <link>https://trippick.pages.dev/guides/hangzhou-2n3d-westlake-highspeed-rail-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/hangzhou-2n3d-westlake-highspeed-rail-guide</guid>
+      <description>항저우 2박3일 정리. 서호 무료·뇌봉탑 40위안, 영은사 무료 7일 전 예약, 상하이 고속철 48~87위안, 지하철 1일권 15위안, 공항 19호선 29분, 우전 150위안까지 2026년 공식 값으로 2인 경비 계산.</description>
+      <category>중국</category>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>뮌헨·노이슈반슈타인 5박7일 — 성 21유로·바이에른권 47유로</title>
       <link>https://trippick.pages.dev/guides/germany-munich-neuschwanstein-romantic-road-guide</link>
@@ -366,46 +406,6 @@
       <description>비짓부산패스 손익 정리. 24h 55,000·48h 85,000·BIG3 45,000·BIG5 65,000, 외국인 전용, 해변열차 모든역권 포함·스카이캡슐 제외, 엑스더스카이 29,000·송도 24,000까지 2026-12-11 확인.</description>
       <category>국내</category>
       <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>로마 패스 vs 옴니아 — 38 vs 149유로</title>
-      <link>https://trippick.pages.dev/guides/roma-pass-vs-omnia-card-colosseum-vatican-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/roma-pass-vs-omnia-card-colosseum-vatican-guide</guid>
-      <description>로마 패스 vs 옴니아 카드 정리. 48h 38·72h 62.90, 무료 1~2곳, 콜로세움 18·예약 2유로·아레나 제외, 바티칸 20(+5), ATAC 22, 옴니아 149의 손익분기까지 2026-12-11 확인.</description>
-      <category>유럽·장거리</category>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>암스테르담 카드 — 67~140유로</title>
-      <link>https://trippick.pages.dev/guides/amsterdam-i-amsterdam-city-card-vs-gvb-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/amsterdam-i-amsterdam-city-card-vs-gvb-guide</guid>
-      <description>아이 암스테르담 시티카드 정리. 24h 67·48h 94·72h 115·96h 130·120h 140유로, 반 고흐·안네 프랑크 미포함, GVB 72h 21.50, NS 공항 5.50, 박물관 정가와 손익까지 2026-12-11 확인.</description>
-      <category>유럽·장거리</category>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>에든버러 3박4일 — 성 23.50</title>
-      <link>https://trippick.pages.dev/guides/edinburgh-scotland-highlands-3n4d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/edinburgh-scotland-highlands-3n4d-guide</guid>
-      <description>에든버러·스코틀랜드 3박4일 일정 정리. 성 23.50(현장 26), 공항 트램 7.90, 스카이 3일 투어 220, 자코바이트 76·4~10월 운행, 스코트레일 몰레이그 9.20, 1인 현지 예산까지 2026-12-11 확인.</description>
-      <category>유럽·장거리</category>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>프라하 3박4일 — 성 450 CZK·72시간권 350</title>
-      <link>https://trippick.pages.dev/guides/prague-3n4d-course-budget-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/prague-3n4d-course-budget-guide</guid>
-      <description>프라하 3박4일 총정리. 프라하성 주 회랑 450 CZK, 시계탑 350 CZK(얼리버드 175), 72시간권 350 CZK, 공항 90분권 50 CZK, 유람선 360~450 CZK와 2인 현지 경비 2026-12-10 확인.</description>
-      <category>유럽·장거리</category>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>비엔나 3박4일 — 쇤브룬 42유로·7일권 28.90</title>
-      <link>https://trippick.pages.dev/guides/vienna-3n4d-course-budget-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/vienna-3n4d-course-budget-guide</guid>
-      <description>비엔나 3박4일 정리. 쇤브룬 팰리스 42유로(옛 그랜드 투어), 벨베데레 상궁 23유로, 슈테판 대성당 남탑 8유로, 24시간권 10.20유로·7일권 28.90유로, 카페 센트럴 휴업과 2인 경비까지 2026-12-10 확인.</description>
-      <category>유럽·장거리</category>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>

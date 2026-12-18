@@ -3352,6 +3352,7 @@ PREP_GROUPS = [
             "europe-ees-etias-guide", "visit-japan-web-guide",
             "japan-visit-japan-web-qr-code-entry-guide", "korea-customs-duty-free-limit-guide",
             "passport-six-month-validity-country-guide",
+            "southeast-asia-arrival-card-tdac-etravel-mdac-sgac-guide",
         ],
     },
     {

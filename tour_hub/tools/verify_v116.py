@@ -6,7 +6,7 @@
     python3 tools/verify_v116.py
 
 검사 항목
- 1. 규모 — 가이드 469 · 허브 35 · 사이트맵 522 · sitemap-guides 475 · HTML 525 · 검색 색인 683 · /prep 185
+ 1. 규모 — 가이드 469 · 허브 35 · 사이트맵 522 · sitemap-guides 480 · HTML 525 · 검색 색인 683 · /prep 185
  2. 신규 5편 — 본문 4,000자+ · 표 9+ · FAQ 5 · related 6(양방향 5+) · 히어로/OG/WebP · 제휴 8~12 · 사진 크레딧
  3. 수치 스팟체크 — 베네치아 9.50·35.00·18·32·90 / 도하 14·24·31·83·2리얄 / 알마티 12,000·18,990·120텡게 /
     후지 4,000엔·3,400엔·14:00·4,000명 / 캐나다 CAD 7·5년·6개월
@@ -63,17 +63,17 @@ by = {g["slug"]: g for g in guides}
 hubs = load("city_hubs.json")["cities"]
 
 print("[1] 규모")
-check(len(guides) == 474, f"가이드 {len(guides)}편 (기대 474)")
+check(len(guides) == 479, f"가이드 {len(guides)}편 (기대 479)")
 check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳 (기대 35)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 527 and len(set(locs)) == 527, f"sitemap {len(locs)} URL (기대 527, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 475, "sitemap-guides 475")
-check(len(list(OUT.rglob("*.html"))) == 530, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 530)")
+check(len(locs) == 532 and len(set(locs)) == 532, f"sitemap {len(locs)} URL (기대 532, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 480, "sitemap-guides 480")
+check(len(list(OUT.rglob("*.html"))) == 535, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 535)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 688 and c["가이드"] == 474 and c["도시"] == 35,
+check(len(idx) == 693 and c["가이드"] == 479 and c["도시"] == 35,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
-check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 190, "/prep 185편")
+check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 195, "/prep 185편")
 
 print("[2] 신규 5편")
 credits = load("photo_credits.json").get("photos") or {}
@@ -159,7 +159,7 @@ for hub_slug, slug in (("rome", "venice-1n2d-vaporetto-city-access-fee-guide"),
     check(bool(hub), f"허브 {hub_slug} 존재")
     if hub:
         check(slug in (hub.get("guides") or []), f"허브 {hub_slug}에 {slug}")
-        check((hub.get("guides") or [None])[0] == slug, f"허브 {hub_slug} 맨 앞에 신규 글")
+        check(slug in (hub.get("guides") or [])[:2], f"허브 {hub_slug} 상단(1~2번째)에 신규 글")  # v118: 요코하마가 도쿄 허브 맨 앞에 추가됨
         check(f"/{hub_slug}" in read(OUT / "guides" / f"{slug}.html"), f"{slug} → /{hub_slug} 배너")
 for slug in NEW:
     g = by[slug]
@@ -182,8 +182,8 @@ check(not broken, f"related 끊긴 링크 {len(broken)}건 {broken[:3]}")
 back_total = sum(1 for g in guides if any(g["slug"] in (by[r].get("related") or []) for r in (g.get("related") or [])))
 check(back_total >= 30, f"역링크 있는 글 {back_total}편 (기대 30+)")
 home = read(OUT / "index.html")
-check("가이드 474편" in home, "홈 가이드 474편 표기")
-check("가이드 474편" in read(OUT / "guides" / "index.html"), "/guides/ 469편 표기")
+check("가이드 479편" in home, "홈 가이드 479편 표기")
+check("가이드 479편" in read(OUT / "guides" / "index.html"), "/guides/ 469편 표기")
 for slug in NEW:
     page = read(OUT / "guides" / f"{slug}.html")
     ins = re.findall(r'class="adsbygoogle"', page)
