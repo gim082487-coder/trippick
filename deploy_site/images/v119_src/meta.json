@@ -1,0 +1,57 @@
+{
+ "srilanka.jpg": {
+  "title": "File:Sigiriya rock fortress from afar.jpg",
+  "artist": "ShashiniCosta",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sigiriya_rock_fortress_from_afar.jpg",
+  "size": [
+   2048,
+   1536
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/89/Sigiriya_rock_fortress_from_afar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "nepal.jpg": {
+  "title": "File:Early morning light at the top of Poon Hill1.jpg",
+  "artist": "Ali Sabbagh",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Early_morning_light_at_the_top_of_Poon_Hill1.jpg",
+  "size": [
+   5184,
+   3456
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Early_morning_light_at_the_top_of_Poon_Hill1.jpg/3840px-Early_morning_light_at_the_top_of_Poon_Hill1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "mexicocity.jpg": {
+  "title": "File:Mexico City Palacio de bellas artes.jpg",
+  "artist": "Jeses",
+  "license": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Mexico_City_Palacio_de_bellas_artes.jpg",
+  "size": [
+   2272,
+   1704
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/85/Mexico_City_Palacio_de_bellas_artes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "pamukkale.jpg": {
+  "title": "File:The travertines of Pamukkale 3.jpg",
+  "artist": "Slyronit",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_travertines_of_Pamukkale_3.jpg",
+  "size": [
+   2048,
+   1536
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/68/The_travertines_of_Pamukkale_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "capetown.jpg": {
+  "title": "File:CT - Table Mountain and Cape Town cityscape, South Africa, 2017.jpg",
+  "artist": "Josep M. Gracia",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:CT_-_Table_Mountain_and_Cape_Town_cityscape,_South_Africa,_2017.jpg",
+  "size": [
+   4288,
+   2848
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/CT_-_Table_Mountain_and_Cape_Town_cityscape%2C_South_Africa%2C_2017.jpg/3840px-CT_-_Table_Mountain_and_Cape_Town_cityscape%2C_South_Africa%2C_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ }
+}

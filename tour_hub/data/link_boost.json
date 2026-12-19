@@ -1,6 +1,6 @@
 {
- "note": "v118: GSC '크롤링됨 - 현재 색인이 생성되지 않음'(2026-12-14 기준 66건) 중 색인된 페이지에서 오는 링크가 적은 가이드와 v118 신규 5편(요코하마·대마도·동남아 입국신고서·올랜도·항저우)을, 색인된 40개 페이지의 '이 주제 더 보기' 카드에서 이어 주는 내부 링크 목록. 키는 색인된 페이지의 슬러그, 값은 끌어올릴 글 슬러그(최대 4개 표시). 출처: Search Console 페이지 보고서(2026-12-14) + 2026-12-18 새벽 site:trippick.pages.dev 116건 확인(뮌헨 가이드 공개 몇 시간 만에 색인) + deploy_site 링크 그래프 계산(2026-12-18).",
- "basis": "2026-12-18 갱신: 기존 39개 소스 유지 + 색인된 europe-ees-etias-guide 소스 추가(총 40개). 신규 5편은 각각 2개 이상의 색인 페이지에서 카드로 연결되고, 기존 미색인 32개 대상도 모두 유지.",
+ "note": "v119: 신규 5편(스리랑카·네팔·멕시코시티·튀르키예 서부·케이프타운)과 v115~v117 신규 가이드를, 색인된 인기 페이지의 '이 주제 더 보기' 카드에서 이어 주는 내부 링크 목록. 키는 색인된 페이지의 슬러그, 값은 끌어올릴 글 슬러그(최대 4개 표시). 출처: Search Console 페이지 보고서(2026-12-14) + 2026-12-19 site:trippick.pages.dev ~145건 확인 + deploy_site 링크 그래프 계산(2026-12-19).",
+ "basis": "2026-12-19 갱신: 기존 40개 소스 유지 + 주제가 맞는 인기 가이드 12개를 새 소스로 추가. 신규 5편은 각각 2개 이상의 소스에서 카드로 연결되고, 기존 미색인 대상 37개도 모두 유지.",
  "pages": {
   "osaka-hankyu-hanshin-pass-vs-icoca-guide": [
    "kansai-airport-osaka-kyoto-transfer",
@@ -18,10 +18,10 @@
    "kansai-airport-osaka-kyoto-transfer"
   ],
   "tokyo-subway-ticket": [
+   "fuji-yoshida-trail-2027-reservation-guide",
    "yokohama-1n2d-minatomirai-daytrip-guide",
    "tokyo-food-route",
-   "tokyo-package-4d-vs-3d",
-   "osaka-kyoto-3n4d"
+   "tokyo-package-4d-vs-3d"
   ],
   "nhatrang-3n4d-food-resort": [
    "nha-trang-dalat-3n4d-course",
@@ -48,6 +48,7 @@
    "southeast-asia-gift-list"
   ],
   "paris-4n5d-budget": [
+   "mallorca-palma-soller-3n4d-guide",
    "europe-night-train-ryanair-guide",
    "spain-andalusia-seville-granada",
    "london-transport-heathrow-guide"
@@ -58,6 +59,7 @@
    "europe-night-train-ryanair-guide"
   ],
   "lisbon-porto-4n5d-course": [
+   "mallorca-palma-soller-3n4d-guide",
    "spain-andalusia-seville-granada",
    "barcelona-gaudi-montserrat-3n4d-guide"
   ],
@@ -70,11 +72,14 @@
    "barcelona-gaudi-montserrat-3n4d-guide"
   ],
   "europe-train-eurail-vs-point": [
+   "germany-munich-neuschwanstein-romantic-road-guide",
+   "venice-1n2d-vaporetto-city-access-fee-guide",
    "europe-night-train-ryanair-guide",
-   "london-transport-heathrow-guide",
-   "barcelona-gaudi-montserrat-3n4d-guide"
+   "london-transport-heathrow-guide"
   ],
   "italy-9d-packages": [
+   "venice-1n2d-vaporetto-city-access-fee-guide",
+   "cinque-terre-monterosso-vernazza-daytrip-guide",
    "italy-rome-florence-venice",
    "barcelona-gaudi-montserrat-3n4d-guide"
   ],
@@ -99,28 +104,28 @@
    "macau-1n2d-ferry-bus-guide"
   ],
   "travel-insurance-guide": [
-   "orlando-5n7d-disney-universal-epic-guide",
-   "overseas-sick-hospital-insurance-claim",
-   "passport-phone-lost-emergency",
-   "korea-customs-duty-free-limit-guide"
+   "sri-lanka-5n7d-colombo-kandy-ella-galle-guide",
+   "cape-town-south-africa-5n7d-table-mountain-guide",
+   "kenya-masai-mara-safari-6n8d-guide",
+   "orlando-5n7d-disney-universal-epic-guide"
   ],
   "visa-free-stay-duration-guide": [
-   "southeast-asia-arrival-card-tdac-etravel-mdac-sgac-guide",
-   "tsushima-1n2d-ferry-hitakatsu-izuhara-guide",
-   "passport-phone-lost-emergency",
-   "korea-customs-duty-free-limit-guide"
+   "sri-lanka-5n7d-colombo-kandy-ella-galle-guide",
+   "nepal-6n8d-kathmandu-pokhara-annapurna-guide",
+   "mexico-city-4n5d-teotihuacan-cdmx-guide",
+   "cape-town-south-africa-5n7d-table-mountain-guide"
   ],
   "currency-payment-fees": [
+   "mexico-city-4n5d-teotihuacan-cdmx-guide",
+   "koh-samui-ang-thong-3n4d-guide",
    "hangzhou-2n3d-westlake-highspeed-rail-guide",
-   "korea-customs-duty-free-limit-guide",
-   "travel-card-fees-comparison",
-   "packing-powerbank-liquid"
+   "korea-customs-duty-free-limit-guide"
   ],
   "airport-arrival-city-transfer-guide": [
    "yokohama-1n2d-minatomirai-daytrip-guide",
-   "kansai-airport-osaka-kyoto-transfer",
-   "bangkok-airport",
-   "incheon-yeongjongdo-2d"
+   "cape-town-south-africa-5n7d-table-mountain-guide",
+   "sri-lanka-5n7d-colombo-kandy-ella-galle-guide",
+   "kansai-airport-osaka-kyoto-transfer"
   ],
   "incheon-airport-fast-track-t1-t2-guide": [
    "hangzhou-2n3d-westlake-highspeed-rail-guide",
@@ -133,10 +138,10 @@
    "packing-powerbank-liquid"
   ],
   "guam-resorts": [
+   "mexico-city-4n5d-teotihuacan-cdmx-guide",
    "orlando-5n7d-disney-universal-epic-guide",
    "guam-4n5d-course",
-   "guam-vs-saipan-comparison",
-   "usa-rental-car-insurance-guide"
+   "guam-vs-saipan-comparison"
   ],
   "hawaii-hyatt-vs-sheraton": [
    "orlando-5n7d-disney-universal-epic-guide",
@@ -145,15 +150,16 @@
    "guam-4n5d-course"
   ],
   "oceania-eta-nzeta": [
+   "cairns-great-barrier-reef-kuranda-3n4d-guide",
    "southeast-asia-rental-car-license-guide",
    "guam-4n5d-course",
    "guam-vs-saipan-comparison"
   ],
   "us-east-canada-10d": [
+   "canada-eta-application-guide",
    "orlando-5n7d-disney-universal-epic-guide",
    "usa-rental-car-insurance-guide",
-   "southeast-asia-rental-car-license-guide",
-   "packing-powerbank-liquid"
+   "southeast-asia-rental-car-license-guide"
   ],
   "seoul-yeouido-hannam-seongsu-2n3d-course": [
    "incheon-yeongjongdo-2d",
@@ -194,8 +200,68 @@
    "jeju-aircarotel-3-packages"
   ],
   "europe-ees-etias-guide": [
-   "southeast-asia-arrival-card-tdac-etravel-mdac-sgac-guide",
-   "hangzhou-2n3d-westlake-highspeed-rail-guide"
+   "turkey-pamukkale-ephesus-izmir-guide",
+   "cape-town-south-africa-5n7d-table-mountain-guide",
+   "tromso-aurora-norway-3n4d-guide",
+   "southeast-asia-arrival-card-tdac-etravel-mdac-sgac-guide"
+  ],
+  "turkey-istanbul-cappadocia-guide": [
+   "turkey-pamukkale-ephesus-izmir-guide",
+   "georgia-tbilisi-kazbegi-4n5d-guide",
+   "doha-stopover-1n2d-qatar-guide",
+   "almaty-kazakhstan-3n4d-guide"
+  ],
+  "athens-santorini-5n7d-guide": [
+   "turkey-pamukkale-ephesus-izmir-guide",
+   "mallorca-palma-soller-3n4d-guide",
+   "cinque-terre-monterosso-vernazza-daytrip-guide",
+   "malta-valletta-gozo-blue-lagoon-3n4d-guide"
+  ],
+  "egypt-cairo-luxor-tour-guide": [
+   "cape-town-south-africa-5n7d-table-mountain-guide",
+   "sri-lanka-5n7d-colombo-kandy-ella-galle-guide",
+   "kenya-masai-mara-safari-6n8d-guide",
+   "turkey-pamukkale-ephesus-izmir-guide"
+  ],
+  "india-golden-triangle-delhi-agra-jaipur-5n7d-guide": [
+   "sri-lanka-5n7d-colombo-kandy-ella-galle-guide",
+   "nepal-6n8d-kathmandu-pokhara-annapurna-guide",
+   "georgia-tbilisi-kazbegi-4n5d-guide",
+   "almaty-kazakhstan-3n4d-guide"
+  ],
+  "morocco-marrakech-fes-sahara-6n8d-guide": [
+   "cape-town-south-africa-5n7d-table-mountain-guide",
+   "kenya-masai-mara-safari-6n8d-guide"
+  ],
+  "peru-lima-cusco-machu-picchu-5n7d-guide": [
+   "cape-town-south-africa-5n7d-table-mountain-guide",
+   "mexico-city-4n5d-teotihuacan-cdmx-guide",
+   "sri-lanka-5n7d-colombo-kandy-ella-galle-guide"
+  ],
+  "solo-travel-safety-photo-tips-guide": [
+   "mexico-city-4n5d-teotihuacan-cdmx-guide",
+   "cape-town-south-africa-5n7d-table-mountain-guide",
+   "sri-lanka-5n7d-colombo-kandy-ella-galle-guide",
+   "nepal-6n8d-kathmandu-pokhara-annapurna-guide"
+  ],
+  "overseas-card-dcc-atm-tips-guide": [
+   "mexico-city-4n5d-teotihuacan-cdmx-guide",
+   "cape-town-south-africa-5n7d-table-mountain-guide",
+   "kenya-masai-mara-safari-6n8d-guide"
+  ],
+  "new-york-4n5d-course-budget": [
+   "los-angeles-3n4d-course-budget",
+   "san-francisco-3n4d-course-budget",
+   "chicago-3n4d-architecture-citypass-guide"
+  ],
+  "uzbekistan-tashkent-samarkand-bukhara-5n6d-guide": [
+   "almaty-kazakhstan-3n4d-guide",
+   "georgia-tbilisi-kazbegi-4n5d-guide"
+  ],
+  "entry-immigration-guide": [
+   "sri-lanka-5n7d-colombo-kandy-ella-galle-guide",
+   "nepal-6n8d-kathmandu-pokhara-annapurna-guide",
+   "doha-stopover-1n2d-qatar-guide"
   ]
  }
 }

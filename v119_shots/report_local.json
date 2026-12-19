@@ -1,0 +1,412 @@
+[
+ {
+  "page": "guides/sri-lanka-5n7d-colombo-kandy-ella-galle-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 13,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "스리랑카 5박7일, 무료 ETA로 콜롬보·캔디·엘라·갈레",
+  "ok": true
+ },
+ {
+  "page": "guides/nepal-6n8d-kathmandu-pokhara-annapurna-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 11,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "네팔 6박8일, 푼힐 3,210m와 카트만두·포카라",
+  "ok": true
+ },
+ {
+  "page": "guides/mexico-city-4n5d-teotihuacan-cdmx-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 12,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "멕시코시티 4박5일, 테오티우아칸과 프리다·루차 리브레",
+  "ok": true
+ },
+ {
+  "page": "guides/turkey-pamukkale-ephesus-izmir-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 11,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "튀르키예 서부 4박5일, 파묵칼레와 에페소·이즈미르",
+  "ok": true
+ },
+ {
+  "page": "guides/cape-town-south-africa-5n7d-table-mountain-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 10,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "케이프타운 5박7일, 테이블마운틴과 펭귄·와인·사파리",
+  "ok": true
+ },
+ {
+  "page": "guides/bali-indonesia-travel-tips-essentials-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 14,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "발리, 관광세 15만 루피아와 그랩의 벽",
+  "ok": true
+ },
+ {
+  "page": "guides",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 0,
+  "tables": 0,
+  "ads": 2,
+  "slots": 1,
+  "broken": 0,
+  "errors": [],
+  "h1": "예약 전에 숫자로 확인하는 여행 가이드",
+  "ok": true
+ },
+ {
+  "page": "guides/visa-free-stay-duration-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 6,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "무비자 체류기간, 90일·45일·30일은 협정이 갈랐습니다",
+  "ok": true
+ },
+ {
+  "page": "guides/travel-insurance-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 4,
+  "tables": 4,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "해외여행자보험, 휴대폰은 되고 분실은 안 됩니다",
+  "ok": true
+ },
+ {
+  "page": "guides/turkey-istanbul-cappadocia-guide",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 5,
+  "tables": 11,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "튀르키예 6박7일, 무비자 90일로 이스탄불·카파도키아",
+  "ok": true
+ },
+ {
+  "page": "prep",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 0,
+  "tables": 0,
+  "ads": 3,
+  "slots": 2,
+  "broken": 0,
+  "errors": [],
+  "h1": "출발 전 준비, 목적지와 상관없이 한 곳에서",
+  "ok": true
+ },
+ {
+  "page": "",
+  "view": "pc",
+  "status": 200,
+  "overflow": [
+   1280,
+   1280
+  ],
+  "faq": 8,
+  "tables": 1,
+  "ads": 1,
+  "slots": 0,
+  "broken": 0,
+  "errors": [
+   "Unexpected end of JSON input"
+  ],
+  "h1": "설레는 여행은,동선에서 시작됩니다",
+  "ok": true
+ },
+ {
+  "page": "guides/sri-lanka-5n7d-colombo-kandy-ella-galle-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 13,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "스리랑카 5박7일, 무료 ETA로 콜롬보·캔디·엘라·갈레",
+  "ok": true
+ },
+ {
+  "page": "guides/nepal-6n8d-kathmandu-pokhara-annapurna-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 11,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "네팔 6박8일, 푼힐 3,210m와 카트만두·포카라",
+  "ok": true
+ },
+ {
+  "page": "guides/mexico-city-4n5d-teotihuacan-cdmx-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 12,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "멕시코시티 4박5일, 테오티우아칸과 프리다·루차 리브레",
+  "ok": true
+ },
+ {
+  "page": "guides/turkey-pamukkale-ephesus-izmir-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 11,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "튀르키예 서부 4박5일, 파묵칼레와 에페소·이즈미르",
+  "ok": true
+ },
+ {
+  "page": "guides/cape-town-south-africa-5n7d-table-mountain-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 10,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "케이프타운 5박7일, 테이블마운틴과 펭귄·와인·사파리",
+  "ok": true
+ },
+ {
+  "page": "guides/bali-indonesia-travel-tips-essentials-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 14,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "발리, 관광세 15만 루피아와 그랩의 벽",
+  "ok": true
+ },
+ {
+  "page": "guides",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 0,
+  "tables": 0,
+  "ads": 2,
+  "slots": 1,
+  "broken": 0,
+  "errors": [],
+  "h1": "예약 전에 숫자로 확인하는 여행 가이드",
+  "ok": true
+ },
+ {
+  "page": "guides/visa-free-stay-duration-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 6,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "무비자 체류기간, 90일·45일·30일은 협정이 갈랐습니다",
+  "ok": true
+ },
+ {
+  "page": "guides/travel-insurance-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 4,
+  "tables": 4,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "해외여행자보험, 휴대폰은 되고 분실은 안 됩니다",
+  "ok": true
+ },
+ {
+  "page": "guides/turkey-istanbul-cappadocia-guide",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 5,
+  "tables": 11,
+  "ads": 4,
+  "slots": 3,
+  "broken": 0,
+  "errors": [],
+  "h1": "튀르키예 6박7일, 무비자 90일로 이스탄불·카파도키아",
+  "ok": true
+ },
+ {
+  "page": "prep",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 0,
+  "tables": 0,
+  "ads": 3,
+  "slots": 2,
+  "broken": 0,
+  "errors": [],
+  "h1": "출발 전 준비, 목적지와 상관없이 한 곳에서",
+  "ok": true
+ },
+ {
+  "page": "",
+  "view": "mo",
+  "status": 200,
+  "overflow": [
+   390,
+   390
+  ],
+  "faq": 8,
+  "tables": 1,
+  "ads": 1,
+  "slots": 0,
+  "broken": 0,
+  "errors": [],
+  "h1": "설레는 여행은,동선에서 시작됩니다",
+  "ok": true
+ }
+]
