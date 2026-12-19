@@ -1,0 +1,57 @@
+{
+ "uyuni.jpg": {
+  "title": "File:Reflection on the Salar de Uyuni, bolivia.jpg",
+  "artist": "Christopher Crouzet",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Reflection_on_the_Salar_de_Uyuni,_bolivia.jpg",
+  "size": [
+   4896,
+   3264
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Reflection_on_the_Salar_de_Uyuni%2C_bolivia.jpg/3840px-Reflection_on_the_Salar_de_Uyuni%2C_bolivia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "xiamen.jpg": {
+  "title": "File:Gulangyu Island 20191130144138.jpg",
+  "artist": "David290",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gulangyu_Island_20191130144138.jpg",
+  "size": [
+   4160,
+   3120
+  ],
+  "thumb": null
+ },
+ "bhutan.jpg": {
+  "title": "File:Bhutan-Paro-136-Taktshang-Tigernest-gje.jpg",
+  "artist": "Gerd Eichmann",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bhutan-Paro-136-Taktshang-Tigernest-gje.jpg",
+  "size": [
+   5184,
+   3456
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bhutan-Paro-136-Taktshang-Tigernest-gje.jpg/3840px-Bhutan-Paro-136-Taktshang-Tigernest-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "borabora.jpg": {
+  "title": "File:Bora Bora - Mt Otemanu.jpg",
+  "artist": "rachel_thecat",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bora_Bora_-_Mt_Otemanu.jpg",
+  "size": [
+   2048,
+   1356
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Bora_Bora_-_Mt_Otemanu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "serengeti.jpg": {
+  "title": "File:Great Migration in Kogatende, Serengeti by Tanzania GET Safaris.jpg",
+  "artist": "Reginald Victor Runyoro",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_Migration_in_Kogatende,_Serengeti_by_Tanzania_GET_Safaris.jpg",
+  "size": [
+   4160,
+   3120
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Great_Migration_in_Kogatende%2C_Serengeti_by_Tanzania_GET_Safaris.jpg/3840px-Great_Migration_in_Kogatende%2C_Serengeti_by_Tanzania_GET_Safaris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ }
+}

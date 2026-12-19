@@ -6,7 +6,7 @@
     python3 tools/verify_v107.py
 
 검사 항목
- 1. 규모 — 가이드 424 · 허브 35 · 사이트맵 477 · sitemap-guides 485 · HTML 480 · 검색 색인 638 · /prep 169
+ 1. 규모 — 가이드 424 · 허브 35 · 사이트맵 477 · sitemap-guides 490 · HTML 480 · 검색 색인 638 · /prep 169
  2. 애드센스 확장 — 도구 8곳 각 2슬롯(중간·하단) · 허브 35곳 각 3슬롯(상단·중간·하단)
     · 한 페이지 안 같은 광고 단위 중복 0 · 미충전 폴백 배너 · ads.txt · CSS 높이 예약
  3. 신규 5편 — 본문 4,000자+ · 표 8+ · FAQ 5 · related 6(양방향 2+) · 히어로/OG/WebP · 제휴 8~12 · 사진 크레딧
@@ -68,17 +68,17 @@ by = {g["slug"]: g for g in guides}
 hubs = load("city_hubs.json")["cities"]
 
 print("[1] 규모")
-check(len(guides) == 484, f"가이드 {len(guides)}편 (기대 484)")
+check(len(guides) == 489, f"가이드 {len(guides)}편 (기대 489)")
 check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳 (기대 35)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 537 and len(set(locs)) == 537, f"sitemap {len(locs)} URL (기대 537, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 485, "sitemap-guides 485")
-check(len(list(OUT.rglob("*.html"))) == 540, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 540)")
+check(len(locs) == 542 and len(set(locs)) == 542, f"sitemap {len(locs)} URL (기대 542, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 490, "sitemap-guides 490")
+check(len(list(OUT.rglob("*.html"))) == 545, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 545)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 698 and c["가이드"] == 484 and c["도시"] == 35,
+check(len(idx) == 703 and c["가이드"] == 489 and c["도시"] == 35,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
-check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 200, "/prep 182편")
+check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 205, "/prep 182편")
 
 print("[2] 애드센스 슬롯 확장")
 cfg = load("analytics.json")["adsense"]
@@ -114,7 +114,7 @@ check(".adslot--live" in css and "is-empty" in css, "site.css 높이 예약·미
 check(".adslot-in.adslot-fallback{display:none}" in css and
       ".adslot.adslot--live.is-empty .adslot-in.adslot-fallback{display:flex}" in css,
       "site.css 폴백 배너 표시 규칙")
-check("가이드 484편 보기" in read(OUT / "exchange.html"), "도구 페이지 '가이드 484편 보기' 표기")
+check("가이드 489편 보기" in read(OUT / "exchange.html"), "도구 페이지 '가이드 489편 보기' 표기")
 
 print("[3] 신규 고단가 5편")
 credits = load("photo_credits.json").get("photos") or {}
@@ -201,8 +201,8 @@ for g in guides:
         backlink_sources += 1
 check(backlink_sources >= 20, f"기존 가이드 → 신규 5편 역링크 {backlink_sources}편 (기대 20+)")
 home = read(OUT / "index.html")
-check("가이드 484편" in home, "홈 가이드 484편 표기")
-check("484편" in read(OUT / "guides" / "index.html"), "/guides/ 424편 표기")
+check("가이드 489편" in home, "홈 가이드 489편 표기")
+check("489편" in read(OUT / "guides" / "index.html"), "/guides/ 424편 표기")
 titles = [g["seoTitle"] for g in guides]
 check(len(set(titles)) == len(titles), "가이드 제목 중복 0")
 check(all(len(by[s]["seoTitle"]) >= 30 for s in NEW), "신규 5편 제목 30자 이상")

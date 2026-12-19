@@ -5,7 +5,7 @@
     <link>https://trippick.pages.dev/</link>
     <description>여행 코스·경비·교통·입국을 같은 기준으로 비교하는 트립픽의 새 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 19 Dec 2026 14:18:50 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:17:32 +0900</lastBuildDate>
     <atom:link href="https://trippick.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>스리랑카 5박7일 — 무료 ETA·시기리야 35달러</title>
@@ -44,6 +44,46 @@
       <link>https://trippick.pages.dev/guides/cape-town-south-africa-5n7d-table-mountain-guide</link>
       <guid isPermaLink="true">https://trippick.pages.dev/guides/cape-town-south-africa-5n7d-table-mountain-guide</guid>
       <description>케이프타운 5박7일 정리. 30일 무비자·여권 빈 페이지 2쪽, SATMS 여행자 신고, 테이블마운틴 475랜드, 케이프포인트 592랜드, 볼더스 펭귄 282랜드, 로벤섬 600랜드, 2인 경비는 564만 원입니다.</description>
+      <category>일정·경비</category>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>볼리비아 우유니 5박7일 — 무비자 90일·투어 79달러</title>
+      <link>https://trippick.pages.dev/guides/bolivia-uyuni-salt-flat-5n7d-la-paz-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/bolivia-uyuni-salt-flat-5n7d-la-paz-guide</guid>
+      <description>볼리비아 우유니 5박7일 정리. 2025년 12월부터 무비자 90일, SIGEMIG 사전등록, 인천→라파스 최단 29시간, 라파스→우유니 1시간, 2박3일 투어 239달러, 입장료 186볼리비아노, 2인 경비 673만 원까지.</description>
+      <category>미주</category>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>샤먼·구랑위 2박3일 — 무비자 2028년·페리 35위안</title>
+      <link>https://trippick.pages.dev/guides/xiamen-gulangyu-2n3d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/xiamen-gulangyu-2n3d-guide</guid>
+      <description>샤먼·구랑위 2박3일 정리. 2028년까지 30일 무비자, 인천 직항 3시간 25분, 구랑위 페리 왕복 35위안(15일 전 오전 9시 예매), 통합권 90위안, 2027-01-21 샹안 공항 이전, 2인 경비 109만 원까지 계산했습니다.</description>
+      <category>중국</category>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>부탄 6박7일 — SDF 1박 100달러·비자 40달러</title>
+      <link>https://trippick.pages.dev/guides/bhutan-6n7d-paro-thimphu-punakha-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/bhutan-6n7d-paro-thimphu-punakha-guide</guid>
+      <description>부탄 6박7일 정리. SDF 1박 100달러·비자 40달러, 2026년부터 관광 서비스 5% GST, 공인 가이드 동행 의무, 탁상 사원 1,000눌트룸, 인천→방콕→파로 18시간, 2인 경비는 870만 원까지입니다.</description>
+      <category>일정·경비</category>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>보라보라 5박7일 — 나리타 경유·왕복 18,946 XPF</title>
+      <link>https://trippick.pages.dev/guides/bora-bora-tahiti-5n7d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/bora-bora-tahiti-5n7d-guide</guid>
+      <description>보라보라·타히티 5박7일 정리. 무비자 90일·여권 3개월, 나리타 경유 10시간 40분, 타히티→보라보라 50분 18,946 XPF, 오버워터 1박 925달러, 숙박 세금 16.6%, 2인 경비 1,152만 원까지입니다.</description>
+      <category>일정·경비</category>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>탄자니아 사파리 6박8일 — 세렝게티 82.60달러</title>
+      <link>https://trippick.pages.dev/guides/tanzania-serengeti-ngorongoro-6n8d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/tanzania-serengeti-ngorongoro-6n8d-guide</guid>
+      <description>탄자니아 사파리 6박8일 정리. e-비자 50달러·입국보험 44달러 의무, 세렝게티 82.60달러·분화구 차량 295달러, 세렝게티 3박 동선, 카타르 경유 22시간, 2인 경비는 항공 포함 1,139만 원까지 계산했습니다.</description>
       <category>일정·경비</category>
       <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
     </item>
@@ -365,46 +405,6 @@
       <guid isPermaLink="true">https://trippick.pages.dev/guides/kagoshima-2n3d-sakurajima-ibusuki-guide</guid>
       <description>가고시마 2박3일 총정리. 사쿠라지마 페리 250엔·15분, 시내 전차 200엔·1일권 700엔, 센간엔 1,600엔, 이부스키 모래찜질 1,500엔, 공항버스 1,500엔과 2인 경비까지 2026-12-11 확인.</description>
       <category>일본</category>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>오카야마 2박3일 — 후락원 500엔·카와후네 1,000엔</title>
-      <link>https://trippick.pages.dev/guides/okayama-kurashiki-2n3d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/okayama-kurashiki-2n3d-guide</guid>
-      <description>오카야마·구라시키 2박3일 정리. 후락원 500엔, 후락원+오카야마성 공통권 800엔, 오하라 미술관 2,000엔, 구라시키 카와후네 1,000엔, JR 330엔·17분, 공항버스 1,000엔과 2인 경비까지 2026-12-11 확인.</description>
-      <category>일본</category>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>베를린 3박4일 — 박물관섬 24유로·ABC 5유로</title>
-      <link>https://trippick.pages.dev/guides/berlin-3n4d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/berlin-3n4d-guide</guid>
-      <description>베를린 3박4일 정리. VBB AB 4.00유로·공항 ABC 5.00유로, 24시간권 11.20유로, 박물관섬 24유로, 베를린대성당 15유로, 국회의사당 돔 무료 예약, 포츠담 5.00유로와 2인 경비까지 2026-12-11 확인.</description>
-      <category>유럽·장거리</category>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>끄라비 3박4일 — 라이레이 100밧·피피 450밧</title>
-      <link>https://trippick.pages.dev/guides/krabi-3n4d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/krabi-3n4d-guide</guid>
-      <description>끄라비 아오낭 3박4일 정리. 공항 셔틀 150밧, 라이레이 롱테일 100밧, 피피 페리 450밧·스피드보트 820밧부터, 4아일랜드 600밧부터, 공원료 200~400밧, 타이거케이브 무료와 2인 경비까지 2026-12-11 확인.</description>
-      <category>동남아</category>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>벨기에 2박3일 — 브뤼셀·브뤼헤 종탑 15유로</title>
-      <link>https://trippick.pages.dev/guides/belgium-brussels-bruges-ghent-2n3d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/belgium-brussels-bruges-ghent-2n3d-guide</guid>
-      <description>벨기에 2박3일 정리. 공항 열차 약 11.60유로·17분, STIB 1회 2.40유로, 아토미움 17유로, 브뤼헤 종탑 15유로, 브뤼헤 기차 16~19유로, 겐트 10유로와 2인 경비까지 2026-12-11 확인.</description>
-      <category>유럽·장거리</category>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>이지카드 vs 아이패스 — 카드값 100·환불 20</title>
-      <link>https://trippick.pages.dev/guides/taiwan-easycard-vs-ipass-comparison-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/taiwan-easycard-vs-ipass-comparison-guide</guid>
-      <description>대만 이지카드·아이패스 비교. 카드값 NT$100(환불 불가)·잔액 환불 NT$20, 타이베이 MRT 20~65·상시 할인 5·10·15%(2026-01-03), 공항 MRT 160, 가오슝 20~60, THSR 자유석 불가까지 2026-12-11 확인.</description>
-      <category>대만·괌</category>
       <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
