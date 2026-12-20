@@ -1,0 +1,57 @@
+{
+ "oman.jpg": {
+  "title": "File:Sultan Qaboos Grand Mosque (1).jpg",
+  "artist": "Mostafameraji",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sultan_Qaboos_Grand_Mosque_(1).jpg",
+  "size": [
+   5000,
+   3333
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Sultan_Qaboos_Grand_Mosque_%281%29.jpg/3840px-Sultan_Qaboos_Grand_Mosque_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "java.jpg": {
+  "title": "File:Borobudur, Java, Indonesia, 20220817 1013 8739.jpg",
+  "artist": "Jakub Hałun",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Borobudur,_Java,_Indonesia,_20220817_1013_8739.jpg",
+  "size": [
+   3752,
+   2504
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Borobudur%2C_Java%2C_Indonesia%2C_20220817_1013_8739.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "seattle.jpg": {
+  "title": "File:Space Needle and Seattle skyline from Kerry Park with waxing gibbous moon, 27 June 2026.jpg",
+  "artist": "Guywelch2000",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Space_Needle_and_Seattle_skyline_from_Kerry_Park_with_waxing_gibbous_moon,_27_June_2026.jpg",
+  "size": [
+   7728,
+   5152
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Space_Needle_and_Seattle_skyline_from_Kerry_Park_with_waxing_gibbous_moon%2C_27_June_2026.jpg/3840px-Space_Needle_and_Seattle_skyline_from_Kerry_Park_with_waxing_gibbous_moon%2C_27_June_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "riga.jpg": {
+  "title": "File:Old Riga Vecrīga Town Hall.jpg",
+  "artist": "PIERRE ANDRE LECLERCQ",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_Riga_Vecr%C4%ABga_Town_Hall.jpg",
+  "size": [
+   4503,
+   2963
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Old_Riga_Vecr%C4%ABga_Town_Hall.jpg/3840px-Old_Riga_Vecr%C4%ABga_Town_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "galapagos.jpg": {
+  "title": "File:Bartolome Island, Galapagos (50122421803).jpg",
+  "artist": "kuhnmi",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bartolome_Island,_Galapagos_(50122421803).jpg",
+  "size": [
+   5386,
+   3591
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Bartolome_Island%2C_Galapagos_%2850122421803%29.jpg/3840px-Bartolome_Island%2C_Galapagos_%2850122421803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ }
+}

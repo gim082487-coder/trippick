@@ -1,6 +1,6 @@
 {
- "note": "v120: 신규 5편(볼리비아 우유니·샤먼·부탄·보라보라·탄자니아)과 v115~v119 신규 가이드를, 색인된 인기 페이지의 '이 주제 더 보기' 카드에서 이어 주는 내부 링크 목록. 키는 색인된 페이지의 슬러그, 값은 끌어올릴 글 슬러그(최대 4개 표시). 출처: Search Console 페이지 보고서(2026-12-14) + 2026-12-19 site:trippick.pages.dev ~145건 확인 + deploy_site 링크 그래프 계산(2026-12-19).",
- "basis": "2026-12-19 갱신: 기존 51개 소스는 그대로 두고 2개(페루·모로코)에 대상만 추가, 색인 후보 13개를 새 소스로 추가해 총 65개. 신규 5편은 각각 3개 이상 소스에서 카드로 연결되고, v115~v119 미색인 대상도 함께 유지.",
+ "note": "v121: 신규 5편(오만·자바·시애틀·발트 3국·갈라파고스)과 v116~v120 미색인 가이드를, 색인된 인기 페이지의 '이 주제 더 보기' 카드에서 이어 주는 내부 링크 목록. 키는 색인된 페이지의 슬러그, 값은 끌어올릴 글 슬러그(최대 4개 표시). 출처: Search Console 페이지 보고서 + 2026-12-20 site:trippick.pages.dev 확인 + deploy_site 링크 그래프 계산(2026-12-20).",
+ "basis": "2026-12-20 갱신: 기존 65개 소스는 v120 상태 그대로 두고(4개가 안 찬 5개에만 1개씩 추가), 주제가 맞는 21개를 새 소스로 추가 (총 86개). 신규 5편과 미색인 6편(venice·canada-eta·munich·los-angeles·tromso·san-francisco)이 각각 3개 이상 소스에서 카드로 연결.",
  "pages": {
   "osaka-hankyu-hanshin-pass-vs-icoca-guide": [
    "kansai-airport-osaka-kyoto-transfer",
@@ -56,7 +56,8 @@
   "paris-london-5n7d": [
    "london-4n5d-course-budget",
    "london-transport-heathrow-guide",
-   "europe-night-train-ryanair-guide"
+   "europe-night-train-ryanair-guide",
+   "germany-munich-neuschwanstein-romantic-road-guide"
   ],
   "lisbon-porto-4n5d-course": [
    "mallorca-palma-soller-3n4d-guide",
@@ -250,21 +251,25 @@
   "overseas-card-dcc-atm-tips-guide": [
    "mexico-city-4n5d-teotihuacan-cdmx-guide",
    "cape-town-south-africa-5n7d-table-mountain-guide",
-   "kenya-masai-mara-safari-6n8d-guide"
+   "kenya-masai-mara-safari-6n8d-guide",
+   "ecuador-galapagos-quito-6n8d-guide"
   ],
   "new-york-4n5d-course-budget": [
    "los-angeles-3n4d-course-budget",
    "san-francisco-3n4d-course-budget",
-   "chicago-3n4d-architecture-citypass-guide"
+   "chicago-3n4d-architecture-citypass-guide",
+   "canada-eta-application-guide"
   ],
   "uzbekistan-tashkent-samarkand-bukhara-5n6d-guide": [
    "almaty-kazakhstan-3n4d-guide",
-   "georgia-tbilisi-kazbegi-4n5d-guide"
+   "georgia-tbilisi-kazbegi-4n5d-guide",
+   "oman-muscat-wahiba-nizwa-3n4d-guide"
   ],
   "entry-immigration-guide": [
    "sri-lanka-5n7d-colombo-kandy-ella-galle-guide",
    "nepal-6n8d-kathmandu-pokhara-annapurna-guide",
-   "doha-stopover-1n2d-qatar-guide"
+   "doha-stopover-1n2d-qatar-guide",
+   "oman-muscat-wahiba-nizwa-3n4d-guide"
   ],
   "maldives-resort-transfer-budget": [
    "bora-bora-tahiti-5n7d-guide",
@@ -349,6 +354,132 @@
    "tanzania-serengeti-ngorongoro-6n8d-guide",
    "bolivia-uyuni-salt-flat-5n7d-la-paz-guide",
    "xiamen-gulangyu-2n3d-guide"
+  ],
+  "doha-stopover-1n2d-qatar-guide": [
+   "oman-muscat-wahiba-nizwa-3n4d-guide",
+   "almaty-kazakhstan-3n4d-guide",
+   "turkey-pamukkale-ephesus-izmir-guide",
+   "georgia-tbilisi-kazbegi-4n5d-guide"
+  ],
+  "almaty-kazakhstan-3n4d-guide": [
+   "oman-muscat-wahiba-nizwa-3n4d-guide",
+   "uzbekistan-tashkent-samarkand-bukhara-5n6d-guide",
+   "georgia-tbilisi-kazbegi-4n5d-guide",
+   "turkey-pamukkale-ephesus-izmir-guide"
+  ],
+  "singapore-3n4d-course-budget": [
+   "indonesia-java-yogyakarta-borobudur-3n4d-guide",
+   "bali-ubud-seminyak-3n4d-course",
+   "bali-indonesia-travel-tips-essentials-guide",
+   "bali-driver-nusa-penida-guide"
+  ],
+  "bali-ubud-seminyak-3n4d-course": [
+   "indonesia-java-yogyakarta-borobudur-3n4d-guide",
+   "bali-indonesia-travel-tips-essentials-guide",
+   "bali-nusa-penida-east-west-tour-guide",
+   "bali-driver-nusa-penida-guide"
+  ],
+  "bali-indonesia-travel-tips-essentials-guide": [
+   "indonesia-java-yogyakarta-borobudur-3n4d-guide",
+   "bali-ubud-seminyak-3n4d-course",
+   "singapore-3n4d-course-budget",
+   "bali-nusa-penida-east-west-tour-guide"
+  ],
+  "la-las-vegas-grand-canyon-course": [
+   "seattle-3n4d-rainier-course-budget",
+   "los-angeles-3n4d-course-budget",
+   "san-francisco-3n4d-course-budget",
+   "us-west-4canyons"
+  ],
+  "usa-sanfrancisco-yosemite-monterey-course": [
+   "seattle-3n4d-rainier-course-budget",
+   "san-francisco-3n4d-course-budget",
+   "los-angeles-3n4d-course-budget",
+   "canada-eta-application-guide"
+  ],
+  "usa-rental-car-insurance-guide": [
+   "seattle-3n4d-rainier-course-budget",
+   "canada-eta-application-guide",
+   "los-angeles-3n4d-course-budget",
+   "san-francisco-3n4d-course-budget"
+  ],
+  "canada-banff-rockies-course": [
+   "canada-eta-application-guide",
+   "seattle-3n4d-rainier-course-budget",
+   "los-angeles-3n4d-course-budget",
+   "san-francisco-3n4d-course-budget"
+  ],
+  "switzerland-jungfrau-zermatt-pass": [
+   "germany-munich-neuschwanstein-romantic-road-guide",
+   "venice-1n2d-vaporetto-city-access-fee-guide",
+   "italy-florence-uffizi-duomo-ticket-guide",
+   "italy-rome-florence-venice"
+  ],
+  "rome-vatican-colosseum-booking-guide": [
+   "venice-1n2d-vaporetto-city-access-fee-guide",
+   "italy-florence-uffizi-duomo-ticket-guide",
+   "germany-munich-neuschwanstein-romantic-road-guide",
+   "switzerland-jungfrau-zermatt-pass"
+  ],
+  "italy-rome-florence-venice": [
+   "venice-1n2d-vaporetto-city-access-fee-guide",
+   "italy-florence-uffizi-duomo-ticket-guide",
+   "rome-vatican-colosseum-booking-guide",
+   "switzerland-jungfrau-zermatt-pass"
+  ],
+  "helsinki-tallinn-ferry-2n3d-guide": [
+   "baltic-riga-vilnius-tallinn-4n5d-guide",
+   "nordic-copenhagen-stockholm-6n8d-guide",
+   "tromso-aurora-norway-3n4d-guide",
+   "rovaniemi-aurora-santa-3n4d-guide"
+  ],
+  "nordic-copenhagen-stockholm-6n8d-guide": [
+   "baltic-riga-vilnius-tallinn-4n5d-guide",
+   "nordic-iceland-aurora-ringroad",
+   "rovaniemi-aurora-santa-3n4d-guide",
+   "tromso-aurora-norway-3n4d-guide"
+  ],
+  "rovaniemi-aurora-santa-3n4d-guide": [
+   "tromso-aurora-norway-3n4d-guide",
+   "nordic-iceland-aurora-ringroad",
+   "baltic-riga-vilnius-tallinn-4n5d-guide",
+   "nordic-copenhagen-stockholm-6n8d-guide"
+  ],
+  "prague-3n4d-course-budget-guide": [
+   "baltic-riga-vilnius-tallinn-4n5d-guide",
+   "poland-krakow-warsaw-auschwitz-3n4d-guide",
+   "vienna-3n4d-course-budget-guide",
+   "germany-munich-neuschwanstein-romantic-road-guide"
+  ],
+  "vienna-3n4d-course-budget-guide": [
+   "baltic-riga-vilnius-tallinn-4n5d-guide",
+   "prague-3n4d-course-budget-guide",
+   "budapest-3n4d-course-nightview-guide",
+   "poland-krakow-warsaw-auschwitz-3n4d-guide"
+  ],
+  "eastern-europe-prague-vienna-budapest": [
+   "prague-3n4d-course-budget-guide",
+   "vienna-3n4d-course-budget-guide",
+   "poland-krakow-warsaw-auschwitz-3n4d-guide",
+   "germany-munich-neuschwanstein-romantic-road-guide"
+  ],
+  "cancun-all-inclusive-isla-mujeres-5n7d-guide": [
+   "ecuador-galapagos-quito-6n8d-guide",
+   "mexico-city-4n5d-teotihuacan-cdmx-guide",
+   "peru-lima-cusco-machu-picchu-5n7d-guide",
+   "bolivia-uyuni-salt-flat-5n7d-la-paz-guide"
+  ],
+  "mexico-city-4n5d-teotihuacan-cdmx-guide": [
+   "ecuador-galapagos-quito-6n8d-guide",
+   "bolivia-uyuni-salt-flat-5n7d-la-paz-guide",
+   "peru-lima-cusco-machu-picchu-5n7d-guide",
+   "cancun-all-inclusive-isla-mujeres-5n7d-guide"
+  ],
+  "bolivia-uyuni-salt-flat-5n7d-la-paz-guide": [
+   "ecuador-galapagos-quito-6n8d-guide",
+   "peru-lima-cusco-machu-picchu-5n7d-guide",
+   "mexico-city-4n5d-teotihuacan-cdmx-guide",
+   "cancun-all-inclusive-isla-mujeres-5n7d-guide"
   ]
  }
 }

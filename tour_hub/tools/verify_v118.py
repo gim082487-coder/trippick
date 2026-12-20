@@ -6,7 +6,7 @@
     python3 tools/verify_v118.py
 
 검사 항목
- 1. 규모 — 가이드 479 · 허브 35 · 사이트맵 532 · sitemap-guides 490 · HTML 535 · 검색 색인 693 · /prep 195
+ 1. 규모 — 가이드 479 · 허브 35 · 사이트맵 532 · sitemap-guides 495 · HTML 535 · 검색 색인 693 · /prep 195
  2. 신규 5편 — 본문 4,000자+ · 표 9+ · FAQ 5 · related 6(양방향 5+) · 히어로/OG/WebP · 제휴 8~10 · 사진 크레딧
  3. 수치 스팟체크 — 요코하마 530·460·1,000·500·900·450 / 대마도 90,000·3,000·1,040·3,380 /
     입국신고서 TDAC·eTravel·MDAC·SGAC·TWAC / 올랜도 119·229·134.99·297·35·17.60 / 항저우 40·48·87·150·2028-12-31
@@ -64,17 +64,17 @@ by = {g["slug"]: g for g in guides}
 hubs = load("city_hubs.json")["cities"]
 
 print("[1] 규모")
-check(len(guides) == 489, f"가이드 {len(guides)}편 (기대 489)")
+check(len(guides) == 494, f"가이드 {len(guides)}편 (기대 494)")
 check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳 (기대 35)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 542 and len(set(locs)) == 542, f"sitemap {len(locs)} URL (기대 542, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 490, "sitemap-guides 490")
-check(len(list(OUT.rglob("*.html"))) == 545, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 545)")
+check(len(locs) == 547 and len(set(locs)) == 547, f"sitemap {len(locs)} URL (기대 547, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 495, "sitemap-guides 495")
+check(len(list(OUT.rglob("*.html"))) == 550, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 550)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 703 and c["가이드"] == 489 and c["도시"] == 35,
+check(len(idx) == 708 and c["가이드"] == 494 and c["도시"] == 35,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
-check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 205, "/prep 195편")
+check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 210, "/prep 195편")
 
 print("[2] 신규 5편")
 credits = load("photo_credits.json").get("photos") or {}
@@ -110,7 +110,11 @@ for slug in NEW:
           f"{slug} 본문 인라인 제휴 {len(body_aff)}건(전부 sponsored)")
     rendered = [a for a in re.findall(r"<a\s[^>]*>", inner) if any(k in a for k in AFF)]
     check(len(rendered) <= 12, f"{slug} 렌더 기사 내 제휴 {len(rendered)}건(빌드 필수품 2건 포함, ≤12)")
-    check(g["updated"] == "2026-12-18" and "2026년 12월 18일" in b, f"{slug} 기준일 2026-12-18")
+    # 항저우는 v121에서 위안 환율 199.72원·2026-12-20 고시로 정정하며 기준일이 12-20으로 올라갔다
+    ok_date = (g["updated"] == "2026-12-18" and "2026년 12월 18일" in b) or (
+        slug == "hangzhou-2n3d-westlake-highspeed-rail-guide" and g["updated"] == "2026-12-20"
+        and "2026년 12월 20일" in b)
+    check(ok_date, f"{slug} 기준일 2026-12-18(항저우 v121 정정 12-20)")
     check(120 <= len(g["desc"]) <= 155, f"{slug} 설명 {len(g['desc'])}자 (120~155)")
     check('"FAQPage"' in page, f"{slug} FAQPage JSON-LD")
 
@@ -177,7 +181,7 @@ print("[6] 전편 감사·허브")
 weak = [g["slug"] for g in guides if len(g.get("related") or []) < 6]
 check(not weak, f"related 6편 미만 {len(weak)}편")
 home = read(OUT / "index.html")
-check("가이드 489편" in home or "489편" in home, "홈 479편 표기")
+check("가이드 494편" in home or "494편" in home, "홈 479편 표기")
 check(home.count("adsbygoogle") >= 1 or "ca-pub" in home, "홈 애드센스 슬롯")
 check(len([1 for k in credits if k.startswith("v118/")]) == 5, "사진 크레딧 v118 5건")
 tk = next(h for h in hubs if h["slug"] == "tokyo")
