@@ -3,7 +3,7 @@
 
     python3 tools/verify_v48.py
 
-1. 가이드 210편 · v48 신규 3편 본문/이미지/OG/FAQPage
+1. 가이드 215편 · v48 신규 3편 본문/이미지/OG/FAQPage
 2. JSON-LD — 모든 가이드 Article(publisher logo)+BreadcrumbList, 도구·신뢰 페이지 BreadcrumbList,
    모든 콘텐츠 페이지 Organization
 3. title ≤70자 · meta description ≤170자 · 중복 0 · img alt 누락 0
@@ -73,7 +73,7 @@ def flat_types(objs: list[dict]) -> Counter:
 def main():
     gspec = load("guides.json")
     guides = gspec["guides"]
-    check(len(guides) == 494, f"가이드 {len(guides)}편 (기대 494)")
+    check(len(guides) == 499, f"가이드 {len(guides)}편 (기대 499)")
 
     # 1. 신규 3편
     for slug in NEW:
@@ -148,7 +148,7 @@ def main():
     # 4. sitemap
     sm_out = read(OUT / "sitemap.xml")
     locs = re.findall(r"<loc>([^<]+)</loc>", sm_out)
-    check(len(locs) == 547, f"sitemap {len(locs)} URL (기대 547, 중복 0)")
+    check(len(locs) == 553, f"sitemap {len(locs)} URL (기대 553, 중복 0)")
     for slug in NEW:
         check(f"{SITE}/guides/{slug}" in locs, f"sitemap 에 /guides/{slug} 없음")
     for tool in ("exchange", "quiz", "baggage", "checklist", "sos", "stays", "passes", "calendar"):

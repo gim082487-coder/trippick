@@ -1333,14 +1333,23 @@ def boost_guides(guide: dict) -> str:
     """
     targets = (boost_state().get("pages") or {}).get(guide["slug"]) or []
     by = {g["slug"]: g for g in GUIDES_LIST}
+    hubs = {h["slug"]: h for h in hub_list()}
     items = []
     for slug in targets[:4]:
-        t = by.get(slug)
-        if not t or t["slug"] == guide["slug"]:
+        if slug == guide["slug"]:
             continue
-        items.append(
-            f'        <li><a href="{t["slug"]}.html">{esc(t["navTitle"])}<span>{esc(t["category"])} · {t["read"]}분</span></a></li>'
-        )
+        t = by.get(slug)
+        if t:
+            items.append(
+                f'        <li><a href="{t["slug"]}.html">{esc(t["navTitle"])}<span>{esc(t["category"])} · {t["read"]}분</span></a></li>'
+            )
+            continue
+        # v122: 도시 허브(/prague 등)도 카드 대상으로 이어 준다( ../{slug}.html )
+        h = hubs.get(slug)
+        if h:
+            items.append(
+                f'        <li><a href="../{h["slug"]}.html">{esc(h["name"])} 여행 페이지<span>도시 허브 · 투어·숙소·가이드</span></a></li>'
+            )
     if len(items) < 2:
         return ""
     return f"""    <div class="side-card">
@@ -2333,7 +2342,7 @@ HUB_ORDER = [
     "danang", "phuquoc", "cebu", "nhatrang", "bangkok", "taipei",
     "singapore", "hongkong", "macau", "guam", "saipan",
     "paris", "london", "rome", "barcelona", "newyork", "sydney",
-    "switzerland", "amsterdam",
+    "switzerland", "amsterdam", "prague",
     "jeju", "seoul", "busan", "gangneung", "yeosu", "gyeongju", "chiangmai", "bali", "shanghai",
 ]
 

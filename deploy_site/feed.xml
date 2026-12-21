@@ -5,8 +5,48 @@
     <link>https://trippick.pages.dev/</link>
     <description>여행 코스·경비·교통·입국을 같은 기준으로 비교하는 트립픽의 새 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:44:38 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:26:31 +0900</lastBuildDate>
     <atom:link href="https://trippick.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>마데이라 4박5일 — 아리에이루 일출·PR1 €10.50·아에로버스 €6.70</title>
+      <link>https://trippick.pages.dev/guides/madeira-funchal-pico-arieiro-4n5d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/madeira-funchal-pico-arieiro-4n5d-guide</guid>
+      <description>마데이라 4박5일 정리. 쉥겐 90일 무비자, 인천→푼샬 1회 경유 17시간, 아에로버스 €6.70, 아리에이루 PR1 €10.50, 몬테 케이블카 €16, PR8 €4.50, 포르투 모니즈 €3, 2인 경비 546만 원까지 계산했습니다.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>튀니지 4박5일 — 카르타고 20 TND·TGM 0.80 TND·무비자 90일</title>
+      <link>https://trippick.pages.dev/guides/tunisia-tunis-carthage-sahara-4n5d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/tunisia-tunis-carthage-sahara-4n5d-guide</guid>
+      <description>튀니지 4박5일 정리. 무비자 90일, 카르타고 통합권 20 TND·바르도 30 TND·엘젬 20 TND·카이루안 20 TND, TGM 0.80 TND, 공항 택시 10~15 TND, 2인 경비 282만 원까지 계산했습니다.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>알바니아 4박5일 — 티라나·베라트·사란다·크사밀, 무비자 90일</title>
+      <link>https://trippick.pages.dev/guides/albania-tirana-berat-saranda-ksamil-4n5d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/albania-tirana-berat-saranda-ksamil-4n5d-guide</guid>
+      <description>알바니아 4박5일 정리. 티라나·베라트·지로카스터·사란다·크사밀 동선, 무비자 90일, 공항버스 400레크, 사란다·크사밀 버스 200레크, 부트린트 1,000레크, 베라트 성 300레크, 2인 경비 342만 원까지 계산했습니다.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>알래스카 오로라 5박7일 — 페어뱅크스·치나 온천·설국열차 $265</title>
+      <link>https://trippick.pages.dev/guides/alaska-aurora-fairbanks-anchorage-5n7d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/alaska-aurora-fairbanks-anchorage-5n7d-guide</guid>
+      <description>알래스카 5박7일 정리. 미국 ESTA 40.62달러, 페어뱅크스 오로라 시즌 8월 21일~4월 21일·3박 90%, 치나 온천 $20, 설국열차 $265, 앵커리지 박물관 $25, 2인 경비 768만 원까지 계산했습니다.</description>
+      <category>미주</category>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>사우디 제다·알울라 4박5일 — 헤그라 95리얄·eVisa 535리얄</title>
+      <link>https://trippick.pages.dev/guides/saudi-jeddah-alula-hegra-4n5d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/saudi-jeddah-alula-hegra-4n5d-guide</guid>
+      <description>사우디 제다·알울라 4박5일 정리. 관광 eVisa 535리얄, 헤그라 95리얄·홉온홉오프 150리얄, 제다→알울라 국내선 300~800리얄, 알발라드 무료·제다 코르니체 무료, 2인 경비 445만 원까지 계산했습니다.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>오만 무스카트·와히바 사막 3박4일 — 무비자 14일·4WD 32리얄</title>
       <link>https://trippick.pages.dev/guides/oman-muscat-wahiba-nizwa-3n4d-guide</link>
@@ -366,46 +406,6 @@
       <description>런던 오이스터와 컨택트리스 카드를 2026년 요금으로 비교했습니다. 발급비 10.50파운드, 1~2존 상한 8.90, 히드로 엘리자베스선 15.50, 해외결제 수수료까지. 오이스터 카드는 2026년 3월부터 10.50파운드(환불 불가)입니다.</description>
       <category>유럽·장거리</category>
       <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>런던 교통 — 피카딜리 £5.90·엘리자베스 £15.50·상한 £8.90</title>
-      <link>https://trippick.pages.dev/guides/london-transport-heathrow-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/london-transport-heathrow-guide</guid>
-      <description>런던 교통(2026-11). 피카딜리 £5.90·엘리자베스 £15.50·히드로익스프레스 £26(30일 전 £10), 존1-2 하루 £8.90·주 £44.70, 버스 £1.85·호퍼, 오이스터 £10.50, 2인 3일 16만 원.</description>
-      <category>유럽·장거리</category>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>몰타 3박4일 — 블루라군 15유로</title>
-      <link>https://trippick.pages.dev/guides/malta-valletta-gozo-blue-lagoon-3n4d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/malta-valletta-gozo-blue-lagoon-3n4d-guide</guid>
-      <description>몰타 3박4일 정리. 겨울 버스 2유로·12회권 19, 공항 TD4 3, 고조 페리 왕복 4.65, 블루라군 배 15·입장 패스 무료, 성요한 대성당 15, 지하묘지 35, 숙박세 1박 1.50까지 2026-12-13 공식 확인.</description>
-      <category>유럽·장거리</category>
-      <pubDate>Sun, 13 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>스트라스부르·콜마르 2박3일 — TGV 19유로</title>
-      <link>https://trippick.pages.dev/guides/strasbourg-colmar-alsace-2n3d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/strasbourg-colmar-alsace-2n3d-guide</guid>
-      <description>알자스 2박3일 정리. 파리 TGV 19~82유로·1시간 43분, 콜마르 TER 6·30분, CTS 1.90·24H 4.60, 대성당 플랫폼 10·천문시계 4, 마켓 11/27~12/24 일정까지 2026-12-13 공식 확인.</description>
-      <category>유럽·장거리</category>
-      <pubDate>Sun, 13 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>바르샤바·크라쿠프 3박4일 — 아우슈비츠 무료</title>
-      <link>https://trippick.pages.dev/guides/poland-krakow-warsaw-auschwitz-3n4d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/poland-krakow-warsaw-auschwitz-3n4d-guide</guid>
-      <description>폴란드 3박4일 정리. 바르샤바→크라쿠프 EIP 99~152즈워티·2시간 15분, 아우슈비츠 무료·가이드 150, 비엘리치카 159·800계단, 바벨 95, 크라쿠프 48시간권 40, 즈워티 330.19원까지 2026-12-13 확인.</description>
-      <category>유럽·장거리</category>
-      <pubDate>Sun, 13 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>몬트리올·퀘벡시티 4박5일 — 747 11.25달러</title>
-      <link>https://trippick.pages.dev/guides/quebec-montreal-old-quebec-4n5d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/quebec-montreal-old-quebec-4n5d-guide</guid>
-      <description>캐나다 동부 4박5일 정리. 747 11.25달러, VIA 47~96·3시간 26분, RTC 3.85·1일 10.50, 푸니쿨라 7, 몽모랑시 10.42·케이블카 14.95, 세금 14.975%·팁 15%까지 2026-12-13 확인.</description>
-      <category>미주</category>
-      <pubDate>Sun, 13 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>

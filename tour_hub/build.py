@@ -47,7 +47,7 @@ COUNTRY_NAME = {c: n for c, n, _ in COUNTRIES}
 FLAG_SYMBOL = {c: f for c, _, f in COUNTRIES}
 # v32: 유럽 4개국을 국가별 깃발로 표시(홈 국가 탭 목록에는 넣지 않는다)
 FLAG_SYMBOL.update({"fr": "f-fr", "gb": "f-gb", "it": "f-it", "es": "f-es",
-                    "ch": "f-ch", "nl": "f-nl"})
+                    "ch": "f-ch", "nl": "f-nl", "cz": "f-cz"})
 # v61: 신규 코스 국가 — 홈 국가 탭에는 넣지 않고 이름만 붙인다(깃발 심볼 없음)
 COUNTRY_NAME.update({"ph": "필리핀", "my": "말레이시아", "au": "호주",
                      "id": "인도네시아", "ae": "아랍에미리트", "tr": "튀르키예"})

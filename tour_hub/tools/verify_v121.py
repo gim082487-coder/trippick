@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
-"""v121 검증 — 신규 가이드 5편(489→494) · 사이트맵 547 URL · 상하이 백로그 정정 · link_boost 86소스.
+"""v121 검증 — 신규 가이드 5편(489→494) · 사이트맵 547 URL · 상하이 백로그 정정 · link_boost 110소스.
 
     python3 build.py
     python3 build_pages.py --out ../deploy_site --base https://trippick.pages.dev --check-links
     python3 tools/verify_v121.py
 
 검사 항목
- 1. 규모 — 가이드 494 · 허브 35 · 사이트맵 547 · sitemap-guides 495 · HTML 550 · 검색 색인 708 · /prep 210
+ 1. 규모 — 가이드 494 · 허브 36 · 사이트맵 547 · sitemap-guides 500 · HTML 550 · 검색 색인 708 · /prep 210
  2. 신규 5편 — 본문 4,000자+ · 표 9~14 · FAQ 5 · related 6(양방향 5+) · 히어로/OG/WebP · 제휴 8~10 · 사진 크레딧 v121
  3. 수치 스팟체크 — 오만(14일·3,490원·8리얄·5리얄·1리얄·391만) / 자바(500,000·455,000·400,000·20,000·130만) /
     시애틀(40.62·139달러·11.35·30달러·456만) / 발트(14.90유로·24유로·12유로·10유로·48유로·312만) /
     갈라파고스(90일·200달러·20달러·540달러·1,275달러·1,090만)
  4. 상하이 백로그 — 중국 무비자 2026-12-31 잔존 0(몽골 등 예외) · 2028-12-31 통일 · 위안 199.72 통일 ·
     자기부상 40/50위안 조건(당일 항공권·교통카드 40, 해외 카드·QR 50)
- 5. 내부 링크 — link_boost 86개 소스 카드 렌더, 신규 5편·미색인 6편 각각 3개 이상 소스에서 연결
+ 5. 내부 링크 — link_boost 110개 소스 카드 렌더, 신규 5편·미색인 6편 각각 3개 이상 소스에서 연결
  6. 전편 감사 — related 6+ · 홈 494편 · 사진 크레딧 v121 5건 · 애드센스 3슬롯 · v94_audit 기준 표기
 """
 from __future__ import annotations
@@ -71,17 +71,17 @@ by = {g["slug"]: g for g in guides}
 hubs = load("city_hubs.json")["cities"]
 
 print("[1] 규모")
-check(len(guides) == 494, f"가이드 {len(guides)}편 (기대 494)")
-check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳 (기대 35)")
+check(len(guides) == 499, f"가이드 {len(guides)}편 (기대 499)")
+check(len(hubs) == 36, f"도시 허브 {len(hubs)}곳 (기대 36)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 547 and len(set(locs)) == 547, f"sitemap {len(locs)} URL (기대 547, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 495, "sitemap-guides 495")
-check(len(list(OUT.rglob("*.html"))) == 550, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 550)")
+check(len(locs) == 553 and len(set(locs)) == 553, f"sitemap {len(locs)} URL (기대 553, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 500, "sitemap-guides 500")
+check(len(list(OUT.rglob("*.html"))) == 556, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 556)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 708 and c["가이드"] == 494 and c["도시"] == 35,
+check(len(idx) == 714 and c["가이드"] == 499 and c["도시"] == 36,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
-check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 210, "/prep 210편")
+check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 215, "/prep 210편")
 
 print("[2] 신규 5편")
 credits = load("photo_credits.json").get("photos") or {}
@@ -219,10 +219,10 @@ for src, targets in lb.items():
     if "이 주제 더 보기" not in html:
         missing_card.append(src)
     for t in targets:
-        if f'href="{t}"' not in html and f'href="{t}.html"' not in html:
+        if f'href="{t}"' not in html and f'href="{t}.html"' not in html and f'href="../{t}"' not in html and f'href="../{t}.html"' not in html:
             missing_card.append(f"{src}->{t}")
 check(not missing_card, f"link_boost {len(lb)}개 페이지에 카드·링크 렌더" + ("" if not missing_card else f" · 누락 {missing_card[:5]}"))
-check(len(lb) == 86, f"link_boost 소스 {len(lb)}개 (기대 86)")
+check(len(lb) == 110, f"link_boost 소스 {len(lb)}개 (기대 110)")
 incoming = {s: sum(1 for ts in lb.values() if s in ts) for s in NEW + OLD_UNINDEXED}
 check(all(n >= 3 for n in incoming.values()), f"신규 5편·미색인 6편 카드 링크 3+ {incoming}")
 over = [s for s, ts in lb.items() if len(ts) > 4 or len(set(ts)) != len(ts)]
@@ -242,7 +242,7 @@ check(not weak, f"related 6편 미만 {len(weak)}편")
 broken = [(g["slug"], r) for g in guides for r in (g.get("related") or []) if r not in by]
 check(not broken, f"related 끊긴 링크 {len(broken)}건")
 home = read(OUT / "index.html")
-check("494편" in home, "홈 494편 표기")
+check("499편" in home, "홈 494편 표기")
 check("ca-pub" in home, "홈 애드센스 슬롯")
 check(len([1 for k in credits if k.startswith("v121/")]) == 5, "사진 크레딧 v121 5건")
 for slug in NEW:

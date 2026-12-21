@@ -1,6 +1,6 @@
 {
- "note": "v121: 신규 5편(오만·자바·시애틀·발트 3국·갈라파고스)과 v116~v120 미색인 가이드를, 색인된 인기 페이지의 '이 주제 더 보기' 카드에서 이어 주는 내부 링크 목록. 키는 색인된 페이지의 슬러그, 값은 끌어올릴 글 슬러그(최대 4개 표시). 출처: Search Console 페이지 보고서 + 2026-12-20 site:trippick.pages.dev 확인 + deploy_site 링크 그래프 계산(2026-12-20).",
- "basis": "2026-12-20 갱신: 기존 65개 소스는 v120 상태 그대로 두고(4개가 안 찬 5개에만 1개씩 추가), 주제가 맞는 21개를 새 소스로 추가 (총 86개). 신규 5편과 미색인 6편(venice·canada-eta·munich·los-angeles·tromso·san-francisco)이 각각 3개 이상 소스에서 카드로 연결.",
+ "note": "v122: 신규 5편(마데이라·튀니지·알바니아·알래스카·사우디)과 /prague 도시 허브, GSC 미색인 가이드를 색인된 인기 페이지의 '이 주제 더 보기' 카드에서 이어 주는 내부 링크 목록. 키는 색인된 페이지의 슬러그, 값은 끌어올릴 글 슬러그 또는 도시 허브 슬러그(최대 4개 표시). 출처: Search Console 페이지 보고서(2026-12-21 아침 스캔) + site:trippick.pages.dev 확인 + deploy_site 링크 그래프 계산(2026-12-21).",
+ "basis": "2026-12-21 갱신: 기존 86개 소스의 목록은 그대로 두고(4개가 안 찬 4개에만 1개씩 추가), 주제가 맞는 25개를 새 소스로 추가 (총 110개). 신규 5편과 /prague 허브, 미색인 보강(후지요시다·요코하마·도하·쓰시마)이 각각 4개 이상 소스에서 카드로 연결.",
  "pages": {
   "osaka-hankyu-hanshin-pass-vs-icoca-guide": [
    "kansai-airport-osaka-kyoto-transfer",
@@ -62,15 +62,18 @@
   "lisbon-porto-4n5d-course": [
    "mallorca-palma-soller-3n4d-guide",
    "spain-andalusia-seville-granada",
-   "barcelona-gaudi-montserrat-3n4d-guide"
+   "barcelona-gaudi-montserrat-3n4d-guide",
+   "madeira-funchal-pico-arieiro-4n5d-guide"
   ],
   "spain-barcelona-madrid": [
    "barcelona-gaudi-montserrat-3n4d-guide",
-   "spain-andalusia-seville-granada"
+   "spain-andalusia-seville-granada",
+   "madeira-funchal-pico-arieiro-4n5d-guide"
   ],
   "spain-portugal-9-vs-11": [
    "spain-andalusia-seville-granada",
-   "barcelona-gaudi-montserrat-3n4d-guide"
+   "barcelona-gaudi-montserrat-3n4d-guide",
+   "madeira-funchal-pico-arieiro-4n5d-guide"
   ],
   "europe-train-eurail-vs-point": [
    "germany-munich-neuschwanstein-romantic-road-guide",
@@ -191,9 +194,9 @@
    "jeju-aircarotel-3-packages"
   ],
   "busan-haeundae-gwangalli-2d": [
-   "tsushima-1n2d-ferry-hitakatsu-izuhara-guide",
    "incheon-yeongjongdo-2d",
-   "jeju-aircarotel-3-packages"
+   "jeju-aircarotel-3-packages",
+   "tsushima-1n2d-ferry-hitakatsu-izuhara-guide"
   ],
   "busan-yacht": [
    "tsushima-1n2d-ferry-hitakatsu-izuhara-guide",
@@ -480,6 +483,150 @@
    "peru-lima-cusco-machu-picchu-5n7d-guide",
    "mexico-city-4n5d-teotihuacan-cdmx-guide",
    "cancun-all-inclusive-isla-mujeres-5n7d-guide"
+  ],
+  "europe-pickpocket-tax-refund-guide": [
+   "madeira-funchal-pico-arieiro-4n5d-guide",
+   "prague",
+   "albania-tirana-berat-saranda-ksamil-4n5d-guide",
+   "europe-shopping-tax-refund"
+  ],
+  "europe-shopping-tax-refund": [
+   "madeira-funchal-pico-arieiro-4n5d-guide",
+   "prague",
+   "albania-tirana-berat-saranda-ksamil-4n5d-guide",
+   "europe-pickpocket-tax-refund-guide"
+  ],
+  "europe-christmas-market-winter-course": [
+   "prague",
+   "madeira-funchal-pico-arieiro-4n5d-guide",
+   "vienna-3n4d-course-budget-guide",
+   "budapest-3n4d-course-nightview-guide"
+  ],
+  "mallorca-palma-soller-3n4d-guide": [
+   "madeira-funchal-pico-arieiro-4n5d-guide",
+   "lisbon-porto-4n5d-course",
+   "spain-andalusia-seville-granada",
+   "europe-shopping-tax-refund"
+  ],
+  "travel-card-fees-comparison": [
+   "prague",
+   "tunisia-tunis-carthage-sahara-4n5d-guide",
+   "madeira-funchal-pico-arieiro-4n5d-guide",
+   "saudi-jeddah-alula-hegra-4n5d-guide"
+  ],
+  "poland-krakow-warsaw-auschwitz-3n4d-guide": [
+   "prague",
+   "vienna-3n4d-course-budget-guide",
+   "budapest-3n4d-course-nightview-guide",
+   "baltic-riga-vilnius-tallinn-4n5d-guide"
+  ],
+  "budapest-3n4d-course-nightview-guide": [
+   "prague",
+   "albania-tirana-berat-saranda-ksamil-4n5d-guide",
+   "dubrovnik-split-plitvice-croatia-course",
+   "vienna-3n4d-course-budget-guide"
+  ],
+  "dubrovnik-split-plitvice-croatia-course": [
+   "albania-tirana-berat-saranda-ksamil-4n5d-guide",
+   "prague",
+   "slovenia-ljubljana-bled-postojna-2n3d-guide",
+   "budapest-3n4d-course-nightview-guide"
+  ],
+  "slovenia-ljubljana-bled-postojna-2n3d-guide": [
+   "albania-tirana-berat-saranda-ksamil-4n5d-guide",
+   "prague",
+   "dubrovnik-split-plitvice-croatia-course",
+   "vienna-3n4d-course-budget-guide"
+  ],
+  "georgia-tbilisi-kazbegi-4n5d-guide": [
+   "albania-tirana-berat-saranda-ksamil-4n5d-guide",
+   "tunisia-tunis-carthage-sahara-4n5d-guide",
+   "turkey-pamukkale-ephesus-izmir-guide",
+   "almaty-kazakhstan-3n4d-guide"
+  ],
+  "malta-valletta-gozo-blue-lagoon-3n4d-guide": [
+   "tunisia-tunis-carthage-sahara-4n5d-guide",
+   "albania-tirana-berat-saranda-ksamil-4n5d-guide",
+   "athens-santorini-5n7d-guide",
+   "dubrovnik-split-plitvice-croatia-course"
+  ],
+  "jordan-amman-petra-wadi-rum-5n7d-guide": [
+   "saudi-jeddah-alula-hegra-4n5d-guide",
+   "tunisia-tunis-carthage-sahara-4n5d-guide",
+   "abu-dhabi-1n2d-daytrip-louvre-guide",
+   "turkey-pamukkale-ephesus-izmir-guide"
+  ],
+  "abu-dhabi-1n2d-daytrip-louvre-guide": [
+   "saudi-jeddah-alula-hegra-4n5d-guide",
+   "tunisia-tunis-carthage-sahara-4n5d-guide",
+   "doha-stopover-1n2d-qatar-guide",
+   "dubai-stopover-3n4d-guide"
+  ],
+  "oman-muscat-wahiba-nizwa-3n4d-guide": [
+   "saudi-jeddah-alula-hegra-4n5d-guide",
+   "doha-stopover-1n2d-qatar-guide",
+   "jordan-amman-petra-wadi-rum-5n7d-guide",
+   "turkey-pamukkale-ephesus-izmir-guide"
+  ],
+  "travel-packing-minimalist-checklist-guide": [
+   "saudi-jeddah-alula-hegra-4n5d-guide",
+   "alaska-aurora-fairbanks-anchorage-5n7d-guide",
+   "tunisia-tunis-carthage-sahara-4n5d-guide",
+   "prague"
+  ],
+  "esim-roaming-insurance-guide": [
+   "saudi-jeddah-alula-hegra-4n5d-guide",
+   "tunisia-tunis-carthage-sahara-4n5d-guide",
+   "albania-tirana-berat-saranda-ksamil-4n5d-guide",
+   "madeira-funchal-pico-arieiro-4n5d-guide"
+  ],
+  "us-esta-application-guide": [
+   "alaska-aurora-fairbanks-anchorage-5n7d-guide",
+   "canada-eta-application-guide",
+   "seattle-3n4d-rainier-course-budget",
+   "los-angeles-3n4d-course-budget"
+  ],
+  "vancouver-victoria-4n5d-course-guide": [
+   "alaska-aurora-fairbanks-anchorage-5n7d-guide",
+   "canada-eta-application-guide",
+   "seattle-3n4d-rainier-course-budget",
+   "canada-banff-rockies-course"
+  ],
+  "chicago-3n4d-architecture-citypass-guide": [
+   "alaska-aurora-fairbanks-anchorage-5n7d-guide",
+   "canada-eta-application-guide",
+   "new-york-4n5d-course-budget",
+   "los-angeles-3n4d-course-budget"
+  ],
+  "canada-eta-application-guide": [
+   "alaska-aurora-fairbanks-anchorage-5n7d-guide",
+   "seattle-3n4d-rainier-course-budget",
+   "canada-banff-rockies-course",
+   "vancouver-victoria-4n5d-course-guide"
+  ],
+  "seattle-3n4d-rainier-course-budget": [
+   "alaska-aurora-fairbanks-anchorage-5n7d-guide",
+   "canada-eta-application-guide",
+   "vancouver-victoria-4n5d-course-guide",
+   "hawaii-oahu-5n7d-course"
+  ],
+  "tokyo-fuji-tour": [
+   "fuji-yoshida-trail-2027-reservation-guide",
+   "yokohama-1n2d-minatomirai-daytrip-guide",
+   "shizuoka-fuji-view-2n3d-guide",
+   "tokyo-3n4d-course-budget"
+  ],
+  "hakone-kawaguchiko-fuji-onsen-course": [
+   "fuji-yoshida-trail-2027-reservation-guide",
+   "yokohama-1n2d-minatomirai-daytrip-guide",
+   "tokyo-3n4d-course-budget",
+   "tokyo-fuji-tour"
+  ],
+  "tokyo-3n4d-course-budget": [
+   "fuji-yoshida-trail-2027-reservation-guide",
+   "yokohama-1n2d-minatomirai-daytrip-guide",
+   "tokyo-fuji-tour",
+   "tokyo-subway-ticket"
   ]
  }
 }

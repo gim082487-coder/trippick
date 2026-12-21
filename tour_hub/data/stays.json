@@ -1084,7 +1084,7 @@
    "top": "더 훌리우스 프라하",
    "cityId": "1288",
    "scope": "intl",
-   "hub": null,
+   "hub": "prague",
    "listUrl": "https://kr.trip.com/hotels/list?city=1288&display=%ED%94%84%EB%9D%BC%ED%95%98&optionId=1288&optionType=City&optionName=%ED%94%84%EB%9D%BC%ED%95%98&Allianceid=11407530&SID=336341874&trip_sub1=hotel_prague&trip_sub3=D21372570",
    "guides": [
     {

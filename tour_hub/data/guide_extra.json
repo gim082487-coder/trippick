@@ -2958,7 +2958,7 @@
    ]
   },
   "eastern-europe-prague-vienna-budapest": {
-   "hub": null,
+   "hub": "prague",
    "regions": [
     "long"
    ],
@@ -5200,7 +5200,7 @@
      "6유로~"
     ]
    ],
-   "hub": null
+   "hub": "prague"
   },
   "sapporo-snow-festival-2027-guide": {
    "regions": [
@@ -9569,7 +9569,7 @@
    "stayRegions": []
   },
   "prague-3n4d-course-budget-guide": {
-   "hub": null,
+   "hub": "prague",
    "regions": [
     "eu"
    ],
@@ -10665,6 +10665,116 @@
     [
      "육상 5일",
      "1인 1,275달러~"
+    ]
+   ]
+  },
+  "madeira-funchal-pico-arieiro-4n5d-guide": {
+   "hub": null,
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "자연",
+    "일정"
+   ],
+   "stayRegions": [],
+   "takeaway": "마데이라는 쉥겐 90일 무비자이고, 인천→푼샬 1회 경유 17시간 10분~입니다. 아에로버스 €6.70, 아리에이루 PR1 €10.50, 몬테 케이블카 €16, PR8 €4.50이 기준입니다.",
+   "facts": [
+    [
+     "아에로버스",
+     "€6.70 · 24분"
+    ],
+    [
+     "PR1 종주",
+     "€10.50 · SIMplifica"
+    ]
+   ]
+  },
+  "tunisia-tunis-carthage-sahara-4n5d-guide": {
+   "hub": null,
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "고대유적",
+    "가성비"
+   ],
+   "stayRegions": [],
+   "takeaway": "튀니지는 무비자 90일이고, 카르타고 통합권 20 TND·바르도 30 TND·엘젬 20 TND·TGM 0.80 TND가 기준입니다. 2027년 1월 1일부터 유적 요금이 오릅니다.",
+   "facts": [
+    [
+     "카르타고",
+     "20 TND · 2027년 30 TND"
+    ],
+    [
+     "TGM",
+     "0.80 TND · 45분 간격"
+    ]
+   ]
+  },
+  "albania-tirana-berat-saranda-ksamil-4n5d-guide": {
+   "hub": null,
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "해변",
+    "일정"
+   ],
+   "stayRegions": [],
+   "takeaway": "알바니아는 무비자 90일(셰겐 별도)이고, 공항버스 400레크·크사밀 버스 200레크·부트린트 1,000레크·베라트 성 300레크가 기준입니다.",
+   "facts": [
+    [
+     "공항버스",
+     "400레크 · 매시"
+    ],
+    [
+     "부트린트",
+     "1,000레크 · 15시 마감"
+    ]
+   ]
+  },
+  "alaska-aurora-fairbanks-anchorage-5n7d-guide": {
+   "hub": null,
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "자연",
+    "겨울"
+   ],
+   "stayRegions": [],
+   "takeaway": "ESTA 40.62달러로 90일 무비자이고, 페어뱅크스 3박 이상이면 오로라 확률 90% 이상입니다. 치나 온천 $20, 설국열차 $265, 앵커리지 박물관 $25가 기준입니다.",
+   "facts": [
+    [
+     "설국열차",
+     "$265 · 12시간"
+    ],
+    [
+     "치나 온천",
+     "$20 · 아이스 뮤지엄 $20"
+    ]
+   ]
+  },
+  "saudi-jeddah-alula-hegra-4n5d-guide": {
+   "hub": null,
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "고대유적",
+    "사막"
+   ],
+   "stayRegions": [],
+   "takeaway": "사우디는 관광 eVisa 535리얄(1년·90일)이고, 헤그라는 버스 95리얄·홉온홉오프 150리얄 가이드 투어로만 들어갑니다. 제다→알울라 국내선은 300~800리얄입니다.",
+   "facts": [
+    [
+     "헤그라",
+     "95리얄 · 사전 예약"
+    ],
+    [
+     "eVisa",
+     "535리얄 · 90일"
     ]
    ]
   }

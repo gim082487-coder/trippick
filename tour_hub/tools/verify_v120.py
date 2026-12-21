@@ -6,7 +6,7 @@
     python3 tools/verify_v120.py
 
 검사 항목
- 1. 규모 — 가이드 489 · 허브 35 · 사이트맵 542 · sitemap-guides 495 · HTML 545 · 검색 색인 703 · /prep 205
+ 1. 규모 — 가이드 489 · 허브 36 · 사이트맵 542 · sitemap-guides 500 · HTML 545 · 검색 색인 703 · /prep 205
  2. 신규 5편 — 본문 4,000자+ · 표 9+ · FAQ 5 · related 6(양방향 5+) · 히어로/OG/WebP · 제휴 8~10 · 사진 크레딧
  3. 수치 스팟체크 — 우유니(무비자·186볼리비아노·239달러) / 샤먼(35위안·90위안·샹안) /
     부탄(SDF 100달러·40달러·1,000눌트룸) / 보라보라(18,946 XPF·925달러·16.595%) / 탄자니아(82.60·44달러·295달러)
@@ -70,17 +70,17 @@ by = {g["slug"]: g for g in guides}
 hubs = load("city_hubs.json")["cities"]
 
 print("[1] 규모")
-check(len(guides) == 494, f"가이드 {len(guides)}편 (기대 494)")
-check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳 (기대 35)")
+check(len(guides) == 499, f"가이드 {len(guides)}편 (기대 499)")
+check(len(hubs) == 36, f"도시 허브 {len(hubs)}곳 (기대 36)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 547 and len(set(locs)) == 547, f"sitemap {len(locs)} URL (기대 547, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 495, "sitemap-guides 495")
-check(len(list(OUT.rglob("*.html"))) == 550, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 550)")
+check(len(locs) == 553 and len(set(locs)) == 553, f"sitemap {len(locs)} URL (기대 553, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 500, "sitemap-guides 500")
+check(len(list(OUT.rglob("*.html"))) == 556, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 556)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 708 and c["가이드"] == 494 and c["도시"] == 35,
+check(len(idx) == 714 and c["가이드"] == 499 and c["도시"] == 36,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
-check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 210, "/prep 205편")
+check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 215, "/prep 205편")
 
 print("[2] 신규 5편")
 credits = load("photo_credits.json").get("photos") or {}
@@ -165,7 +165,7 @@ for src, targets in lb.items():
     if "이 주제 더 보기" not in html:
         missing_card.append(src)
     for t in targets:
-        if f'href="{t}"' not in html and f'href="{t}.html"' not in html:
+        if f'href="{t}"' not in html and f'href="{t}.html"' not in html and f'href="../{t}"' not in html and f'href="../{t}.html"' not in html:
             missing_card.append(f"{src}->{t}")
 check(not missing_card, f"link_boost {len(lb)}개 페이지에 카드·링크 렌더" + ("" if not missing_card else f" · 누락 {missing_card[:5]}"))
 incoming = {s: sum(1 for ts in lb.values() if s in ts) for s in NEW}
@@ -194,7 +194,7 @@ print("[7] 전편 감사")
 weak = [g["slug"] for g in guides if len(g.get("related") or []) < 6]
 check(not weak, f"related 6편 미만 {len(weak)}편")
 home = read(OUT / "index.html")
-check("494편" in home, "홈 489편 표기")
+check("499편" in home, "홈 489편 표기")
 check("ca-pub" in home, "홈 애드센스 슬롯")
 check(len([1 for k in credits if k.startswith("v120/")]) == 5, "사진 크레딧 v120 5건")
 for slug in NEW:

@@ -6,12 +6,12 @@
     python3 tools/verify_v95.py
 
 검사 항목
- 1. 규모 — 가이드 360 · 허브 35 · /prep 182편 · 사이트맵 412 · HTML 415 · 검색 색인 574
+ 1. 규모 — 가이드 360 · 허브 36 · /prep 182편 · 사이트맵 412 · HTML 415 · 검색 색인 574
  2. 새 허브 — /switzerland · /amsterdam (가이드·숙소·항공·JSON-LD)
  3. 교토 맛집 5곳 — 가격·영업시간·지도 검색 링크·평점 표기
  4. /prep — 7묶음 144편 중복 0 · 내비·푸터·/guides 배너·사이트맵
  5. 신규 가이드 10편 — 본문 4,000자+ · 표 12+ · FAQ 5 · 이미지·OG·웹픽 · 허브 연결
- 6. UX — 홈/가이드 494편 표기 · 2026년 12월 기준 · 가이드 요약·목차 · 찜 견적 스크립트
+ 6. UX — 홈/가이드 499편 표기 · 2026년 12월 기준 · 가이드 요약·목차 · 찜 견적 스크립트
  7. SEO 전수 — tools/v94_audit.py 통과
 """
 from __future__ import annotations
@@ -74,17 +74,17 @@ hby = {h["slug"]: h for h in hubs}
 rest = load("restaurants.json")
 
 print("[1] 규모")
-check(len(guides) == 494, f"가이드 {len(guides)}편 (기대 494)")
-check(len(hubs) == 35, f"도시 허브 {len(hubs)}곳 (기대 35)")
+check(len(guides) == 499, f"가이드 {len(guides)}편 (기대 499)")
+check(len(hubs) == 36, f"도시 허브 {len(hubs)}곳 (기대 36)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 547 and len(set(locs)) == 547, f"sitemap {len(locs)} URL (기대 547, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 35, "sitemap-hubs 35")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 495, "sitemap-guides 495")
-check(len(list(OUT.rglob("*.html"))) == 550, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 550)")
+check(len(locs) == 553 and len(set(locs)) == 553, f"sitemap {len(locs)} URL (기대 553, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 36, "sitemap-hubs 36")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 500, "sitemap-guides 500")
+check(len(list(OUT.rglob("*.html"))) == 556, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 556)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 from collections import Counter as _C
 _c = _C(x["k"] for x in idx)
-check(len(idx) == 708 and _c["가이드"] == 494 and _c["도시"] == 35,
+check(len(idx) == 714 and _c["가이드"] == 499 and _c["도시"] == 36,
       f"검색 색인 {len(idx)}건 (가이드 {_c['가이드']}·도시 {_c['도시']}·투어 {_c['투어']})")
 
 print("[2] 새 허브 — /switzerland · /amsterdam")
@@ -107,7 +107,7 @@ check('href="https://kr.trip.com/hotels/list?city=434' in read(OUT / "switzerlan
 check('href="https://kr.trip.com/hotels/list?city=176' in read(OUT / "amsterdam.html"), "암스테르담 숙소 링크")
 check("서울 → 취리히" in read(OUT / "switzerland.html"), "스위스 항공권 카드")
 check("서울 → 암스테르담" in read(OUT / "amsterdam.html"), "암스테르담 항공권 카드")
-check(len(re.findall(r'class="hub-chip" href="([a-z]+)"', read(OUT / "index.html"))) == 35, "홈 도시 칩 35")
+check(len(re.findall(r'class="hub-chip" href="([a-z]+)"', read(OUT / "index.html"))) == 36, "홈 도시 칩 36")
 
 print("[3] 교토 맛집 5곳")
 k = next((c for c in rest["cities"] if c["id"] == "kyoto"), None)
@@ -167,11 +167,11 @@ for slug in NEW_GUIDES:
         check(slug in (hby.get(hub, {}).get("guides") or []), f"{slug} → /{hub} 허브 목록")
 
 print("[6] UX 최신화")
-check("가이드 494편" in home, "홈 가이드 494편 표기")
+check("가이드 499편" in home, "홈 가이드 499편 표기")
 check("2026년 12월 기준" in home, "홈 2026년 12월 기준")
 check("2026년 11월 기준" not in home, "홈 11월 기준 잔존 0")
 gi = read(OUT / "guides" / "index.html")
-check("494편" in gi and "2026년 12월 기준" in gi, "/guides/ 364편·12월 기준")
+check("499편" in gi and "2026년 12월 기준" in gi, "/guides/ 364편·12월 기준")
 check('class="intent"' in home and home.count('class="intent-row"') == 4, "홈 의도별 진입 4줄")
 check("출발 전 준비 허브" in home, "홈 의도 칩에 준비 허브")
 check((OUT / "assets" / "tp-v43.js").is_file() and "견적 요약 복사" in read(OUT / "assets" / "tp-v43.js"),
@@ -189,4 +189,4 @@ if fails:
     for f in fails:
         print("  -", f)
     sys.exit(1)
-print("[verify_v95] PASS — v95 허브 35·/prep 182편·겨울 가이드 10편·UX 최신화 전수 통과")
+print("[verify_v95] PASS — v95 허브 36·/prep 182편·겨울 가이드 10편·UX 최신화 전수 통과")
