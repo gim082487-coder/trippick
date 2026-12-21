@@ -1,3 +1,44 @@
+## v122 — 2026-12-21 · 신규 가이드 5편(494 → **499편**) · 사이트맵 553 URL · 마데이라·튀니지·알바니아·알래스카 오로라·사우디 제다·알울라 · **`/prague` 도시 허브 신설(35→36)** · link_boost 110소스
+
+### 배포
+- 커밋 **`94aeb47`**(1/2) `main` 푸시(`6e0e002..94aeb47`), Cloudflare Pages 반영 확인(사이트맵 547→553, `/prague` 200)
+- 가이드 **499편**, 사이트맵 **553 URL**(전수 200·중복 0), sitemap-guides **500**, sitemap-hubs **36**, sitemap-core 17, HTML **556개**, 내부 링크 **68,898개 실패 0**, 검색 색인 **714건**(가이드 499·도시 36·투어 179), `/prep` **215편**
+- IndexNow **553 URL** 6배치(100×5 + 53) 전부 **200** (`v122_shots/indexnow_result.json`)
+- 라이브 스크린샷 **24뷰**(PC 1280×800·모바일 390×844 — 신규 5편·`/prague` 허브·프라하 가이드·가이드 목록·link_boost 소스 2편(europe-pickpocket·jordan-amman)·`/prep`·홈): **넘침 0·깨진 이미지 0·pageerror 0** (`v122_shots/`, `v122_shots_run.py --live`), 로컬도 24뷰 0 FAIL
+- `verify_v36`·`verify_v115`~`verify_v121`·신규 **`verify_v122` PASS** · `v94_audit` **실패 0** · `v122_live_check.py` 553 URL 전수 200·헤더 정상·신규 5편·`/prague`·link_boost 반영 · `build_pages --check-links` 실패 0
+
+### 1. 신규 5편 (기존 494편 슬러그·제목·키워드·본문 대조 — 전용 글 0건)
+브리프 예시 중 요르단 페트라·와디럼, 노르웨이 피오르, 모로코, 두브로브니크는 이미 전용 글이 있어 제외하고, 브리프 예시에 있던 마데이라·튀니지와 검색 수요가 큰 미보유 지역 3곳(알바니아·알래스카 오로라·사우디 제다·알울라)을 골랐다.
+
+| 슬러그 | 제목 | 핵심 확인값 |
+|---|---|---|
+| `/guides/madeira-funchal-pico-arieiro-4n5d-guide` | 마데이라 4박5일, 아리에이루 일출과 푼샬·포르투 모니즈 | 쉥겐 90일·EES 2026-04-10, ICN→FNC 직항 없음(1회 경유 17시간 10분~20시간 50분·왕복 평균 169만~230만 원, 최저 1,192,087원), 리스본→푼샬 1시간 50분·편도 22,500원~, 아에로버스 **€6.70**(현금만·GIRO €5.55·24분), 택시 €30~35, SIGA 시내 €2.05·섬 €2.65·1일 €4.95/€6.55·관광패스 3일 €23, 아리에이루 전용버스 **€3**(06:00·13:30·전화 예약), PR1 **€10.50**·페드라 리자 €4.50, PR8 €4.50(2027-04-01 €15), 몬테 케이블카 €16·썰매 €30, 포르투 모니즈 **€3**, 카부 지랑 €5, 관광세 €2/박(최대 7박), 12월 21.0℃/15.5℃·94.8mm·8.6일, 1유로 1,434.72원, 2인 **546만 원** |
+| `/guides/tunisia-tunis-carthage-sahara-4n5d-guide` | 튀니지 4박5일, 카르타고와 시디부사이드·엘젬 | **무비자 90일**(사증면제협정 30일 vs 이민법 90일, 여권 3개월+·왕복권·숙소 확인서), ICN→TUN 직항 없음(아부다비 18시간 23분·왕복 최저 853,810원·평균 1,135,095원), 공항 택시 10~15 TND, TGM 카르타고·시디부사이드 **0.80 TND**(1등 1.250·45분 간격·L'Aéroport 역 주의), 카르타고 **20 TND**·바르도 **30 TND**·통합 45 TND(2027-01-01 30·45·70), 엘젬·카이루안 각 20 TND→30, 수스 리바트 8~10 TND, 루아주 10~16 TND, 숙박세 4/8/12 TND, 12월 17.6℃/9.4℃·68.1mm·8.3일, 1 TND 429원, 2인 **282만 원** |
+| `/guides/albania-tirana-berat-saranda-ksamil-4n5d-guide` | 알바니아 4박5일, 사란다·크사밀과 베라트·지로카스터 | **180일 중 90일 무비자**(셰겐 별도·여권 3개월+), ICN→TIA 직항 없음(이스탄불 15시간 33분·왕복 최저 966,118원·평균 1,193,440원), 공항버스 리나스 익스프레스 **400레크**(24시간 매시·30~45분·터미널행 300), 티라나→베라트 400~500레크, 사란다→크사밀 200레크(페리 터미널 앞·막차 16:30~20:00), 부트린트 **1,000레크**(2027년 1,200·겨울 09:00~17:30·마지막 입장 15:00), 베라트 성 300레크·온우프리 400, 지로카스터 성 300~400레크(4/30까지 월 휴관), 벙커아트 900·통합 1,300레크, 다이티 케이블카 1,500레크(화 휴관), 블루아이 50레크(수영 금지), 12월 티라나 13.0~14.1℃·사란다 15.0~15.4℃, 1,000레크 16,070원, 2인 **342만 원** |
+| `/guides/alaska-aurora-fairbanks-anchorage-5n7d-guide` | 알래스카 5박7일, 페어뱅크스 오로라와 설국열차·앵커리지 | **ESTA 40.62달러**(2년·90일), 오로라 시즌 **8월 21일~4월 21일**·21:00~03:00·페어뱅크스 3박 90%+, ICN→FAI 18시간 28분~·왕복 **1,518,300원~**(평균 1,633,787원), 설국열차 Aurora Winter Train 2026-09-19~2027-05-09 토 북행·일 남행, 페어뱅크스→앵커리지 **$265**(08:00→20:00)·데날리 $104·앵커리지→데날리 $192, 치나 핫스프링스 **$20**·아이스 뮤지엄 $20, 오로라 투어 $55~499(보통 $199), 북방 박물관 $23, 앵커리지 박물관 $25(월 휴관), 알리에스카 트램 $55, 데날리 $15, 숙박세 앵커리지 12%·페어뱅크스 8%, 1달러 1,342.28원, 2인 **768만 원** |
+| `/guides/saudi-jeddah-alula-hegra-4n5d-guide` | 사우디 제다·알울라 4박5일, 헤그라와 알발라드·홍해 | 관광 eVisa **535리얄**(도착 480·1년 복수·총 90일·여권 6개월), ICN→JED 직항 없음(도하 14시간 46분·왕복 94만~129만 원), ICN→ULH 1,810,400원~, 제다↔알울라 국내선 1시간 30분·300~800리얄, 헤그라 코치 **95리얄**·홉온홉오프 150·4×4 1,000·빈티지 랜드로버 1,500리얄(차량), 방문자센터 22km·사전 예약 필수, 알발라드 무료·유산가옥 10~30리얄, 알울라 중급 숙소 600~1,500리얄(타운 120~200), VAT 15%, 1리얄 358원, 2인 **445만 원** |
+
+- 본문 **6,725~8,251자**(공백 제외, 브리프 기준 4,500+ 충족 — 기존 회차보다 길게 씀)·표 **13~14**·FAQ 5(`@FAQ`)·related 6 **양방향 6**·인라인 제휴 **9~10건**(전부 `rel="noopener sponsored"`, 렌더 ≤12)·히어로 1200×800 + WebP 480/720/960 + OG 1200×630(위키미디어 5장: H. Zell CC BY-SA 3.0 / Habib M'henni CC BY 4.0 / Pudelek CC BY-SA 4.0 / Karthik Sridharan CC0 / Following Hadrian CC BY-SA 2.0, `photo_credits.json` `v122/<slug>`)·`toolHub: null` → `/prep` **210→215**
+- 설명 122~133자·seoTitle 36~44자·환율 2026-12-21 고시(1 EUR 1,434.72원·1 USD 1,342.28원·1 TND 429원·1,000 ALL 16,070원·1 SAR 358원)
+
+### 2. `/prague` 도시 허브 신설(35→36곳) + 백로그
+- `city_hubs.json`에 `prague` 추가(country·flag `cz`, kicker PRAGUE, `cityIds:["prague"]`, `tripcomCity:"prague"`, `giftCountry:"eu"`, `stayCards:true`, `updated:"2026-12-21"`). `city_hubs` indexTitle/indexDesc/indexIntro 35→36·프라하 반영
+- 체코 국기: `template.html`에 `<symbol id="f-cz">`(흰 상단·빨강 하단·파랑 깃대 삼각형) 신설, `build.py FLAG_SYMBOL`에 `"cz":"f-cz"`, `build_pages.py HUB_ORDER`에 `"prague"` 추가
+- 허브 숫자: **1 CZK = 58.55원**(2026-12-21 고시) intro·tips·metaDesc에 표기, 프라하성 주 회랑 **450 CZK**(2일 유효·A·B 코스 폐지), 천문시계탑 350 CZK(얼리버드 175), 교통권 30분 39·90분 50·24시간 150(앱 140)·72시간 350(앱 340) CZK, 공항 59번 트롤리버스+지하철 A 30~40분·90분권 50 CZK(앱 46), AE 200 CZK, 숙박세 1인 1박 50 CZK, 무비자 90일·EES 2026-04-10
+- 데이터 연결: 투어·패키지 **5개**(tours.json `prague`), 찐숙소 **4곳**(stays.json `prague`: 호텔 킹스 코트·유니타스·더 훌리우스 프라하·Mama Shelter), 관련 가이드 **10편**, 광고 3슬롯(`hub-prague-top/mid/bottom`), FAQPage·CollectionPage(dateModified 2026-12-21·keywords)·ItemList 2·BreadcrumbList, metaDesc 153자
+- 기존 프라하 가이드 3편(`prague-3n4d-course-budget-guide`, `eastern-europe-prague-vienna-budapest`, `europe-christmas-market-winter-course`) `guide_extra.hub="prague"` 설정 → 가이드 상단·하단에서 `../prague` 링크 + "프라하 가이드 더 보기" 동작. `stays.json` 프라하 지역 `hub` null→`"prague"` → `/stays`에 프라하 도시 가이드 버튼
+- 히어로·OG는 기존 프라하 가이드 자산 재사용(`images/v108/prague-3n4d-course-budget-guide.jpg`, `images/og/v108-prague-og.jpg`, 사진 Godot13 CC BY-SA 4.0) — 신규 사진 다운로드 없음
+
+### 3. link_boost 확장(86→110소스)
+- `tools/v122_link_boost.py`: 기존 86개 소스 목록은 그대로 두고 카드가 안 찬 4개(lisbon-porto·spain-barcelona-madrid·spain-portugal-9-vs-11→마데이라, busan-haeundae→쓰시마)에 1개씩 추가 + 새 소스 **24개**(europe-pickpocket-tax-refund-guide·europe-shopping-tax-refund·europe-christmas-market-winter-course·mallorca·travel-card-fees-comparison·poland-krakow·budapest·dubrovnik·slovenia·georgia·malta·jordan·abu-dhabi·doha(이미 소스라 건너뜀)·oman·us-esta·vancouver·chicago·canada-eta·seattle·tokyo-fuji-tour·hakone-kawaguchiko·tokyo-3n4d-course-budget·travel-packing-minimalist-checklist-guide·esim-roaming-insurance-guide)
+- 결과: **소스 110개 · 대상 114개 · 카드 링크 406건**. 신규 5편 유입 마데이라 9 · 튀니지 7 · 알바니아 8 · 알래스카 6 · 사우디 6, **`/prague` 9개 소스**. 미색인 보강: 후지요시다 1→4 · 요코하마 3→6 · 도하 3→5 · 쓰시마 3(유지)
+- `build_pages.boost_guides`가 link_boost 대상으로 도시 허브 슬러그를 받으면 `../{slug}` 상대경로 카드로 렌더(가이드→허브 라벨 "○○ 여행 페이지 · 도시 허브 · 투어·숙소·가이드"). 기존 verify_v117~v121의 href 검사도 `href="../{t}"` 허용으로 갱신
+- `bump_v122_counts.py`: 이전 회차 verify의 규모(499·553·556·500·714·215), 허브 35→36(len(hubs)·city_hubs·c["도시"]·sitemap-hubs·홈 도시 칩·v43 cities), link_boost 86→110, `verify_v102` ItemList 464→499 갱신. `action.md` 규모 기준도 v122로 갱신
+
+### 4. 다음 후보
+- GSC 미색인 30편(12-21 아침 스캔: 크롤링됨 미색인 8 + 미등록 22) 색인 생성 요청·link_boost 보강, 프라하 허브 맛집·선물 데이터(현재 foodFallback·EU 선물), `exchange.html`에 CZK 통화 추가 검토(단, 09:44 환율 루틴이 fx.json currencies를 덮어쓰지 않는지 확인 후), 신규 5개 지역(마데이라·튀니지·알바니아·알래스카·사우디) 허브 신설 후보, 오래된 `verify_v94`(도시 매핑 274 기대 vs 289)·`verify_v95`(/prep 179 기대 vs 215)·`verify_v107`(역링크 20+) 정리
+- 참고: `stays.json` 프라하 호텔 가격은 기존 값 그대로(재조회 안 함), `season.json`에 프라하 없음(허브 FAQ는 숙소·투어 2문항만 생성)
+
 ## v121 — 2026-12-20 · 신규 가이드 5편(489 → **494편**) · 사이트맵 547 URL · 오만·자바·시애틀·발트 3국·갈라파고스 · 상하이 백로그(무비자 2028-12-31·위안 199.72원·자기부상 40/50위안) 정정
 
 ### 배포
