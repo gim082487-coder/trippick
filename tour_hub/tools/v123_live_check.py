@@ -94,7 +94,7 @@ def main() -> int:
         check(c == 200 and len(body) > 50000, f"/guides/{s} {c} · {len(body.encode()):,}B")
         check(f"{SITE}/guides/{s}" in "\n".join(urls), f"{s} 사이트맵 포함")
     c, hub = get(f"{SITE}/amsterdam")
-    check(c == 200 and len(hub) > 50000, f"/amsterdam {c} · {len(hub.encode()):,}B")
+    check(c == 200 and len(hub.encode()) > 50000, f"/amsterdam {c} · {len(hub.encode()):,}B")
     for tok in ("guides/amsterdam-i-amsterdam-city-card-vs-gvb-guide",
                 "guides/amsterdam-canal-cruise-anne-frank-vangogh-guide",
                 "관련 가이드 2편", '"numberOfItems":2'):
