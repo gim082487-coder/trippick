@@ -9833,7 +9833,7 @@
    "stayRegions": []
   },
   "helsinki-tallinn-ferry-2n3d-guide": {
-   "hub": "amsterdam",
+   "hub": null,
    "regions": [
     "long"
    ],
@@ -9866,7 +9866,7 @@
    "stayRegions": []
   },
   "poland-krakow-warsaw-auschwitz-3n4d-guide": {
-   "hub": "amsterdam",
+   "hub": null,
    "regions": [
     "long"
    ],
@@ -10775,6 +10775,116 @@
     [
      "eVisa",
      "535리얄 · 90일"
+    ]
+   ]
+  },
+  "azerbaijan-baku-3n4d-guide": {
+   "hub": null,
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "일정",
+    "고대유적"
+   ],
+   "stayRegions": [],
+   "takeaway": "아제르바이잔은 2026-07-01~2027-06-30 한시적 무비자(3회·1회 30일)이고, 공항 H1 버스 1.30 AZN, 처녀의 탑 19 AZN, 시르반샤 궁전 24 AZN, 야나르 다그·아테시가 통합 25 AZN이 기준입니다.",
+   "facts": [
+    [
+     "처녀의 탑",
+     "19 AZN · 14,902원"
+    ],
+    [
+     "공항 H1",
+     "1.30 AZN · 24시간"
+    ]
+   ]
+  },
+  "armenia-yerevan-3n4d-guide": {
+   "hub": null,
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "고대유적",
+    "겨울"
+   ],
+   "stayRegions": [],
+   "takeaway": "아르메니아는 1년 180일 무비자이고, 공항 100번 버스 500드람, 가르니 신전 1,500드람, 타테브 케이블카 겨울 왕복 5,500드람이 기준입니다.",
+   "facts": [
+    [
+     "가르니 신전",
+     "1,500드람 · 5,591원"
+    ],
+    [
+     "타테브 케이블카",
+     "겨울 5,500드람"
+    ]
+   ]
+  },
+  "colombia-bogota-cartagena-5n7d-guide": {
+   "hub": null,
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "일정",
+    "해변"
+   ],
+   "stayRegions": [],
+   "takeaway": "콜롬비아는 무비자 90일(연 180일)이고, 보고타 몬세라테 35,000페소·금박물관 21,000페소·소금대성당 125,000페소, 카르타헤나 산펠리페 성 38,000페소가 기준입니다.",
+   "facts": [
+    [
+     "몬세라테",
+     "35,000페소 · 13,702원"
+    ],
+    [
+     "산펠리페 성",
+     "38,000페소 · 14,876원"
+    ]
+   ]
+  },
+  "seychelles-mahe-praslin-ladigue-5n7d-guide": {
+   "hub": null,
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "해변",
+    "휴양"
+   ],
+   "stayRegions": [],
+   "takeaway": "세이셸은 Travel Authorisation €12.06이 필수이고, 페리 마헤→프라슬랭 €56·프라슬랭→라디그 €15, 앙스 수르스다르장 150루피, 발레 드 메 450루피가 기준입니다.",
+   "facts": [
+    [
+     "Travel Authorisation",
+     "€12.06 · 24시간"
+    ],
+    [
+     "페리",
+     "€56 / €15 · 항만세 별도"
+    ]
+   ]
+  },
+  "brazil-rio-iguazu-5n7d-guide": {
+   "hub": null,
+   "regions": [
+    "long"
+   ],
+   "tags": [
+    "자연",
+    "일정"
+   ],
+   "stayRegions": [],
+   "takeaway": "브라질은 무비자 90일(연 180일)이고, 코르코바두 열차 R$139·슈가로프 케이블카 R$210·이과수 브라질 134헤알·아르헨티나 60,000페소가 기준입니다.",
+   "facts": [
+    [
+     "코르코바두",
+     "R$139 · 32,648원"
+    ],
+    [
+     "이과수",
+     "브라질 R$134 · 아르헨티나 60,000페소"
     ]
    ]
   }

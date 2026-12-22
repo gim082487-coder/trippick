@@ -5,8 +5,48 @@
     <link>https://trippick.pages.dev/</link>
     <description>여행 코스·경비·교통·입국을 같은 기준으로 비교하는 트립픽의 새 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:46:42 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:29:28 +0900</lastBuildDate>
     <atom:link href="https://trippick.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>아제르바이잔 바쿠 3박4일 — 처녀의 탑 19 AZN·H1 1.30 AZN</title>
+      <link>https://trippick.pages.dev/guides/azerbaijan-baku-3n4d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/azerbaijan-baku-3n4d-guide</guid>
+      <description>아제르바이잔 바쿠 3박4일 정리. 한시적 무비자 30일, 인천→바쿠 1회 경유 12시간, H1 공항버스 1.30 AZN, 처녀의 탑 19 AZN·시르반샤 궁전 24 AZN·야나르 다그 통합 25 AZN·고부스탄 15 AZN, 2인 경비 280만 원까지 계산했습니다.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>아르메니아 예레반 3박4일 — 무비자 180일·가르니 1,500드람</title>
+      <link>https://trippick.pages.dev/guides/armenia-yerevan-3n4d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/armenia-yerevan-3n4d-guide</guid>
+      <description>아르메니아 예레반 3박4일 정리. 1년 180일 무비자, 인천→예레반 1회 경유 19시간, 공항 100번 버스 500드람, 가르니 신전 1,500드람, 타테브 케이블카 겨울 5,500드람, 2인 경비 351만 원까지 계산했습니다.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>콜롬비아 보고타·카르타헤나 5박7일 — 몬세라테 35,000페소·성 38,000페소</title>
+      <link>https://trippick.pages.dev/guides/colombia-bogota-cartagena-5n7d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/colombia-bogota-cartagena-5n7d-guide</guid>
+      <description>콜롬비아 보고타·카르타헤나 5박7일 정리. 무비자 90일, 국내선 1시간 33분, 몬세라테 35,000페소·금박물관 21,000페소·소금대성당 125,000페소·산펠리페 성 38,000페소, 2인 경비 593만 원까지 계산했습니다.</description>
+      <category>미주</category>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>세이셸 5박7일 — TA €12.06·페리 €56·앙스 수르스다르장 150루피</title>
+      <link>https://trippick.pages.dev/guides/seychelles-mahe-praslin-ladigue-5n7d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/seychelles-mahe-praslin-ladigue-5n7d-guide</guid>
+      <description>세이셸 마헤·프라슬랭·라디그 5박7일 정리. Travel Authorisation €12.06, 페리 마헤→프라슬랭 €56, 앙스 수르스다르장 150루피, 발레 드 메 450루피, 2인 경비 578만 원까지 계산했습니다.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>브라질 리우·이과수 5박7일 — 코르코바두 R$139·이과수 134헤알</title>
+      <link>https://trippick.pages.dev/guides/brazil-rio-iguazu-5n7d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/brazil-rio-iguazu-5n7d-guide</guid>
+      <description>브라질 리우·이과수 5박7일 정리. 무비자 90일, 리우 3박·이과수 2박, 코르코바두 R$139·슈가로프 R$210, 이과수 브라질 134헤알·아르헨티나 60,000페소, 국내선 2시간 15분, 2인 경비 606만 원까지 계산했습니다.</description>
+      <category>미주</category>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>마데이라 4박5일 — 아리에이루 일출·PR1 €10.50·아에로버스 €6.70</title>
       <link>https://trippick.pages.dev/guides/madeira-funchal-pico-arieiro-4n5d-guide</link>
@@ -365,46 +405,6 @@
       <guid isPermaLink="true">https://trippick.pages.dev/guides/shizuoka-fuji-view-2n3d-guide</guid>
       <description>시즈오카·후지산 2박3일 정리. 공항버스 1,200엔·50분, 주유패스 미니 6,500엔(연속 3일), 로프웨이 1,250엔·12월 1~21일 운휴, 세계유산센터 500엔, 미호노마쓰바라 무료까지 2026-12-14 공식 확인.</description>
       <category>일본</category>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>할슈타트 당일치기 — 소금광산 49유로</title>
-      <link>https://trippick.pages.dev/guides/hallstatt-salzkammergut-daytrip-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/hallstatt-salzkammergut-daytrip-guide</guid>
-      <description>할슈타트 당일치기 정리. 잘츠부르크 150번 버스 12.80유로·기차·페리 4유로(현금), 소금광산+푸니쿨라 49유로, 겨울 마지막 투어 14:50·1/7~29 휴관, 다흐슈타인 12/19부터 47.60유로까지 2026-12-14 확인.</description>
-      <category>유럽·장거리</category>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>아오모리·오이라세 겨울 — 스카유 1,500엔</title>
-      <link>https://trippick.pages.dev/guides/aomori-oirase-gorge-sukayu-onsen-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/aomori-oirase-gorge-sukayu-onsen-guide</guid>
-      <description>아오모리·오이라세 겨울 2박3일 정리. 인천–아오모리 주 5회·2시간 35분, 공항버스 860엔, 핫코다호 1,570엔·예약 300엔, 스카유 1,500엔, 빙폭 투어 3,300엔까지 2026-12-14 공식 확인.</description>
-      <category>일본</category>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>사그라다 파밀리아 — 종탑 36유로 비교</title>
-      <link>https://trippick.pages.dev/guides/barcelona-sagrada-familia-tickets-towers-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/barcelona-sagrada-familia-tickets-towers-guide</guid>
-      <description>사그라다 파밀리아 예매·종탑 정리. 기본 26유로·종탑 36유로·가이드+종탑 40유로, 나티비다드 vs 파시온 비교, 6세 미만 불가, 12월 9~18시 운영, 한국어 오디오 앱 가이드까지 2026-12-14 공식 확인.</description>
-      <category>유럽·장거리</category>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>런던 해리포터 스튜디오 — £58.50·유스턴 20분</title>
-      <link>https://trippick.pages.dev/guides/london-harry-potter-studio-booking-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/london-harry-potter-studio-booking-guide</guid>
-      <description>런던 해리포터 스튜디오 투어 예약 방법과 매진 대안을 정리했습니다. 성인 £58.50, 유스턴→왓퍼드 20분, 셔틀 왕복 £4, 관람 3~4시간, 버터비어 가격까지 2026-12-03 확인값. 성인 £58.50, 3~4시간 관람. 유스턴에서 기차 20분+셔틀.</description>
-      <category>유럽</category>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>런던 오이스터 vs 컨택트리스</title>
-      <link>https://trippick.pages.dev/guides/london-oyster-vs-contactless-card-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/london-oyster-vs-contactless-card-guide</guid>
-      <description>런던 오이스터와 컨택트리스 카드를 2026년 요금으로 비교했습니다. 발급비 10.50파운드, 1~2존 상한 8.90, 히드로 엘리자베스선 15.50, 해외결제 수수료까지. 오이스터 카드는 2026년 3월부터 10.50파운드(환불 불가)입니다.</description>
-      <category>유럽·장거리</category>
       <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
