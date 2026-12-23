@@ -5,8 +5,48 @@
     <link>https://trippick.pages.dev/</link>
     <description>여행 코스·경비·교통·입국을 같은 기준으로 비교하는 트립픽의 새 가이드</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:47:45 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:30:00 +0900</lastBuildDate>
     <atom:link href="https://trippick.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>이탈리아 나폴리·아말피·카프리 4박5일 — 폼페이 €20·Alibus €5</title>
+      <link>https://trippick.pages.dev/guides/naples-amalfi-positano-capri-4n5d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/naples-amalfi-positano-capri-4n5d-guide</guid>
+      <description>이탈리아 나폴리·아말피·카프리 4박5일 정리. 쉥겐 90일, Alibus €5, 폼페이 €20~25·베수비오 €11.68, SITA €2.50, 카프리 페리 €17.40·입도세 €2.50, 2인 경비 387만 원까지 계산했습니다.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>스페인 테네리페 5박7일 — 테이데 케이블카 €43·12월 22℃</title>
+      <link>https://trippick.pages.dev/guides/tenerife-costa-adeje-teide-5n7d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/tenerife-costa-adeje-teide-5n7d-guide</guid>
+      <description>스페인 테네리페 5박7일 정리. 쉥겐 90일, TITSA 40번 €3.70, 테이데 케이블카 €43·정상 허가 €15, 시암·로로 파르케 €44(트윈 €78), 12월 22.8℃, 2인 경비 527만 원까지 계산했습니다.</description>
+      <category>유럽·장거리</category>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>중국 구이린·양숴·룽지 4박5일 — 리강 유람선 215위안·룽지 80위안</title>
+      <link>https://trippick.pages.dev/guides/guilin-yangshuo-longji-3n4d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/guilin-yangshuo-longji-3n4d-guide</guid>
+      <description>중국 구이린·양숴·룽지 4박5일 정리. 2028-12-31까지 무비자 30일, 리강 3성 유람선 215위안, 위룽강 뗏목 320위안, 룽지 80위안·케이블카 100위안, 은자암 65위안, 2인 경비 200만 원까지 계산했습니다.</description>
+      <category>중국</category>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>캐나다 토론토·나이아가라 4박5일 — CN 타워 CA$47·GO 2일 CA$40</title>
+      <link>https://trippick.pages.dev/guides/toronto-niagara-falls-4n5d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/toronto-niagara-falls-4n5d-guide</guid>
+      <description>캐나다 토론토·나이아가라 4박5일 정리. eTA CA$7, UP Express CA$9.25, CN 타워 CA$47·CityPASS CA$134.96, GO+WEGO 2일 CA$40, Wonder Pass CA$70, 2인 경비 609만 원까지 계산했습니다.</description>
+      <category>미주</category>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>모리셔스 5박7일 — 무비자 90일·샴아렐 800루피·르몬 해변</title>
+      <link>https://trippick.pages.dev/guides/mauritius-port-louis-le-morne-5n7d-guide</link>
+      <guid isPermaLink="true">https://trippick.pages.dev/guides/mauritius-port-louis-le-morne-5n7d-guide</guid>
+      <description>모리셔스 5박7일 정리. 무비자 90일, 공항 택시 2,500~3,500루피, 샴아렐 800루피, 카젤라 1,600루피, 일레오세르프 1,350~1,950루피, 12월 30℃, 2인 경비 547만 원까지 계산했습니다.</description>
+      <category>일정·경비</category>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>아제르바이잔 바쿠 3박4일 — 처녀의 탑 19 AZN·H1 1.30 AZN</title>
       <link>https://trippick.pages.dev/guides/azerbaijan-baku-3n4d-guide</link>
@@ -366,46 +406,6 @@
       <description>마요르카 3박4일 정리. 소예르 열차 23·30유로·트램 10·콤보 40, 11/23~2/1 열차 운휴와 204번 30분 간격, TIB·EMT 무료 카드 조건, 대성당 10유로·공항 A1 5유로·숙소 지역까지 2026-12 확인.</description>
       <category>유럽·장거리</category>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>코사무이 3박4일 — 앙통 12/16 재개</title>
-      <link>https://trippick.pages.dev/guides/koh-samui-ang-thong-3n4d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/koh-samui-ang-thong-3n4d-guide</guid>
-      <description>코사무이·앙통 3박4일 정리. 앙통 11/1~12/15 폐쇄·12/16 재개, 입장료 300바트, 투어 1,800~3,000바트, BKK 직항 3,000~5,500바트, 페리 230~450바트, 숙소 지역 비교까지 확인.</description>
-      <category>동남아</category>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>케언즈 3박4일 — 리프 275달러·쿠란다 145.50</title>
-      <link>https://trippick.pages.dev/guides/cairns-great-barrier-reef-kuranda-3n4d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/cairns-great-barrier-reef-kuranda-3n4d-guide</guid>
-      <description>케언즈 3박4일 정리. 리프 투어 275~338달러·EMC 8.50달러, 쿠란다 콤보 145.50·스카이레일 왕복 111달러, 연료할증 10·이송 45, 12월 스팅어 시즌과 리프 취소 대안 일정까지 2026 공식 요금표 확인.</description>
-      <category>유럽·장거리</category>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>조지아 4박5일 — 무비자 365일·마슈르카 20라리</title>
-      <link>https://trippick.pages.dev/guides/georgia-tbilisi-kazbegi-4n5d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/georgia-tbilisi-kazbegi-4n5d-guide</guid>
-      <description>조지아 4박5일 정리. 무비자 365일·여행자보험 3만 라리 의무, 공항 337번 1라리, 메트로 1라리, 카즈베기 마슈르카 20라리·시각표, 게르게티 왕복차 50~70라리, 2인 58만 원~까지 2026-12 확인.</description>
-      <category>유럽·장거리</category>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>도쿄 해리포터 스튜디오 — 6,600엔 예매</title>
-      <link>https://trippick.pages.dev/guides/tokyo-harry-potter-studio-booking-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/tokyo-harry-potter-studio-booking-guide</guid>
-      <description>도쿄 해리포터 스튜디오 예매 정리. 성인 6,600~7,300엔·12월 날짜별 가격, 도시마엔역 도보 2분, 관람 4시간, 버터비어 1,280·디지털 가이드 1,480, 변경 1,500엔까지 2026-12-14 확인.</description>
-      <category>일본</category>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>시즈오카·후지산 2박3일 — 패스 6,500엔</title>
-      <link>https://trippick.pages.dev/guides/shizuoka-fuji-view-2n3d-guide</link>
-      <guid isPermaLink="true">https://trippick.pages.dev/guides/shizuoka-fuji-view-2n3d-guide</guid>
-      <description>시즈오카·후지산 2박3일 정리. 공항버스 1,200엔·50분, 주유패스 미니 6,500엔(연속 3일), 로프웨이 1,250엔·12월 1~21일 운휴, 세계유산센터 500엔, 미호노마쓰바라 무료까지 2026-12-14 공식 확인.</description>
-      <category>일본</category>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>

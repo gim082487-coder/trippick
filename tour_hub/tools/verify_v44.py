@@ -5,7 +5,7 @@
 뒤에 실행한다.
 
 검사 항목
- 1. 가이드 222편(v45 이후 3편 추가) · v44 신규 3편 본문/이미지/FAQ
+ 1. 가이드 227편(v45 이후 3편 추가) · v44 신규 3편 본문/이미지/FAQ
  2. /sos 산출물 — 10개국 탭·패널, tel: 링크(공통 2 + 국가별), 현지어 카드 60개, 화면 FAQ 5문항
  3. /sos 진입점 — 헤더 도구 드롭다운·모바일 SOS 버튼·푸터·위기상황 가이드 2편
  4. sitemap 131 URL · search_index 도구(page) 1건 · GSC action.md 131개·/sos
@@ -40,7 +40,7 @@ def load(name):
 
 # ---------------------------------------------------------------- 1. 가이드
 guides = load("guides.json")["guides"]
-check(len(guides) == 504, f"가이드 {len(guides)}편 (기대 504)")
+check(len(guides) == 509, f"가이드 {len(guides)}편 (기대 509)")
 by = {g["slug"]: g for g in guides}
 for slug in NEW:
     g = by.get(slug)
@@ -109,7 +109,7 @@ for slug in NEW[:2]:
 
 # ---------------------------------------------------------------- 4. sitemap·색인·action
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 558, f"sitemap {len(locs)} URL (기대 558, 중복 0)")
+check(len(locs) == 563, f"sitemap {len(locs)} URL (기대 563, 중복 0)")
 check("https://trippick.pages.dev/sos" in locs, "sitemap 에 /sos 없음")
 idx = json.loads(read(OUT / "search_index.json"))
 items = idx.get("items") or []

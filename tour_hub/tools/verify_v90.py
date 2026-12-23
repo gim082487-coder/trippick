@@ -135,14 +135,14 @@ tours = {t["id"]: t for t in load("tours.json")["tours"]}
 ess = {e["id"] for e in load("essentials.json")["products"]}
 
 print("[1] 규모")
-check(len(guides) == 504, f"가이드 {len(guides)}편 (기대 504)")
+check(len(guides) == 509, f"가이드 {len(guides)}편 (기대 509)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 558 and len(set(locs)) == 558, f"sitemap {len(locs)} URL (기대 558, 중복 0)")
+check(len(locs) == 563 and len(set(locs)) == 563, f"sitemap {len(locs)} URL (기대 563, 중복 0)")
 check(len(tours) == 179, f"제휴 투어 {len(tours)}건 유지 (기대 184)")
 check(len(ess) == 65, f"필수품 {len(ess)}건 유지 (기대 65)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 505, "sitemap-guides 505")
-check(len(list(OUT.rglob("*.html"))) == 561, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 561)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 510, "sitemap-guides 510")
+check(len(list(OUT.rglob("*.html"))) == 566, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 566)")
 
 print("[2] 신규 30편 — 본문·표·FAQ·제휴")
 for slug in NEW:
@@ -212,8 +212,8 @@ missing = [s for s in NEW if f"{SITE}/guides/{s}" not in locs]
 check(not missing, f"사이트맵 누락 {len(missing)}편 {missing[:3]}")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
 home = read(OUT / "index.html")
-check("504편" in gi, "/guides/ 364편 표기")
-check("504편" in home, "홈 306편 표기")
+check("509편" in gi, "/guides/ 364편 표기")
+check("509편" in home, "홈 306편 표기")
 size = (OUT / "index.html").stat().st_size
 check(size <= 993280, f"홈 index.html {size:,}B (970KB 이하)")
 

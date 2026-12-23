@@ -11,7 +11,7 @@
  3. 교토 맛집 5곳 — 가격·영업시간·지도 검색 링크·평점 표기
  4. /prep — 7묶음 144편 중복 0 · 내비·푸터·/guides 배너·사이트맵
  5. 신규 가이드 10편 — 본문 4,000자+ · 표 12+ · FAQ 5 · 이미지·OG·웹픽 · 허브 연결
- 6. UX — 홈/가이드 504편 표기 · 2026년 12월 기준 · 가이드 요약·목차 · 찜 견적 스크립트
+ 6. UX — 홈/가이드 509편 표기 · 2026년 12월 기준 · 가이드 요약·목차 · 찜 견적 스크립트
  7. SEO 전수 — tools/v94_audit.py 통과
 """
 from __future__ import annotations
@@ -74,17 +74,17 @@ hby = {h["slug"]: h for h in hubs}
 rest = load("restaurants.json")
 
 print("[1] 규모")
-check(len(guides) == 504, f"가이드 {len(guides)}편 (기대 504)")
+check(len(guides) == 509, f"가이드 {len(guides)}편 (기대 509)")
 check(len(hubs) == 36, f"도시 허브 {len(hubs)}곳 (기대 36)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 558 and len(set(locs)) == 558, f"sitemap {len(locs)} URL (기대 558, 중복 0)")
+check(len(locs) == 563 and len(set(locs)) == 563, f"sitemap {len(locs)} URL (기대 563, 중복 0)")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 36, "sitemap-hubs 36")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 505, "sitemap-guides 505")
-check(len(list(OUT.rglob("*.html"))) == 561, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 561)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 510, "sitemap-guides 510")
+check(len(list(OUT.rglob("*.html"))) == 566, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 566)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 from collections import Counter as _C
 _c = _C(x["k"] for x in idx)
-check(len(idx) == 719 and _c["가이드"] == 504 and _c["도시"] == 36,
+check(len(idx) == 724 and _c["가이드"] == 509 and _c["도시"] == 36,
       f"검색 색인 {len(idx)}건 (가이드 {_c['가이드']}·도시 {_c['도시']}·투어 {_c['투어']})")
 
 print("[2] 새 허브 — /switzerland · /amsterdam")
@@ -167,11 +167,11 @@ for slug in NEW_GUIDES:
         check(slug in (hby.get(hub, {}).get("guides") or []), f"{slug} → /{hub} 허브 목록")
 
 print("[6] UX 최신화")
-check("가이드 504편" in home, "홈 가이드 504편 표기")
+check("가이드 509편" in home, "홈 가이드 509편 표기")
 check("2026년 12월 기준" in home, "홈 2026년 12월 기준")
 check("2026년 11월 기준" not in home, "홈 11월 기준 잔존 0")
 gi = read(OUT / "guides" / "index.html")
-check("504편" in gi and "2026년 12월 기준" in gi, "/guides/ 364편·12월 기준")
+check("509편" in gi and "2026년 12월 기준" in gi, "/guides/ 364편·12월 기준")
 check('class="intent"' in home and home.count('class="intent-row"') == 4, "홈 의도별 진입 4줄")
 check("출발 전 준비 허브" in home, "홈 의도 칩에 준비 허브")
 check((OUT / "assets" / "tp-v43.js").is_file() and "견적 요약 복사" in read(OUT / "assets" / "tp-v43.js"),

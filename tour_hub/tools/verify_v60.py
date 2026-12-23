@@ -3,7 +3,7 @@
 
     python3 tools/verify_v60.py
 
-1. 가이드 222편 · 허브 32곳 · 찐숙소 182곳 · sitemap 180 URL · lastmod 가이드별 갱신일
+1. 가이드 227편 · 허브 32곳 · 찐숙소 182곳 · sitemap 180 URL · lastmod 가이드별 갱신일
 2. 신규 10편 — 본문 3,000자 이상, 표 5개 이상, FAQ 5문항·FAQPage, 제휴 3건 이상,
    히어로 1200×800·OG 1200×630·WebP 480/720/960, guide_extra·photo_credits
 3. 신규 10편 ↔ 기존 가이드 양방향 related, 제목 유사도 0.43 이하
@@ -68,13 +68,13 @@ def main() -> None:
     gspec = load("guides.json")
     guides = gspec["guides"]
     by = {g["slug"]: g for g in guides}
-    check(len(guides) == 504, f"가이드 {len(guides)}편 (기대 504)")
+    check(len(guides) == 509, f"가이드 {len(guides)}편 (기대 509)")
 
     hubs = {c["slug"]: c for c in load("city_hubs.json")["cities"]}
     check(len(hubs) == 36, f"도시 허브 {len(hubs)}곳 (기대 32)")
 
     stays = load("stays.json")
-    check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 504)")
+    check(len(stays["hotels"]) == 226, f"찐숙소 {len(stays['hotels'])}곳 (기대 509)")
 
     extra = load("guide_extra.json")["guides"]
     credits = load("photo_credits.json")["photos"]
@@ -164,7 +164,7 @@ def main() -> None:
     sm = read(OUT / "sitemap.xml")
     locs = re.findall(r"<loc>([^<]+)</loc>", sm)
     lastmods = set(re.findall(r"<lastmod>([^<]+)</lastmod>", sm))
-    check(len(locs) == 558, f"sitemap {len(locs)} URL (기대 558, 중복 0)")
+    check(len(locs) == 563, f"sitemap {len(locs)} URL (기대 563, 중복 0)")
     _today = __import__("datetime").datetime.now(__import__("zoneinfo").ZoneInfo("Asia/Seoul")).date().isoformat()
     _bad = [d for d in lastmods if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) or d > _today]
     _gdates = {g["updated"] for g in json.loads((DATA / "guides.json").read_text(encoding="utf-8"))["guides"]}

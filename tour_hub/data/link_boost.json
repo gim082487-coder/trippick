@@ -1,6 +1,6 @@
 {
- "note": "v123: 신규 5편(아제르바이잔 바쿠·아르메니아 예레반·콜롬비아 보고타·카르타헤나·세이셸 마헤·프라슬랭·라디그·브라질 리우·이과수)과 미색인 보강 가이드를 색인된 인기 페이지의 '이 주제 더 보기' 카드에서 이어 주는 내부 링크 목록. 키는 색인된 페이지의 슬러그, 값은 끌어올릴 글 슬러그(최대 4개 표시). v122 목록(110개)은 유지하고 v123에서 신규·보강용 15개를 새 소스로 추가·2개에 1개씩 보탬.",
- "basis": "2026-12-22 갱신: 기존 110개 소스는 그대로 두고(비어 있던 우즈베키스탄·타이베이 예류에 1개씩 추가), 주제가 맞는 15개를 새 소스로 추가 (총 124개). 신규 5편은 각각 5~7개 소스, 미색인 보강 7편은 4~5개 이상 소스에서 카드로 연결.",
+ "note": "v124: 신규 5편(이탈리아 나폴리·아말피·카프리, 스페인 테네리페, 중국 구이린·양숴·룽지, 캐나다 토론토·나이아가라, 모리셔스)과 관련 가이드를 색인된 인기 페이지의 '이 주제 더 보기' 카드에서 이어 주는 내부 링크 목록. 키는 색인된 페이지의 슬러그, 값은 끌어올릴 글 슬러그(최대 4개 표시). v123 목록(124개)은 유지하고 v124에서 15개를 새 소스로 추가·비어 있던 스페인 허브 1개에 1개 보탬(총 139개).",
+ "basis": "2026-12-23 갱신: 기존 124개 소스는 그대로 두고(spain-barcelona-madrid 3→4 카드 1개 보탬), 주제가 맞는 15개를 새 소스로 추가(총 139개). 신규 5편은 각각 4개 이상 소스에서 카드로 연결.",
  "pages": {
   "osaka-hankyu-hanshin-pass-vs-icoca-guide": [
    "kansai-airport-osaka-kyoto-transfer",
@@ -68,7 +68,8 @@
   "spain-barcelona-madrid": [
    "barcelona-gaudi-montserrat-3n4d-guide",
    "spain-andalusia-seville-granada",
-   "madeira-funchal-pico-arieiro-4n5d-guide"
+   "madeira-funchal-pico-arieiro-4n5d-guide",
+   "tenerife-costa-adeje-teide-5n7d-guide"
   ],
   "spain-portugal-9-vs-11": [
    "spain-andalusia-seville-granada",
@@ -713,6 +714,96 @@
    "fukuoka-2n3d-budget-course-guide",
    "fukuoka-hakata-tenjin-shopping-taxfree-guide",
    "fukuoka-dazaifu-yanagawa-nishitetsu-pass-guide"
+  ],
+  "rome-south-italy-daytrip-guide": [
+   "naples-amalfi-positano-capri-4n5d-guide",
+   "italy-rome-florence-venice",
+   "rome-vatican-colosseum-booking-guide",
+   "roma-pass-vs-omnia-card-colosseum-vatican-guide"
+  ],
+  "italy-travel-tips-zlt-pickpocket-guide": [
+   "naples-amalfi-positano-capri-4n5d-guide",
+   "italy-rome-florence-venice",
+   "italy-florence-uffizi-duomo-ticket-guide",
+   "venice-dolomites-northern-italy-course"
+  ],
+  "italy-florence-uffizi-duomo-ticket-guide": [
+   "naples-amalfi-positano-capri-4n5d-guide",
+   "rome-vatican-colosseum-booking-guide",
+   "italy-travel-tips-zlt-pickpocket-guide",
+   "rome-trevi-pantheon-spanish-steps-guide"
+  ],
+  "europe-switzerland-italy-rail-luggage-guide": [
+   "naples-amalfi-positano-capri-4n5d-guide",
+   "switzerland-jungfrau-zermatt-pass",
+   "italy-rome-florence-venice",
+   "venice-dolomites-northern-italy-course"
+  ],
+  "barcelona-gaudi-montserrat-3n4d-guide": [
+   "tenerife-costa-adeje-teide-5n7d-guide",
+   "spain-barcelona-madrid",
+   "spain-andalusia-seville-granada",
+   "madrid-toledo-segovia-3n4d-course"
+  ],
+  "spain-andalusia-seville-granada": [
+   "tenerife-costa-adeje-teide-5n7d-guide",
+   "spain-barcelona-madrid",
+   "barcelona-gaudi-montserrat-3n4d-guide",
+   "spain-travel-tips-siesta-dining-guide"
+  ],
+  "xiamen-gulangyu-2n3d-guide": [
+   "guilin-yangshuo-longji-3n4d-guide",
+   "hangzhou-2n3d-westlake-highspeed-rail-guide",
+   "china-visa-free-alipay-wechat-pay-guide",
+   "beijing-3n4d-course"
+  ],
+  "hangzhou-2n3d-westlake-highspeed-rail-guide": [
+   "guilin-yangshuo-longji-3n4d-guide",
+   "xiamen-gulangyu-2n3d-guide",
+   "beijing-3n4d-course",
+   "chengdu-3n4d-course-guide"
+  ],
+  "beijing-3n4d-course": [
+   "guilin-yangshuo-longji-3n4d-guide",
+   "xiamen-gulangyu-2n3d-guide",
+   "hangzhou-2n3d-westlake-highspeed-rail-guide",
+   "chengdu-3n4d-course-guide"
+  ],
+  "quebec-montreal-old-quebec-4n5d-guide": [
+   "toronto-niagara-falls-4n5d-guide",
+   "new-york-4n5d-course-budget",
+   "canada-eta-application-guide",
+   "vancouver-victoria-4n5d-course-guide"
+  ],
+  "newyork-usa-travel-tips-tipping-guide": [
+   "toronto-niagara-falls-4n5d-guide",
+   "new-york-4n5d-course-budget",
+   "us-esta-application-guide",
+   "canada-eta-application-guide"
+  ],
+  "flight-cheap-booking-baggage": [
+   "guilin-yangshuo-longji-3n4d-guide",
+   "toronto-niagara-falls-4n5d-guide",
+   "mauritius-port-louis-le-morne-5n7d-guide",
+   "tenerife-costa-adeje-teide-5n7d-guide"
+  ],
+  "flight-delay-card-lost-emergency": [
+   "toronto-niagara-falls-4n5d-guide",
+   "mauritius-port-louis-le-morne-5n7d-guide",
+   "travel-insurance-guide",
+   "travel-card-fees-comparison"
+  ],
+  "seychelles-mahe-praslin-ladigue-5n7d-guide": [
+   "mauritius-port-louis-le-morne-5n7d-guide",
+   "maldives-resort-transfer-budget",
+   "honeymoon-destinations-budget-guide",
+   "cape-town-south-africa-5n7d-table-mountain-guide"
+  ],
+  "travel-card-packing-guide": [
+   "mauritius-port-louis-le-morne-5n7d-guide",
+   "travel-card-fees-comparison",
+   "travel-insurance-guide",
+   "esim-roaming-insurance-guide"
   ]
  }
 }

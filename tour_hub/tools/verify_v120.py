@@ -6,7 +6,7 @@
     python3 tools/verify_v120.py
 
 검사 항목
- 1. 규모 — 가이드 489 · 허브 36 · 사이트맵 542 · sitemap-guides 505 · HTML 545 · 검색 색인 703 · /prep 205
+ 1. 규모 — 가이드 489 · 허브 36 · 사이트맵 542 · sitemap-guides 510 · HTML 545 · 검색 색인 703 · /prep 205
  2. 신규 5편 — 본문 4,000자+ · 표 9+ · FAQ 5 · related 6(양방향 5+) · 히어로/OG/WebP · 제휴 8~10 · 사진 크레딧
  3. 수치 스팟체크 — 우유니(무비자·186볼리비아노·239달러) / 샤먼(35위안·90위안·샹안) /
     부탄(SDF 100달러·40달러·1,000눌트룸) / 보라보라(18,946 XPF·925달러·16.595%) / 탄자니아(82.60·44달러·295달러)
@@ -70,17 +70,17 @@ by = {g["slug"]: g for g in guides}
 hubs = load("city_hubs.json")["cities"]
 
 print("[1] 규모")
-check(len(guides) == 504, f"가이드 {len(guides)}편 (기대 504)")
+check(len(guides) == 509, f"가이드 {len(guides)}편 (기대 509)")
 check(len(hubs) == 36, f"도시 허브 {len(hubs)}곳 (기대 36)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 558 and len(set(locs)) == 558, f"sitemap {len(locs)} URL (기대 558, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 505, "sitemap-guides 505")
-check(len(list(OUT.rglob("*.html"))) == 561, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 561)")
+check(len(locs) == 563 and len(set(locs)) == 563, f"sitemap {len(locs)} URL (기대 563, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 510, "sitemap-guides 510")
+check(len(list(OUT.rglob("*.html"))) == 566, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 566)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 719 and c["가이드"] == 504 and c["도시"] == 36,
+check(len(idx) == 724 and c["가이드"] == 509 and c["도시"] == 36,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
-check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 222, "/prep 205편")
+check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 227, "/prep 205편")
 
 print("[2] 신규 5편")
 credits = load("photo_credits.json").get("photos") or {}
@@ -194,7 +194,7 @@ print("[7] 전편 감사")
 weak = [g["slug"] for g in guides if len(g.get("related") or []) < 6]
 check(not weak, f"related 6편 미만 {len(weak)}편")
 home = read(OUT / "index.html")
-check("504편" in home, "홈 489편 표기")
+check("509편" in home, "홈 489편 표기")
 check("ca-pub" in home, "홈 애드센스 슬롯")
 check(len([1 for k in credits if k.startswith("v120/")]) == 5, "사진 크레딧 v120 5건")
 for slug in NEW:
