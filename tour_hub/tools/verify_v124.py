@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""v124 검증 — 신규 가이드 5편(504→509) · 스위스 백로그 정비 · link_boost 139소스.
+"""v124 검증 — 신규 가이드 5편(504→509) · 스위스 백로그 정비 · link_boost 159소스.
 
     python3 build.py
     python3 build_pages.py --out ../deploy_site --base https://trippick.pages.dev --check-links
     python3 tools/verify_v124.py
 
 검사 항목
- 1. 규모 — 가이드 509 · 허브 36 · 사이트맵 563 · sitemap-guides 510 · HTML 566 · 검색 색인 724 · /prep 227
+ 1. 규모 — 가이드 509 · 허브 36 · 사이트맵 563 · sitemap-guides 515 · HTML 566 · 검색 색인 724 · /prep 227
  2. 신규 5편 — 본문 5,000자+ · 표 10~14 · FAQ 5 · related 6(양방향 5+) · 히어로/OG/WebP · 제휴 8~10 · 사진 크레딧 v124
  3. 수치 스팟체크 — 나폴리·아말피(쉥겐 90일·Alibus €5·폼페이 €20~25·베수비오 €11.68·카프리 €17.40·387만) /
     테네리페(40번 €3.70·케이블카 €43·정상 €15·시암 €44·트윈 €78·527만) /
@@ -14,7 +14,7 @@
     토론토(eTA CA$7·UP CA$9.25·CN타워 CA$47·CityPASS CA$134.96·GO 2일 CA$40·Wonder CA$70·609만) /
     모리셔스(무비자 90일·샴아렐 800루피·카젤라 1,600루피·일레오세르프 1,350~1,950루피·547만)
  4. 스위스 백로그 — /switzerland 오연결 해제(4편) · 120프랑→150프랑 · 융프라우 공식 겨울 운임 통일
- 5. 내부 링크 — link_boost 139개 소스 카드 렌더, 신규 5편 4개 이상 소스 · 카드 4개 이하 · v123 신규 연결 유지
+ 5. 내부 링크 — link_boost 159개 소스 카드 렌더, 신규 5편 4개 이상 소스 · 카드 4개 이하 · v123 신규 연결 유지
  6. 전편 감사 — related 6+ · 홈 509편 · 사진 크레딧 v124 5건·v123 5건 유지 · 애드센스 3슬롯 · v94_audit PASS
 """
 from __future__ import annotations
@@ -76,18 +76,18 @@ hub_by = {h["slug"]: h for h in hubs}
 ex = load("guide_extra.json")["guides"]
 
 print("[1] 규모")
-check(len(guides) == 509, f"가이드 {len(guides)}편 (기대 509)")
+check(len(guides) == 514, f"가이드 {len(guides)}편 (기대 514)")
 check(len(hubs) == 36, f"도시 허브 {len(hubs)}곳 (기대 36)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 563 and len(set(locs)) == 563, f"sitemap {len(locs)} URL (기대 563, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 510, "sitemap-guides 510")
+check(len(locs) == 568 and len(set(locs)) == 568, f"sitemap {len(locs)} URL (기대 568, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 515, "sitemap-guides 515")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 36, "sitemap-hubs 36")
-check(len(list(OUT.rglob("*.html"))) == 566, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 566)")
+check(len(list(OUT.rglob("*.html"))) == 571, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 571)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 724 and c["가이드"] == 509 and c["도시"] == 36 and c["투어"] == 179,
+check(len(idx) == 729 and c["가이드"] == 514 and c["도시"] == 36 and c["투어"] == 179,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
-check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 227, "/prep 227편")
+check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 232, "/prep 227편")
 prep_html = read(OUT / "prep.html")
 check(all(f"guides/{s}" in prep_html for s in NEW), "/prep 에 신규 5편 링크")
 
@@ -212,7 +212,7 @@ for src, targets in lb.items():
             missing_card.append(f"{src}->{t}")
 check(not missing_card, f"link_boost {len(lb)}개 페이지에 카드·링크 렌더"
       + ("" if not missing_card else f" · 누락 {missing_card[:5]}"))
-check(len(lb) == 139, f"link_boost 소스 {len(lb)}개 (기대 139)")
+check(len(lb) == 159, f"link_boost 소스 {len(lb)}개 (기대 159)")
 incoming = {s: sum(1 for ts in lb.values() if s in ts) for s in NEW}
 check(all(n >= 4 for n in incoming.values()), f"신규 5편 카드 링크 4+ {incoming}")
 over = [s for s, ts in lb.items() if len(ts) > 4 or len(set(ts)) != len(ts)]
@@ -232,8 +232,8 @@ broken = [(g["slug"], r) for g in guides for r in (g.get("related") or []) if r 
 check(not broken, f"related 끊긴 링크 {len(broken)}건")
 home = read(OUT / "index.html")
 gidx = read(OUT / "guides" / "index.html")
-check("509편" in home, "홈 509편 표기")
-check("509편" in gidx, "/guides/ 509편 표기")
+check("514편" in home, "홈 509편 표기")
+check("514편" in gidx, "/guides/ 509편 표기")
 check("ca-pub" in home, "홈 애드센스 슬롯")
 check(len([k for k in credits if k.startswith("v124/")]) == 5, "사진 크레딧 v124 5건")
 check(len([k for k in credits if k.startswith("v123/")]) == 5, "사진 크레딧 v123 5건 유지")

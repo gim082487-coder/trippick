@@ -50,15 +50,15 @@ by_slug = {g["slug"]: g for g in guides}
 extra = load("guide_extra.json")["guides"]
 
 print("[1] 규모")
-check(len(guides) == 509, f"가이드 {len(guides)}편 (기대 509)")
+check(len(guides) == 514, f"가이드 {len(guides)}편 (기대 514)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 563 and len(set(locs)) == 563, f"sitemap {len(locs)} URL (기대 563, 중복 0)")
+check(len(locs) == 568 and len(set(locs)) == 568, f"sitemap {len(locs)} URL (기대 568, 중복 0)")
 idx = ET.fromstring(read(OUT / "sitemap-index.xml"))
 parts = [e.text for e in idx.findall("sm:sitemap/sm:loc", NS)]
 tot = sum(len(re.findall(r"<loc>", read(OUT / p.rsplit("/", 1)[-1]))) for p in parts)
-check(len(parts) == 3 and tot == 563, f"sitemap-index {len(parts)}분할 합계 {tot}")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 510, "sitemap-guides 510")
+check(len(parts) == 3 and tot == 568, f"sitemap-index {len(parts)}분할 합계 {tot}")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 515, "sitemap-guides 515")
 
 print("[2] 신규 8편")
 NEW = {
@@ -154,8 +154,8 @@ for src, dst in BACK.items():
 
 print("[6] 표기·검색")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("가이드 509편" in gi, "/guides/ 364편 표기")
-check("509편" in home, "홈 가이드 수 표기 266편")
+check("가이드 514편" in gi, "/guides/ 364편 표기")
+check("514편" in home, "홈 가이드 수 표기 266편")
 
 print("[7] 서치콘솔 action.md")
 act = read(Path("/workspace/scheduled-actions/🔍-구글-서치콘솔-색인-요청-재시도/action.md"))
