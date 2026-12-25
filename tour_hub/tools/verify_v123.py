@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""v123 검증 — 신규 가이드 5편(499→504, 500편 돌파) · /amsterdam 허브 오연결 수정 · link_boost 159소스.
+"""v123 검증 — 신규 가이드 5편(499→504, 500편 돌파) · /amsterdam 허브 오연결 수정 · link_boost 197소스.
 
     python3 build.py
     python3 build_pages.py --out ../deploy_site --base https://trippick.pages.dev --check-links
     python3 tools/verify_v123.py
 
 검사 항목
- 1. 규모 — 가이드 504 · 허브 36 · 사이트맵 558 · sitemap-guides 515 · HTML 561 · 검색 색인 719 · /prep 222
+ 1. 규모 — 가이드 504 · 허브 36 · 사이트맵 558 · sitemap-guides 520 · HTML 561 · 검색 색인 719 · /prep 222
  2. 신규 5편 — 본문 5,000자+ · 표 10~14 · FAQ 5 · related 6(양방향 5+) · 히어로/OG/WebP · 제휴 8~10 · 사진 크레딧 v123
  3. 수치 스팟체크 — 바쿠(무비자 3회·30일·1.30 AZN·19 AZN·24 AZN·25 AZN·35 AZN·280만) /
     예레반(180일·500드람·1,500드람·5,500드람·351만) /
@@ -14,7 +14,7 @@
     세이셸(€12.06·€56·€68·€15·450루피·150루피·578만) /
     브라질(R$139·R$210·134헤알·60,000페소·R$7.90·R$5.00·606만)
  4. /amsterdam 허브 오연결 수정 — 허브 guides 2편(폴란드·헬싱키 제거) · 두 가이드 toolHub/hub null · 렌더 페이지 확인
- 5. 내부 링크 — link_boost 159개 소스 카드 렌더, 신규 5편 4개 이상 소스 · 미색인 보강 7편 4개 이상 소스
+ 5. 내부 링크 — link_boost 197개 소스 카드 렌더, 신규 5편 4개 이상 소스 · 미색인 보강 7편 4개 이상 소스
  6. 전편 감사 — related 6+ · 홈 504편 · 사진 크레딧 v123 5건 · 애드센스 3슬롯 · v94_audit PASS
 """
 from __future__ import annotations
@@ -85,18 +85,18 @@ hubs = load("city_hubs.json")["cities"]
 hub_by = {h["slug"]: h for h in hubs}
 
 print("[1] 규모")
-check(len(guides) == 514, f"가이드 {len(guides)}편 (기대 514 · 500 돌파)")
+check(len(guides) == 519, f"가이드 {len(guides)}편 (기대 519 · 500 돌파)")
 check(len(hubs) == 36, f"도시 허브 {len(hubs)}곳 (기대 36)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 568 and len(set(locs)) == 568, f"sitemap {len(locs)} URL (기대 568, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 515, "sitemap-guides 515")
+check(len(locs) == 573 and len(set(locs)) == 573, f"sitemap {len(locs)} URL (기대 573, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 520, "sitemap-guides 520")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 36, "sitemap-hubs 36")
-check(len(list(OUT.rglob("*.html"))) == 571, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 571)")
+check(len(list(OUT.rglob("*.html"))) == 576, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 576)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 729 and c["가이드"] == 514 and c["도시"] == 36 and c["투어"] == 179,
+check(len(idx) == 734 and c["가이드"] == 519 and c["도시"] == 36 and c["투어"] == 179,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
-check(len(re.findall(r'class=\"prep-item\"', read(OUT / "prep.html"))) == 232, "/prep 222편")
+check(len(re.findall(r'class=\"prep-item\"', read(OUT / "prep.html"))) == 237, "/prep 222편")
 
 print("[2] 신규 5편")
 credits = load("photo_credits.json").get("photos") or {}
@@ -209,7 +209,7 @@ for src, targets in lb.items():
             missing_card.append(f"{src}->{t}")
 check(not missing_card, f"link_boost {len(lb)}개 페이지에 카드·링크 렌더"
       + ("" if not missing_card else f" · 누락 {missing_card[:5]}"))
-check(len(lb) == 159, f"link_boost 소스 {len(lb)}개 (기대 159)")
+check(len(lb) == 197, f"link_boost 소스 {len(lb)}개 (기대 197)")
 incoming = {s: sum(1 for ts in lb.values() if s in ts) for s in NEW}
 check(all(n >= 4 for n in incoming.values()), f"신규 5편 카드 링크 4+ {incoming}")
 incoming2 = {s: sum(1 for ts in lb.values() if s in ts) for s in UNINDEXED_BOOST}
@@ -233,7 +233,7 @@ check(not weak, f"related 6편 미만 {len(weak)}편")
 broken = [(g["slug"], r) for g in guides for r in (g.get("related") or []) if r not in by]
 check(not broken, f"related 끊긴 링크 {len(broken)}건")
 home = read(OUT / "index.html")
-check("514편" in home, "홈 504편 표기")
+check("519편" in home, "홈 504편 표기")
 check("ca-pub" in home, "홈 애드센스 슬롯")
 check(len([k for k in credits if k.startswith("v123/")]) == 5, "사진 크레딧 v123 5건")
 for slug in NEW:

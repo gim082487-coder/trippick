@@ -6,7 +6,7 @@
     python3 tools/verify_v114.py
 
 검사 항목
- 1. 규모 — 가이드 459 · 허브 36 · 사이트맵 512 · sitemap-guides 515 · HTML 515 · 검색 색인 673 · /prep 180
+ 1. 규모 — 가이드 459 · 허브 36 · 사이트맵 512 · sitemap-guides 520 · HTML 515 · 검색 색인 673 · /prep 180
  2. 신규 5편 — 본문 4,000자+ · 표 9+ · FAQ 5 · related 6(양방향 5+) · 히어로/OG/WebP · 제휴 8~12 · 사진 크레딧
  3. 수치 스팟체크 — 도쿄 6,600·7,300·1,280·1,480 / 시즈오카 1,200·6,500·1,250 /
     할슈타트 12.80·4.00·49.00 / 아오모리 1,570·2,500·1,500 / 사그라다 26·36·40
@@ -66,17 +66,17 @@ by = {g["slug"]: g for g in guides}
 hubs = load("city_hubs.json")["cities"]
 
 print("[1] 규모")
-check(len(guides) == 514, f"가이드 {len(guides)}편 (기대 514)")
+check(len(guides) == 519, f"가이드 {len(guides)}편 (기대 519)")
 check(len(hubs) == 36, f"도시 허브 {len(hubs)}곳 (기대 36)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 568 and len(set(locs)) == 568, f"sitemap {len(locs)} URL (기대 568, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 515, "sitemap-guides 515")
-check(len(list(OUT.rglob("*.html"))) == 571, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 571)")
+check(len(locs) == 573 and len(set(locs)) == 573, f"sitemap {len(locs)} URL (기대 573, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 520, "sitemap-guides 520")
+check(len(list(OUT.rglob("*.html"))) == 576, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 576)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 729 and c["가이드"] == 514 and c["도시"] == 36,
+check(len(idx) == 734 and c["가이드"] == 519 and c["도시"] == 36,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
-check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 232, "/prep 180편")
+check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 237, "/prep 180편")
 
 print("[2] 신규 5편")
 credits = load("photo_credits.json").get("photos") or {}
@@ -206,8 +206,8 @@ for g in guides:
     if any(f"guides/{s}" in page or f'href="{s}' in page for s in NEW):
         backlink_sources += 1
 check(backlink_sources >= 30, f"기존 가이드 → 신규 5편 역링크 {backlink_sources}편 (기대 30+)")
-check("가이드 514편" in home, "홈 가이드 514편 표기")
-check("514편" in read(OUT / "guides" / "index.html"), "/guides/ 459편 표기")
+check("가이드 519편" in home, "홈 가이드 519편 표기")
+check("519편" in read(OUT / "guides" / "index.html"), "/guides/ 459편 표기")
 titles = [g["seoTitle"] for g in guides]
 check(len(set(titles)) == len(titles), "가이드 제목 중복 0")
 check(all(len(by[s]["seoTitle"]) >= 30 for s in NEW), "신규 5편 제목 30자 이상")
