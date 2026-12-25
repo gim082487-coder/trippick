@@ -1,3 +1,60 @@
+## v126 — 2026-12-25 · 신규 가이드 5편(514 → **519편**) · 사이트맵 573 URL · 중국 하이난 싼야·스페인 발렌시아·미국 마이애미·키웨스트·피지 나디·데나라우·야사와·인도네시아 롬복·길리 · **세부 백로그 정비** · **클룩 12/25 쿠폰** · link_boost 197소스 · ads.txt·사이트맵 헤더 점검
+
+### 배포
+- 커밋 **`a56518d`**(1/2) `main` 푸시(`5c067ba..a56518d`), Cloudflare Pages 반영 확인(사이트맵 568→573, 신규 5편·`/cebu` 수정·`/coupons` 200)
+- 가이드 **519편**, 사이트맵 **573 URL**(전수 200·중복 0), sitemap-guides **520**, sitemap-hubs **36**, sitemap-core 17, HTML **576개**, 내부 링크 **71,877개 실패 0**, 검색 색인 **734건**(가이드 519·도시 36·투어 179), `/prep` **237편**, link_boost **197소스·카드 758건**
+- IndexNow **573 URL** 6배치(100×5 + 73) 전부 **200** (`v126_shots/indexnow_result.json`)
+- 라이브 스크린샷 **20뷰**(PC 1280×800·모바일 390×844 — 신규 5편·`/cebu` 허브·`/coupons`·`/guides/`·`/prep`·홈): **넘침 0·깨진 이미지 0·pageerror 0** (`v126_shots/`, `report_live.json`, `v126_shots_run.py --live`)
+- `verify_v36`·`verify_v115`~`verify_v125`·신규 **`verify_v126` PASS** · `v94_audit` **실패 0** · `v126_live_check.py` 573 URL 전수 200·헤더 정상·신규 5편·세부 정비·클룩 쿠폰·link_boost 반영 · `build_pages --check-links` 실패 0
+
+### 1. 신규 5편 (기존 514편 슬러그·제목·키워드 전수 대조 — 전용 글 0건)
+전용 글이 없던 고검색량 5개 지역을 골랐다(중국 하이난 싼야, 스페인 발렌시아, 미국 마이애미·키웨스트, 피지 나디·데나라우·야사와, 인도네시아 롬복·길리). 환율은 2026-12-25 09:02 고시(100엔 824.77원·달러 1,335.11원·유로 1,428.57원·파운드 1,706.48원·호주달러 869.57원·위안 199.32원) + open.er-api 00:02 UTC(1,000 IDR 72.4원·1 FJD 575.71원).
+
+| 슬러그 | 제목 | 핵심 확인값 |
+|---|---|---|
+| `/guides/china-hainan-sanya-4n5d-guide` | 중국 하이난 싼야 4박5일, 야룽완과 우즈저우섬 | **중국 전역 무비자 30일(2028-12-31까지 연장·하이난 전용 무비자와 구분)**, ICN→SYX 직항 CA8898/SC8014 08:45→14:30 매일·왕복 356,500원~, **공항버스 1호선 야룽완 최대 25위안·택시 미터 다둥하이 61·야룽완 105·하이탕만 142위안**, **우즈저우섬 144위안(28,702원)+전동카트 60·남산 129·야룽완 삼림공원 158·톈야하이쟈오 무료(전동차 25)·루후이터우 무료(카트 28)**, 12월 28℃·밤 21℃·바다 25℃·비 4일, 2인 4박5일 **1,829,523원(약 183만 원)** |
+| `/guides/spain-valencia-3n4d-guide` | 스페인 발렌시아 3박4일, 과학도시와 알부페라 | **쉥겐 90/180일 무비자·EES 2026-04-10 시행·ETIAS 미운영**, ICN→VLC 직항 없음·취리히 15시간 20분·왕복 최저 877,651원, **공항 지하철 3·5호선 €4.80+카드(첫 탑승 €5.90~6.90)·투어리스트 카드 24h €17**, **오세아노그라픽 €39.45·과학박물관 €9.90·헤미스페릭 €8.90·과학+헤미 €14.10·전체 €47.75·대성당 €12·론하 €2·중앙시장 무료**, 알부페라 투어버스 €22(보트+파에야 €39), 12월 17.0℃/8.1℃·비 4.8일, 2인 3박4일 **3,062,550원(약 306만 원)** |
+| `/guides/usa-miami-key-west-4n5d-guide` | 미국 마이애미·키웨스트 4박5일, 사우스비치와 에버글레이즈 | **ESTA $40.62(54,232원)·90일**, ICN→MIA 직항 없음·애틀랜타 16시간 18분·왕복 최저 1,185,364원, **무료 MIA Mover+Metrorail $2.25(1일 $5.65·2027-02-01 $2.75/$6.90)·150번 버스 $2.25·메트로무버 무료**, **에버글레이즈 차 $35(7일, 카드만)+미국 비거주자 16세+ 1인 $100(2026-01-01 시행)+샤크밸리 트램 $36**, 비즈카야 $25(화 휴관)·윈우드 월스 $12·PAMM $18·프로스트 $29.95, 키웨스트 159마일·약 4시간, 12월 25.7℃/17.9℃, 2인 4박5일 **5,107,203원(약 511만 원)** |
+| `/guides/fiji-nadi-denarau-yasawa-5n7d-guide` | 피지 5박7일, 나디·데나라우·야사와 | **무비자 120일**, ICN→NAN 직항 없음·홍콩 20시간 04분·왕복 최저 1,188,350원, **나디공항→데나라우 미터 택시 FJD 35~45(20,150~25,907원, 20분)·우버 없음**, **야사와 플라이어 매일 08:45(편도 FJD 100~200·Bula Pass FJD 400~)·마마누카 왕복 FJD 100~180**, 말라말라 FJD 215·사우스씨 FJD 285·쿠아타 FJD 399·잠자는 거인의 정원 FJD 35, 12월 31.4℃/23℃·강수 210mm·비 11.9일(사이클론 시즌), 2인 5박7일 **4,325,328원(약 433만 원)** |
+| `/guides/indonesia-lombok-gili-4n5d-guide` | 인도네시아 롬복·길리 4박5일, 린자니와 트라왕안 | **무비자 30일(e-VOA Rp500,000·발리 관광세는 발리만)**, ICN→LOP 직항 없음·쿠알라룸푸르 13시간 08분·왕복 최저 498,027원, **LOP 공식 택시 방살 Rp280,000~340,000·셍기기 Rp220,000~260,000**, **방살 코페라시 공공 보트 트라왕안 Rp25,000~30,000·메노 Rp20,000~25,000·아이르 Rp15,000~20,000**, **길리 해양공원 1인 1일 Rp100,000(SEAPARK 앱)**, 린자니 1일 Rp250,000(주요 코스)·Rp200,000(대체)·의무 보험 약 Rp290,000·**매년 1/1~3/31 폐쇄**·토레안 2026-09 화재 폐쇄, 폭포 약 Rp20,000, 12월 30℃·비 18일, 2인 4박5일 **1,495,864원(약 150만 원)** |
+
+- 본문 **5,659~6,732자**(공백 제외)·표 **12~14**·FAQ 5(`@FAQ`)·related 6 **양방향 6**·인라인 제휴 **9건**(전부 `rel="noopener sponsored"`, 렌더 11≤12)·히어로 1200×800 + WebP 480/720/960 + OG 1200×630(위키미디어 5장: Gary Todd CC0 / Choinowski CC BY-SA 4.0 / Infrogmation of New Orleans CC BY 2.0 / Mds08011 CC BY 4.0 / Vyacheslav Argenberg CC BY 4.0 → `photo_credits.json` `v126/<slug>`)
+- 설명 126~144자·seoTitle 38~48자·`toolHub: null`·`published/updated 2026-12-25`·`tools/v126_download_photos.py`·`v126_images.py`·`v126_guide_*.py`·`apply_v126_guides.py`
+
+### 2. 세부 백로그 정비(39호 쇼츠 백로그) — `tools/v126_cebu_fix.py`
+- **오슬롭 요금 정정(최우선)**: "스노클링 1,500페소" 오기 → **관람·스노클링 1,000페소 / 스쿠버 1,500페소** — `cebu-oslob-whaleshark-kawasan-canyoneering-guide.html`(요약·요금표·2인 총액 2,000페소/41,112원), `guides.json`(seoTitle "고래상어 1,000페소"·dek·desc·FAQ), `guide_extra.json`(takeaway·facts), `/cebu` 허브 팁·카드까지 전부. 옛 문구("스노클링하면 1,500"·`<td>스노클링(입수)</td>…1,500`) 잔존 0
+- **오슬롭 운영시간 통일**: **06:00~10:00**(일부 자료는 정오·등록 11시 마감) — 오슬롭·세부 3박4일·호핑·/cebu 허브
+- **오션젯**: 하루 **10~12편(05:10~17:40, 공시 07:00~17:40)** · 비즈니스 **1,440~1,450페소(운임표 1,440 / 예약 화면 1,450)** · 터미널피 **피어1 25 / 타그빌라란 20페소** — 페리 가이드·호핑 가이드·보홀 3박4일·`guides.json` desc 4편·/cebu 허브 팁
+- **`guide_extra` stayRegions 보완 3편**: `cebu-3n4d-course ["cebu"]` · `bohol-3n4d-course ["bohol"]`(stays.json 에 bohol 지역이 없어 숙소 카드는 렌더되지 않음) · `cebu-oslob-… ["cebu"]`
+- **`/cebu` 허브**(`city_hubs.json` cebu, `updated 2026-12-25`): `foodFallback`을 실제 확인값 6건으로 교체(하우스 오브 레촌 125g ₱275~390·라르시안 1인 ₱150~300·수그보 메르카도 ₱100~250·카르본 마켓 ₱50~120·막탄 레드크랩 칠리 크랩 100g ₱330·리조트 1끼 600~1,200페소), `giftFallback`을 실제 확인값 5건으로 교체(7D 건망고 200g ₱237.75·Shamrock 오타프 ₱60~150·Titay's 로스퀴요스 ₱75~180·타보안 다긋 1kg ₱400~550·막탄 우쿨렐레 ₱1,500~20,000·공항 20~40% 비쌈), **`세부 3숫자` 팁 신설(MyBus 50페소 · 오션젯 960페소 · 오슬롭 1,000페소)**, 숙소 1박·보홀 페리·오슬롭 팁·metaDesc 갱신
+- **`tours.json` 오슬롭 3상품**(`v74_cebu_oslob_whale`·`v78_cebu_oslob_sumilon`·`v78_cebu_joiner_oslob`): `note`에 **투말로그 폭포 2026-10-28부터 휴장 — 휴장 시 오슬롭 헤리티지 공원으로 대체 운영(2026-12-25 확인·예약 전 상품 공지 확인)** 추가
+- **`cebu-3n4d-course`**: **요금 확인일 2026-11-26 / 숙소 표 2026-12-10~11 조회**로 분리 표기, 경비표 제목 "오슬롭 왕복 차량·투어 별도"·행 추가(`오슬롭 왕복 차량·투어(2인) 별도 견적`·`합계(오슬롭 차량·투어 별도)`)
+
+### 3. 클룩 12/25 제휴 뉴스레터 마감 임박 쿠폰(~12/31) — `tools/v126_klook_coupons.py`
+- **상하이 디즈니랜드 15% 할인(8만 원 이상) `KLKSHDLDEC`** → `/coupons` 클룩 탭 + `shanghai-2n3d-3n4d-course` 가이드 + `/shanghai` 허브 팁
+- **유럽 투어 20% 할인 `KLKEUTOUR20%`** → `/coupons`(재확인일 갱신) + `spain-valencia-3n4d-guide`(신규) + `barcelona-gaudi-montserrat-3n4d-guide`·`turkey-istanbul-cappadocia-guide`(확인일 갱신) + 유럽 허브 7곳(paris·rome·barcelona·london·amsterdam·prague·switzerland) 팁
+- **삿포로·나고야 겨울 투어 5% 할인 `TNA5223128`** → `/coupons` + 삿포로 4편·나고야 2편 + `/sapporo`·`/nagoya` 허브 팁
+- `/coupons` 페이지: 확인일 **2026-12-25**, 만료된 블프(`klk-bf`)·홋카이도 5%(`홋카이도투어5%`)·인터레일 25%(12-15 만료) 제거, 안내 문구·FAQ 갱신. 기존 제휴 링크 ID(`aid=144067`·`rel="noopener sponsored"`) 유지
+
+### 4. AdSense `ads.txt` & 사이트맵 헤더 점검 (`curl -sI` 2026-12-25, 수정 불필요)
+| 경로 | 상태 | Content-Type | X-Robots-Tag | Cache-Control | 크기 |
+|---|---|---|---|---|---|
+| `/ads.txt` | 200 | text/plain; charset=utf-8 | index, follow | public, max-age=0, must-revalidate | 59B |
+| `/sitemap.xml` | 200 | application/xml | 없음(의도된 `_headers` 규칙) | public, max-age=0, must-revalidate | 99,765B (573 URL, v125 98,895B) |
+| `/sitemap-index.xml` | 200 | application/xml | 없음 | public, max-age=0, must-revalidate | 439B |
+| `/sitemap-guides.xml` | 200 | application/xml | 없음 | public, max-age=0, must-revalidate | 92,216B (520 URL, v125 91,346B) |
+| `/sitemap-hubs.xml` | 200 | application/xml | 없음 | public, max-age=0, must-revalidate | 5,238B |
+| `/sitemap-core.xml` | 200 | application/xml | 없음 | public, max-age=0, must-revalidate | 2,531B |
+| `/robots.txt` | 200 | text/plain; charset=utf-8 | index, follow | public, max-age=0, must-revalidate | 170B |
+- `ads.txt` 내용: `google.com, pub-9563082990728787, DIRECT, f08c47fec0942fa0` · `/robots.txt` 에 `Sitemap: https://trippick.pages.dev/sitemap-index.xml` 포함 · 값은 모두 정상이어서 수정 없음(변경 전후 동일 헤더, `v126_live_check.py` 헤더 검사 통과)
+
+### 5. link_boost 확장(159 → **197소스**) · 검증 스크립트
+- **`tools/v126_link_boost.py`**: 새 소스 **38개** 추가(중국 7·스페인/유럽 5·미주 9·대양주 5·인도네시아/동남아 7·신규 5편 자체 5) → **197소스·카드 758건·카드 4개 이하·중복 0**. 신규 5편 유입 **7/5/9/5/7개** 소스(전부 4+), v125 신규 5편 연결 유지
+- **`tools/bump_v126_counts.py`**: 이전 회차 기대값 514→519·568→573·571→576·515→520·729→734·232→237·link_boost 159→197 일괄 갱신(검증 스크립트 75개·879곳). 역링크로 related 7편이 된 이전 신규 가이드 4편(guilin·los-angeles·southeast-asia-arrival-card·bora-bora)을 6편으로 절단
+- 신규 **`tools/verify_v126.py`**(규모·신규 5편·수치 스팟·세부 백로그·클룩 쿠폰·link_boost·전편 감사·v94_audit) · `tools/v126_live_check.py` · `tools/indexnow_submit_v126.py` · `v126_shots_run.py`
+- 대표 스크린샷: `trippick_repo/v126_shots/live_pc_sanya_top.png` · `trippick_repo/v126_shots/live_pc_cebu_hub_top.png`
+- 다음 후보: 신규 5개 지역 전용 도시 허브(싼야·발렌시아·마이애미·나디·롬복) 신설 검토, 세부 stayRegions `bohol`용 stays.json 지역 신설, GSC 미색인 재스캔·색인 요청, 클룩 12/31 쿠폰 만료 후 `/coupons` 정리, `/prep` 237편 재확인
+
 ## v125 — 2026-12-24 · 신규 가이드 5편(509 → **514편**) · 사이트맵 568 URL · 필리핀 마닐라·따가이따이·튀르키예 안탈리아·페티예·그리스 크레타·로도스·포르투갈 알가르브·이탈리아 시칠리아 · **괌 백로그 13건 정비** · link_boost 159소스
 
 ### 배포
