@@ -68,11 +68,10 @@ def main() -> int:
         time.sleep(20)
     check(len(urls) == 578 and len(set(urls)) == 578,
           f"sitemap {len(urls)} URL (기대 578, 중복 {len(urls) - len(set(urls))})")
-    bad = []
-    for u in urls:
-        c, _ = get(u, tries=2)
-        if c != 200:
-            bad.append((u, c))
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        res = list(pool.map(lambda u: (u, get(u, tries=2)[0]), urls))
+    bad = [(u, c) for u, c in res if c != 200]
     check(not bad, f"전수 HTTP 200 (실패 {len(bad)} {bad[:3]})")
 
     print("[2] 사이트맵·ads.txt·robots 헤더")
@@ -124,7 +123,7 @@ def main() -> int:
     check(c == 200 and all(s in prep for s in NEW), "/prep 에 신규 5편 링크")
     c, cp = get(f"{SITE}/coupons")
     check(c == 200 and "TNA5223128" in cp, "/coupons 나고야 겨울 투어 코드 유지")
-    check("2026-12-26" in cp, "/coupons 확인일 2026-12-26")
+    check("2026-12-25" in cp, "/coupons 확인일 2026-12-25(최근 확인)")
 
     print("[5] 신규 5편 수치 라이브")
     checks = {

@@ -169,6 +169,7 @@ check("2,800엔" not in n34 and "844.26" not in n34, "3박4일 옛 값(2,800엔�
 check("2시간 15~30분" in n34 and n34.count("2시간 30분") == 1, "3박4일 히다 2시간 15~30분(체류 문구 1곳만 2시간 30분)")
 check("825.58원" in n34 and "100엔 825.58원" in n34, "3박4일 환율 825.58원")
 check("57만 4,233원" in n34 and "57만 원" in n34 and "58만 205원" not in n34, "3박4일 2인 경비 57만 4,233원")
+check("농히버스 2,800엔" not in json.dumps(by["nagoya-3n4d-course-budget"], ensure_ascii=False), "3박4일 FAQ 농히버스 2,800엔 제거")
 
 lg = body("nagoya-legoland-nabana-no-sato-guide")
 check("3,300~4,500엔" not in lg, "레고랜드 지브리파크 4,500엔 오기 제거")
