@@ -1,6 +1,6 @@
 {
  "note": "v126: 신규 5편(중국 하이난 싼야, 스페인 발렌시아, 미국 마이애미·키웨스트, 피지 나디·데나라우·야사와, 인도네시아 롬복·길리)과 관련 가이드를 '이 주제 더 보기' 카드에서 이어 주는 내부 링크 목록. 키는 색인된 페이지의 슬러그, 값은 끌어올릴 글 슬러그(최대 4개 표시). v125 목록(159개)은 유지하고 v126에서 38개를 새 소스로 추가(총 197개). 2026-12-25 갱신.",
- "basis": "2026-12-25 · guides 519편 · link_boost 197소스",
+ "basis": "2026-12-25 · guides 519편 · link_boost 197소스 · 2026-12-26 v127 신규 5편(아르헨티나·쿠바·윈난·라오스·퍼스) 소스 추가 · 2026-12-26 v127 신규 5편(아르헨티나·쿠바·윈난·라오스·퍼스) 소스 추가",
  "pages": {
   "osaka-hankyu-hanshin-pass-vs-icoca-guide": [
    "kansai-airport-osaka-kyoto-transfer",
@@ -1153,6 +1153,209 @@
    "bali-driver-nusa-penida-guide",
    "bali-indonesia-travel-tips-essentials-guide",
    "indonesia-java-yogyakarta-borobudur-3n4d-guide"
+  ],
+  "argentina-buenos-aires-iguazu-6n8d-guide": [
+   "brazil-rio-iguazu-5n7d-guide",
+   "peru-lima-cusco-machu-picchu-5n7d-guide",
+   "bolivia-uyuni-salt-flat-5n7d-la-paz-guide",
+   "colombia-bogota-cartagena-5n7d-guide"
+  ],
+  "cuba-havana-varadero-5n7d-guide": [
+   "mexico-city-4n5d-teotihuacan-cdmx-guide",
+   "cancun-all-inclusive-isla-mujeres-5n7d-guide",
+   "colombia-bogota-cartagena-5n7d-guide",
+   "us-esta-application-guide"
+  ],
+  "china-yunnan-lijiang-dali-4n5d-guide": [
+   "chengdu-3n4d-course-guide",
+   "xian-terracotta-3n4d-guide",
+   "guilin-yangshuo-longji-3n4d-guide",
+   "china-hainan-sanya-4n5d-guide"
+  ],
+  "laos-vientiane-vang-vieng-3n4d-guide": [
+   "luang-prabang-4n5d-guide",
+   "chiang-mai-3n4d-course",
+   "hanoi-halong-3n4d-course",
+   "siem-reap-angkor-wat-3n4d-guide"
+  ],
+  "australia-perth-fremantle-rottnest-4n5d-guide": [
+   "sydney-4n5d-course",
+   "melbourne-sydney-6n7d-guide",
+   "goldcoast-brisbane-4n5d-course",
+   "cairns-great-barrier-reef-kuranda-3n4d-guide"
+  ],
+  "us-b1b2-visa-interview-guide": [
+   "cuba-havana-varadero-5n7d-guide",
+   "argentina-buenos-aires-iguazu-6n8d-guide"
+  ],
+  "solo-vs-couple-travel-budget": [
+   "argentina-buenos-aires-iguazu-6n8d-guide",
+   "cuba-havana-varadero-5n7d-guide",
+   "australia-perth-fremantle-rottnest-4n5d-guide"
+  ],
+  "hotel-booking-timing-refund-tips": [
+   "argentina-buenos-aires-iguazu-6n8d-guide",
+   "australia-perth-fremantle-rottnest-4n5d-guide"
+  ],
+  "jet-lag-adjustment-3day-plan-guide": [
+   "argentina-buenos-aires-iguazu-6n8d-guide",
+   "cuba-havana-varadero-5n7d-guide",
+   "australia-perth-fremantle-rottnest-4n5d-guide"
+  ],
+  "overseas-accident-liability-police-report-guide": [
+   "argentina-buenos-aires-iguazu-6n8d-guide",
+   "cuba-havana-varadero-5n7d-guide"
+  ],
+  "overseas-sick-hospital-insurance-claim": [
+   "argentina-buenos-aires-iguazu-6n8d-guide",
+   "cuba-havana-varadero-5n7d-guide",
+   "australia-perth-fremantle-rottnest-4n5d-guide"
+  ],
+  "travel-hacks-hotel-flight-restaurant": [
+   "argentina-buenos-aires-iguazu-6n8d-guide",
+   "australia-perth-fremantle-rottnest-4n5d-guide"
+  ],
+  "tourist-tax-accommodation-fee-guide": [
+   "argentina-buenos-aires-iguazu-6n8d-guide",
+   "cuba-havana-varadero-5n7d-guide"
+  ],
+  "parents-overseas-trip-destinations-budget-guide": [
+   "argentina-buenos-aires-iguazu-6n8d-guide",
+   "australia-perth-fremantle-rottnest-4n5d-guide"
+  ],
+  "winter-travel-destinations": [
+   "argentina-buenos-aires-iguazu-6n8d-guide",
+   "australia-perth-fremantle-rottnest-4n5d-guide"
+  ],
+  "seollal-2027-overseas-trip-guide": [
+   "argentina-buenos-aires-iguazu-6n8d-guide",
+   "cuba-havana-varadero-5n7d-guide",
+   "australia-perth-fremantle-rottnest-4n5d-guide"
+  ],
+  "working-holiday-visa-countries-application-guide": [
+   "argentina-buenos-aires-iguazu-6n8d-guide",
+   "australia-perth-fremantle-rottnest-4n5d-guide"
+  ],
+  "airline-seat-selection-tips-guide": [
+   "cuba-havana-varadero-5n7d-guide",
+   "argentina-buenos-aires-iguazu-6n8d-guide",
+   "australia-perth-fremantle-rottnest-4n5d-guide"
+  ],
+  "dutyfree-pickup-counter-guide": [
+   "cuba-havana-varadero-5n7d-guide",
+   "australia-perth-fremantle-rottnest-4n5d-guide"
+  ],
+  "travel-medication-rules-guide": [
+   "cuba-havana-varadero-5n7d-guide",
+   "laos-vientiane-vang-vieng-3n4d-guide"
+  ],
+  "airline-ticket-cancellation-refund-fee-guide": [
+   "cuba-havana-varadero-5n7d-guide",
+   "australia-perth-fremantle-rottnest-4n5d-guide"
+  ],
+  "roaming-plan-vs-esim-family-guide": [
+   "cuba-havana-varadero-5n7d-guide",
+   "australia-perth-fremantle-rottnest-4n5d-guide"
+  ],
+  "guilin-yangshuo-longji-3n4d-guide": [
+   "china-yunnan-lijiang-dali-4n5d-guide",
+   "china-hainan-sanya-4n5d-guide"
+  ],
+  "zhangjiajie-special-terms": [
+   "china-yunnan-lijiang-dali-4n5d-guide",
+   "chengdu-3n4d-course-guide"
+  ],
+  "macau-1n2d-ferry-bus-guide": [
+   "china-yunnan-lijiang-dali-4n5d-guide",
+   "hongkong-macau-3n4d-course"
+  ],
+  "hongkong-octopus-ael-guide": [
+   "china-yunnan-lijiang-dali-4n5d-guide",
+   "hongkong-macau-3n4d-course"
+  ],
+  "hongkong-christmas-newyear-fireworks-guide": [
+   "china-yunnan-lijiang-dali-4n5d-guide",
+   "hongkong-macau-3n4d-course"
+  ],
+  "hongkong-macau-ferry-turbojet-cotai-guide": [
+   "china-yunnan-lijiang-dali-4n5d-guide",
+   "hongkong-macau-3n4d-course"
+  ],
+  "hongkong-airport-express-ael-vs-bus-guide": [
+   "china-yunnan-lijiang-dali-4n5d-guide",
+   "hongkong-macau-3n4d-course"
+  ],
+  "hongkong-disneyland-ticket-premier-access-guide": [
+   "china-yunnan-lijiang-dali-4n5d-guide",
+   "hongkong-macau-3n4d-course"
+  ],
+  "luang-prabang-4n5d-guide": [
+   "laos-vientiane-vang-vieng-3n4d-guide",
+   "chiang-mai-3n4d-course"
+  ],
+  "chiang-mai-3n4d-course": [
+   "laos-vientiane-vang-vieng-3n4d-guide",
+   "chiangmai-bangkok-cool-season-guide"
+  ],
+  "bangkok-3n4d-course": [
+   "laos-vientiane-vang-vieng-3n4d-guide",
+   "bangkok-3n4d-budget"
+  ],
+  "hanoi-halong-3n4d-course": [
+   "laos-vientiane-vang-vieng-3n4d-guide",
+   "ho-chi-minh-3n4d-course-guide"
+  ],
+  "ho-chi-minh-3n4d-course-guide": [
+   "laos-vientiane-vang-vieng-3n4d-guide",
+   "hanoi-halong-3n4d-course"
+  ],
+  "krabi-3n4d-guide": [
+   "laos-vientiane-vang-vieng-3n4d-guide",
+   "phuket-3n4d-budget"
+  ],
+  "phuket-3n4d-budget": [
+   "laos-vientiane-vang-vieng-3n4d-guide",
+   "krabi-3n4d-guide"
+  ],
+  "siem-reap-angkor-wat-3n4d-guide": [
+   "laos-vientiane-vang-vieng-3n4d-guide",
+   "bangkok-3n4d-course"
+  ],
+  "southeast-asia-rental-car-license-guide": [
+   "laos-vientiane-vang-vieng-3n4d-guide",
+   "chiang-mai-3n4d-course"
+  ],
+  "chiangmai-bangkok-cool-season-guide": [
+   "laos-vientiane-vang-vieng-3n4d-guide",
+   "chiang-mai-3n4d-course"
+  ],
+  "thai-songkran-chiangmai-bangkok-guide": [
+   "laos-vientiane-vang-vieng-3n4d-guide",
+   "bangkok-3n4d-course"
+  ],
+  "koh-samui-ang-thong-3n4d-guide": [
+   "laos-vientiane-vang-vieng-3n4d-guide",
+   "krabi-3n4d-guide"
+  ],
+  "bangkok-3n4d-budget": [
+   "laos-vientiane-vang-vieng-3n4d-guide",
+   "bangkok-3n4d-course"
+  ],
+  "cairns-great-barrier-reef-kuranda-3n4d-guide": [
+   "australia-perth-fremantle-rottnest-4n5d-guide",
+   "sydney-4n5d-course"
+  ],
+  "international-driving-permit-guide": [
+   "australia-perth-fremantle-rottnest-4n5d-guide",
+   "sydney-australia-travel-tips-essentials-guide"
+  ],
+  "lcc-baggage-fee-saving-tips-guide": [
+   "australia-perth-fremantle-rottnest-4n5d-guide",
+   "sydney-4n5d-course"
+  ],
+  "hotel-loyalty-points-free-night-guide": [
+   "australia-perth-fremantle-rottnest-4n5d-guide",
+   "sydney-4n5d-course"
   ]
  }
 }

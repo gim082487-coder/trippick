@@ -1,0 +1,57 @@
+{
+ "argentina.jpg": {
+  "title": "File:A view of Iguazu Falls from the Argentina side.jpg",
+  "artist": "Horacio Cambeiro",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_view_of_Iguazu_Falls_from_the_Argentina_side.jpg",
+  "size": [
+   4000,
+   3000
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/A_view_of_Iguazu_Falls_from_the_Argentina_side.jpg/3840px-A_view_of_Iguazu_Falls_from_the_Argentina_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cuba.jpg": {
+  "title": "File:Blue Car on the Malecon (48808223206).jpg",
+  "artist": "kuhnmi",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Blue_Car_on_the_Malecon_(48808223206).jpg",
+  "size": [
+   5379,
+   3026
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Blue_Car_on_the_Malecon_%2848808223206%29.jpg/3840px-Blue_Car_on_the_Malecon_%2848808223206%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "yunnan.jpg": {
+  "title": "File:Lijiang Yunnan Old-town-01.jpg",
+  "artist": "CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lijiang_Yunnan_Old-town-01.jpg",
+  "size": [
+   3500,
+   2333
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Lijiang_Yunnan_Old-town-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "laos.jpg": {
+  "title": "File:Water reflection of the mountains of Vang Vieng with crepuscular rays.jpg",
+  "artist": "Basile Morin",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Water_reflection_of_the_mountains_of_Vang_Vieng_with_crepuscular_rays.jpg",
+  "size": [
+   6320,
+   3950
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Water_reflection_of_the_mountains_of_Vang_Vieng_with_crepuscular_rays.jpg/3840px-Water_reflection_of_the_mountains_of_Vang_Vieng_with_crepuscular_rays.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "perth.jpg": {
+  "title": "File:Skyline of Perth seen from South Perth, February 2023 02.jpg",
+  "artist": "Calistemon",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Perth_seen_from_South_Perth,_February_2023_02.jpg",
+  "size": [
+   3264,
+   1832
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Skyline_of_Perth_seen_from_South_Perth%2C_February_2023_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ }
+}
