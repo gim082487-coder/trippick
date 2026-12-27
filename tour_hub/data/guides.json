@@ -419,6 +419,7 @@
     "osaka-nankai-rapit"
    ],
    "related": [
+    "japan-wakayama-koyasan-kumano-3n4d-guide",
     "osaka-metro-enjoy-eco-card-1day-pass-guide",
     "kyoto-subway-bus-1day-pass-fare-ic-guide",
     "japan-cherry-blossom-2027-forecast-guide",
@@ -4353,6 +4354,7 @@
     "cp-compress-urbantrip"
    ],
    "related": [
+    "greece-athens-delphi-meteora-6n7d-guide",
     "italy-sicily-palermo-catania-taormina-4n5d-guide",
     "naples-amalfi-positano-capri-4n5d-guide",
     "germany-munich-neuschwanstein-romantic-road-guide",
@@ -5329,6 +5331,7 @@
     "cp-washbag-bromi"
    ],
    "related": [
+    "japan-wakayama-koyasan-kumano-3n4d-guide",
     "aomori-oirase-gorge-sukayu-onsen-guide",
     "parents-family-travel-tips-guide",
     "airbnb-vs-hotel-checklist-tips-guide",
@@ -6186,7 +6189,7 @@
    "desc": "괌 vs 사이판. 12월 1박 2인 숙소는 괌 125,474~475,553원, 사이판 141,439~240,293원. 비행 4시간10분 vs 4시간30분, 무비자 45일, 마나가하+그로토 84,700원, 괌 패키지 116만~190만 원.",
    "keywords": "괌 사이판 비교, 괌 vs 사이판, 괌 가족여행, 사이판 가족여행, 괌 호텔 가격, 사이판 호텔 가격, 마나가하섬 투어, 그로토 스노클링, 괌 렌터카, 사이판 렌터카, 괌 PIC, 사이판 켄싱턴, 괌 두짓타니, 괌 츠바키",
    "published": "2026-11-23",
-   "updated": "2026-12-24",
+   "updated": "2026-12-27",
    "read": 9,
    "image": "images/v46/guam-vs-saipan.jpg",
    "imageAlt": "괌 투몬 베이 오션뷰 발코니에서 본 산호초 바다와 해변",
@@ -6215,7 +6218,7 @@
    ],
    "ctaTitle": "내 날짜로 괌·사이판 4박 다시 계산하면?",
    "ctaText": "출발일과 인원을 넣으면 항공·숙소·투어·eSIM을 같은 기준으로 계산합니다. 두 섬 모두 12월과 1월 값이 다릅니다.",
-   "fxNote": "1달러 = 1,335원 · 2026-11-20 고시",
+   "fxNote": "1달러 = 1,335.11원 · 2026-12-27 09:02 고시",
    "faq": [
     [
      "아이와 가기에는 괌과 사이판 중 어디가 좋나요?",
@@ -6464,6 +6467,11 @@
     "cp-washbag-bromi"
    ],
    "related": [
+    "japan-wakayama-koyasan-kumano-3n4d-guide",
+    "greece-athens-delphi-meteora-6n7d-guide",
+    "costa-rica-san-jose-arenal-monteverde-6n8d-guide",
+    "dominican-republic-punta-cana-santo-domingo-5n7d-guide",
+    "chile-santiago-atacama-6n8d-guide",
     "australia-perth-fremantle-rottnest-4n5d-guide",
     "laos-vientiane-vang-vieng-3n4d-guide",
     "china-yunnan-lijiang-dali-4n5d-guide",
@@ -6678,6 +6686,7 @@
     "cp-compress-urbantrip"
    ],
    "related": [
+    "greece-athens-delphi-meteora-6n7d-guide",
     "spain-valencia-3n4d-guide",
     "italy-sicily-palermo-catania-taormina-4n5d-guide",
     "portugal-algarve-faro-lagos-4n5d-guide",
@@ -6933,6 +6942,7 @@
     "jp-esim-usimsa-3d"
    ],
    "related": [
+    "japan-wakayama-koyasan-kumano-3n4d-guide",
     "yokohama-1n2d-minatomirai-daytrip-guide",
     "shizuoka-fuji-view-2n3d-guide",
     "nagasaki-2n3d-tram-hashima-guide",
@@ -8552,6 +8562,7 @@
     "cp-luggagescale-homeplanet"
    ],
    "related": [
+    "japan-wakayama-koyasan-kumano-3n4d-guide",
     "aomori-oirase-gorge-sukayu-onsen-guide",
     "shizuoka-fuji-view-2n3d-guide",
     "tokyo-harry-potter-studio-booking-guide",
@@ -8805,6 +8816,7 @@
     "cp-powerbank-spidy"
    ],
    "related": [
+    "dominican-republic-punta-cana-santo-domingo-5n7d-guide",
     "cuba-havana-varadero-5n7d-guide",
     "usa-miami-key-west-4n5d-guide",
     "toronto-niagara-falls-4n5d-guide",
@@ -9584,6 +9596,7 @@
     "jp-esim-lingsim-1d"
    ],
    "related": [
+    "japan-wakayama-koyasan-kumano-3n4d-guide",
     "kyoto-subway-bus-1day-pass-fare-ic-guide",
     "okayama-kurashiki-2n3d-guide",
     "tourist-tax-accommodation-fee-guide",
@@ -11047,14 +11060,14 @@
   {
    "slug": "saipan-3n4d-course-budget",
    "category": "일정·경비",
-   "navTitle": "사이판 3박4일 — ETA 무료·마나가하 63달러, 2인 128만~157만",
+   "navTitle": "사이판 3박4일 — ETA 무료·마나가하 63달러, 2인 127만~156만",
    "h1": "사이판 3박4일, <em>ETA는 무료</em>입니다",
-   "seoTitle": "사이판 3박4일 코스·경비 — G-CNMI ETA 무료, 2인 128만 (2026) | 트립픽",
-   "dek": "사이판은 ESTA 대신 G-CNMI ETA를 무료로 받고 갑니다. 출발 5일 전까지 신청하고 전자여권을 써야 하며, 체류는 45일까지입니다. 마나가하섬은 보트 50달러에 환경세 10달러·부두세 3달러가 붙고, 렌터카는 하루 50~80달러입니다. 2인 3박4일 현지 경비를 숙소 3안으로 계산했습니다.",
-   "desc": "사이판 3박4일(2026-11). G-CNMI ETA 무료·45일·2년, 마나가하 1인 63달러, 그로토 투어 45~55달러, 렌터카 50~80달러, 숙소 1박 141,487~238,257원, 2인 현지 1,279,300~1,569,610원.",
+   "seoTitle": "사이판 3박4일 코스·경비 — G-CNMI ETA 무료, 2인 127만 (2026) | 트립픽",
+   "dek": "사이판은 ESTA 대신 G-CNMI ETA를 무료로 받고 갑니다. 출발 5일 전까지 신청하고 전자여권을 써야 하며, 체류는 45일까지입니다. 마나가하섬은 보트 50달러에 환경세 10달러·부두세 3달러가 붙고, 그로토는 계단 약 110단에 환경세 5달러가 따로 붙고, 렌터카는 하루 50~80달러입니다. 2인 3박4일 현지 경비를 숙소 3안으로 계산했습니다.",
+   "desc": "사이판 3박4일(2026-12-27). G-CNMI ETA 무료·45일·2년, 마나가하 1인 63달러(84,112원), 그로토 투어 45~55달러·환경세 5달러, 택시 25~30달러, 숙소 1박 141,487~238,257원, 2인 현지 1,273,593~1,563,903원.",
    "keywords": "사이판 3박4일, 사이판 여행 경비, G-CNMI ETA, 사이판 ETA 신청, 사이판 입국 서류, 마나가하섬 환경세, 마나가하 보트값, 그로토 스노클링, 사이판 렌터카, 사이판 숙소 추천, 가라판 호텔, 사이판 전자여권",
    "published": "2026-11-28",
-   "updated": "2026-11-28",
+   "updated": "2026-12-27",
    "read": 11,
    "image": "images/v68/saipan-3n4d-course-budget.jpg",
    "ogImage": "images/og/v68-saipan-og.jpg",
@@ -11082,7 +11095,7 @@
    ],
    "ctaTitle": "사이판 항공·숙소 비교",
    "ctaText": "출발일을 넣으면 인천–사이판 직항과 가라판·해변 리조트를 같은 기준으로 비교합니다.",
-   "fxNote": "1달러 1,344.09원 · 2026-11-27 기준",
+   "fxNote": "1달러 = 1,335.11원 · 2026-12-27 09:02 고시",
    "faq": [
     [
      "사이판은 ESTA 없이 갈 수 있나요?",
@@ -11094,7 +11107,7 @@
     ],
     [
      "마나가하섬 비용은 얼마인가요?",
-     "보트 왕복과 입도가 35~50달러이고, 환경세 10달러와 부두세 3달러가 따로 붙습니다. 1인 63달러(84,677원)로 잡으면 2인 169,355원입니다."
+     "보트 왕복과 입도가 35~50달러이고, 환경세 10달러와 부두세 3달러가 따로 붙습니다. 1인 63달러(84,112원)로 잡으면 2인 168,224원입니다."
     ],
     [
      "사이판에서 렌터카가 필요한가요?",
@@ -11102,7 +11115,7 @@
     ],
     [
      "사이판 3박4일 2인 경비는?",
-     "항공을 빼고 숙소에 따라 1,279,300원(코럴 오션)~1,569,610원(크라운 플라자)입니다. 마나가하 169,355원, 그로토 134,409원, 공항 택시 80,645원, 렌터카·주유 94,086원, 식비 376,344원(가정)이 들어갑니다."
+     "항공을 빼고 숙소에 따라 1,273,593원(코럴 오션)~1,563,903원(크라운 플라자)입니다. 마나가하 168,224원, 그로토 133,511원, 공항 택시 80,107원, 렌터카·주유 93,458원, 식비 373,832원(가정)이 들어갑니다."
     ]
    ],
    "toolHub": "saipan"
@@ -16112,7 +16125,7 @@
    "h1": "한국 면허로 <em>30일</em>, 최고 속도는 45mph",
    "seoTitle": "괌·사이판 렌터카 — 한국 면허 30일·45mph | 트립픽",
    "dek": "괌·사이판은 한국 면허로 입국일부터 30일 운전할 수 있습니다. 최고 속도 45mph, 스쿨버스는 양방향 정지, CDW는 하루 17~22달러입니다.",
-   "desc": "괌·사이판 렌터카를 법 조항과 실제 요금으로 정리했습니다. 한국 면허 30일, 국제면허 필요 여부, CDW·ZDW·NOC 보험, 스쿨버스·속도 규칙, 5일 예산까지. 괌·사이판은 한국 면허로 입국일부터 30일 운전할 수 있고, 소형 1일 49~52달러·CDW 17달러입니다.",
+   "desc": "괌·사이판 렌터카를 법 조항과 실제 요금으로 정리했습니다. 한국 면허 30일, CDW·ZDW·NOC 보험, 사이판 알라모 면책보험 하루 7.95달러, 스쿨버스·속도 규칙, 5일 예산까지.",
    "keywords": "괌 렌터카 한국 면허, 사이판 운전면허 30일, 괌 국제면허증 필요, 괌 45mph 속도, 스쿨버스 정지 규칙, 괌 렌터카 보험 CDW, 사이판 렌터카 나이",
    "image": "images/v83/guam-saipan-rental-car-license-guide.jpg",
    "ogImage": "images/og/v83-guam-og.jpg",
@@ -16141,7 +16154,7 @@
    ],
    "ctaTitle": "괌 날짜로 항공·숙소 비교",
    "ctaText": "출발일과 인원을 넣으면 괌 항공과 투몬 숙소를 같은 기준으로 계산합니다.",
-   "fxNote": "달러 기준 · 1달러 = 1,328.02원(2026-12-02 고시)",
+   "fxNote": "1달러 = 1,338.69원 · 2026-12-24 09:02 고시",
    "faq": [
     [
      "한국 면허로 괌에서 운전할 수 있나요?",
@@ -16165,7 +16178,7 @@
     ]
    ],
    "published": "2026-12-02",
-   "updated": "2026-12-24",
+   "updated": "2026-12-27",
    "read": 12
   },
   {
@@ -24117,6 +24130,7 @@
     "cp-waterproof-sinji"
    ],
    "related": [
+    "greece-athens-delphi-meteora-6n7d-guide",
     "greece-crete-rhodes-5n7d-guide",
     "albania-tirana-berat-saranda-ksamil-4n5d-guide",
     "turkey-pamukkale-ephesus-izmir-guide",
@@ -26019,6 +26033,8 @@
     "cp-carrier-botn-20"
    ],
    "related": [
+    "costa-rica-san-jose-arenal-monteverde-6n8d-guide",
+    "dominican-republic-punta-cana-santo-domingo-5n7d-guide",
     "cuba-havana-varadero-5n7d-guide",
     "usa-miami-key-west-4n5d-guide",
     "mexico-city-4n5d-teotihuacan-cdmx-guide",
@@ -26141,6 +26157,8 @@
     "cp-neckpillow-rango"
    ],
    "related": [
+    "costa-rica-san-jose-arenal-monteverde-6n8d-guide",
+    "chile-santiago-atacama-6n8d-guide",
     "argentina-buenos-aires-iguazu-6n8d-guide",
     "brazil-rio-iguazu-5n7d-guide",
     "colombia-bogota-cartagena-5n7d-guide",
@@ -29881,12 +29899,12 @@
     "cp-neckpillow-rango"
    ],
    "related": [
+    "costa-rica-san-jose-arenal-monteverde-6n8d-guide",
     "cuba-havana-varadero-5n7d-guide",
     "argentina-buenos-aires-iguazu-6n8d-guide",
     "bolivia-uyuni-salt-flat-5n7d-la-paz-guide",
     "cancun-all-inclusive-isla-mujeres-5n7d-guide",
-    "new-york-4n5d-course-budget",
-    "usa-rental-car-insurance-guide"
+    "new-york-4n5d-course-budget"
    ],
    "ctaTitle": "멕시코시티 항공·숙소",
    "ctaText": "아에로멕시코 직항이 매일 11:40에 뜹니다. 날짜를 정한 뒤 항공과 로마·콘데사 숙소를 함께 비교하세요.",
@@ -30055,12 +30073,12 @@
     "cp-neckpillow-rango"
    ],
    "related": [
+    "chile-santiago-atacama-6n8d-guide",
     "argentina-buenos-aires-iguazu-6n8d-guide",
     "peru-lima-cusco-machu-picchu-5n7d-guide",
     "mexico-city-4n5d-teotihuacan-cdmx-guide",
     "cape-town-south-africa-5n7d-table-mountain-guide",
-    "kenya-masai-mara-safari-6n8d-guide",
-    "travel-insurance-guide"
+    "kenya-masai-mara-safari-6n8d-guide"
    ],
    "ctaTitle": "볼리비아 항공·숙소",
    "ctaText": "인천→라파스는 직항이 없어 2회 이상 경유합니다. 날짜를 정한 뒤 항공과 우유니·라파스 숙소를 함께 비교하세요.",
@@ -30577,12 +30595,12 @@
     "cp-neckpillow-rango"
    ],
    "related": [
+    "costa-rica-san-jose-arenal-monteverde-6n8d-guide",
     "peru-lima-cusco-machu-picchu-5n7d-guide",
     "bolivia-uyuni-salt-flat-5n7d-la-paz-guide",
     "maldives-resort-transfer-budget",
     "travel-insurance-guide",
-    "visa-free-stay-duration-guide",
-    "hawaii-oahu-5n7d-course"
+    "visa-free-stay-duration-guide"
    ],
    "ctaTitle": "에콰도르 항공·숙소",
    "ctaText": "인천→키토는 암스테르담·애틀랜타 경유로 30시간 이상입니다. 날짜를 정한 뒤 항공과 키토·푸에르토아요라 숙소를 함께 비교하세요.",
@@ -31041,12 +31059,12 @@
     "cp-umbrella-crocodile"
    ],
    "related": [
-    "cuba-havana-varadero-5n7d-guide",
-    "argentina-buenos-aires-iguazu-6n8d-guide",
-    "peru-lima-cusco-machu-picchu-5n7d-guide",
+    "costa-rica-san-jose-arenal-monteverde-6n8d-guide",
+    "dominican-republic-punta-cana-santo-domingo-5n7d-guide",
+    "chile-santiago-atacama-6n8d-guide",
     "brazil-rio-iguazu-5n7d-guide",
-    "jordan-amman-petra-wadi-rum-5n7d-guide",
-    "visa-free-stay-duration-guide"
+    "cuba-havana-varadero-5n7d-guide",
+    "argentina-buenos-aires-iguazu-6n8d-guide"
    ],
    "ctaTitle": "콜롬비아 항공·숙소",
    "ctaText": "인천→보고타는 직항이 없어 토론토·애틀랜타·이스탄불에서 갈아탑니다. 날짜를 정한 뒤 국제선과 보고타·카르타헤나 숙소를 함께 비교하세요.",
@@ -31157,12 +31175,12 @@
     "cp-umbrella-crocodile"
    ],
    "related": [
+    "chile-santiago-atacama-6n8d-guide",
     "argentina-buenos-aires-iguazu-6n8d-guide",
     "colombia-bogota-cartagena-5n7d-guide",
     "peru-lima-cusco-machu-picchu-5n7d-guide",
     "ecuador-galapagos-quito-6n8d-guide",
-    "visa-free-stay-duration-guide",
-    "travel-insurance-guide"
+    "visa-free-stay-duration-guide"
    ],
    "ctaTitle": "브라질 항공·숙소",
    "ctaText": "인천→리우는 직항이 없어 두바이·애틀랜타·암스테르담에서 갈아탑니다. 날짜를 정한 뒤 국제선·국내선과 리우·포스 두 이과수 숙소를 함께 비교하세요.",
@@ -31621,12 +31639,12 @@
     "cp-umbrella-crocodile"
    ],
    "related": [
+    "greece-athens-delphi-meteora-6n7d-guide",
     "athens-santorini-5n7d-guide",
     "albania-tirana-berat-saranda-ksamil-4n5d-guide",
     "turkey-antalya-fethiye-4n5d-guide",
     "malta-valletta-gozo-blue-lagoon-3n4d-guide",
-    "europe-ees-etias-guide",
-    "travel-insurance-guide"
+    "europe-ees-etias-guide"
    ],
    "ctaTitle": "크레타·로도스 항공·숙소",
    "ctaText": "인천에서 그리스 섬 직항은 없어 아테네·헬싱키·이스탄불에서 갈아탑니다. 날짜를 정한 뒤 항공과 헤라클리온·로도스 숙소를 함께 비교하세요.",
@@ -31853,12 +31871,12 @@
     "cp-umbrella-crocodile"
    ],
    "related": [
+    "greece-athens-delphi-meteora-6n7d-guide",
     "spain-barcelona-madrid",
     "spain-andalusia-seville-granada",
     "madrid-toledo-segovia-3n4d-course",
     "mallorca-palma-soller-3n4d-guide",
-    "europe-ees-etias-guide",
-    "travel-insurance-guide"
+    "europe-ees-etias-guide"
    ],
    "ctaTitle": "발렌시아 항공·숙소",
    "ctaText": "인천→발렌시아는 직항이 없어 취리히·로마·이스탄불에서 갈아탑니다. 날짜를 정한 뒤 항공과 구시가지·루사파 숙소를 함께 비교하세요.",
@@ -31911,12 +31929,12 @@
     "cp-umbrella-crocodile"
    ],
    "related": [
+    "dominican-republic-punta-cana-santo-domingo-5n7d-guide",
     "new-york-4n5d-course-budget",
     "us-esta-application-guide",
     "cancun-all-inclusive-isla-mujeres-5n7d-guide",
     "los-angeles-3n4d-course-budget",
-    "usa-rental-car-insurance-guide",
-    "newyork-usa-travel-tips-tipping-guide"
+    "usa-rental-car-insurance-guide"
    ],
    "ctaTitle": "마이애미 항공·숙소",
    "ctaText": "인천→마이애미는 애틀랜타·댈러스·LA 1회 경유로 16시간대입니다. 날짜를 정한 뒤 항공과 다운타운·사우스비치 숙소를 함께 비교하세요.",
@@ -32085,12 +32103,12 @@
     "cp-umbrella-crocodile"
    ],
    "related": [
+    "chile-santiago-atacama-6n8d-guide",
     "brazil-rio-iguazu-5n7d-guide",
     "peru-lima-cusco-machu-picchu-5n7d-guide",
     "bolivia-uyuni-salt-flat-5n7d-la-paz-guide",
     "colombia-bogota-cartagena-5n7d-guide",
-    "mexico-city-4n5d-teotihuacan-cdmx-guide",
-    "travel-insurance-guide"
+    "mexico-city-4n5d-teotihuacan-cdmx-guide"
    ],
    "ctaTitle": "아르헨티나 항공·숙소",
    "ctaText": "인천→부에노스아이레스는 멕시코시티·애틀랜타·댈러스 경유로 23시간대입니다. 날짜를 정한 뒤 항공과 부에노스아이레스·이과수 숙소를 함께 비교하세요.",
@@ -32143,12 +32161,12 @@
     "cp-umbrella-crocodile"
    ],
    "related": [
+    "dominican-republic-punta-cana-santo-domingo-5n7d-guide",
     "mexico-city-4n5d-teotihuacan-cdmx-guide",
     "cancun-all-inclusive-isla-mujeres-5n7d-guide",
     "colombia-bogota-cartagena-5n7d-guide",
     "us-esta-application-guide",
-    "travel-insurance-guide",
-    "currency-payment-fees"
+    "travel-insurance-guide"
    ],
    "ctaTitle": "쿠바 항공·숙소",
    "ctaText": "인천→아바나는 멕시코시티·마드리드 경유로 16~25시간대입니다. 날짜를 정한 뒤 항공과 아바나 카사·바라데로 리조트를 함께 비교하세요.",
@@ -32352,6 +32370,296 @@
    "published": "2026-12-26",
    "updated": "2026-12-26",
    "read": 15
+  },
+  {
+   "slug": "chile-santiago-atacama-6n8d-guide",
+   "category": "미주",
+   "navTitle": "칠레 산티아고·아타카마 6박8일 — 달의 계곡 37,900페소·별보기 40,000페소",
+   "h1": "칠레 6박8일, <em>산티아고</em>와 <em>아타카마 사막</em>",
+   "seoTitle": "칠레 산티아고·아타카마 6박8일 — 달의 계곡 37,900페소·2인 662만 | 트립픽",
+   "dek": "안데스 너머 남반구의 초여름. 산티아고 3박과 아타카마 3박으로 달의 계곡·엘 타티오 간헐천·별보기까지 6박8일에 담는 코스입니다.",
+   "desc": "칠레 산티아고·아타카마 6박8일 정리. 무비자 90일, SCL→CJC 2시간 10분, Centropuerto 2,500페소, 달의 계곡 37,900페소·입장 10,800페소, 엘 타티오 50,000페소, 별보기 40,000페소, 2인 경비 약 662만 원까지 계산했습니다.",
+   "keywords": "칠레 여행, 산티아고 여행, 아타카마 사막, 산페드로 데 아타카마, 칠레 6박8일, 발레 데 라 루나, 엘 타티오, 아타카마 별보기, 칠레 무비자, SAG 신고서, Centropuerto, 산티아고 지하철, 칼라마 공항, 쿠로시오, 칠레 환율, 칠레 경비, 칠레 12월",
+   "image": "images/v128/chile-santiago-atacama-6n8d-guide.jpg",
+   "ogImage": "images/og/v128-chile-og.jpg",
+   "imageAlt": "아타카마 발레 데 라 루나의 붉은 사막 능선",
+   "imageCredit": "사진: Diego Delso / Wikimedia Commons, CC BY-SA 4.0",
+   "toolHub": null,
+   "tours": [],
+   "essentials": [
+    "cp-adapter-nemotab",
+    "cp-powerbank-spidy",
+    "cp-passport-reindeer",
+    "cp-umbrella-crocodile"
+   ],
+   "related": [
+    "argentina-buenos-aires-iguazu-6n8d-guide",
+    "peru-lima-cusco-machu-picchu-5n7d-guide",
+    "bolivia-uyuni-salt-flat-5n7d-la-paz-guide",
+    "brazil-rio-iguazu-5n7d-guide",
+    "colombia-bogota-cartagena-5n7d-guide",
+    "travel-insurance-guide"
+   ],
+   "ctaTitle": "칠레 항공·숙소",
+   "ctaText": "인천→산티아고는 로스앤젤레스·댈러스·멕시코시티 경유로 21시간 45분대입니다. 날짜를 정한 뒤 항공과 산티아고·산페드로 숙소를 함께 비교하세요.",
+   "fxNote": "2026-12-27 09:02 고시 · 외교부·SAG·Metro(2026-02-22)·Centropuerto·Civitatis·DMC · 1달러 = 1,335.11원 · 1페소 = 1.3187원",
+   "faq": [
+    [
+     "칠레는 무비자인가요? 입국 때 무엇을 준비하나요?",
+     "관광 목적 무비자 90일입니다. 여권 유효기간 6개월 이상, 왕복 항공권, 숙소 예약, 그리고 농축산부(SAG) Declaración Jurada 신고서를 기내에서 써야 합니다. 육포·씨앗·흙은 반드시 신고하고, 미국 경유 시 ESTA 40.62달러(54,232원)가 필요합니다."
+    ],
+    [
+     "산티아고 공항에서 시내까지 얼마인가요?",
+     "Centropuerto 버스가 1인 2,500페소(3,297원), 왕복 4,300페소이고 06:00~23:30에 10~15분 간격으로 다닙니다. TurBus Aeropuerto는 2,100페소, 공식 택시는 26,000페소(34,287원)로 30분입니다. 밤에는 공식 택시 창구를 쓰세요."
+    ],
+    [
+     "아타카마 투어 비용과 예약은요?",
+     "발레 데 라 루나 37,900페소+입장 10,800페소, 엘 타티오 50,000페소+입장 15,000페소(만 8세 미만 불가·04:30 출발), 별보기 40,000페소입니다. 대부분 호텔 픽업 포함이고 온라인 사전 예약제라 성수기에는 이틀 전에 매진됩니다."
+    ],
+    [
+     "산티아고에서 아타카마는 어떻게 가나요?",
+     "SCL→CJC 국내선이 2시간 04~11분이고 LATAM·JetSMART·Sky가 하루 120편을 띄웁니다. 왕복 최저 50,783~79,221페소(66,962~104,460원)이고, 칼라마 공항에서 산페드로까지 셔틀이 17,900페소(23,605원)·1시간 30분~2시간입니다."
+    ],
+    [
+     "12월 날씨와 고산증은요?",
+     "산티아고 29.0/12.2℃·강수 3.0mm, 산페드로 27.5/12.8℃·해발 2,400m, 엘 타티오는 4,320m로 새벽 영하까지 내려갑니다. 물을 하루 2L 이상 마시고 둘째 날까지 술·과식을 피하세요. 12월 말에는 고지대 소나기가 올 수 있습니다."
+    ]
+   ],
+   "published": "2026-12-27",
+   "updated": "2026-12-27",
+   "read": 15
+  },
+  {
+   "slug": "dominican-republic-punta-cana-santo-domingo-5n7d-guide",
+   "category": "미주",
+   "navTitle": "도미니카공화국 푼타카나·산토도밍고 5박7일 — 사오나섬 59달러·올인 329달러",
+   "h1": "도미니카공화국 5박7일, <em>푼타카나</em>와 <em>산토도밍고</em>",
+   "seoTitle": "도미니카공화국 푼타카나·산토도밍고 5박7일 — 사오나섬·올인 329달러 | 트립픽",
+   "dek": "카리브해 올인클루시브 3박과 500년 구시가지 2박. 사오나섬과 버기 투어까지 5박7일에 담는 코스입니다.",
+   "desc": "도미니카공화국 푼타카나·산토도밍고 5박7일 정리. 무비자 30일·e-Ticket, PUJ 택시 20~40달러, 사오나섬 59~70달러, 올인클루시브 1박 2인 329달러, 버기 65~90달러, 12월 28℃·수온 27℃, 2인 경비 633만 원까지 계산했습니다.",
+   "keywords": "도미니카공화국 여행, 푼타카나 여행, 산토도밍고 여행, 도미니카 5박7일, 사오나섬 투어, 올인클루시브, 바바로 해변, 조나 콜로니알, 카사 데 콜론, e-Ticket, 도미니카 무비자, Tourist Card, Expreso Punta Cana, 도미니카 환율, 도미니카 경비, 도미니카 12월",
+   "image": "images/v128/dominican-republic-punta-cana-santo-domingo-5n7d-guide.jpg",
+   "ogImage": "images/og/v128-dominican-og.jpg",
+   "imageAlt": "푼타카나 바바로 해변의 하얀 모래와 야자수",
+   "imageCredit": "사진: DEZALB / Wikimedia Commons, CC0",
+   "toolHub": null,
+   "tours": [],
+   "essentials": [
+    "cp-adapter-nemotab",
+    "cp-powerbank-spidy",
+    "cp-passport-reindeer",
+    "cp-umbrella-crocodile"
+   ],
+   "related": [
+    "cuba-havana-varadero-5n7d-guide",
+    "cancun-all-inclusive-isla-mujeres-5n7d-guide",
+    "usa-miami-key-west-4n5d-guide",
+    "colombia-bogota-cartagena-5n7d-guide",
+    "us-esta-application-guide",
+    "travel-insurance-guide"
+   ],
+   "ctaTitle": "도미니카공화국 항공·숙소",
+   "ctaText": "인천→푼타카나는 애틀랜타 경유로 17시간 20분대입니다. 날짜를 정한 뒤 항공과 바바로 올인클루시브·산토도밍고 호텔을 함께 비교하세요.",
+   "fxNote": "2026-12-27 09:02 고시 · 이민국(e-Ticket)·관광청·PUJ/SDQ 공식 택시·Expreso Punta Cana·theallinguide · 1달러 = 1,335.11원 · 1페소 = 21.9974원",
+   "faq": [
+    [
+     "도미니카공화국은 무비자인가요? e-Ticket은 꼭 필요한가요?",
+     "관광 목적 무비자 30일입니다. 관광카드 10달러와 출국세 20달러는 항공권에 포함돼 있고, 무료 e-Ticket(eticket.migracion.gob.do) QR을 입국·출국 때 보여줘야 합니다. 여권은 6개월 이상 유효해야 하며, 미국 경유 시 ESTA 40.62달러(54,232원)가 필요합니다."
+    ],
+    [
+     "푼타카나 공항에서 바바로까지 택시는 얼마인가요?",
+     "공식 택시가 1~4인 정액으로 20~40달러(26,702~53,405원)이고, 추가 인원은 1인 20달러입니다. 공유 셔틀은 1인 10.95달러(14,619원), 프라이빗 셔틀은 29~35달러입니다. 거리는 22km로 20~35분 걸립니다."
+    ],
+    [
+     "올인클루시브 12월 가격은 얼마인가요?",
+     "바바로 평균이 1박 2인 329달러(439,252원)이고 저렴한 리조트는 182~209달러부터입니다. 성탄 주간(12/26~1/2)은 평균 878달러로 59% 오릅니다. 식사·음료·세금·팁이 포함된 가격입니다."
+    ],
+    [
+     "사오나섬 투어는 얼마이고 무엇이 포함되나요?",
+     "푼타카나 픽업 클래식이 1인 59~70달러(78,772~93,458원)로 10~12시간이고, 카타마란+스피드보트, 뷔페, 오픈바, 스노클이 포함됩니다. VIP는 117달러이고, 07시 픽업이라 하루를 통째로 비워 두세요."
+    ],
+    [
+     "12월 날씨는 어떤가요?",
+     "낮 26.6~28.4℃, 밤 24~25℃, 바다 수온 27℃로 건기 초입입니다. 짧은 소나기가 11~12일 내리지만 오래 이어지지 않습니다. 성탄~연말은 리조트 가격이 최고조라 가능하면 12월 5~19일이 가성비가 좋습니다."
+    ]
+   ],
+   "published": "2026-12-27",
+   "updated": "2026-12-27",
+   "read": 15
+  },
+  {
+   "slug": "costa-rica-san-jose-arenal-monteverde-6n8d-guide",
+   "category": "미주",
+   "navTitle": "코스타리카 산호세·아레날·몬테베르데 6박8일 — 아레날 16.95달러·발디 52달러",
+   "h1": "코스타리카 6박8일, <em>아레날</em>과 <em>몬테베르데</em>",
+   "seoTitle": "코스타리카 산호세·아레날·몬테베르데 6박8일 — 2인 622만 원 | 트립픽",
+   "dek": "화산 온천과 구름 숲. 산호세 1박, 라 포르투나 2박, 몬테베르데 2박, 산호세 1박으로 6박8일을 채우는 코스입니다.",
+   "desc": "코스타리카 산호세·아레날·몬테베르데 6박8일 정리. 무비자 180일, TUASA 810콜론, 아레날 국립공원 16.95달러, 라 포르투나 폭포 20달러, 몬테베르데 29달러, 발디 온천 52달러, jeep-boat-jeep 33달러, 2인 경비 622만 원까지 계산했습니다.",
+   "keywords": "코스타리카 여행, 산호세 여행, 아레날 화산, 라 포르투나, 몬테베르데, 구름숲, 코스타리카 6박8일, 아레날 국립공원, 발디 온천, 타바콘, 미스티코 현수교, jeep-boat-jeep, TUASA, SINAC, 포아스 화산, 코스타리카 무비자, 코스타리카 환율, 코스타리카 경비, 코스타리카 12월",
+   "image": "images/v128/costa-rica-san-jose-arenal-monteverde-6n8d-guide.jpg",
+   "ogImage": "images/og/v128-costa-rica-og.jpg",
+   "imageAlt": "아레날 화산과 초록 들녘",
+   "imageCredit": "사진: Bernard Gagnon / Wikimedia Commons, CC0",
+   "toolHub": null,
+   "tours": [],
+   "essentials": [
+    "cp-adapter-nemotab",
+    "cp-powerbank-spidy",
+    "cp-passport-reindeer",
+    "cp-umbrella-crocodile"
+   ],
+   "related": [
+    "mexico-city-4n5d-teotihuacan-cdmx-guide",
+    "cancun-all-inclusive-isla-mujeres-5n7d-guide",
+    "colombia-bogota-cartagena-5n7d-guide",
+    "ecuador-galapagos-quito-6n8d-guide",
+    "peru-lima-cusco-machu-picchu-5n7d-guide",
+    "travel-insurance-guide"
+   ],
+   "ctaTitle": "코스타리카 항공·숙소",
+   "ctaText": "인천→산호세는 로스앤젤레스·샌프란시스코·댈러스 경유로 17시간대입니다. 날짜를 정한 뒤 항공과 라 포르투나·몬테베르데 숙소를 함께 비교하세요.",
+   "fxNote": "2026-12-27 09:02 고시 · 이민국·TUASA·Mibus·SINAC·Trans Monteverde·WMO · 1달러 = 1,335.11원 · 1콜론 = 3.0146원",
+   "faq": [
+    [
+     "코스타리카는 무비자인가요? 얼마나 머물 수 있나요?",
+     "한국 여권은 Group 1으로 무비자 최대 180일입니다. 실제 체류 기간은 입국심사관이 왕복 항공권과 자금(월 100달러 이상) 증명을 보고 정합니다. 디지털 입국카드는 없고, 출국세 29달러는 대부분 항공권에 포함됩니다."
+    ],
+    [
+     "SJO 공항에서 산호세 시내까지 얼마인가요?",
+     "TUASA 200번 버스가 810콜론(2,442원)·약 35분이고 3:00~22:00에 6~10분 간격입니다. 오렌지 공항택시는 1km당 750콜론으로 19km 기준 약 14,250콜론, 정체 시간은 시간당 3,810콜론이 붙습니다."
+    ],
+    [
+     "아레날·라 포르투나 입장료는 얼마인가요?",
+     "아레날 국립공원 16.95달러(입구 카드만), 라 포르투나 폭포 20달러, 미스티코 현수교 32달러+13% 세금, 발디 온천 52달러, 타바콘 115달러입니다. 국립공원은 온라인 예매가 없고 도착 순서대로 입장합니다."
+    ],
+    [
+     "몬테베르데 구름숲은 어떻게 예약하나요?",
+     "입장 29달러(아동 16)이고 온라인 시간제 예약만 받습니다. 26명씩 슬롯이 나뉘고 07:30~16:00이며 15분 전에 방문자센터에서 버스를 탑니다. 2025년 12월 8일부터 일일권은 없습니다."
+    ],
+    [
+     "12월 날씨는 어떤가요?",
+     "라 포르투나는 비 오는 날 확률이 월초 18%에서 월말 6%로 떨어지고 낮 26~28℃·밤 20℃입니다. 산호세는 28/18℃, 몬테베르데는 20.5/14.6℃라 긴팔과 방수 재킷이 필요합니다."
+    ]
+   ],
+   "published": "2026-12-27",
+   "updated": "2026-12-27",
+   "read": 15
+  },
+  {
+   "slug": "greece-athens-delphi-meteora-6n7d-guide",
+   "category": "유럽·장거리",
+   "navTitle": "그리스 아테네·델포이·메테오라 6박7일 — 아크로폴리스 30유로·메테오라 버스 36.30유로",
+   "h1": "그리스 6박7일, <em>아테네</em>와 <em>메테오라</em>",
+   "seoTitle": "그리스 아테네·델포이·메테오라 6박7일 — 아크로폴리스 30유로 | 트립픽",
+   "dek": "고대 아고라와 바위 꼭대기 수도원. 아테네 4박과 메테오라 2박으로 델포이까지 6박7일에 담는 코스입니다.",
+   "desc": "그리스 아테네·델포이·메테오라 6박7일 정리. 솅겐 무비자 90일, 아크로폴리스 30유로, 메트로 9유로, 델포이 버스 18.10유로, 메테오라 버스 36.30유로, 수도원 5유로, 12월 14.4℃, 2인 경비 475만 원까지 계산했습니다.",
+   "keywords": "그리스 여행, 아테네 여행, 메테오라 여행, 델포이, 그리스 6박7일, 아크로폴리스 입장료, 아크로폴리스 박물관, 아테네 지하철, 아테네 공항 택시, KTEL 버스, 메테오라 수도원, 메테오라 휴무일, 그리스 무비자, EES, 그리스 환율, 그리스 경비, 그리스 12월",
+   "image": "images/v128/greece-athens-delphi-meteora-6n7d-guide.jpg",
+   "ogImage": "images/og/v128-greece-og.jpg",
+   "imageAlt": "안개 낀 메테오라 루사누 수도원과 바위 봉우리",
+   "imageCredit": "사진: Nikolaos Dresos / Wikimedia Commons, CC BY-SA 4.0",
+   "toolHub": null,
+   "tours": [],
+   "essentials": [
+    "cp-adapter-nemotab",
+    "cp-powerbank-spidy",
+    "cp-passport-reindeer",
+    "cp-umbrella-crocodile"
+   ],
+   "related": [
+    "athens-santorini-5n7d-guide",
+    "greece-crete-rhodes-5n7d-guide",
+    "europe-ees-etias-guide",
+    "italy-rome-florence-venice",
+    "spain-valencia-3n4d-guide",
+    "travel-insurance-guide"
+   ],
+   "ctaTitle": "그리스 항공·숙소",
+   "ctaText": "인천→아테네는 이스탄불·베이징·도하 경유로 16~18시간대입니다. 날짜를 정한 뒤 항공과 아테네·칼람바카 숙소를 함께 비교하세요.",
+   "fxNote": "2026-12-27 09:02 고시 · 그리스 외무부·OASA(2026-12)·ATH 정액택시(2026-09-18)·KTEL·메테오라 운영표 · 1유로 = 1,430.62원",
+   "faq": [
+    [
+     "그리스는 무비자인가요? EES·ETIAS는요?",
+     "솅겐 무비자 90일(180일 중)입니다. 2025년 10월부터 EES가 단계 도입돼 첫 입국 때 얼굴·지문을 등록합니다. ETIAS는 별도 시행 예정이니 출국 전 EU 공식 페이지에서 확인하세요. 여권은 출국일 기준 3개월 이상 유효해야 합니다."
+    ],
+    [
+     "아테네 공항에서 시내까지 어떻게 가나요?",
+     "메트로 3호선이 9유로(12,876원)·약 40분으로 Syntagma까지 가고 06:10~23:34에 36분 간격입니다. X95 버스는 5.50유로·24시간, 정액 택시는 05:00~24:00 50유로·00:00~05:00 65유로입니다."
+    ],
+    [
+     "아크로폴리스 입장료와 시간은요?",
+     "연중 30유로(할인 15유로)이고 겨울(11/1~3/31) 08:00~17:00, 마지막 입장 16:30입니다. 시간제 예약제라 온라인으로 아침 첫 타임을 잡으세요. 12월 25~26일 휴무, 11~3월 첫·셋째 일요일은 무료입니다. 박물관 20유로는 별도입니다."
+    ],
+    [
+     "메테오라에 기차로 갈 수 있나요?",
+     "2026년에는 직통 기차가 운행하지 않습니다. 아테네 Kato Patisia에서 KTEL 버스가 06:30(월~토)·편도 36.30유로(51,931원)·약 4시간 30분~5시간 30분이고, 귀경은 칼람바카 17:45입니다. 기차+버스 환승 조합은 30.90유로입니다."
+    ],
+    [
+     "메테오라 수도원 입장료와 휴무는요?",
+     "수도원마다 각 5유로(현금)입니다. 겨울에는 그레이트 메테오론 화·수·목(2월 전체), 바를람 목·금, 루사누 수, 홀리 트리니티 목, 성 니콜라스 금, 성 스테판 월 휴무이고 토·일은 6곳 모두 엽니다. 어깨·무릎은 가려야 합니다."
+    ]
+   ],
+   "published": "2026-12-27",
+   "updated": "2026-12-27",
+   "read": 15
+  },
+  {
+   "slug": "japan-wakayama-koyasan-kumano-3n4d-guide",
+   "category": "일본",
+   "navTitle": "일본 와카야마 고야산·시라하마 3박4일 — 콘고부지 1,000엔·슈쿠보 36,000엔",
+   "h1": "일본 와카야마 3박4일, <em>고야산</em>과 <em>시라하마</em>",
+   "seoTitle": "일본 와카야마 고야산·시라하마 3박4일 — 슈쿠보 36,000엔 | 트립픽",
+   "dek": "간사이공항에서 40분. 와카야마시 1박, 고야산 사찰 숙소 1박, 시라하마 온천 1박으로 구마노코도 입구까지 3박4일에 담는 코스입니다.",
+   "desc": "와카야마 고야산·구마노코도·시라하마 3박4일 정리. 무비자 90일, KIX 리무진 1,400엔, 고야산 티켓 3,980엔, 콘고부지 1,000엔, 슈쿠보 2인 36,000엔, 시라하마 온천 17,650엔, 사키노유 500엔, 2인 경비 177만 원까지 계산했습니다.",
+   "keywords": "와카야마 여행, 고야산 여행, 고야산 슈쿠보, 시라하마 온천, 구마노코도, 나치 폭포, 와카야마성, 구로시오 시장, 간사이공항 와카야마, 고야산 세계유산 티켓, 콘고부지, 오쿠노인, 사키노유, 아드벤처월드, 와카야마 라멘, 와카야마 경비, 와카야마 12월",
+   "image": "images/v128/japan-wakayama-koyasan-kumano-3n4d-guide.jpg",
+   "ogImage": "images/og/v128-wakayama-og.jpg",
+   "imageAlt": "고야산 오쿠노인 등롱당의 황금빛 등불들",
+   "imageCredit": "사진: DimiTalen / Wikimedia Commons, CC0",
+   "toolHub": null,
+   "tours": [],
+   "essentials": [
+    "cp-adapter-nemotab",
+    "cp-powerbank-spidy",
+    "cp-passport-reindeer",
+    "cp-umbrella-crocodile"
+   ],
+   "related": [
+    "osaka-kyoto-3n4d",
+    "kyoto-2n3d-course-budget",
+    "japan-ic-card",
+    "japan-shinkansen-jr-pass-guide",
+    "japan-ryokan-onsen-etiquette-budget",
+    "travel-insurance-guide"
+   ],
+   "ctaTitle": "와카야마 항공·숙소",
+   "ctaText": "인천→간사이공항은 직항 1시간 45분입니다. 날짜를 정한 뒤 항공과 고야산 슈쿠보·시라하마 온천 숙소를 함께 비교하세요.",
+   "fxNote": "2026-12-27 09:02 고시 · 와카야마 버스·KATE·난카이(2026-04-01)·금강봉사·JR 서일본·다나베시 구마노 관광국 · 100엔 = 825.48원",
+   "faq": [
+    [
+     "일본 와카야마는 무비자인가요? 준비물은요?",
+     "무비자 90일입니다. Visit Japan Web에서 입국·세관 QR을 만들고, ICOCA·Suica 같은 IC 카드를 준비하세요. 100엔 = 825.48원(2026-12-27)이고, 고야산 사찰·시장·버스는 현금이 편한 곳이 있습니다."
+    ],
+    [
+     "간사이공항에서 와카야마까지 얼마인가요?",
+     "리무진 버스가 1,400엔(11,557원)·약 40분이고 하루 7편(09:00~22:50), 왕복권은 2,600엔입니다. JR은 880엔·50분, 난카이는 920엔·40분, 택시는 약 17,210엔입니다."
+    ],
+    [
+     "고야산 당일치기 비용은 얼마인가요?",
+     "난바발 고야산 세계유산 디지털 티켓이 3,980엔(특급 포함 4,910엔)이고 왕복 전철·케이블카·버스 2일권·할인쿠폰이 포함됩니다. 콘고부지 1,000엔, 공통 내배권 2,500엔이고, 1박 슈쿠보는 2인 2식 36,000~42,000엔입니다."
+    ],
+    [
+     "고야산 사찰 숙소(슈쿠보)는 어떻게 예약하나요?",
+     "고야산에는 51개 사찰이 숙박을 받고, 사이젠인·에코인 등 예약 사이트와 협회 공식 사이트에서 2~3개월 전에 잡습니다. 12월 28일~1월 3일은 청정심원이 휴무이고 12/26~1/4에는 레이호칸·도쿠가와 가영대가 휴관하며 곤도·곤폰다이토는 무료입니다."
+    ],
+    [
+     "12월 고야산 날씨와 복장은요?",
+     "고야산은 낮 6.3℃·밤 -1.6℃·강수 89.3mm로 눈·결빙이 가능합니다. 와카야마시 13/7℃, 시라하마 14/8℃입니다. 다운재킷·핫팩·아이젠을 챙기고, 고야산 남쪽 산길은 3월 25일까지 야간 통제합니다."
+    ]
+   ],
+   "published": "2026-12-27",
+   "updated": "2026-12-27",
+   "read": 15
   }
  ],
  "pages": [
@@ -32404,5 +32712,5 @@
    "updated": "2026-11-17"
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

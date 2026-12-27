@@ -51,12 +51,12 @@ gf = {g["slug"]: g for g in guides}
 by = {g["slug"]: read(OUT / "guides" / f"{g['slug']}.html") for g in guides}
 
 print("[1] 규모")
-check(len(guides) == 524, f"가이드 {len(guides)}편 (기대 524)")
+check(len(guides) == 529, f"가이드 {len(guides)}편 (기대 529)")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 578 and len(set(locs)) == 578, f"sitemap {len(locs)} URL (기대 578, 중복 0)")
+check(len(locs) == 583 and len(set(locs)) == 583, f"sitemap {len(locs)} URL (기대 583, 중복 0)")
 htmls = list(OUT.rglob("*.html"))
-check(len(htmls) == 581, f"HTML {len(htmls)}개 (기대 357)")
+check(len(htmls) == 586, f"HTML {len(htmls)}개 (기대 357)")
 
 print("[2] 스레드 퍼가기")
 no_kit, bad_intent, too_long, no_text, no_utm = [], [], [], [], []
