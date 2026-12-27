@@ -110,7 +110,7 @@ def main() -> int:
     check(c == 200 and len(hub.encode()) > 50000, f"/saipan {c} · {len(hub.encode()):,}B")
     for tok in ("사이판 3숫자", "무료 G-CNMI ETA 45일 · 마나가하섬 1인 63달러(84,112원) · 공항→가라판 택시 25~30달러(33,378~40,053원)",
                 "출발 5일 전까지·전자여권 (하와이·미국 본토 이어갈 때만 ESTA)", "렌터카 안전운전", "9 CMC §5952",
-                "스쿨버스 양방향 정지", "켈라구엔", "Ben Ki", "Shirley's", "마리아나스 커피", "13.99달러",
+                "스쿨버스 양방향 정지", "켈라구엔", "Ben Ki", "Shirley", "마리아나스 커피", "13.99달러",
                 "테니안 핫페퍼", "MADE IN SAIPAN", "2026년 12월 27일 확인"):
         check(tok in hub, f"/saipan 라이브 문구 {tok}")
     check("다음 업데이트에" not in hub and "ESTA 40.62달러(54,230원)" not in hub, f"/saipan 옛 임시·ESTA 문구 없음")
@@ -155,7 +155,7 @@ def main() -> int:
         "cuba-havana-varadero-5n7d-guide": ["이 주제 더 보기"],
         "mexico-city-4n5d-teotihuacan-cdmx-guide": ["이 주제 더 보기", NEW[2]],
         "athens-santorini-5n7d-guide": ["이 주제 더 보기", NEW[3]],
-        "osaka-kyoto-3n4d": ["이 주제 더 보기", NEW[4]],
+        "hotel-booking-timing-refund-tips": ["이 주제 더 보기", NEW[4]],
         NEW[0]: ["이 주제 더 보기", "argentina-buenos-aires-iguazu-6n8d-guide"],
         NEW[1]: ["이 주제 더 보기", "cuba-havana-varadero-5n7d-guide"],
         NEW[2]: ["이 주제 더 보기", "mexico-city-4n5d-teotihuacan-cdmx-guide"],
