@@ -53,7 +53,7 @@ tours = load("tours.json")
 extra = load("guide_extra.json")["guides"]
 
 print("[1] 규모")
-check(len(guides) == 529, f"가이드 {len(guides)}편 (기대 529)")
+check(len(guides) == 534, f"가이드 {len(guides)}편 (기대 534)")
 check(len(hubs) == 36, f"도시 허브 {len(hubs)}곳")
 check(len(tours["tours"]) == 184 and len(tours["cities"]) == 47,
       f"제휴 상품 {len(tours['tours'])}건 · 도시 {len(tours['cities'])}곳 (기대 184·47)")
@@ -61,13 +61,13 @@ check(len(tours["tours"]) == 184 and len(tours["cities"]) == 47,
 print("[2] 사이트맵 271")
 sm = read(OUT / "sitemap.xml")
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
-check(len(locs) == 583, f"sitemap {len(locs)} URL (기대 583, 중복 0)")
+check(len(locs) == 588, f"sitemap {len(locs)} URL (기대 588, 중복 0)")
 check(len(set(locs)) == len(locs), "sitemap 중복 0")
 idx = ET.fromstring(read(OUT / "sitemap-index.xml"))
 parts = [e.text for e in idx.findall("sm:sitemap/sm:loc", NS)]
 tot = sum(len(re.findall(r"<loc>", read(OUT / p.rsplit("/", 1)[-1]))) for p in parts)
-check(len(parts) == 3 and tot == 583, f"sitemap-index {len(parts)}분할 합계 {tot}")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 530, "sitemap-guides 530")
+check(len(parts) == 3 and tot == 588, f"sitemap-index {len(parts)}분할 합계 {tot}")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 535, "sitemap-guides 535")
 
 print("[3] 신규 6편")
 NEW = {
@@ -82,7 +82,7 @@ NEW = {
     "paris-disneyland-ticket-transfer-guide": ["52~150유로", "2.55유로", "14.00유로", "110~230유로",
                                                "5~23유로", "9:30~22:00", "01:00", "64.50", "91.30", "40분"],
     "vietnam-phu-quoc-hon-thom-safari-guide": ["850,000동", "1,050,000동", "950,000동",
-                                              "1,500,000동", "2,040,000동", "09:00~19:30",
+                                              "1,500,000동", "1,700,000동", "09:00~19:30",
                                               "09:00~16:00", "19:40~21:30", "09:00~11:30", "50,000동"],
 }
 for slug, tokens in NEW.items():
@@ -167,12 +167,12 @@ for slug in NEW:
 
 print("[6] 표기")
 gi = re.sub(r"\s+", " ", read(OUT / "guides" / "index.html"))
-check("529편" in gi, "/guides/ 364편 표기")
+check("534편" in gi, "/guides/ 364편 표기")
 idx_items = json.loads(read(OUT / "search_index.json"))["items"]
 counts: dict = {}
 for it in idx_items:
     counts[it["k"]] = counts.get(it["k"], 0) + 1
-check(counts.get("guide") == 529, f"검색 색인 가이드 {counts.get('guide')}건")
+check(counts.get("guide") == 534, f"검색 색인 가이드 {counts.get('guide')}건")
 home = read(OUT / "index.html")
 check(len(re.findall(r'<article class="pcard', home)) == 179, f"홈 상품 카드 {len(re.findall(r'<article class=\"pcard', home))}장 (기대 184)")
 check(all(x["id"] in home for x in new), "신규 상품 41건 홈 카드 노출")

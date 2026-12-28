@@ -1,6 +1,6 @@
 {
  "note": "v126: 신규 5편(중국 하이난 싼야, 스페인 발렌시아, 미국 마이애미·키웨스트, 피지 나디·데나라우·야사와, 인도네시아 롬복·길리)과 관련 가이드를 '이 주제 더 보기' 카드에서 이어 주는 내부 링크 목록. 키는 색인된 페이지의 슬러그, 값은 끌어올릴 글 슬러그(최대 4개 표시). v125 목록(159개)은 유지하고 v126에서 38개를 새 소스로 추가(총 197개). 2026-12-25 갱신.",
- "basis": "2026-12-25 · guides 519편 · link_boost 197소스 · 2026-12-26 v127 신규 5편(아르헨티나·쿠바·윈난·라오스·퍼스) 소스 추가 · 2026-12-26 v127 신규 5편(아르헨티나·쿠바·윈난·라오스·퍼스) 소스 추가 · 2026-12-27 v128 신규 5편(칠레·도미니카공화국·코스타리카·그리스·와카야마) 소스 추가",
+ "basis": "2026-12-25 · guides 519편 · link_boost 197소스 · 2026-12-26 v127 신규 5편(아르헨티나·쿠바·윈난·라오스·퍼스) 소스 추가 · 2026-12-26 v127 신규 5편(아르헨티나·쿠바·윈난·라오스·퍼스) 소스 추가 · 2026-12-27 v128 신규 5편(칠레·도미니카공화국·코스타리카·그리스·와카야마) 소스 추가 · 2026-12-28 v129 신규 5편(충칭·태즈메이니아·팔라우·나미비아·몬테네그로) 소스 추가 · 2026-12-28 v129 신규 5편(충칭·태즈메이니아·팔라우·나미비아·몬테네그로) 소스 추가",
  "pages": {
   "osaka-hankyu-hanshin-pass-vs-icoca-guide": [
    "kansai-airport-osaka-kyoto-transfer",
@@ -111,7 +111,8 @@
   "hongkong-macau-3n4d-course": [
    "southeast-asia-arrival-card-tdac-etravel-mdac-sgac-guide",
    "hongkong-octopus-ael-guide",
-   "macau-1n2d-ferry-bus-guide"
+   "macau-1n2d-ferry-bus-guide",
+   "china-chongqing-3n4d-guide"
   ],
   "travel-insurance-guide": [
    "sri-lanka-5n7d-colombo-kandy-ella-galle-guide",
@@ -1257,7 +1258,9 @@
   ],
   "working-holiday-visa-countries-application-guide": [
    "argentina-buenos-aires-iguazu-6n8d-guide",
-   "australia-perth-fremantle-rottnest-4n5d-guide"
+   "australia-perth-fremantle-rottnest-4n5d-guide",
+   "australia-tasmania-hobart-cradle-4n5d-guide",
+   "namibia-windhoek-sossusvlei-etosha-6n8d-guide"
   ],
   "airline-seat-selection-tips-guide": [
    "cuba-havana-varadero-5n7d-guide",
@@ -1291,15 +1294,18 @@
   ],
   "guilin-yangshuo-longji-3n4d-guide": [
    "china-yunnan-lijiang-dali-4n5d-guide",
-   "china-hainan-sanya-4n5d-guide"
+   "china-hainan-sanya-4n5d-guide",
+   "china-chongqing-3n4d-guide"
   ],
   "zhangjiajie-special-terms": [
    "china-yunnan-lijiang-dali-4n5d-guide",
-   "chengdu-3n4d-course-guide"
+   "chengdu-3n4d-course-guide",
+   "china-chongqing-3n4d-guide"
   ],
   "macau-1n2d-ferry-bus-guide": [
    "china-yunnan-lijiang-dali-4n5d-guide",
-   "hongkong-macau-3n4d-course"
+   "hongkong-macau-3n4d-course",
+   "china-chongqing-3n4d-guide"
   ],
   "hongkong-octopus-ael-guide": [
    "china-yunnan-lijiang-dali-4n5d-guide",
@@ -1343,11 +1349,13 @@
   ],
   "krabi-3n4d-guide": [
    "laos-vientiane-vang-vieng-3n4d-guide",
-   "phuket-3n4d-budget"
+   "phuket-3n4d-budget",
+   "palau-koror-rock-islands-4n5d-guide"
   ],
   "phuket-3n4d-budget": [
    "laos-vientiane-vang-vieng-3n4d-guide",
-   "krabi-3n4d-guide"
+   "krabi-3n4d-guide",
+   "palau-koror-rock-islands-4n5d-guide"
   ],
   "siem-reap-angkor-wat-3n4d-guide": [
    "laos-vientiane-vang-vieng-3n4d-guide",
@@ -1367,7 +1375,8 @@
   ],
   "koh-samui-ang-thong-3n4d-guide": [
    "laos-vientiane-vang-vieng-3n4d-guide",
-   "krabi-3n4d-guide"
+   "krabi-3n4d-guide",
+   "palau-koror-rock-islands-4n5d-guide"
   ],
   "bangkok-3n4d-budget": [
    "laos-vientiane-vang-vieng-3n4d-guide",
@@ -1375,19 +1384,27 @@
   ],
   "cairns-great-barrier-reef-kuranda-3n4d-guide": [
    "australia-perth-fremantle-rottnest-4n5d-guide",
-   "sydney-4n5d-course"
+   "sydney-4n5d-course",
+   "australia-tasmania-hobart-cradle-4n5d-guide",
+   "palau-koror-rock-islands-4n5d-guide"
   ],
   "international-driving-permit-guide": [
    "australia-perth-fremantle-rottnest-4n5d-guide",
-   "sydney-australia-travel-tips-essentials-guide"
+   "sydney-australia-travel-tips-essentials-guide",
+   "australia-tasmania-hobart-cradle-4n5d-guide",
+   "namibia-windhoek-sossusvlei-etosha-6n8d-guide"
   ],
   "lcc-baggage-fee-saving-tips-guide": [
    "australia-perth-fremantle-rottnest-4n5d-guide",
-   "sydney-4n5d-course"
+   "sydney-4n5d-course",
+   "australia-tasmania-hobart-cradle-4n5d-guide",
+   "namibia-windhoek-sossusvlei-etosha-6n8d-guide"
   ],
   "hotel-loyalty-points-free-night-guide": [
    "australia-perth-fremantle-rottnest-4n5d-guide",
-   "sydney-4n5d-course"
+   "sydney-4n5d-course",
+   "namibia-windhoek-sossusvlei-etosha-6n8d-guide",
+   "montenegro-kotor-budva-durmitor-4n5d-guide"
   ],
   "chile-santiago-atacama-6n8d-guide": [
    "argentina-buenos-aires-iguazu-6n8d-guide",
@@ -1418,6 +1435,52 @@
    "kyoto-2n3d-course-budget",
    "japan-ic-card",
    "japan-shinkansen-jr-pass-guide"
+  ],
+  "china-chongqing-3n4d-guide": [
+   "china-yunnan-lijiang-dali-4n5d-guide",
+   "chengdu-3n4d-course-guide",
+   "china-hainan-sanya-4n5d-guide",
+   "china-visa-free-alipay-wechat-pay-guide"
+  ],
+  "australia-tasmania-hobart-cradle-4n5d-guide": [
+   "sydney-4n5d-course",
+   "melbourne-sydney-6n7d-guide",
+   "australia-perth-fremantle-rottnest-4n5d-guide",
+   "newzealand-south-island-queenstown-milford"
+  ],
+  "palau-koror-rock-islands-4n5d-guide": [
+   "guam-4n5d-course",
+   "saipan-3n4d-course-budget",
+   "bora-bora-tahiti-5n7d-guide",
+   "maldives-resort-transfer-budget"
+  ],
+  "namibia-windhoek-sossusvlei-etosha-6n8d-guide": [
+   "kenya-masai-mara-safari-6n8d-guide",
+   "tanzania-serengeti-ngorongoro-6n8d-guide",
+   "cape-town-south-africa-5n7d-table-mountain-guide",
+   "morocco-marrakech-fes-sahara-6n8d-guide"
+  ],
+  "montenegro-kotor-budva-durmitor-4n5d-guide": [
+   "dubrovnik-split-plitvice-croatia-course",
+   "slovenia-ljubljana-bled-postojna-2n3d-guide",
+   "albania-tirana-berat-saranda-ksamil-4n5d-guide",
+   "greece-athens-delphi-meteora-6n7d-guide"
+  ],
+  "edinburgh-scotland-highlands-3n4d-guide": [
+   "montenegro-kotor-budva-durmitor-4n5d-guide",
+   "dubrovnik-split-plitvice-croatia-course"
+  ],
+  "ireland-dublin-cliffs-of-moher-3n4d-guide": [
+   "montenegro-kotor-budva-durmitor-4n5d-guide",
+   "slovenia-ljubljana-bled-postojna-2n3d-guide"
+  ],
+  "nice-monaco-eze-cotedazur-3n4d-guide": [
+   "montenegro-kotor-budva-durmitor-4n5d-guide",
+   "greece-athens-delphi-meteora-6n7d-guide"
+  ],
+  "tromso-aurora-norway-3n4d-guide": [
+   "montenegro-kotor-budva-durmitor-4n5d-guide",
+   "albania-tirana-berat-saranda-ksamil-4n5d-guide"
   ]
  }
 }

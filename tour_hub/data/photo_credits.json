@@ -1253,7 +1253,7 @@
   },
   "v78/vietnam-phu-quoc-hon-thom-safari-guide": {
    "credit": "사진: Vivu Vietnam / Wikimedia Commons, CC BY-SA 4.0",
-   "alt": "푸꾸옥 혼똔 케이블카",
+   "alt": "푸꾸옥 혼똠 케이블카",
    "source": "Wikimedia Commons (CC0 / CC BY / CC BY-SA / 퍼블릭 도메인 — 출처·저자 표기)",
    "from": "images/v78_src/hon_thom.jpg",
    "url": "https://commons.wikimedia.org/wiki/File:Hon_Thom_Cable_Car_aerial_view_Phu_Quoc_Island_Vietnam.jpg"
@@ -3093,6 +3093,36 @@
    "alt": "고야산 오쿠노인 등롱당의 황금빛 등불들",
    "source": "Wikimedia Commons(출처·저자·라이선스 표기)",
    "from": "images/v128_src/wakayama.jpg"
+  },
+  "v129/china-chongqing-3n4d-guide": {
+   "credit": "사진: Deepak-nsk / Wikimedia Commons, CC0",
+   "alt": "밤에 금빛 조명이 켜진 충칭 홍야동 절벽 건물과 도시 스카이라인",
+   "source": "Wikimedia Commons(출처·저자·라이선스 표기)",
+   "from": "images/v129_src/chongqing.jpg"
+  },
+  "v129/australia-tasmania-hobart-cradle-4n5d-guide": {
+   "credit": "사진: Thennicke / Wikimedia Commons, CC BY-SA 4.0",
+   "alt": "도브 호수의 보트하우스와 크래들마운틴",
+   "source": "Wikimedia Commons(출처·저자·라이선스 표기)",
+   "from": "images/v129_src/tasmania.jpg"
+  },
+  "v129/palau-koror-rock-islands-4n5d-guide": {
+   "credit": "사진: Luka Peternel / Wikimedia Commons, CC BY-SA 4.0",
+   "alt": "팔라우 록아일랜드의 에메랄드빛 석회암 섬 항공 사진",
+   "source": "Wikimedia Commons(출처·저자·라이선스 표기)",
+   "from": "images/v129_src/palau.jpg"
+  },
+  "v129/namibia-windhoek-sossusvlei-etosha-6n8d-guide": {
+   "credit": "사진: Diego Delso / Wikimedia Commons, CC BY-SA 4.0",
+   "alt": "나미비아 데드블레이의 하얀 점토 평원과 붉은 사구, 마른 나무",
+   "source": "Wikimedia Commons(출처·저자·라이선스 표기)",
+   "from": "images/v129_src/namibia.jpg"
+  },
+  "v129/montenegro-kotor-budva-durmitor-4n5d-guide": {
+   "credit": "사진: Marcin Konsek / Wikimedia Commons, CC BY-SA 4.0",
+   "alt": "몬테네그로 스베티스테판 섬 마을과 아드리아해",
+   "source": "Wikimedia Commons(출처·저자·라이선스 표기)",
+   "from": "images/v129_src/montenegro.jpg"
   }
  }
 }
