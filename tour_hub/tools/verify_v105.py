@@ -6,7 +6,7 @@
     python3 tools/verify_v105.py
 
 검사 항목
- 1. 규모 — 가이드 414 · 허브 36 · 사이트맵 467 · sitemap-guides 535 · HTML 470 · 검색 색인 628 · /prep 159
+ 1. 규모 — 가이드 414 · 허브 36 · 사이트맵 467 · sitemap-guides 540 · HTML 470 · 검색 색인 628 · /prep 159
  2. 신규 5편 — 본문 4,000자+ · 표 8+ · FAQ 5 · related 6(양방향 2+) · 히어로/OG/WebP · 제휴 8+ · 사진 크레딧
  3. 수치 스팟체크 — 나가사키·이시가키/미야코·우즈베키스탄·북유럽·렌터카 핵심 확인값
  4. 전편 감사 — 414편 전부 related 6편 이상 · 인라인 제휴 6건 이상
@@ -55,17 +55,17 @@ guides = load("guides.json")["guides"]
 by = {g["slug"]: g for g in guides}
 
 print("[1] 규모")
-check(len(guides) == 534, f"가이드 {len(guides)}편 (기대 534)")
+check(len(guides) == 539, f"가이드 {len(guides)}편 (기대 539)")
 check(len(load("city_hubs.json")["cities"]) == 36, "도시 허브 36곳")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 588 and len(set(locs)) == 588, f"sitemap {len(locs)} URL (기대 588, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 535, "sitemap-guides 535")
-check(len(list(OUT.rglob("*.html"))) == 591, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 591)")
+check(len(locs) == 593 and len(set(locs)) == 593, f"sitemap {len(locs)} URL (기대 593, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 540, "sitemap-guides 540")
+check(len(list(OUT.rglob("*.html"))) == 596, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 596)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 749 and c["가이드"] == 534 and c["도시"] == 36,
+check(len(idx) == 754 and c["가이드"] == 539 and c["도시"] == 36,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
-check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 252, "/prep 182편")
+check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 257, "/prep 182편")
 
 print("[2] 신규 5편 — 본문·표·FAQ·이미지·양방향")
 credits = load("photo_credits.json").get("photos") or {}
@@ -144,8 +144,8 @@ check(not broken, f"related 끊긴 링크 {len(broken)}건 {broken[:3]}")
 
 print("[5] 표기·구조화 데이터")
 home = read(OUT / "index.html")
-check("가이드 534편" in home, "홈 가이드 534편 표기")
-check("534편" in read(OUT / "guides" / "index.html"), "/guides/ 414편 표기")
+check("가이드 539편" in home, "홈 가이드 539편 표기")
+check("539편" in read(OUT / "guides" / "index.html"), "/guides/ 414편 표기")
 titles = [g["seoTitle"] for g in guides]
 check(len(set(titles)) == len(titles), "가이드 제목 중복 0")
 check(all(len(by[s]["seoTitle"]) >= 30 for s in NEW), "신규 5편 제목 30자 이상")

@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
-"""v129 검증 — 신규 가이드 5편(529→534) · 푸꾸옥 백로그 정비 · link_boost 258소스.
+"""v129 검증 — 신규 가이드 5편(529→534) · 푸꾸옥 백로그 정비 · link_boost 271소스.
 
     python3 build.py
     python3 build_pages.py --out ../deploy_site --base https://trippick.pages.dev --check-links
     python3 tools/verify_v129.py
 
 검사 항목
- 1. 규모 — 가이드 534 · 허브 36 · 사이트맵 588 · sitemap-guides 535 · HTML 591 · 검색 색인 749 · /prep 252
+ 1. 규모 — 가이드 534 · 허브 36 · 사이트맵 588 · sitemap-guides 540 · HTML 591 · 검색 색인 749 · /prep 252
  2. 신규 5편 — 본문 7,000자+ · 표 12~14 · FAQ 5 · related 6(양방향 6) · 히어로/OG/WebP · 제휴 9~10 · 사진 크레딧 v129
  3. 수치 스팟체크 — 충칭 / 태즈메이니아 / 팔라우 / 나미비아 / 몬테네그로
  4. 푸꾸옥 백로그 — 그랜드월드 850,000동·무비자 45일·혼똠 통일 · hon-thom 2일 콤보 1,700,000동·09:00~11:30/13:30~17:00 ·
     사파리 15:00 입장 마감 · 공항→즈엉동 15~25분 · /phuquoc(3숫자·foodFallback·giftFallback·공항 팁·metaDesc) ·
     guide_extra regions vn · courses.json · 4도시 가이드
- 5. 내부 링크 — link_boost 258개 소스 카드 렌더, 신규 5편 4개 이상 소스 · 카드 4개 이하 · v128 신규 5편 연결 유지
+ 5. 내부 링크 — link_boost 271개 소스 카드 렌더, 신규 5편 4개 이상 소스 · 카드 4개 이하 · v128 신규 5편 연결 유지
  6. 전편 감사 — related 6+ · 홈 534편 · 사진 크레딧 v129 5건·v128 5건 유지 · 애드센스 3슬롯 · ads.txt · v94_audit PASS
 """
 from __future__ import annotations
@@ -78,19 +78,19 @@ hub_by = {h["slug"]: h for h in hubs}
 ex = load("guide_extra.json")["guides"]
 
 print("[1] 규모")
-check(len(guides) == 534, f"가이드 {len(guides)}편 (기대 534)")
+check(len(guides) == 539, f"가이드 {len(guides)}편 (기대 539)")
 check(len(hubs) == 36, f"도시 허브 {len(hubs)}곳 (기대 36)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 588 and len(set(locs)) == 588, f"sitemap {len(locs)} URL (기대 588, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 535, "sitemap-guides 535")
+check(len(locs) == 593 and len(set(locs)) == 593, f"sitemap {len(locs)} URL (기대 593, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 540, "sitemap-guides 540")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 36, "sitemap-hubs 36")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-core.xml"))) == 17, "sitemap-core 17")
-check(len(list(OUT.rglob("*.html"))) == 591, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 591)")
+check(len(list(OUT.rglob("*.html"))) == 596, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 596)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 749 and c["가이드"] == 534 and c["도시"] == 36 and c["투어"] == 179,
+check(len(idx) == 754 and c["가이드"] == 539 and c["도시"] == 36 and c["투어"] == 179,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
-check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 252, "/prep 252편")
+check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 257, "/prep 252편")
 prep_html = read(OUT / "prep.html")
 check(all(f"guides/{s}" in prep_html for s in NEW), "/prep 에 신규 5편 링크")
 
@@ -130,8 +130,9 @@ for slug in NEW:
           f"{slug} 본문 인라인 제휴 {len(body_aff)}건(전부 sponsored)")
     rendered = [a for a in re.findall(r"<a\s[^>]*>", inner) if any(k in a for k in AFF)]
     check(len(rendered) <= 12, f"{slug} 렌더 기사 내 제휴 {len(rendered)}건(≤12)")
-    check(g["updated"] == DATE and g["published"] == DATE and "2026년 12월 28일" in b,
-          f"{slug} 기준일 2026-12-28")
+    _upd_ok = (g["updated"] == "2026-12-29") if slug == CQ else (g["updated"] == DATE)
+    check(_upd_ok and g["published"] == DATE and "2026년 12월 28일" in b,
+          f"{slug} 기준일 2026-12-28" + (" (충칭 updated 2026-12-29 갱신)" if slug == CQ else ""))
     check(120 <= len(g["desc"]) <= 155, f"{slug} 설명 {len(g['desc'])}자 (120~155)")
     check(len(g.get("seoTitle") or "") <= 70, f"{slug} seoTitle {len(g.get('seoTitle') or '')}자 (≤70)")
     check('"FAQPage"' in page, f"{slug} FAQPage JSON-LD")
@@ -261,7 +262,7 @@ for src, targets in lb.items():
             missing_card.append(f"{src}->{t}")
 check(not missing_card, f"link_boost {len(lb)}개 페이지에 카드·링크 렌더"
       + ("" if not missing_card else f" · 누락 {missing_card[:5]}"))
-check(len(lb) == 258, f"link_boost 소스 {len(lb)}개 (기대 258)")
+check(len(lb) == 271, f"link_boost 소스 {len(lb)}개 (기대 271)")
 incoming = {s: sum(1 for ts in lb.values() if s in ts) for s in NEW}
 check(all(n >= 4 for n in incoming.values()), f"신규 5편 카드 링크 4+ {incoming}")
 over = [s for s, ts in lb.items() if len(ts) > 4 or len(set(ts)) != len(ts)]
@@ -277,8 +278,8 @@ broken = [(g["slug"], r) for g in guides for r in (g.get("related") or []) if r 
 check(not broken, f"related 끊긴 링크 {len(broken)}건")
 home = read(OUT / "index.html")
 gidx = read(OUT / "guides" / "index.html")
-check("534편" in home, "홈 534편 표기")
-check("534편" in gidx, "/guides/ 534편 표기")
+check("539편" in home, "홈 534편 표기")
+check("539편" in gidx, "/guides/ 534편 표기")
 check("ca-pub" in home, "홈 애드센스 슬롯")
 check(len([k for k in credits if k.startswith("v129/")]) == 5, "사진 크레딧 v129 5건")
 check(len([k for k in credits if k.startswith("v128/")]) == 5, "사진 크레딧 v128 5건 유지")
@@ -307,4 +308,4 @@ if fails:
     for f in fails:
         print("  -", f)
     raise SystemExit(1)
-print("[verify_v129] PASS — 534편/588 URL · 신규 5편(충칭·태즈메이니아·팔라우·나미비아·몬테네그로) · 푸꾸옥 백로그 정비 · link_boost 258소스")
+print("[verify_v129] PASS — 534편/588 URL · 신규 5편(충칭·태즈메이니아·팔라우·나미비아·몬테네그로) · 푸꾸옥 백로그 정비 · link_boost 271소스")

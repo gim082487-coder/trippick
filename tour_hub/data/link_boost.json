@@ -1,6 +1,6 @@
 {
  "note": "v126: 신규 5편(중국 하이난 싼야, 스페인 발렌시아, 미국 마이애미·키웨스트, 피지 나디·데나라우·야사와, 인도네시아 롬복·길리)과 관련 가이드를 '이 주제 더 보기' 카드에서 이어 주는 내부 링크 목록. 키는 색인된 페이지의 슬러그, 값은 끌어올릴 글 슬러그(최대 4개 표시). v125 목록(159개)은 유지하고 v126에서 38개를 새 소스로 추가(총 197개). 2026-12-25 갱신.",
- "basis": "2026-12-25 · guides 519편 · link_boost 197소스 · 2026-12-26 v127 신규 5편(아르헨티나·쿠바·윈난·라오스·퍼스) 소스 추가 · 2026-12-26 v127 신규 5편(아르헨티나·쿠바·윈난·라오스·퍼스) 소스 추가 · 2026-12-27 v128 신규 5편(칠레·도미니카공화국·코스타리카·그리스·와카야마) 소스 추가 · 2026-12-28 v129 신규 5편(충칭·태즈메이니아·팔라우·나미비아·몬테네그로) 소스 추가 · 2026-12-28 v129 신규 5편(충칭·태즈메이니아·팔라우·나미비아·몬테네그로) 소스 추가",
+ "basis": "2026-12-25 · guides 519편 · link_boost 197소스 · 2026-12-26 v127 신규 5편(아르헨티나·쿠바·윈난·라오스·퍼스) 소스 추가 · 2026-12-26 v127 신규 5편(아르헨티나·쿠바·윈난·라오스·퍼스) 소스 추가 · 2026-12-27 v128 신규 5편(칠레·도미니카공화국·코스타리카·그리스·와카야마) 소스 추가 · 2026-12-28 v129 신규 5편(충칭·태즈메이니아·팔라우·나미비아·몬테네그로) 소스 추가 · 2026-12-28 v129 신규 5편(충칭·태즈메이니아·팔라우·나미비아·몬테네그로) 소스 추가 · 2026-12-29 v130 신규 5편(구채구·프로방스·프놈펜·울룰루·베오그라드) 소스 추가",
  "pages": {
   "osaka-hankyu-hanshin-pass-vs-icoca-guide": [
    "kansai-airport-osaka-kyoto-transfer",
@@ -1295,21 +1295,25 @@
   "guilin-yangshuo-longji-3n4d-guide": [
    "china-yunnan-lijiang-dali-4n5d-guide",
    "china-hainan-sanya-4n5d-guide",
-   "china-chongqing-3n4d-guide"
+   "china-chongqing-3n4d-guide",
+   "china-jiuzhaigou-huanglong-4n5d-guide"
   ],
   "zhangjiajie-special-terms": [
    "china-yunnan-lijiang-dali-4n5d-guide",
    "chengdu-3n4d-course-guide",
-   "china-chongqing-3n4d-guide"
+   "china-chongqing-3n4d-guide",
+   "china-jiuzhaigou-huanglong-4n5d-guide"
   ],
   "macau-1n2d-ferry-bus-guide": [
    "china-yunnan-lijiang-dali-4n5d-guide",
    "hongkong-macau-3n4d-course",
-   "china-chongqing-3n4d-guide"
+   "china-chongqing-3n4d-guide",
+   "china-jiuzhaigou-huanglong-4n5d-guide"
   ],
   "hongkong-octopus-ael-guide": [
    "china-yunnan-lijiang-dali-4n5d-guide",
-   "hongkong-macau-3n4d-course"
+   "hongkong-macau-3n4d-course",
+   "china-jiuzhaigou-huanglong-4n5d-guide"
   ],
   "hongkong-christmas-newyear-fireworks-guide": [
    "china-yunnan-lijiang-dali-4n5d-guide",
@@ -1337,15 +1341,18 @@
   ],
   "bangkok-3n4d-course": [
    "laos-vientiane-vang-vieng-3n4d-guide",
-   "bangkok-3n4d-budget"
+   "bangkok-3n4d-budget",
+   "cambodia-phnom-penh-kampot-kep-3n4d-guide"
   ],
   "hanoi-halong-3n4d-course": [
    "laos-vientiane-vang-vieng-3n4d-guide",
-   "ho-chi-minh-3n4d-course-guide"
+   "ho-chi-minh-3n4d-course-guide",
+   "cambodia-phnom-penh-kampot-kep-3n4d-guide"
   ],
   "ho-chi-minh-3n4d-course-guide": [
    "laos-vientiane-vang-vieng-3n4d-guide",
-   "hanoi-halong-3n4d-course"
+   "hanoi-halong-3n4d-course",
+   "cambodia-phnom-penh-kampot-kep-3n4d-guide"
   ],
   "krabi-3n4d-guide": [
    "laos-vientiane-vang-vieng-3n4d-guide",
@@ -1359,7 +1366,8 @@
   ],
   "siem-reap-angkor-wat-3n4d-guide": [
    "laos-vientiane-vang-vieng-3n4d-guide",
-   "bangkok-3n4d-course"
+   "bangkok-3n4d-course",
+   "cambodia-phnom-penh-kampot-kep-3n4d-guide"
   ],
   "southeast-asia-rental-car-license-guide": [
    "laos-vientiane-vang-vieng-3n4d-guide",
@@ -1468,19 +1476,101 @@
   ],
   "edinburgh-scotland-highlands-3n4d-guide": [
    "montenegro-kotor-budva-durmitor-4n5d-guide",
-   "dubrovnik-split-plitvice-croatia-course"
+   "dubrovnik-split-plitvice-croatia-course",
+   "serbia-belgrade-novi-sad-3n4d-guide"
   ],
   "ireland-dublin-cliffs-of-moher-3n4d-guide": [
    "montenegro-kotor-budva-durmitor-4n5d-guide",
-   "slovenia-ljubljana-bled-postojna-2n3d-guide"
+   "slovenia-ljubljana-bled-postojna-2n3d-guide",
+   "serbia-belgrade-novi-sad-3n4d-guide"
   ],
   "nice-monaco-eze-cotedazur-3n4d-guide": [
    "montenegro-kotor-budva-durmitor-4n5d-guide",
-   "greece-athens-delphi-meteora-6n7d-guide"
+   "greece-athens-delphi-meteora-6n7d-guide",
+   "france-provence-avignon-arles-aix-marseille-4n5d-guide"
   ],
   "tromso-aurora-norway-3n4d-guide": [
    "montenegro-kotor-budva-durmitor-4n5d-guide",
-   "albania-tirana-berat-saranda-ksamil-4n5d-guide"
+   "albania-tirana-berat-saranda-ksamil-4n5d-guide",
+   "serbia-belgrade-novi-sad-3n4d-guide"
+  ],
+  "china-jiuzhaigou-huanglong-4n5d-guide": [
+   "chengdu-3n4d-course-guide",
+   "china-chongqing-3n4d-guide",
+   "china-yunnan-lijiang-dali-4n5d-guide",
+   "china-visa-free-alipay-wechat-pay-guide"
+  ],
+  "france-provence-avignon-arles-aix-marseille-4n5d-guide": [
+   "paris-4n5d-budget",
+   "nice-monaco-eze-cotedazur-3n4d-guide",
+   "paris-mont-saint-michel-giverny",
+   "europe-ees-etias-guide"
+  ],
+  "cambodia-phnom-penh-kampot-kep-3n4d-guide": [
+   "siem-reap-angkor-wat-3n4d-guide",
+   "ho-chi-minh-3n4d-course-guide",
+   "bangkok-3n4d-course",
+   "southeast-asia-arrival-card-tdac-etravel-mdac-sgac-guide"
+  ],
+  "australia-uluru-red-centre-4n5d-guide": [
+   "sydney-4n5d-course",
+   "melbourne-sydney-6n7d-guide",
+   "australia-tasmania-hobart-cradle-4n5d-guide",
+   "australia-perth-fremantle-rottnest-4n5d-guide"
+  ],
+  "serbia-belgrade-novi-sad-3n4d-guide": [
+   "budapest-3n4d-course-nightview-guide",
+   "montenegro-kotor-budva-durmitor-4n5d-guide",
+   "dubrovnik-split-plitvice-croatia-course",
+   "slovenia-ljubljana-bled-postojna-2n3d-guide"
+  ],
+  "paris-metro-navigo-guide": [
+   "france-provence-avignon-arles-aix-marseille-4n5d-guide",
+   "paris-4n5d-budget",
+   "paris-museum-pass-vs-individual-tickets-guide",
+   "paris-versailles-palace-ticket-rer-c-guide"
+  ],
+  "paris-mont-saint-michel-giverny": [
+   "france-provence-avignon-arles-aix-marseille-4n5d-guide",
+   "paris-4n5d-budget",
+   "nice-monaco-eze-cotedazur-3n4d-guide",
+   "paris-metro-navigo-guide"
+  ],
+  "paris-louvre-orsay-museum-reservation-guide": [
+   "france-provence-avignon-arles-aix-marseille-4n5d-guide",
+   "paris-4n5d-budget",
+   "paris-eiffel-tower-summit-reservation-guide",
+   "paris-museum-pass-vs-individual-tickets-guide"
+  ],
+  "us-west-4canyons": [
+   "australia-uluru-red-centre-4n5d-guide",
+   "la-las-vegas-grand-canyon-course",
+   "usa-rental-car-insurance-guide",
+   "new-york-4n5d-course-budget"
+  ],
+  "hawaii-island-hopping-guide": [
+   "australia-uluru-red-centre-4n5d-guide",
+   "hawaii-oahu-5n7d-course",
+   "hawaii-guam-travel-tips-resort-fee-guide",
+   "guam-4n5d-course"
+  ],
+  "long-stay-working-holiday-travel-insurance-guide": [
+   "australia-uluru-red-centre-4n5d-guide",
+   "working-holiday-visa-countries-application-guide",
+   "travel-insurance-guide",
+   "australia-tasmania-hobart-cradle-4n5d-guide"
+  ],
+  "tenerife-costa-adeje-teide-5n7d-guide": [
+   "australia-uluru-red-centre-4n5d-guide",
+   "mallorca-palma-soller-3n4d-guide",
+   "portugal-algarve-faro-lagos-4n5d-guide",
+   "madeira-funchal-pico-arieiro-4n5d-guide"
+  ],
+  "berlin-3n4d-guide": [
+   "serbia-belgrade-novi-sad-3n4d-guide",
+   "prague-3n4d-course-budget-guide",
+   "vienna-3n4d-course-budget-guide",
+   "budapest-3n4d-course-nightview-guide"
   ]
  }
 }
