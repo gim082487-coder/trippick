@@ -6,9 +6,9 @@
     python3 tools/verify_v100.py
 
 검사 항목
- 1. 규모 — 가이드 394 · 허브 36 · 사이트맵 442 · sitemap-guides 540 · HTML 445 · 검색 색인 603 · /prep 135
+ 1. 규모 — 가이드 394 · 허브 36 · 사이트맵 442 · sitemap-guides 545 · HTML 445 · 검색 색인 603 · /prep 135
  2. 신규 5편 — 본문 4,000자+ · 표 15+ · FAQ 5 · related 4+ · 히어로/OG/WebP · 사이트맵 · 요약복사
- 3. HTML 목차(/sitemap/) — 가이드 539편 전부 링크 · 허브 36 · 도구 16 · CollectionPage JSON-LD
+ 3. HTML 목차(/sitemap/) — 가이드 544편 전부 링크 · 허브 36 · 도구 16 · CollectionPage JSON-LD
  4. RSS(/feed.xml) — 유효 XML · 50편 · 최신 5편 포함 · self 링크 · 전 페이지 alternate
  5. 공유 버튼 — 전 가이드 data-kkc-copy · tp-v100.js · 토스트 문구
  6. 구조화 데이터 — 전 가이드 Article+BreadcrumbList, FAQ 보유 글 FAQPage, 도구 페이지 BreadcrumbList
@@ -64,15 +64,15 @@ NEW = [
 AFF = ("trip.com", "klook", "coupang", "naver.me")
 
 print("[1] 규모")
-check(len(guides) == 539, f"가이드 {len(guides)}편 (기대 539)")
+check(len(guides) == 544, f"가이드 {len(guides)}편 (기대 544)")
 check(len(hubs) == 36, f"도시 허브 {len(hubs)}곳 (기대 36)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 593 and len(set(locs)) == 593, f"sitemap {len(locs)} URL (기대 593, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 540, "sitemap-guides 540")
-check(len(list(OUT.rglob("*.html"))) == 596, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 596)")
+check(len(locs) == 598 and len(set(locs)) == 598, f"sitemap {len(locs)} URL (기대 598, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 545, "sitemap-guides 545")
+check(len(list(OUT.rglob("*.html"))) == 601, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 601)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 754 and c["가이드"] == 539 and c["도시"] == 36,
+check(len(idx) == 759 and c["가이드"] == 544 and c["도시"] == 36,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
 
 print("[2] 신규 5편 — 본문·표·FAQ·이미지·공유")
@@ -185,10 +185,10 @@ for slug in NEW:
     check(og.size == (1200, 630), f"{slug} OG {og.size}")
 
 print("[9] 표기")
-check(len(re.findall(r'class="prep-item"', prep)) == 257, "/prep 182편")
+check(len(re.findall(r'class="prep-item"', prep)) == 262, "/prep 182편")
 home = read(OUT / "index.html")
-check("가이드 539편" in home, "홈 가이드 539편 표기")
-check("539편" in read(OUT / "guides" / "index.html"), "/guides/ 394편 표기")
+check("가이드 544편" in home, "홈 가이드 544편 표기")
+check("544편" in read(OUT / "guides" / "index.html"), "/guides/ 394편 표기")
 check(len(read(OUT / "guides" / "index.html")) > 0, "가이드 색인 생성")
 
 print()

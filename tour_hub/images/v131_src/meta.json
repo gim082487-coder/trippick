@@ -1,0 +1,57 @@
+{
+ "panama.jpg": {
+  "title": "File:Panama City Skyline 1.jpg",
+  "artist": "Dr. Thomas Liptak",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panama_City_Skyline_1.jpg",
+  "size": [
+   5184,
+   2916
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Panama_City_Skyline_1.jpg/3840px-Panama_City_Skyline_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "guatemala.jpg": {
+  "title": "File:Tikal Temple IV, 2022 01.jpg",
+  "artist": "Simon Burchell",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tikal_Temple_IV,_2022_01.jpg",
+  "size": [
+   4000,
+   3000
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Tikal_Temple_IV%2C_2022_01.jpg/3840px-Tikal_Temple_IV%2C_2022_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "bosnia.jpg": {
+  "title": "File:Mostar Stari Most BW 2024-10-01 11-58-06.jpg",
+  "artist": "Berthold Werner",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mostar_Stari_Most_BW_2024-10-01_11-58-06.jpg",
+  "size": [
+   5930,
+   3942
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Mostar_Stari_Most_BW_2024-10-01_11-58-06.jpg/3840px-Mostar_Stari_Most_BW_2024-10-01_11-58-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "romania.jpg": {
+  "title": "File:Bran Castle (Toerzburg or Castelul Bran)-05ASD.jpg",
+  "artist": "Asurnipal",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bran_Castle_(Toerzburg_or_Castelul_Bran)-05ASD.jpg",
+  "size": [
+   3595,
+   2259
+  ],
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Bran_Castle_%28Toerzburg_or_Castelul_Bran%29-05ASD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "kyrgyzstan.jpg": {
+  "title": "File:Lake Issyk-Kul, Kyrgyzstan.jpg",
+  "artist": "Bgag",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lake_Issyk-Kul,_Kyrgyzstan.jpg",
+  "size": [
+   4860,
+   3240
+  ],
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Lake_Issyk-Kul%2C_Kyrgyzstan.jpg/3840px-Lake_Issyk-Kul%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ }
+}
