@@ -66,7 +66,7 @@ check("교토 여행" in kh and "1,100엔" in kh, "제목·소개에 교토 1일
 check("투어·패키지 2개" in re.sub(r"\s+", " ", kh), "교토 허브 투어 2건(tourIds)")
 check("현지 맛집" not in kh or "맛집" in kh, "맛집 섹션 처리")
 check("찐숙소 4곳" in kh, "교토 찐숙소 4곳")
-check("관련 가이드" in kh and "8편" in re.sub(r"\s+", " ", kh), "교토 관련 가이드 8편")
+check("관련 가이드" in kh and "9편" in re.sub(r"\s+", " ", kh), "교토 관련 가이드 9편")
 check('"TouristDestination"' in kh, "TouristDestination JSON-LD")
 check('"FAQPage"' in kh, "FAQPage JSON-LD")
 check("images/v92/kyoto-kinkakuji-ryoanji-nijo-course-guide.jpg" in kh, "교토 히어로 이미지")
@@ -79,7 +79,7 @@ bad_link = [g["slug"] for g in mapped if f'href="../{g["toolHub"]}"' not in read
 bad_list = [g["slug"] for g in mapped if g["slug"] not in hub_of.get(g["toolHub"], set())]
 check(not bad_link, f"가이드→허브 배너 누락 {len(bad_link)}편 {bad_link[:3]}")
 check(not bad_list, f"허브 guides 목록 누락 {len(bad_list)}편 {bad_list[:3]}")
-check(len(mapped) == 274, f"도시 매핑 {len(mapped)}편 (기대 274)")
+check(len(mapped) == 286, f"도시 매핑 {len(mapped)}편 (기대 286)")
 home = read(OUT / "index.html")
 chips = re.findall(r'class="hub-chip" href="([a-z]+)"', home)
 check(len(chips) == 36, f"홈 도시 칩 {len(chips)}개")
