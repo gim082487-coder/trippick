@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
-"""v131 검증 — 신규 가이드 5편(539→544) · 44호 구채구·황룡 백로그 정비 · link_boost 283소스.
+"""v131 검증 — 신규 가이드 5편(539→544) · 44호 구채구·황룡 백로그 정비 · link_boost 295소스.
 
     python3 build.py
     python3 build_pages.py --out ../deploy_site --base https://trippick.pages.dev --check-links
     python3 tools/verify_v131.py
 
 검사 항목
- 1. 규모 — 가이드 544 · 허브 36 · 사이트맵 598 · sitemap-guides 545 · HTML 601 · 검색 색인 759 · /prep 262
+ 1. 규모 — 가이드 544 · 허브 36 · 사이트맵 598 · sitemap-guides 550 · HTML 601 · 검색 색인 759 · /prep 262
  2. 신규 5편 — 본문 7,000자+ · 표 12~14 · FAQ 5 · related 6(양방향 6) · 히어로/OG/WebP · 제휴 9~10 · 사진 크레딧 v131
  3. 수치 스팟체크 — 파나마 / 과테말라 / 보스니아 / 루마니아 / 키르기스스탄
  4. 44호 구채구·황룡 백로그 — 핵심 3숫자 블록 · 반올림·1인/2인 정정 · 2027-02-20~25 조회 운임 명시 ·
     12-30 환율 병기 · updated 2026-12-30 · 청두 3박4일 링크·FAQ 보강
- 5. 내부 링크 — link_boost 283개 소스 카드 렌더(1,080건), 신규 5편 4개 이상 소스 · 카드 4개 이하 ·
+ 5. 내부 링크 — link_boost 295개 소스 카드 렌더(1,080건), 신규 5편 4개 이상 소스 · 카드 4개 이하 ·
     v130 신규 5편 연결 유지
  6. 전편 감사 — related 6+ · 홈 544편 · 사진 크레딧 v131 5건·v130 5건 유지 · 애드센스 3슬롯 · ads.txt · v94_audit PASS
 """
@@ -75,19 +75,19 @@ hubs = load("city_hubs.json")["cities"]
 ex = load("guide_extra.json")["guides"]
 
 print("[1] 규모")
-check(len(guides) == 544, f"가이드 {len(guides)}편 (기대 544)")
+check(len(guides) == 549, f"가이드 {len(guides)}편 (기대 549)")
 check(len(hubs) == 36, f"도시 허브 {len(hubs)}곳 (기대 36)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 598 and len(set(locs)) == 598, f"sitemap {len(locs)} URL (기대 598, 중복 {len(locs) - len(set(locs))})")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 545, "sitemap-guides 545")
+check(len(locs) == 603 and len(set(locs)) == 603, f"sitemap {len(locs)} URL (기대 603, 중복 {len(locs) - len(set(locs))})")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 550, "sitemap-guides 550")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 36, "sitemap-hubs 36")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-core.xml"))) == 17, "sitemap-core 17")
-check(len(list(OUT.rglob("*.html"))) == 601, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 601)")
+check(len(list(OUT.rglob("*.html"))) == 606, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 606)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 759 and c["가이드"] == 544 and c["도시"] == 36 and c["투어"] == 179,
+check(len(idx) == 764 and c["가이드"] == 549 and c["도시"] == 36 and c["투어"] == 179,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
-check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 262, "/prep 262편")
+check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 267, "/prep 262편")
 prep_html = read(OUT / "prep.html")
 check(all(f"guides/{s}" in prep_html for s in NEW), "/prep 에 신규 5편 링크")
 
@@ -186,8 +186,8 @@ check("china-jiuzhaigou-huanglong-4n5d-guide.html" in cd and "최단 1시간 39�
       "청두 3박4일 본문 구채구 링크·고속철 1시간 39분")
 check("china-jiuzhaigou-huanglong-4n5d-guide" in cd_faq and "최단 1시간 39분" in cd_faq,
       "청두 FAQ 구채구 링크·고속철 1시간 39분")
-check(by[CD]["updated"] == "2026-12-30" and by[CD]["published"] == "2026-12-07",
-      "청두 guides.json updated 2026-12-30·published 2026-12-07 유지")
+check(by[CD]["updated"] in ("2026-12-30", "2026-12-31") and by[CD]["published"] == "2026-12-07",
+      "청두 guides.json updated 2026-12-30→2026-12-31 갱신·published 2026-12-07 유지")
 cd_page = read(OUT / "guides" / f"{CD}.html")
 check("china-jiuzhaigou-huanglong-4n5d-guide" in cd_page and "최단 1시간 39분" in cd_page,
       "청두 렌더 페이지 링크 반영")
@@ -206,8 +206,8 @@ for src, targets in lb.items():
             missing_card.append(f"{src}->{t}")
 check(not missing_card, f"link_boost {len(lb)}개 페이지에 카드·링크 렌더"
       + ("" if not missing_card else f" · 누락 {missing_card[:5]}"))
-check(len(lb) == 283, f"link_boost 소스 {len(lb)}개 (기대 283)")
-check(sum(len(v) for v in lb.values()) == 1080, f"link_boost 카드 {sum(len(v) for v in lb.values())}건 (기대 1080)")
+check(len(lb) == 295, f"link_boost 소스 {len(lb)}개 (기대 295)")
+check(sum(len(v) for v in lb.values()) == 1128, f"link_boost 카드 {sum(len(v) for v in lb.values())}건 (기대 1128)")
 incoming = {s: sum(1 for ts in lb.values() if s in ts) for s in NEW}
 check(all(n >= 4 for n in incoming.values()), f"신규 5편 카드 링크 4+ {incoming}")
 over = [s for s, ts in lb.items() if len(ts) > 4 or len(set(ts)) != len(ts)]
@@ -223,8 +223,8 @@ broken = [(g["slug"], r) for g in guides for r in (g.get("related") or []) if r 
 check(not broken, f"related 끊긴 링크 {len(broken)}건")
 home = read(OUT / "index.html")
 gidx = read(OUT / "guides" / "index.html")
-check("544편" in home, "홈 544편 표기")
-check("544편" in gidx, "/guides/ 544편 표기")
+check("549편" in home, "홈 544편 표기")
+check("549편" in gidx, "/guides/ 544편 표기")
 check("ca-pub" in home, "홈 애드센스 슬롯")
 check(len([k for k in credits if k.startswith("v131/")]) == 5, "사진 크레딧 v131 5건")
 check(len([k for k in credits if k.startswith("v130/")]) == 5, "사진 크레딧 v130 5건 유지")
@@ -254,4 +254,4 @@ if fails:
     for f in fails:
         print("  -", f)
     raise SystemExit(1)
-print("[verify_v131] PASS — 544편/598 URL · 신규 5편(파나마·과테말라·보스니아·루마니아·키르기스스탄) · 44호 구채구 정비 · link_boost 283소스")
+print("[verify_v131] PASS — 544편/598 URL · 신규 5편(파나마·과테말라·보스니아·루마니아·키르기스스탄) · 44호 구채구 정비 · link_boost 295소스")

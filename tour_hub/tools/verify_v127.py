@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
-"""v127 검증 — 신규 가이드 5편(519→524) · 나고야 백로그 정비 · link_boost 283소스.
+"""v127 검증 — 신규 가이드 5편(519→524) · 나고야 백로그 정비 · link_boost 295소스.
 
     python3 build.py
     python3 build_pages.py --out ../deploy_site --base https://trippick.pages.dev --check-links
     python3 tools/verify_v127.py
 
 검사 항목
- 1. 규모 — 가이드 524 · 허브 36 · 사이트맵 578 · sitemap-guides 545 · HTML 581 · 검색 색인 739 · /prep 242
+ 1. 규모 — 가이드 524 · 허브 36 · 사이트맵 578 · sitemap-guides 550 · HTML 581 · 검색 색인 739 · /prep 242
  2. 신규 5편 — 본문 5,500자+ · 표 11~14 · FAQ 5 · related 6(양방향 5+) · 히어로/OG/WebP · 제휴 9~10 · 사진 크레딧 v127
  3. 수치 스팟체크 — 아르헨티나 / 쿠바 / 윈난 / 라오스 / 퍼스
  4. 나고야 백로그 — 3박4일(1,500엔·2,900엔·2시간 15~30분·825.58원·57만 4,233원) ·
     레고랜드(지브리파크 3,300~7,800엔·나고야성 1,000엔·나바나 12/26~2/28) · /nagoya(3숫자·food/gift 실값·스탠더드 vs 프리미엄·TNA5223128 ~12/31) · guide_extra facts
- 5. 내부 링크 — link_boost 283개 소스 카드 렌더, 신규 5편 4개 이상 소스 · 카드 4개 이하 · v126 신규 5편 연결 유지
+ 5. 내부 링크 — link_boost 295개 소스 카드 렌더, 신규 5편 4개 이상 소스 · 카드 4개 이하 · v126 신규 5편 연결 유지
  6. 전편 감사 — related 6+ · 홈 524편 · 사진 크레딧 v127 5건·v126 5건 유지 · 애드센스 3슬롯 · ads.txt · v94_audit PASS
 """
 from __future__ import annotations
@@ -78,18 +78,18 @@ hub_by = {h["slug"]: h for h in hubs}
 ex = load("guide_extra.json")["guides"]
 
 print("[1] 규모")
-check(len(guides) == 544, f"가이드 {len(guides)}편 (기대 544)")
+check(len(guides) == 549, f"가이드 {len(guides)}편 (기대 549)")
 check(len(hubs) == 36, f"도시 허브 {len(hubs)}곳 (기대 36)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 598 and len(set(locs)) == 598, f"sitemap {len(locs)} URL (기대 598, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 545, "sitemap-guides 545")
+check(len(locs) == 603 and len(set(locs)) == 603, f"sitemap {len(locs)} URL (기대 603, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 550, "sitemap-guides 550")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 36, "sitemap-hubs 36")
-check(len(list(OUT.rglob("*.html"))) == 601, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 601)")
+check(len(list(OUT.rglob("*.html"))) == 606, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 606)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 759 and c["가이드"] == 544 and c["도시"] == 36 and c["투어"] == 179,
+check(len(idx) == 764 and c["가이드"] == 549 and c["도시"] == 36 and c["투어"] == 179,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
-check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 262, "/prep 242편")
+check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 267, "/prep 242편")
 prep_html = read(OUT / "prep.html")
 check(all(f"guides/{s}" in prep_html for s in NEW), "/prep 에 신규 5편 링크")
 
@@ -228,7 +228,7 @@ for src, targets in lb.items():
             missing_card.append(f"{src}->{t}")
 check(not missing_card, f"link_boost {len(lb)}개 페이지에 카드·링크 렌더"
       + ("" if not missing_card else f" · 누락 {missing_card[:5]}"))
-check(len(lb) == 283, f"link_boost 소스 {len(lb)}개 (기대 283)")
+check(len(lb) == 295, f"link_boost 소스 {len(lb)}개 (기대 295)")
 incoming = {s: sum(1 for ts in lb.values() if s in ts) for s in NEW}
 check(all(n >= 4 for n in incoming.values()), f"신규 5편 카드 링크 4+ {incoming}")
 over = [s for s, ts in lb.items() if len(ts) > 4 or len(set(ts)) != len(ts)]
@@ -244,8 +244,8 @@ broken = [(g["slug"], r) for g in guides for r in (g.get("related") or []) if r 
 check(not broken, f"related 끊긴 링크 {len(broken)}건")
 home = read(OUT / "index.html")
 gidx = read(OUT / "guides" / "index.html")
-check("544편" in home, "홈 524편 표기")
-check("544편" in gidx, "/guides/ 524편 표기")
+check("549편" in home, "홈 524편 표기")
+check("549편" in gidx, "/guides/ 524편 표기")
 check("ca-pub" in home, "홈 애드센스 슬롯")
 check(len([k for k in credits if k.startswith("v127/")]) == 5, "사진 크레딧 v127 5건")
 check(len([k for k in credits if k.startswith("v126/")]) == 5, "사진 크레딧 v126 5건 유지")
@@ -271,4 +271,4 @@ if fails:
     for f in fails:
         print("  -", f)
     raise SystemExit(1)
-print("[verify_v127] PASS — 524편/578 URL · 신규 5편(아르헨티나·쿠바·윈난·라오스·퍼스) · 나고야 백로그 정비 · link_boost 283소스")
+print("[verify_v127] PASS — 524편/578 URL · 신규 5편(아르헨티나·쿠바·윈난·라오스·퍼스) · 나고야 백로그 정비 · link_boost 295소스")
