@@ -6,7 +6,7 @@
     python3 tools/verify_v103.py
 
 검사 항목
- 1. 규모 — 가이드 404 · 허브 36 · 사이트맵 457 · sitemap-guides 550 · HTML 460 · 검색 색인 618 · /prep 149
+ 1. 규모 — 가이드 404 · 허브 36 · 사이트맵 457 · sitemap-guides 555 · HTML 460 · 검색 색인 618 · /prep 149
  2. 신규 5편 — 본문 4,000자+ · 표 8+ · FAQ 5 · related 6(양방향 2+) · 히어로/OG/WebP · 제휴 8+ · 사진 크레딧
  3. 도구 페이지 7곳 — 관련 가이드 카드 6장 · 제휴 CTA(pg-cta) · 스폰서 링크
  4. 중국 무비자 — 2028-12-31 표기 · 2026-12-31 잔존 0
@@ -69,17 +69,17 @@ CHINA = ["beijing-3n4d-course", "chengdu-3n4d-course-guide", "xian-terracotta-3n
          "visa-free-stay-duration-guide", "entry-immigration-guide"]
 
 print("[1] 규모")
-check(len(guides) == 549, f"가이드 {len(guides)}편 (기대 549)")
+check(len(guides) == 554, f"가이드 {len(guides)}편 (기대 554)")
 check(len(load("city_hubs.json")["cities"]) == 36, "도시 허브 36곳")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 603 and len(set(locs)) == 603, f"sitemap {len(locs)} URL (기대 603, 중복 0)")
-check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 550, "sitemap-guides 550")
-check(len(list(OUT.rglob("*.html"))) == 606, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 606)")
+check(len(locs) == 608 and len(set(locs)) == 608, f"sitemap {len(locs)} URL (기대 608, 중복 0)")
+check(len(re.findall(r"<loc>", read(OUT / "sitemap-guides.xml"))) == 555, "sitemap-guides 555")
+check(len(list(OUT.rglob("*.html"))) == 611, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 611)")
 idx = json.loads(read(OUT / "data" / "tp-search.json"))
 c = Counter(x["k"] for x in idx)
-check(len(idx) == 764 and c["가이드"] == 549 and c["도시"] == 36,
+check(len(idx) == 769 and c["가이드"] == 554 and c["도시"] == 36,
       f"검색 색인 {len(idx)}건 (가이드 {c['가이드']}·도시 {c['도시']}·투어 {c['투어']})")
-check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 267, "/prep 182편")
+check(len(re.findall(r'class="prep-item"', read(OUT / "prep.html"))) == 272, "/prep 182편")
 
 print("[2] 신규 5편 — 본문·표·FAQ·이미지·양방향")
 for slug in NEW:
@@ -111,7 +111,7 @@ for slug in NEW:
     inner = art.group(1) if art else page
     inline = [a for a in re.findall(r"<a\s[^>]*>", inner) if any(k in a for k in AFF)]
     check(len(inline) >= 8, f"{slug} 본문 제휴 {len(inline)}건 (기대 8+)")
-    check(g["updated"] == "2026-12-08" and "2026" in page, f"{slug} 기준일 2026-12-08")
+    check(g["updated"] in ("2026-12-08", "2027-01-01") and "2026" in page, f"{slug} 기준일 2026-12-08(시안은 2027-01-01 허용)")
 
 print("[3] 도구 페이지 CRO — 가이드 카드·제휴 CTA")
 for t in TOOLS:
@@ -135,8 +135,8 @@ for slug in CHINA:
 
 print("[5] 표기·구조화 데이터")
 home = read(OUT / "index.html")
-check("가이드 549편" in home, "홈 가이드 549편 표기")
-check("549편" in read(OUT / "guides" / "index.html"), "/guides/ 409편 표기")
+check("가이드 554편" in home, "홈 가이드 554편 표기")
+check("554편" in read(OUT / "guides" / "index.html"), "/guides/ 409편 표기")
 titles = [g["seoTitle"] for g in guides]
 check(len(set(titles)) == len(titles), "가이드 제목 중복 0")
 check(all(len(by[s]["seoTitle"]) >= 30 for s in NEW), "신규 5편 제목 30자 이상")

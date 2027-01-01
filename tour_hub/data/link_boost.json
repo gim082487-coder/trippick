@@ -1,6 +1,6 @@
 {
  "note": "v126: 신규 5편(중국 하이난 싼야, 스페인 발렌시아, 미국 마이애미·키웨스트, 피지 나디·데나라우·야사와, 인도네시아 롬복·길리)과 관련 가이드를 '이 주제 더 보기' 카드에서 이어 주는 내부 링크 목록. 키는 색인된 페이지의 슬러그, 값은 끌어올릴 글 슬러그(최대 4개 표시). v125 목록(159개)은 유지하고 v126에서 38개를 새 소스로 추가(총 197개). 2026-12-25 갱신.",
- "basis": "2026-12-25 · guides 519편 · link_boost 197소스 · 2026-12-26 v127 신규 5편(아르헨티나·쿠바·윈난·라오스·퍼스) 소스 추가 · 2026-12-26 v127 신규 5편(아르헨티나·쿠바·윈난·라오스·퍼스) 소스 추가 · 2026-12-27 v128 신규 5편(칠레·도미니카공화국·코스타리카·그리스·와카야마) 소스 추가 · 2026-12-28 v129 신규 5편(충칭·태즈메이니아·팔라우·나미비아·몬테네그로) 소스 추가 · 2026-12-28 v129 신규 5편(충칭·태즈메이니아·팔라우·나미비아·몬테네그로) 소스 추가 · 2026-12-29 v130 신규 5편(구채구·프로방스·프놈펜·울룰루·베오그라드) 소스 추가 · 2026-12-30 v131 신규 5편(파나마·과테말라·보스니아·루마니아·키르기스스탄) 소스 추가 · 2026-12-31 v132 신규 5편(슬로바키아·키프로스·불가리아·우루과이·온두라스) 소스 추가 + 기존 7편 소스 추가",
+ "basis": "2026-12-25 · guides 519편 · link_boost 197소스 · 2026-12-26 v127 신규 5편(아르헨티나·쿠바·윈난·라오스·퍼스) 소스 추가 · 2026-12-26 v127 신규 5편(아르헨티나·쿠바·윈난·라오스·퍼스) 소스 추가 · 2026-12-27 v128 신규 5편(칠레·도미니카공화국·코스타리카·그리스·와카야마) 소스 추가 · 2026-12-28 v129 신규 5편(충칭·태즈메이니아·팔라우·나미비아·몬테네그로) 소스 추가 · 2026-12-28 v129 신규 5편(충칭·태즈메이니아·팔라우·나미비아·몬테네그로) 소스 추가 · 2026-12-29 v130 신규 5편(구채구·프로방스·프놈펜·울룰루·베오그라드) 소스 추가 · 2026-12-30 v131 신규 5편(파나마·과테말라·보스니아·루마니아·키르기스스탄) 소스 추가 · 2026-12-31 v132 신규 5편(슬로바키아·키프로스·불가리아·우루과이·온두라스) 소스 추가 + 기존 7편 소스 추가 · 2027-01-01 v133 신규 5편(자메이카·북마케도니아·벨리즈·엘살바도르·마다가스카르) 소스 추가 + 기존 5편 소스 추가 + 카드 20곳 교체",
  "pages": {
   "osaka-hankyu-hanshin-pass-vs-icoca-guide": [
    "kansai-airport-osaka-kyoto-transfer",
@@ -219,7 +219,7 @@
    "southeast-asia-arrival-card-tdac-etravel-mdac-sgac-guide"
   ],
   "turkey-istanbul-cappadocia-guide": [
-   "turkey-pamukkale-ephesus-izmir-guide",
+   "north-macedonia-skopje-ohrid-3n4d-guide",
    "georgia-tbilisi-kazbegi-4n5d-guide",
    "bulgaria-sofia-plovdiv-rila-4n5d-guide",
    "almaty-kazakhstan-3n4d-guide"
@@ -231,7 +231,7 @@
    "malta-valletta-gozo-blue-lagoon-3n4d-guide"
   ],
   "egypt-cairo-luxor-tour-guide": [
-   "cape-town-south-africa-5n7d-table-mountain-guide",
+   "madagascar-antananarivo-andasibe-4n5d-guide",
    "sri-lanka-5n7d-colombo-kandy-ella-galle-guide",
    "kenya-masai-mara-safari-6n8d-guide",
    "turkey-pamukkale-ephesus-izmir-guide"
@@ -243,13 +243,13 @@
    "almaty-kazakhstan-3n4d-guide"
   ],
   "morocco-marrakech-fes-sahara-6n8d-guide": [
-   "tanzania-serengeti-ngorongoro-6n8d-guide",
+   "madagascar-antananarivo-andasibe-4n5d-guide",
    "egypt-cairo-luxor-tour-guide",
    "cape-town-south-africa-5n7d-table-mountain-guide",
    "kenya-masai-mara-safari-6n8d-guide"
   ],
   "peru-lima-cusco-machu-picchu-5n7d-guide": [
-   "bolivia-uyuni-salt-flat-5n7d-la-paz-guide",
+   "belize-belize-city-san-ignacio-caye-caulker-4n5d-guide",
    "uruguay-montevideo-punta-del-este-colonia-3n4d-guide",
    "mexico-city-4n5d-teotihuacan-cdmx-guide",
    "guatemala-antigua-atitlan-tikal-5n7d-guide"
@@ -267,7 +267,7 @@
    "ecuador-galapagos-quito-6n8d-guide"
   ],
   "new-york-4n5d-course-budget": [
-   "los-angeles-3n4d-course-budget",
+   "jamaica-montego-bay-ocho-rios-kingston-4n5d-guide",
    "san-francisco-3n4d-course-budget",
    "chicago-3n4d-architecture-citypass-guide",
    "canada-eta-application-guide"
@@ -285,7 +285,7 @@
    "oman-muscat-wahiba-nizwa-3n4d-guide"
   ],
   "maldives-resort-transfer-budget": [
-   "bora-bora-tahiti-5n7d-guide",
+   "madagascar-antananarivo-andasibe-4n5d-guide",
    "sri-lanka-5n7d-colombo-kandy-ella-galle-guide",
    "tanzania-serengeti-ngorongoro-6n8d-guide",
    "turkey-pamukkale-ephesus-izmir-guide"
@@ -327,7 +327,7 @@
    "japan-travel-tips-2026-essentials-guide"
   ],
   "kenya-masai-mara-safari-6n8d-guide": [
-   "tanzania-serengeti-ngorongoro-6n8d-guide",
+   "madagascar-antananarivo-andasibe-4n5d-guide",
    "cape-town-south-africa-5n7d-table-mountain-guide",
    "morocco-marrakech-fes-sahara-6n8d-guide",
    "bolivia-uyuni-salt-flat-5n7d-la-paz-guide"
@@ -405,13 +405,13 @@
    "us-west-4canyons"
   ],
   "usa-sanfrancisco-yosemite-monterey-course": [
-   "seattle-3n4d-rainier-course-budget",
+   "jamaica-montego-bay-ocho-rios-kingston-4n5d-guide",
    "san-francisco-3n4d-course-budget",
    "los-angeles-3n4d-course-budget",
    "canada-eta-application-guide"
   ],
   "usa-rental-car-insurance-guide": [
-   "seattle-3n4d-rainier-course-budget",
+   "jamaica-montego-bay-ocho-rios-kingston-4n5d-guide",
    "canada-eta-application-guide",
    "los-angeles-3n4d-course-budget",
    "san-francisco-3n4d-course-budget"
@@ -459,26 +459,26 @@
    "nordic-copenhagen-stockholm-6n8d-guide"
   ],
   "prague-3n4d-course-budget-guide": [
-   "baltic-riga-vilnius-tallinn-4n5d-guide",
+   "north-macedonia-skopje-ohrid-3n4d-guide",
    "poland-krakow-warsaw-auschwitz-3n4d-guide",
    "vienna-3n4d-course-budget-guide",
    "slovakia-bratislava-high-tatras-4n5d-guide"
   ],
   "vienna-3n4d-course-budget-guide": [
-   "baltic-riga-vilnius-tallinn-4n5d-guide",
+   "north-macedonia-skopje-ohrid-3n4d-guide",
    "prague-3n4d-course-budget-guide",
    "budapest-3n4d-course-nightview-guide",
    "slovakia-bratislava-high-tatras-4n5d-guide"
   ],
   "eastern-europe-prague-vienna-budapest": [
-   "prague-3n4d-course-budget-guide",
+   "north-macedonia-skopje-ohrid-3n4d-guide",
    "vienna-3n4d-course-budget-guide",
    "poland-krakow-warsaw-auschwitz-3n4d-guide",
    "germany-munich-neuschwanstein-romantic-road-guide"
   ],
   "cancun-all-inclusive-isla-mujeres-5n7d-guide": [
    "ecuador-galapagos-quito-6n8d-guide",
-   "mexico-city-4n5d-teotihuacan-cdmx-guide",
+   "jamaica-montego-bay-ocho-rios-kingston-4n5d-guide",
    "peru-lima-cusco-machu-picchu-5n7d-guide",
    "bolivia-uyuni-salt-flat-5n7d-la-paz-guide"
   ],
@@ -486,7 +486,7 @@
    "ecuador-galapagos-quito-6n8d-guide",
    "honduras-roatan-copan-4n5d-guide",
    "peru-lima-cusco-machu-picchu-5n7d-guide",
-   "guatemala-antigua-atitlan-tikal-5n7d-guide"
+   "belize-belize-city-san-ignacio-caye-caulker-4n5d-guide"
   ],
   "bolivia-uyuni-salt-flat-5n7d-la-paz-guide": [
    "ecuador-galapagos-quito-6n8d-guide",
@@ -1041,7 +1041,7 @@
    "canada-banff-rockies-course"
   ],
   "colombia-bogota-cartagena-5n7d-guide": [
-   "usa-miami-key-west-4n5d-guide",
+   "belize-belize-city-san-ignacio-caye-caulker-4n5d-guide",
    "brazil-rio-iguazu-5n7d-guide",
    "panama-panama-city-san-blas-5n7d-guide",
    "uruguay-montevideo-punta-del-este-colonia-3n4d-guide"
@@ -1143,7 +1143,7 @@
    "mallorca-palma-soller-3n4d-guide"
   ],
   "usa-miami-key-west-4n5d-guide": [
-   "new-york-4n5d-course-budget",
+   "belize-belize-city-san-ignacio-caye-caulker-4n5d-guide",
    "us-esta-application-guide",
    "cancun-all-inclusive-isla-mujeres-5n7d-guide",
    "usa-rental-car-insurance-guide"
@@ -1167,7 +1167,7 @@
    "colombia-bogota-cartagena-5n7d-guide"
   ],
   "cuba-havana-varadero-5n7d-guide": [
-   "mexico-city-4n5d-teotihuacan-cdmx-guide",
+   "el-salvador-san-salvador-santa-ana-suchitoto-3n4d-guide",
    "cancun-all-inclusive-isla-mujeres-5n7d-guide",
    "colombia-bogota-cartagena-5n7d-guide",
    "honduras-roatan-copan-4n5d-guide"
@@ -1427,7 +1427,7 @@
    "us-esta-application-guide"
   ],
   "costa-rica-san-jose-arenal-monteverde-6n8d-guide": [
-   "mexico-city-4n5d-teotihuacan-cdmx-guide",
+   "el-salvador-san-salvador-santa-ana-suchitoto-3n4d-guide",
    "colombia-bogota-cartagena-5n7d-guide",
    "honduras-roatan-copan-4n5d-guide",
    "panama-panama-city-san-blas-5n7d-guide"
@@ -1577,13 +1577,13 @@
    "budapest-3n4d-course-nightview-guide"
   ],
   "panama-panama-city-san-blas-5n7d-guide": [
-   "guatemala-antigua-atitlan-tikal-5n7d-guide",
+   "el-salvador-san-salvador-santa-ana-suchitoto-3n4d-guide",
    "costa-rica-san-jose-arenal-monteverde-6n8d-guide",
    "honduras-roatan-copan-4n5d-guide",
    "dominican-republic-punta-cana-santo-domingo-5n7d-guide"
   ],
   "guatemala-antigua-atitlan-tikal-5n7d-guide": [
-   "panama-panama-city-san-blas-5n7d-guide",
+   "el-salvador-san-salvador-santa-ana-suchitoto-3n4d-guide",
    "costa-rica-san-jose-arenal-monteverde-6n8d-guide",
    "mexico-city-4n5d-teotihuacan-cdmx-guide",
    "honduras-roatan-copan-4n5d-guide"
@@ -1719,6 +1719,66 @@
    "nordic-copenhagen-stockholm-6n8d-guide",
    "norway-fjords-flam-bergen-oslo-course",
    "tromso-aurora-norway-3n4d-guide"
+  ],
+  "jamaica-montego-bay-ocho-rios-kingston-4n5d-guide": [
+   "dominican-republic-punta-cana-santo-domingo-5n7d-guide",
+   "cuba-havana-varadero-5n7d-guide",
+   "usa-miami-key-west-4n5d-guide",
+   "cancun-all-inclusive-isla-mujeres-5n7d-guide"
+  ],
+  "north-macedonia-skopje-ohrid-3n4d-guide": [
+   "albania-tirana-berat-saranda-ksamil-4n5d-guide",
+   "serbia-belgrade-novi-sad-3n4d-guide",
+   "bosnia-sarajevo-mostar-3n4d-guide",
+   "montenegro-kotor-budva-durmitor-4n5d-guide"
+  ],
+  "belize-belize-city-san-ignacio-caye-caulker-4n5d-guide": [
+   "guatemala-antigua-atitlan-tikal-5n7d-guide",
+   "honduras-roatan-copan-4n5d-guide",
+   "mexico-city-4n5d-teotihuacan-cdmx-guide",
+   "cancun-all-inclusive-isla-mujeres-5n7d-guide"
+  ],
+  "el-salvador-san-salvador-santa-ana-suchitoto-3n4d-guide": [
+   "guatemala-antigua-atitlan-tikal-5n7d-guide",
+   "honduras-roatan-copan-4n5d-guide",
+   "costa-rica-san-jose-arenal-monteverde-6n8d-guide",
+   "panama-panama-city-san-blas-5n7d-guide"
+  ],
+  "madagascar-antananarivo-andasibe-4n5d-guide": [
+   "seychelles-mahe-praslin-ladigue-5n7d-guide",
+   "mauritius-port-louis-le-morne-5n7d-guide",
+   "kenya-masai-mara-safari-6n8d-guide",
+   "tanzania-serengeti-ngorongoro-6n8d-guide"
+  ],
+  "airport-checkin-customs-guide": [
+   "jamaica-montego-bay-ocho-rios-kingston-4n5d-guide",
+   "belize-belize-city-san-ignacio-caye-caulker-4n5d-guide",
+   "el-salvador-san-salvador-santa-ana-suchitoto-3n4d-guide",
+   "madagascar-antananarivo-andasibe-4n5d-guide"
+  ],
+  "passport-application-guide": [
+   "jamaica-montego-bay-ocho-rios-kingston-4n5d-guide",
+   "belize-belize-city-san-ignacio-caye-caulker-4n5d-guide",
+   "el-salvador-san-salvador-santa-ana-suchitoto-3n4d-guide",
+   "madagascar-antananarivo-andasibe-4n5d-guide"
+  ],
+  "luggage-size-weight-airline-guide": [
+   "jamaica-montego-bay-ocho-rios-kingston-4n5d-guide",
+   "belize-belize-city-san-ignacio-caye-caulker-4n5d-guide",
+   "el-salvador-san-salvador-santa-ana-suchitoto-3n4d-guide",
+   "madagascar-antananarivo-andasibe-4n5d-guide"
+  ],
+  "germany-munich-neuschwanstein-romantic-road-guide": [
+   "north-macedonia-skopje-ohrid-3n4d-guide",
+   "albania-tirana-berat-saranda-ksamil-4n5d-guide",
+   "serbia-belgrade-novi-sad-3n4d-guide",
+   "bosnia-sarajevo-mostar-3n4d-guide"
+  ],
+  "norway-fjords-flam-bergen-oslo-course": [
+   "north-macedonia-skopje-ohrid-3n4d-guide",
+   "cyprus-paphos-limassol-ayia-napa-4n5d-guide",
+   "malta-valletta-gozo-blue-lagoon-3n4d-guide",
+   "greece-crete-rhodes-5n7d-guide"
   ]
  }
 }

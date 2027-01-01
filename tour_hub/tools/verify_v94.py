@@ -48,12 +48,12 @@ hubs = load("city_hubs.json")["cities"]
 by_slug = {g["slug"]: g for g in guides}
 
 print("[1] 규모")
-check(len(guides) == 549, f"가이드 {len(guides)}편 (기대 549)")
+check(len(guides) == 554, f"가이드 {len(guides)}편 (기대 554)")
 check(len(hubs) == 36, f"도시 허브 {len(hubs)}곳 (기대 36)")
 locs = re.findall(r"<loc>([^<]+)</loc>", read(OUT / "sitemap.xml"))
-check(len(locs) == 603 and len(set(locs)) == 603, f"sitemap {len(locs)} URL (기대 603, 중복 0)")
+check(len(locs) == 608 and len(set(locs)) == 608, f"sitemap {len(locs)} URL (기대 608, 중복 0)")
 check(len(re.findall(r"<loc>", read(OUT / "sitemap-hubs.xml"))) == 36, "sitemap-hubs 36")
-check(len(list(OUT.rglob("*.html"))) == 606, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 606)")
+check(len(list(OUT.rglob("*.html"))) == 611, f"HTML {len(list(OUT.rglob('*.html')))}개 (기대 611)")
 
 print("[2] 교토 허브")
 k = next((h for h in hubs if h["slug"] == "kyoto"), None)
@@ -99,7 +99,7 @@ for l in link:
             bad.append(u)
 check(not bad, f"진입 링크 파일 없음 {len(bad)} {bad[:3]}")
 check(home.find('class="intent"') < home.find('class="catbar"'), "의도 블록이 상단(카테고리 바 앞)")
-check("가이드 549편" in home, "홈 가이드 549편 표기")
+check("가이드 554편" in home, "홈 가이드 554편 표기")
 
 print("[5] /guides/ 검색·필터")
 gi = read(OUT / "guides" / "index.html")
@@ -108,7 +108,7 @@ check(len(hot) == 1, "인기 검색 줄")
 hot_links = re.findall(r'href="\?q=([^"]+)"', hot[0]) if hot else []
 check(len(hot_links) == 8, f"인기 검색 칩 {len(hot_links)}개 (기대 8)")
 check('id="gq"' in gi and 'class="gf-chip"' in gi, "키워드 검색·지역 필터 유지")
-check("549편" in gi, "/guides/ 364편 표기")
+check("554편" in gi, "/guides/ 364편 표기")
 
 print("[6] 가이드 브레드크럼")
 sample = by_slug["kyoto-kinkakuji-ryoanji-nijo-course-guide"]
