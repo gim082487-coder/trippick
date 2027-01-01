@@ -161,7 +161,7 @@
             <p class="sc-fcount"><span id="scCount">19개 도시 · 228개 월</span><button type="button" class="sc-reset" id="scReset" hidden>조건 초기화</button></p>
           </div>
           <div class="sc-months" role="group" aria-label="월 선택" id="scMonths">
-            <button type="button" class="sc-month" data-month-btn="1" aria-pressed="false"><b>1월</b><small data-month-temp="1">6°</small></button>
+            <button type="button" class="sc-month on" data-month-btn="1" aria-pressed="true"><b>1월</b><small data-month-temp="1">6°</small></button>
             <button type="button" class="sc-month" data-month-btn="2" aria-pressed="false"><b>2월</b><small data-month-temp="2">7°</small></button>
             <button type="button" class="sc-month" data-month-btn="3" aria-pressed="false"><b>3월</b><small data-month-temp="3">10°</small></button>
             <button type="button" class="sc-month" data-month-btn="4" aria-pressed="false"><b>4월</b><small data-month-temp="4">15°</small></button>
@@ -172,7 +172,7 @@
             <button type="button" class="sc-month" data-month-btn="9" aria-pressed="false"><b>9월</b><small data-month-temp="9">25°</small></button>
             <button type="button" class="sc-month" data-month-btn="10" aria-pressed="false"><b>10월</b><small data-month-temp="10">20°</small></button>
             <button type="button" class="sc-month" data-month-btn="11" aria-pressed="false"><b>11월</b><small data-month-temp="11">14°</small></button>
-            <button type="button" class="sc-month on" data-month-btn="12" aria-pressed="true"><b>12월</b><small data-month-temp="12">9°</small></button>
+            <button type="button" class="sc-month" data-month-btn="12" aria-pressed="false"><b>12월</b><small data-month-temp="12">9°</small></button>
           </div>
           <div class="sc-cities" role="group" aria-label="도시 선택">
             <div class="sc-cgroup" data-cgroup="kr"><span class="sc-cgroup-n">국내</span><div class="sc-cgroup-b"><button type="button" class="sc-city" data-city-btn="seoul" data-region="kr" aria-pressed="false"><svg class="flag-ic" style="width:18px;height:12.6px" aria-hidden="true"><use href="#f-kr"/></svg><b>서울</b></button><button type="button" class="sc-city" data-city-btn="busan" data-region="kr" aria-pressed="false"><svg class="flag-ic" style="width:18px;height:12.6px" aria-hidden="true"><use href="#f-kr"/></svg><b>부산</b></button><button type="button" class="sc-city" data-city-btn="gangneung" data-region="kr" aria-pressed="false"><svg class="flag-ic" style="width:18px;height:12.6px" aria-hidden="true"><use href="#f-kr"/></svg><b>강릉</b></button><button type="button" class="sc-city" data-city-btn="gyeongju" data-region="kr" aria-pressed="false"><svg class="flag-ic" style="width:18px;height:12.6px" aria-hidden="true"><use href="#f-kr"/></svg><b>경주</b></button><button type="button" class="sc-city" data-city-btn="yeosu" data-region="kr" aria-pressed="false"><svg class="flag-ic" style="width:18px;height:12.6px" aria-hidden="true"><use href="#f-kr"/></svg><b>여수</b></button><button type="button" class="sc-city" data-city-btn="jeju" data-region="kr" aria-pressed="false"><svg class="flag-ic" style="width:18px;height:12.6px" aria-hidden="true"><use href="#f-kr"/></svg><b>제주</b></button></div></div>
@@ -227,10 +227,10 @@
         <!-- 이 달 추천 TOP 6 + 테마 스팟 -->
         <section class="sc-mpanel" id="scMonthPanel" aria-labelledby="scMonthHead">
           <span class="sc-kicker">BEST IN THIS MONTH</span>
-          <h2 id="scMonthHead">12월, 평균기온 20도 이상인 도시 4곳</h2>
-          <p class="sc-mnote" id="scMonthNote">12월 쾌적도 상위는 방콕, 홍콩, 나트랑입니다. 같은 달에도 강수일이 1일에서 19일까지 벌어집니다.</p>
-          <div class="sc-picks" id="scMonthPicks"><button type="button" class="sc-pick" data-pick-city="bangkok" data-pick-month="12"><b>방콕<i>84</i></b><span>27.3도 · 비 1일 · 성수기</span></button><button type="button" class="sc-pick" data-pick-city="hongkong" data-pick-month="12"><b>홍콩<i>81</i></b><span>18.2도 · 비 5.3일 · 성수기</span></button><button type="button" class="sc-pick" data-pick-city="nhatrang" data-pick-month="12"><b>나트랑<i>78</i></b><span>24.7도 · 비 14.4일 · 준성수기</span></button><button type="button" class="sc-pick" data-pick-city="danang" data-pick-month="12"><b>다낭·호이안<i>71</i></b><span>22.2도 · 비 18.7일 · 준성수기</span></button><button type="button" class="sc-pick" data-pick-city="taipei" data-pick-month="12"><b>타이베이<i>68</i></b><span>18.2도 · 비 13.1일 · 성수기</span></button><button type="button" class="sc-pick" data-pick-city="barcelona" data-pick-month="12"><b>바르셀로나<i>64</i></b><span>10.4도 · 비 3.9일 · 준성수기</span></button></div>
-          <div class="sc-tpicks" id="scMonthSpots"><span class="sc-trow"><span class="sc-theme-chip">설경</span><button type="button" class="sc-tspot" data-pick-city="seoul" data-pick-month="12">서울 <small>12월 · 0.2도 · 비 4.2일</small></button></span><span class="sc-trow"><span class="sc-theme-chip">도시산책</span><button type="button" class="sc-tspot" data-pick-city="bangkok" data-pick-month="12">방콕 <small>12월 · 27.3도 · 비 1일</small></button></span></div>
+          <h2 id="scMonthHead">1월, 평균기온 20도 이상인 도시 4곳</h2>
+          <p class="sc-mnote" id="scMonthNote">1월 쾌적도 상위는 방콕, 나트랑, 다낭·호이안입니다. 같은 달에도 강수일이 1.9일에서 13.6일까지 벌어집니다.</p>
+          <div class="sc-picks" id="scMonthPicks"><button type="button" class="sc-pick" data-pick-city="bangkok" data-pick-month="1"><b>방콕<i>83</i></b><span>27.4도 · 비 1.9일 · 성수기</span></button><button type="button" class="sc-pick" data-pick-city="nhatrang" data-pick-month="1"><b>나트랑<i>82</i></b><span>24.0도 · 비 8.6일 · 성수기</span></button><button type="button" class="sc-pick" data-pick-city="danang" data-pick-month="1"><b>다낭·호이안<i>76</i></b><span>21.5도 · 비 12일 · 성수기</span></button><button type="button" class="sc-pick" data-pick-city="hongkong" data-pick-month="1"><b>홍콩<i>75</i></b><span>16.5도 · 비 5.7일 · 성수기</span></button><button type="button" class="sc-pick" data-pick-city="taipei" data-pick-month="1"><b>타이베이<i>70</i></b><span>16.6도 · 비 13.6일 · 준성수기</span></button><button type="button" class="sc-pick" data-pick-city="singapore" data-pick-month="1"><b>싱가포르<i>69</i></b><span>26.8도 · 비 13일 · 성수기</span></button></div>
+          <div class="sc-tpicks" id="scMonthSpots"><span class="sc-trow"><span class="sc-theme-chip">설경</span><button type="button" class="sc-tspot" data-pick-city="gangneung" data-pick-month="1">강릉 <small>1월 · 0.9도 · 비 6.2일</small></button></span><span class="sc-trow"><span class="sc-theme-chip">휴양</span><button type="button" class="sc-tspot" data-pick-city="nhatrang" data-pick-month="1">나트랑 <small>1월 · 24.0도 · 비 8.6일</small></button></span><span class="sc-trow"><span class="sc-theme-chip">도시산책</span><button type="button" class="sc-tspot" data-pick-city="bangkok" data-pick-month="1">방콕 <small>1월 · 27.4도 · 비 1.9일</small></button></span></div>
         </section>
 
         <!-- 선택한 도시·월 -->
@@ -238,21 +238,21 @@
           <div class="sc-detail-head">
             <div>
               <span class="sc-kicker" id="scKicker">OSAKA</span>
-              <h2 id="scTitle">오사카·교토 <em>12월</em></h2>
+              <h2 id="scTitle">오사카·교토 <em>1월</em></h2>
             </div>
             <div class="sc-badges">
               <span class="sc-season off" id="scSeason">비수기</span>
-              <span class="sc-score-chip" id="scScore">쾌적도 59</span>
-              <span class="sc-event" id="scEvent">연말 조명</span>
+              <span class="sc-score-chip" id="scScore">쾌적도 52</span>
+              <span class="sc-event" id="scEvent" hidden></span>
             </div>
           </div>
           <div class="sc-stats">
-            <div><span>평균기온</span><b id="scTemp">8.7°C</b><small id="scTempHint">평년값</small></div>
-            <div><span>강수량</span><b id="scRain">56mm</b><small id="scRainHint">한 달 합계</small></div>
-            <div><span>비 온 날</span><b id="scDays">7.1일</b><small>월 평균</small></div>
+            <div><span>평균기온</span><b id="scTemp">6.2°C</b><small id="scTempHint">평년값</small></div>
+            <div><span>강수량</span><b id="scRain">47mm</b><small id="scRainHint">한 달 합계</small></div>
+            <div><span>비 온 날</span><b id="scDays">6.4일</b><small>월 평균</small></div>
             <div><span>항공권 참고가</span><b id="scFare">약 22~35만원</b><small id="scFareHint">왕복·세금 포함</small></div>
           </div>
-          <p class="sc-note" id="scNote">연말 조명과 12/31 카운트다운. 12월 중순 이후 가격이 크게 오릅니다.</p>
+          <p class="sc-note" id="scNote">겨울비 적고 하루 6도. 연초 1~3일만 신사·상점이 붐빕니다.</p>
           <p class="sc-access" id="scAccess">직항 1시간 40분 · 인천→간사이(KIX) (1시간 40분) · 추천 6·10·9월 · 한산 2·1월</p>
           <div class="sc-plan">
             <div><span>예약은 언제</span><b id="scLead">출발 3~6주 전</b></div>
@@ -268,30 +268,30 @@
         <section class="sc-cmp" aria-labelledby="scCmpTitle">
           <div class="sc-sec-head">
             <div><span class="sc-kicker">SAME MONTH, 19 CITIES</span>
-              <h2 id="scCmpTitle"><span id="scCmpMonth">12월</span>, 어디가 가장 나은가</h2></div>
+              <h2 id="scCmpTitle"><span id="scCmpMonth">1월</span>, 어디가 가장 나은가</h2></div>
           </div>
           <div class="sc-table-wrap">
             <table class="sc-table">
               <thead><tr><th scope="col">도시</th><th scope="col">평균기온</th><th scope="col">강수량</th><th scope="col">비 온 날</th><th scope="col">시즌</th><th scope="col">추천 테마</th><th scope="col">항공권 참고가(왕복)</th></tr></thead>
-              <tbody id="scCmpBody"><tr data-city-row="bangkok"><th scope="row"><b>방콕</b></th><td>27.3°C</td><td>12mm</td><td>1.0일</td><td><span class="sc-season peak">성수기</span></td><td>도시산책</td><td class="num">약 60~95만원</td></tr>
-                <tr data-city-row="hongkong"><th scope="row"><b>홍콩</b></th><td>18.2°C</td><td>29mm</td><td>5.3일</td><td><span class="sc-season peak">성수기</span></td><td>도시산책</td><td class="num">약 50~80만원</td></tr>
-                <tr data-city-row="nhatrang"><th scope="row"><b>나트랑</b></th><td>24.7°C</td><td>191mm</td><td>14.4일</td><td><span class="sc-season shoulder">준성수기</span></td><td>—</td><td class="num">약 42~62만원</td></tr>
-                <tr data-city-row="danang"><th scope="row"><b>다낭·호이안</b></th><td>22.2°C</td><td>218mm</td><td>18.7일</td><td><span class="sc-season shoulder">준성수기</span></td><td>—</td><td class="num">약 38~55만원</td></tr>
-                <tr data-city-row="taipei"><th scope="row"><b>타이베이</b></th><td>18.2°C</td><td>97mm</td><td>13.1일</td><td><span class="sc-season peak">성수기</span></td><td>도시산책</td><td class="num">약 48~75만원</td></tr>
-                <tr data-city-row="barcelona"><th scope="row"><b>바르셀로나</b></th><td>10.4°C</td><td>37mm</td><td>3.9일</td><td><span class="sc-season shoulder">준성수기</span></td><td>도시산책</td><td class="num">약 105~155만원</td></tr>
-                <tr data-city-row="osaka"><th scope="row"><b>오사카·교토</b></th><td>8.7°C</td><td>56mm</td><td>7.1일</td><td><span class="sc-season off">비수기</span></td><td>—</td><td class="num">약 22~35만원</td></tr>
-                <tr data-city-row="singapore"><th scope="row"><b>싱가포르</b></th><td>26.8°C</td><td>332mm</td><td>19.0일</td><td><span class="sc-season peak">성수기</span></td><td>도시산책</td><td class="num">약 65~100만원</td></tr>
-                <tr data-city-row="tokyo"><th scope="row"><b>도쿄</b></th><td>7.7°C</td><td>58mm</td><td>5.8일</td><td><span class="sc-season off">비수기</span></td><td>도시산책</td><td class="num">약 26~40만원</td></tr>
-                <tr data-city-row="fukuoka"><th scope="row"><b>후쿠오카·규슈</b></th><td>9.1°C</td><td>68mm</td><td>10.2일</td><td><span class="sc-season off">비수기</span></td><td>—</td><td class="num">약 18~28만원</td></tr>
-                <tr data-city-row="busan"><th scope="row"><b>부산</b></th><td>5.8°C</td><td>34mm</td><td>4.7일</td><td><span class="sc-season off">비수기</span></td><td>—</td><td class="num">약 7~12만원</td></tr>
-                <tr data-city-row="yeosu"><th scope="row"><b>여수</b></th><td>5.1°C</td><td>26mm</td><td>5.0일</td><td><span class="sc-season off">비수기</span></td><td>—</td><td class="num">약 6~11만원</td></tr>
-                <tr data-city-row="rome"><th scope="row"><b>로마</b></th><td>8.7°C</td><td>98mm</td><td>9.4일</td><td><span class="sc-season shoulder">준성수기</span></td><td>도시산책</td><td class="num">약 100~150만원</td></tr>
-                <tr data-city-row="jeju"><th scope="row"><b>제주</b></th><td>8.3°C</td><td>56mm</td><td>11.5일</td><td><span class="sc-season off">비수기</span></td><td>—</td><td class="num">약 7~12만원</td></tr>
-                <tr data-city-row="gangneung"><th scope="row"><b>강릉</b></th><td>3.3°C</td><td>37mm</td><td>4.6일</td><td><span class="sc-season off">비수기</span></td><td>설경</td><td class="num">—</td></tr>
-                <tr data-city-row="gyeongju"><th scope="row"><b>경주</b></th><td>1.9°C</td><td>24mm</td><td>5.4일</td><td><span class="sc-season off">비수기</span></td><td>—</td><td class="num">—</td></tr>
-                <tr data-city-row="seoul"><th scope="row"><b>서울</b></th><td>0.2°C</td><td>23mm</td><td>4.2일</td><td><span class="sc-season shoulder">준성수기</span></td><td>설경·도시산책</td><td class="num">—</td></tr>
-                <tr data-city-row="london"><th scope="row"><b>런던</b></th><td>5.9°C</td><td>57mm</td><td>10.8일</td><td><span class="sc-season peak">성수기</span></td><td>도시산책</td><td class="num">약 125~200만원</td></tr>
-                <tr data-city-row="paris"><th scope="row"><b>파리</b></th><td>5.9°C</td><td>62mm</td><td>11.4일</td><td><span class="sc-season peak">성수기</span></td><td>도시산책</td><td class="num">약 130~210만원</td></tr></tbody>
+              <tbody id="scCmpBody"><tr data-city-row="bangkok"><th scope="row"><b>방콕</b></th><td>27.4°C</td><td>24mm</td><td>1.9일</td><td><span class="sc-season peak">성수기</span></td><td>도시산책</td><td class="num">약 60~95만원</td></tr>
+                <tr data-city-row="nhatrang"><th scope="row"><b>나트랑</b></th><td>24.0°C</td><td>43mm</td><td>8.6일</td><td><span class="sc-season peak">성수기</span></td><td>휴양</td><td class="num">약 56~85만원</td></tr>
+                <tr data-city-row="danang"><th scope="row"><b>다낭·호이안</b></th><td>21.5°C</td><td>82mm</td><td>12.0일</td><td><span class="sc-season peak">성수기</span></td><td>휴양</td><td class="num">약 55~85만원</td></tr>
+                <tr data-city-row="hongkong"><th scope="row"><b>홍콩</b></th><td>16.5°C</td><td>33mm</td><td>5.7일</td><td><span class="sc-season peak">성수기</span></td><td>도시산책</td><td class="num">약 50~80만원</td></tr>
+                <tr data-city-row="taipei"><th scope="row"><b>타이베이</b></th><td>16.6°C</td><td>94mm</td><td>13.6일</td><td><span class="sc-season shoulder">준성수기</span></td><td>도시산책</td><td class="num">약 32~48만원</td></tr>
+                <tr data-city-row="singapore"><th scope="row"><b>싱가포르</b></th><td>26.8°C</td><td>222mm</td><td>13.0일</td><td><span class="sc-season peak">성수기</span></td><td>도시산책</td><td class="num">약 65~100만원</td></tr>
+                <tr data-city-row="barcelona"><th scope="row"><b>바르셀로나</b></th><td>9.7°C</td><td>41mm</td><td>4.2일</td><td><span class="sc-season off">비수기</span></td><td>도시산책</td><td class="num">약 90~135만원</td></tr>
+                <tr data-city-row="rome"><th scope="row"><b>로마</b></th><td>7.9°C</td><td>66mm</td><td>7.5일</td><td><span class="sc-season off">비수기</span></td><td>도시산책</td><td class="num">약 85~130만원</td></tr>
+                <tr data-city-row="osaka"><th scope="row"><b>오사카·교토</b></th><td>6.2°C</td><td>47mm</td><td>6.4일</td><td><span class="sc-season off">비수기</span></td><td>—</td><td class="num">약 22~35만원</td></tr>
+                <tr data-city-row="tokyo"><th scope="row"><b>도쿄</b></th><td>5.4°C</td><td>60mm</td><td>5.3일</td><td><span class="sc-season off">비수기</span></td><td>—</td><td class="num">약 26~40만원</td></tr>
+                <tr data-city-row="fukuoka"><th scope="row"><b>후쿠오카·규슈</b></th><td>6.9°C</td><td>74mm</td><td>11.0일</td><td><span class="sc-season off">비수기</span></td><td>—</td><td class="num">약 18~28만원</td></tr>
+                <tr data-city-row="seoul"><th scope="row"><b>서울</b></th><td>-2.0°C</td><td>17mm</td><td>3.3일</td><td><span class="sc-season off">비수기</span></td><td>도시산책</td><td class="num">—</td></tr>
+                <tr data-city-row="yeosu"><th scope="row"><b>여수</b></th><td>2.8°C</td><td>24mm</td><td>4.9일</td><td><span class="sc-season off">비수기</span></td><td>도시산책</td><td class="num">약 6~11만원</td></tr>
+                <tr data-city-row="busan"><th scope="row"><b>부산</b></th><td>3.6°C</td><td>34mm</td><td>5.4일</td><td><span class="sc-season off">비수기</span></td><td>도시산책</td><td class="num">약 7~12만원</td></tr>
+                <tr data-city-row="gyeongju"><th scope="row"><b>경주</b></th><td>0.3°C</td><td>32mm</td><td>5.1일</td><td><span class="sc-season off">비수기</span></td><td>도시산책</td><td class="num">—</td></tr>
+                <tr data-city-row="paris"><th scope="row"><b>파리</b></th><td>5.4°C</td><td>48mm</td><td>9.9일</td><td><span class="sc-season off">비수기</span></td><td>도시산책</td><td class="num">약 85~130만원</td></tr>
+                <tr data-city-row="gangneung"><th scope="row"><b>강릉</b></th><td>0.9°C</td><td>48mm</td><td>6.2일</td><td><span class="sc-season off">비수기</span></td><td>설경</td><td class="num">—</td></tr>
+                <tr data-city-row="jeju"><th scope="row"><b>제주</b></th><td>6.1°C</td><td>68mm</td><td>12.2일</td><td><span class="sc-season off">비수기</span></td><td>설경</td><td class="num">약 7~12만원</td></tr>
+                <tr data-city-row="london"><th scope="row"><b>런던</b></th><td>5.6°C</td><td>59mm</td><td>11.5일</td><td><span class="sc-season off">비수기</span></td><td>도시산책</td><td class="num">약 80~125만원</td></tr></tbody>
             </table>
           </div>
           <p class="sc-note">표의 행을 누르면 위 카드가 그 도시로 바뀝니다. 항공권 가격대는 인천 출발 왕복·세금 포함 기준의 <b>편집부 참고치</b>입니다(제주·부산은 국내선, 서울·강릉·경주는 항공권 없이 KTX·버스 기준). 실제 최저가는 날짜·항공사·예약 시점에 따라 달라지므로 링크에서 확인하세요.</p>
