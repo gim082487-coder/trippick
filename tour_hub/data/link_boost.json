@@ -1,6 +1,6 @@
 {
  "note": "v126: 신규 5편(중국 하이난 싼야, 스페인 발렌시아, 미국 마이애미·키웨스트, 피지 나디·데나라우·야사와, 인도네시아 롬복·길리)과 관련 가이드를 '이 주제 더 보기' 카드에서 이어 주는 내부 링크 목록. 키는 색인된 페이지의 슬러그, 값은 끌어올릴 글 슬러그(최대 4개 표시). v125 목록(159개)은 유지하고 v126에서 38개를 새 소스로 추가(총 197개). 2026-12-25 갱신.",
- "basis": "2026-12-25 · guides 519편 · link_boost 197소스 · 2026-12-26 v127 신규 5편(아르헨티나·쿠바·윈난·라오스·퍼스) 소스 추가 · 2026-12-26 v127 신규 5편(아르헨티나·쿠바·윈난·라오스·퍼스) 소스 추가 · 2026-12-27 v128 신규 5편(칠레·도미니카공화국·코스타리카·그리스·와카야마) 소스 추가 · 2026-12-28 v129 신규 5편(충칭·태즈메이니아·팔라우·나미비아·몬테네그로) 소스 추가 · 2026-12-28 v129 신규 5편(충칭·태즈메이니아·팔라우·나미비아·몬테네그로) 소스 추가 · 2026-12-29 v130 신규 5편(구채구·프로방스·프놈펜·울룰루·베오그라드) 소스 추가 · 2026-12-30 v131 신규 5편(파나마·과테말라·보스니아·루마니아·키르기스스탄) 소스 추가 · 2026-12-31 v132 신규 5편(슬로바키아·키프로스·불가리아·우루과이·온두라스) 소스 추가 + 기존 7편 소스 추가 · 2027-01-01 v133 신규 5편(자메이카·북마케도니아·벨리즈·엘살바도르·마다가스카르) 소스 추가 + 기존 5편 소스 추가 + 카드 20곳 교체",
+ "basis": "2026-12-25 · guides 519편 · link_boost 197소스 · 2026-12-26 v127 신규 5편(아르헨티나·쿠바·윈난·라오스·퍼스) 소스 추가 · 2026-12-26 v127 신규 5편(아르헨티나·쿠바·윈난·라오스·퍼스) 소스 추가 · 2026-12-27 v128 신규 5편(칠레·도미니카공화국·코스타리카·그리스·와카야마) 소스 추가 · 2026-12-28 v129 신규 5편(충칭·태즈메이니아·팔라우·나미비아·몬테네그로) 소스 추가 · 2026-12-28 v129 신규 5편(충칭·태즈메이니아·팔라우·나미비아·몬테네그로) 소스 추가 · 2026-12-29 v130 신규 5편(구채구·프로방스·프놈펜·울룰루·베오그라드) 소스 추가 · 2026-12-30 v131 신규 5편(파나마·과테말라·보스니아·루마니아·키르기스스탄) 소스 추가 · 2026-12-31 v132 신규 5편(슬로바키아·키프로스·불가리아·우루과이·온두라스) 소스 추가 + 기존 7편 소스 추가 · 2027-01-01 v133 신규 5편(자메이카·북마케도니아·벨리즈·엘살바도르·마다가스카르) 소스 추가 + 기존 5편 소스 추가 + 카드 20곳 교체 · 2027-01-02 v134 신규 5편(룩셈부르크·몰도바·브루나이·보츠와나·니카라과) 소스 추가 + 기존 5편 소스 추가 + 카드 5곳 교체",
  "pages": {
   "osaka-hankyu-hanshin-pass-vs-icoca-guide": [
    "kansai-airport-osaka-kyoto-transfer",
@@ -533,7 +533,7 @@
   "budapest-3n4d-course-nightview-guide": [
    "prague",
    "slovakia-bratislava-high-tatras-4n5d-guide",
-   "dubrovnik-split-plitvice-croatia-course",
+   "moldova-chisinau-orheiul-vechi-cricova-3n4d-guide",
    "vienna-3n4d-course-budget-guide"
   ],
   "dubrovnik-split-plitvice-croatia-course": [
@@ -761,7 +761,7 @@
   "xiamen-gulangyu-2n3d-guide": [
    "guilin-yangshuo-longji-3n4d-guide",
    "hangzhou-2n3d-westlake-highspeed-rail-guide",
-   "china-visa-free-alipay-wechat-pay-guide",
+   "brunei-bandar-seri-begawan-ulu-temburong-3n4d-guide",
    "beijing-3n4d-course"
   ],
   "hangzhou-2n3d-westlake-highspeed-rail-guide": [
@@ -1037,7 +1037,7 @@
   "alaska-aurora-fairbanks-anchorage-5n7d-guide": [
    "usa-miami-key-west-4n5d-guide",
    "new-york-4n5d-course-budget",
-   "usa-rental-car-insurance-guide",
+   "botswana-maun-okavango-chobe-kasane-4n5d-guide",
    "canada-banff-rockies-course"
   ],
   "colombia-bogota-cartagena-5n7d-guide": [
@@ -1131,7 +1131,7 @@
    "malaysia-kuala-lumpur-2n3d-guide"
   ],
   "china-hainan-sanya-4n5d-guide": [
-   "china-visa-free-alipay-wechat-pay-guide",
+   "brunei-bandar-seri-begawan-ulu-temburong-3n4d-guide",
    "shanghai-2n3d-3n4d-course",
    "guilin-yangshuo-longji-3n4d-guide",
    "beijing-3n4d-course"
@@ -1549,7 +1549,7 @@
   "us-west-4canyons": [
    "australia-uluru-red-centre-4n5d-guide",
    "la-las-vegas-grand-canyon-course",
-   "usa-rental-car-insurance-guide",
+   "botswana-maun-okavango-chobe-kasane-4n5d-guide",
    "new-york-4n5d-course-budget"
   ],
   "hawaii-island-hopping-guide": [
@@ -1779,6 +1779,66 @@
    "cyprus-paphos-limassol-ayia-napa-4n5d-guide",
    "malta-valletta-gozo-blue-lagoon-3n4d-guide",
    "greece-crete-rhodes-5n7d-guide"
+  ],
+  "luxembourg-city-vianden-mullerthal-3n4d-guide": [
+   "moldova-chisinau-orheiul-vechi-cricova-3n4d-guide",
+   "belgium-brussels-bruges-ghent-2n3d-guide",
+   "strasbourg-colmar-alsace-2n3d-guide",
+   "hallstatt-salzkammergut-daytrip-guide"
+  ],
+  "moldova-chisinau-orheiul-vechi-cricova-3n4d-guide": [
+   "luxembourg-city-vianden-mullerthal-3n4d-guide",
+   "budapest-3n4d-course-nightview-guide",
+   "prague-3n4d-course-budget-guide",
+   "vienna-3n4d-course-budget-guide"
+  ],
+  "brunei-bandar-seri-begawan-ulu-temburong-3n4d-guide": [
+   "botswana-maun-okavango-chobe-kasane-4n5d-guide",
+   "malaysia-kuala-lumpur-2n3d-guide",
+   "singapore-3n4d-course-budget",
+   "bali-ubud-seminyak-3n4d-course"
+  ],
+  "botswana-maun-okavango-chobe-kasane-4n5d-guide": [
+   "nicaragua-granada-leon-ometepe-4n5d-guide",
+   "morocco-marrakech-fes-sahara-6n8d-guide",
+   "egypt-cairo-luxor-tour-guide",
+   "dubai-stopover-3n4d-guide"
+  ],
+  "nicaragua-granada-leon-ometepe-4n5d-guide": [
+   "luxembourg-city-vianden-mullerthal-3n4d-guide",
+   "cancun-all-inclusive-isla-mujeres-5n7d-guide",
+   "peru-lima-cusco-machu-picchu-5n7d-guide",
+   "us-esta-application-guide"
+  ],
+  "amsterdam-canal-cruise-anne-frank-vangogh-guide": [
+   "luxembourg-city-vianden-mullerthal-3n4d-guide",
+   "moldova-chisinau-orheiul-vechi-cricova-3n4d-guide",
+   "belgium-brussels-bruges-ghent-2n3d-guide",
+   "strasbourg-colmar-alsace-2n3d-guide"
+  ],
+  "kota-kinabalu-3n4d-course": [
+   "brunei-bandar-seri-begawan-ulu-temburong-3n4d-guide",
+   "nicaragua-granada-leon-ometepe-4n5d-guide",
+   "malaysia-kuala-lumpur-2n3d-guide",
+   "bali-ubud-seminyak-3n4d-course"
+  ],
+  "singapore-johor-bahru-1n2d-guide": [
+   "brunei-bandar-seri-begawan-ulu-temburong-3n4d-guide",
+   "botswana-maun-okavango-chobe-kasane-4n5d-guide",
+   "malaysia-kuala-lumpur-2n3d-guide",
+   "singapore-3n4d-course-budget"
+  ],
+  "parents-family-travel-tips-guide": [
+   "luxembourg-city-vianden-mullerthal-3n4d-guide",
+   "moldova-chisinau-orheiul-vechi-cricova-3n4d-guide",
+   "botswana-maun-okavango-chobe-kasane-4n5d-guide",
+   "nicaragua-granada-leon-ometepe-4n5d-guide"
+  ],
+  "airport-lounge-card-guide": [
+   "luxembourg-city-vianden-mullerthal-3n4d-guide",
+   "moldova-chisinau-orheiul-vechi-cricova-3n4d-guide",
+   "brunei-bandar-seri-begawan-ulu-temburong-3n4d-guide",
+   "nicaragua-granada-leon-ometepe-4n5d-guide"
   ]
  }
 }
